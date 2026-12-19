@@ -21,7 +21,7 @@ SW_DIR = ROOT / "data" / "shuowen"
 PUNCT = re.compile(r"[\s，,。．.、：:；;！!？?「」『』“”‘’\"'（）()《》〈〉·—\-]")
 MARKUP = re.compile(r"\[\[File:[^\]]*\]\]|\[\[[^\]|]*\|([^\]]*)\]\]|\[\[([^\]]*)\]\]|<[^>]+>|\{\{[^}]*\}\}")
 # Variant forms used interchangeably by authors and editions.
-VARIANTS = str.maketrans({"從": "从", "眞": "真", "𤤴": "珏", "旣": "既", "爲": "為", "囘": "回", "於": "于"})
+VARIANTS = str.maketrans({"從": "从", "眞": "真", "𤤴": "珏", "𡎐": "埶", "𩠐": "首","旣": "既", "爲": "為", "囘": "回", "於": "于"})
 
 
 def norm(s):
@@ -34,6 +34,7 @@ def load_shuowen():
         sys.exit(f"expected 14 volumes in {SW_DIR}, found {len(vols)}")
     text = "\n".join(v.read_text(encoding="utf-8") for v in vols)
     text = html.unescape(text)
+    text = re.sub(r"-\{([^{}]*)\}-", r"\1", text)  # MediaWiki no-conversion markup -{儿}-
     # Table-layout volumes wrap entries in templates: {{+|三}} || {{yw|釋文}}.
     text = re.sub(r"\{\{\*\|[^}]*\}\}", "", text)          # fanqie notes
     text = re.sub(r"\{\{[^|{}]*\|([^{}]*)\}\}", r"\1", text)  # keep template body
