@@ -96,6 +96,13 @@
     return { label, source, body: parts[0], notes: parts.slice(1).filter(Boolean) };
   }
 
+  // Story-style analyses keep a short component formula in `structure`
+  // (e.g. "冫 (băng) + 令 (Lệnh)") and tell the whole explanation in `story`.
+  function isStoryStyle(c) {
+    const s = String(c.structure || "").trim();
+    return s.length > 0 && s.length <= 80 && !parseStructure(s).label && !/Thuyết văn/.test(s);
+  }
+
   function escapeHtml(str) {
     if (!str) return '';
     return String(str)
@@ -550,6 +557,26 @@
       <div class="modal-section-title">📐 Phân tích từng chữ</div>`;
 
     item.characters.forEach((c) => {
+      const audioBtn = `<button class="char-audio-btn" data-speak="${escapeHtml(c.char)}" title="Phát âm ${c.char}" aria-label="Phát âm ${c.char}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+            </button>`;
+      if (isStoryStyle(c)) {
+        html += `
+        <div class="modal-char-block mcb-story">
+          <div class="mcb-header">
+            <span class="mcb-char">${c.char}</span>
+            <div class="mcb-meta">
+              <span class="mcb-pinyin">${escapeHtml(c.pinyin)}</span>
+              <span class="mcb-formula">${escapeHtml(c.structure)}</span>
+            </div>
+            ${audioBtn}
+          </div>
+          ${c.story ? `<p class="mcb-story-text">${formatEtymology(c.story)}</p>` : ''}
+          ${c.mnemonic ? `<p class="mcb-tip"><span class="mcb-tip-label">Mẹo nhớ</span>${formatEtymology(c.mnemonic)}</p>` : ''}
+        </div>
+      `;
+        return;
+      }
       const st = parseStructure(c.structure);
       html += `
         <div class="modal-char-block">

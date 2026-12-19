@@ -25,9 +25,8 @@
 - **Ý nghĩa:** trang điểm, ăn diện
 - **Tổng quan:** Tay (扌) đập đinh (丁) và tay (扌) cầm phấn (分 đọc như 粉) — 打扮: trang điểm, ăn diện.
 - **Phân tích chữ Hán:**
-  - **打** (dǎ):
-    - *Cấu tạo:* Chữ hình thanh (Thuyết văn tân phụ: 从手丁聲): Bên trái là bộ Thủ (扌 - bàn tay) chỉ nghĩa. Bên phải là chữ Đinh (丁 *dīng* - cái đinh, tượng hình đầu đinh và thân đinh) chỉ âm (*dīng* → *dǎ*).
-    - *Câu chuyện:* “打，擊也” — đánh, đập. Tay (扌) nện vào đầu đinh (丁): 丁 vừa giữ âm vừa gợi vật bị đập. Nghĩa đánh (打人, 動手打牠們 - ra tay đánh chúng), rồi mở rộng thành động từ chỉ thao tác: gọi (打電話), chơi (打球).
+  - **打** (dǎ) — 扌 (tay) + 丁 (Đinh – cái đinh):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Đinh (丁 – cái đinh), đọc *dīng* gần giống *dǎ* và cũng gợi vật bị đập. Tay nện vào đầu đinh → đánh, đập. Về sau 打 thành động từ cho nhiều việc làm bằng tay: mở (打開), trang điểm (打扮), cổ vũ (加油打氣).
     - *Mẹo nhớ:* Tay (扌) đập đinh (丁) = Đả (打) — đánh.
   - **扮** (bàn):
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从手分聲): Bên trái là bộ Thủ (扌 - bàn tay) chỉ nghĩa. Bên phải là chữ Phân (分 *fēn* - chia ra; gồm Bát 八 - tách ra và Đao 刀 - con dao) chỉ âm (*fēn* → *bàn*). Thuyết văn còn ghi “讀若粉” — đọc như chữ Phấn (粉).
@@ -157,9 +156,8 @@
     - *Cấu tạo:* Chữ hội ý: Gồm bộ Thi (尸 - thân người ngồi/nằm), Công (工 - công cụ/đồ vật) và Y (衣 - áo quần).
     - *Câu chuyện:* Một người (尸) mang hết áo quần (衣) và vật dụng cá nhân (工) ra xòe rộng để phơi nắng hoặc bày biện cho mọi người chiêm ngưỡng. Nghĩa là trải ra, trưng bày, triển lãm.
     - *Mẹo nhớ:* Người (尸) mang y phục (衣) và vật phẩm (工) ra phơi bày = Triển (展) — trưng bày.
-  - **現** (xiàn):
-    - *Cấu tạo:* Chữ hình thanh kiêm hội ý: Bên trái là bộ Ngọc (玉 → viết thành 王 khi đứng bên trái, không phải chữ Vương - vua). Bên phải là chữ Kiến (見 *jiàn* - chỉ âm), gồm Mục (目 - con mắt) đặt trên Nhân (儿 - đôi chân người): một người mở to mắt nhìn.
-    - *Câu chuyện:* Viên ngọc (王) thô được mài ra thì ánh sáng ngọc lộ ra, ai cũng nhìn thấy (見). Nghĩa gốc là hiện ra, lộ ra trước mắt; mở rộng thành "đang có mặt ngay lúc này" = hiện tại, hiện nay (現在).
+  - **現** (xiàn) — 王 (bộ Ngọc – viên ngọc) + 見 (Kiến – nhìn thấy):
+    - Bên trái là bộ Ngọc, viết như 王 khi đứng bên trái (không phải chữ Vương – vua). Bên phải là chữ Kiến (見 – nhìn thấy), cũng gợi âm (*jiàn*, gần giống *xiàn*). Viên ngọc mài ra thì ánh sáng lộ ra, ai cũng thấy: hiện ra, bày ra (展現). Có mặt ngay trước mắt là hiện tại, thực tế (現實).
     - *Mẹo nhớ:* Ánh ngọc (王) lóe ra trước mắt người nhìn (見) = Hiện (現) — hiện ra, ngay bây giờ.
 - **Ví dụ:**
   - **Hán tự:** 比賽的時候，他展現了自己的能力。
@@ -173,10 +171,9 @@
 - **Ý nghĩa:** khí chất, phong thái thanh lịch
 - **Tổng quan:** Hơi bốc lên (气) từ gạo (米) và của cải (貝) cân bằng rìu (斦) — 氣質: khí chất.
 - **Phân tích chữ Hán:**
-  - **氣** (qì):
-    - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从米气聲 — 气 *qì* chỉ âm). Bên ngoài là bộ Khí (气 - hơi thở/mây). Bên trong là Mễ (米 - gạo). ★ 气 (Khí): Ba vạch ngang cong cong miêu tả ba luồng khí (sương mù/mây) bay bồng bềnh trên trời. ★ 米 (Mễ): Hạt gạo. Vẽ hình một thân cây với hạt lúa tẽ ra bốn hướng.
-    - *Câu chuyện:* Thuyết văn giải 氣 là "gạo biếu khách" (饋客芻米), 从米气聲 — 气 (hơi, mây) chỉ âm, 米 (gạo) chỉ nghĩa; về sau 氣 chiếm luôn nghĩa "hơi, khí" của 气. Mẹo để nhớ: hơi nước bốc lên (气) từ nồi gạo (米) đang nấu = khí, hơi, không khí.
-    - *Mẹo nhớ:* Hơi bốc lên (气) từ gạo (米) nấu = 氣 — khí.
+  - **氣** (qì) — 气 (Khí – hơi) + 米 (Mễ – gạo):
+    - Bên ngoài là chữ Khí (气 – hơi, mây), cũng là phần gợi âm *qì*; bên trong là chữ Mễ (米 – gạo). Nghĩa xưa của 氣 là gạo biếu khách, về sau nó nhận luôn nghĩa “hơi, khí” của 气. Để dễ nhớ: hơi bốc lên (气) từ nồi gạo (米) đang nấu → hơi, khí, hơi thở (喘氣), rồi khí thế (加油打氣) và khí độ của người: 小氣 là “khí nhỏ” → hẹp hòi, keo kiệt.
+    - *Mẹo nhớ:* Hơi bốc lên (气) từ gạo (米) nấu = Khí (氣) — hơi, khí.
   - **質** (zhì):
     - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从貝从斦。闕): Dưới là bộ Bối (貝 - vỏ sò, tiền của). Trên là chữ Ngân (斦 - hai chữ Cân 斤 - cái rìu đặt cạnh nhau; Thuyết văn: “斦，二斤也”). Giản thể 质.
     - *Câu chuyện:* Thuyết văn: “質，以物相贅” — đem vật ra làm của cầm cố, thế chấp (人質 - con tin). Nguồn gốc: Thuyết văn ghi “闕”, tức để trống, không giải được vì sao 貝 ghép với 斦. Cách nhớ: của cải (貝) đặt cạnh hai cái rìu (斦) để cân đo giá trị thật → cái cốt lõi bên trong, bản chất, chất lượng (品質); 氣質 = khí (氣) và chất (質) bên trong toát ra → phong thái.
@@ -401,10 +398,9 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从水寅聲): Bên trái là bộ Thủy (氵/水 - nước) chỉ nghĩa. Bên phải là chữ Dần (寅 *yín* - chi Dần, chi thứ ba trong mười hai địa chi) chỉ âm (*yín* → *yǎn*).
     - *Câu chuyện:* Thuyết văn: “演，長流也” — nước chảy dài. Nguồn gốc: từ nghĩa nước (氵) chảy dài, trải ra, chữ được dùng rộng thành bày ra, diễn ra từng bước (演變 - diễn biến), rồi diễn trò trước người xem (表演, 演出). Cách nhớ: buổi diễn trôi chảy liền mạch như dòng nước chảy dài.
     - *Mẹo nhớ:* Nước (氵) chảy dài, đọc như 寅 = Diễn (演) — trải ra, biểu diễn.
-  - **出** (chū):
-    - *Cấu tạo:* Chữ tượng hình: Phía dưới là bộ Khảm (凵 - cái hố sâu/miệng hang). Phía trên là chữ Chỉ (止 - bàn chân) vẽ dạng mũi tên đi lên hướng ra ngoài.
-    - *Câu chuyện:* Bước chân đi lên để rời khỏi miệng hang, hố sâu (凵). Nghĩa gốc là đi ra ngoài, sản sinh ra, xuất hiện.
-    - *Mẹo nhớ:* "Bàn chân bước lên khỏi hố (凵) chính là đi ra ngoài (出)."
+  - **出** (chū) — Hình vẽ bàn chân (止) bước ra khỏi hố (凵):
+    - Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.
+    - *Mẹo nhớ:* Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra.
 - **Ví dụ:**
   - **Hán tự:** 今天晚上的演出八點開始。
   - **Phiên âm:** Jīntiān wǎnshang de yǎnchū bā diǎn kāishǐ.
@@ -441,10 +437,9 @@
     - *Cấu tạo:* Chữ tượng hình (Thuyết văn: 象器曲受物之形): Hình một đồ đựng cong lòng để chứa vật. Thuyết văn còn chép thuyết khác: “或說曲，蠶薄也” — cái nong nuôi tằm. Thuyết văn xếp chữ này thành bộ riêng (曲部); về nguồn gốc không liên quan đến chữ Viết (曰) dù trông giống, nhưng từ điển Khang Hy vẫn xếp 曲 vào bộ Viết (曰) để tra.
     - *Câu chuyện:* Thuyết văn: “曲，象器曲受物之形” — hình đồ vật cong để đựng đồ → cong, uốn khúc (đọc *qū*). Nguồn gốc: nghĩa “khúc nhạc, bài hát” (đọc *qǔ*) là nghĩa dùng về sau, đường dẫn từ “cong” sang chưa có chứng cứ chắc chắn. Cách nhớ: giai điệu uốn lượn lên xuống như đường cong (曲) → khúc nhạc (歌曲). 曲目 = danh mục (目) các khúc nhạc (曲).
     - *Mẹo nhớ:* Đồ đựng cong lòng (曲), giai điệu uốn lượn = Khúc (曲) — cong, khúc nhạc.
-  - **目** (mù):
-    - *Cấu tạo:* Chữ tượng hình (Thuyết văn: 象形。重童子也): Hình con mắt — giáp cốt văn vẽ mắt nằm ngang có con ngươi ở giữa, về sau dựng đứng thành 目.
-    - *Câu chuyện:* Thuyết văn: “目，人眼” — mắt người. Mắt nhìn thấy những gì ngay trước mặt → mục, điều trông thấy, đề mục. 目前 = ngay trước mắt → hiện tại.
-    - *Mẹo nhớ:* Con mắt dựng đứng (目) = Mục (目) — mắt, trước mắt.
+  - **目** (mù) — Hình vẽ con mắt dựng đứng:
+    - Chữ vẽ con mắt: chữ cổ vẽ mắt nằm ngang có con ngươi ở giữa, về sau dựng đứng thành 目. Mắt thấy những gì ngay trước mặt, nên 目 còn là điều trông thấy, đề mục, danh mục. 目前 = ngay trước mắt → hiện tại; 曲目 là danh mục bài nhạc.
+    - *Mẹo nhớ:* Con mắt dựng đứng = Mục (目) — mắt, trước mắt.
 - **Ví dụ:**
   - **Hán tự:** 今天音樂會的曲目有哪些？
   - **Phiên âm:** Jīntiān yīnyuèhuì de qǔmù yǒu nǎxiē?
@@ -457,9 +452,8 @@
 - **Ý nghĩa:** đệm nhạc
 - **Tổng quan:** Người (亻) làm một nửa (半) bên cạnh và hai tay (廾) dâng tiếng nhạc lên — 伴奏: đệm nhạc.
 - **Phân tích chữ Hán:**
-  - **伴** (bàn):
-    - *Cấu tạo:* Chữ hình thanh kiêm hội ý (Thuyết văn: 从人半聲): Bên trái là bộ Nhân (亻 - người) chỉ nghĩa. Bên phải là chữ Bán (半 *bàn* - một nửa) vừa chỉ âm vừa chỉ nghĩa, gồm Bát (八 - chia) trên Ngưu (牛 - con bò): chia đôi con bò.
-    - *Câu chuyện:* Một người (亻) là một nửa (半) của cặp đôi → bạn đồng hành, bạn đời (老伴), người bầu bạn (好伴).
+  - **伴** (bàn) — 亻 (người) + 半 (Bán – một nửa):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Bán (半 – một nửa), đọc *bàn* y như cả chữ và còn cho nghĩa. Người (亻) là một nửa (半) của một cặp: đó là bạn đồng hành, người bầu bạn (陪伴). Chơi nhạc đi kèm người hát cũng là “làm bạn”, nên 伴奏 là đệm nhạc.
     - *Mẹo nhớ:* Người (亻) là một nửa (半) của mình = Bạn (伴) — bạn đồng hành.
   - **奏** (zòu):
     - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从𠦍从廾从屮): Gồm chữ Thao (𠦍/夲 - tiến lên nhanh; Thuyết văn: 進趣也。从大从十 … 讀若滔), bộ Củng (廾 - hai tay chắp nâng) và bộ Triệt (屮 - mầm cỏ; Thuyết văn: 屮，上進之義 — ý vươn lên). ★ Khải thư viết dính các phần thành 𡗗 ở trên và 天 ở dưới; phần 天 này không phải chữ Thiên. ★ 夲 (Thao) khác chữ Bản (本).
@@ -493,10 +487,9 @@
 - **Ý nghĩa:** đàn violin, vĩ cầm
 - **Tổng quan:** Ba nét nhỏ (小), tay (扌) nhấc lên (是) và dây đàn căng trên thân (珡) — 小提琴: đàn violin.
 - **Phân tích chữ Hán:**
-  - **小** (xiǎo):
-    - *Cấu tạo:* Chữ tượng hình cực kỳ đơn giản — ba nét nhỏ. Bản thân nó là một bộ thủ (bộ 小).
-    - *Câu chuyện:* 小 mô tả hình ảnh một vật bị chia nhỏ thành ba mảnh — như hạt cát vỡ ra. Ngược hẳn với 大 (to lớn = người dang rộng hai tay).
-    - *Mẹo nhớ:* Ba nét nhỏ xíu = 小 — nhỏ bé, vi ti.
+  - **小** (xiǎo) — Hình vẽ ba nét nhỏ:
+    - 小 là hình vẽ ba nét nhỏ xíu, như một vật bị chia vụn thành mấy hạt li ti. Nó ngược hẳn với 大 (Đại – to lớn, người dang rộng tay). Nghĩa là nhỏ bé (小提琴 – vĩ cầm), hay đặt trước tên gọi cho thân mật (小玲 – Tiểu Linh); còn 小氣 là bụng dạ nhỏ, tức keo kiệt.
+    - *Mẹo nhớ:* Ba nét nhỏ xíu = Tiểu (小) — nhỏ bé.
   - **提** (tí):
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从手是聲): Bên trái là bộ Thủ (扌 - tay) chỉ nghĩa. Bên phải là chữ Thị (是 *shì* - đúng; Thuyết văn: 从日、正) chỉ âm (*shì* → *tí*).
     - *Câu chuyện:* Thuyết văn: “提，挈也” — xách lên. Tay (扌) nhấc vật lên → xách, nêu ra (提出), nâng lên. 提高 = nhấc (提) lên cao (高) → nâng cao.
@@ -593,10 +586,9 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从竹由聲): Trên là bộ Trúc (⺮/竹 - cây tre) chỉ nghĩa. Dưới là chữ Do (由 *yóu*) chỉ âm (*yóu* → *dí*).
     - *Câu chuyện:* Thuyết văn: “笛，七孔筩也” — ống trúc có bảy lỗ (và chép thêm: “羌笛三孔” — sáo người Khương có ba lỗ). Ống tre (⺮) khoét lỗ để thổi → cây sáo. 笛子 = cây sáo, 子 là hậu tố danh từ.
     - *Mẹo nhớ:* Ống tre (⺮) khoét lỗ, đọc như 由 = Địch (笛) — cây sáo.
-  - **子** (zi):
-    - *Cấu tạo:* Tượng hình đứa trẻ sơ sinh dang hai tay vẫy và chân quấn tã. Làm hậu tố danh từ.
-    - *Câu chuyện:* Hậu tố tạo danh từ trong ngữ pháp tiếng Trung, không có nghĩa thực.
-    - *Mẹo nhớ:* Đứa trẻ vẫy tay là chữ 子.
+  - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 笛子的聲音很好聽。
   - **Phiên âm:** Dízi de shēngyīn hěn hǎotīng.
@@ -777,10 +769,9 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从耳戠聲): Bên trái là bộ Nhĩ (耳 - cái tai) chỉ nghĩa. Bên phải là chữ Chí (戠 *zhí*; Thuyết văn: 从戈从音 — cây giáo 戈 và âm thanh 音) chỉ âm.
     - *Câu chuyện:* Thuyết văn: “職，記微也” — lắng tai (耳) nhớ cả việc nhỏ. Người được giao việc phải nghe rõ, nhớ kỹ phần việc của mình → chức phận, công việc (職業). 公職 = chức (職) việc nhà nước (公).
     - *Mẹo nhớ:* Tai (耳) nghe rõ lệnh, tay cầm giáo (戈) theo hiệu lệnh (音) = Chức (職) — phần việc.
-  - **業** (yè):
-    - *Cấu tạo:* Chữ tượng hình (Thuyết văn: 从丵从巾，巾象版): Hình tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa (丵) và được sơn trắng.
-    - *Câu chuyện:* Thuyết văn: “業，大版也。所以飾縣鍾鼓” — tấm ván trang trí giá treo chuông trống. Theo cách giải truyền thống, thời xưa bài học được ghi trên ván gỗ, nên 業 thành “việc học, nghề nghiệp” (學業, 職業), rồi “sự nghiệp” (企業). 失業 = mất (失) nghề (業) → thất nghiệp; 畢業 = học xong.
-    - *Mẹo nhớ:* Tấm ván răng cưa (丵) trên giá treo chuông = Nghiệp (業) — nghề, việc học.
+  - **業** (yè) — Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业:
+    - Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.
+    - *Mẹo nhớ:* Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học.
 - **Ví dụ:**
   - **Hán tự:** 你的職業是什麼？
   - **Phiên âm:** Nǐ de zhíyè shì shénme?
@@ -797,9 +788,8 @@
     - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从甘，从匹耦也): Trên là chữ Cam (甘 - ngọt, ngon). Dưới là chữ Thất (匹 - đôi lứa, sánh đôi); nay hai phần viết dính lại.
     - *Câu chuyện:* Thuyết văn: “甚，尤安樂也” — vui sướng quá mức. Nguồn gốc: đây là cách giải của Thuyết văn; dạng Kim văn của 甚 được giới nghiên cứu giải theo nhiều cách khác nhau. Cách nhớ: có của ngon ngọt (甘) lại có người sánh đôi (匹) → vui quá chừng → quá, rất (甚 = rất, hơn hẳn). 甚至 = quá (甚) đến mức (至) → thậm chí, ngay cả.
     - *Mẹo nhớ:* Ngọt ngào (甘) lại có đôi (匹), vui quá mức = Thậm (甚) — rất, quá.
-  - **至** (zhì):
-    - *Cấu tạo:* Chữ chỉ sự (Thuyết văn: 从一，一猶地也。象形): Nét ngang dưới (一) là mặt đất; phần trên là vật từ trên cao lao xuống. ★ Thuyết văn coi phần trên là con chim bay xuống; giáp cốt văn vẽ mũi tên (矢 - mũi tên) chúc ngược cắm xuống mặt đất.
-    - *Câu chuyện:* Thuyết văn: “至，鳥飛从高下至地也” — chim từ trên cao bay xuống tới đất. Nguồn gốc: giáp cốt văn cho thấy mũi tên cắm xuống đất (一), nên nhiều nhà nghiên cứu giải là “mũi tên bay tới đích”; cả hai cách đều cho nghĩa “đến nơi”. Cách nhớ: vật từ trên cao chạm tới đất (一) → đến, tới, đến mức. 不至於 = chưa tới mức.
+  - **至** (zhì) — Mũi tên chúc xuống + 一 (mặt đất):
+    - Nét ngang dưới cùng (一) là mặt đất, phần trên là một vật từ trên cao lao xuống. Sách xưa bảo đó là con chim sà xuống đất, chữ cổ lại vẽ mũi tên cắm xuống; cách nào cũng là “chạm tới nơi”. Từ đó 至 nghĩa là đến, tới, tới mức: 不至於 là chưa đến mức, 甚至 là thậm chí.
     - *Mẹo nhớ:* Mũi tên cắm chạm đất (一) = Chí (至) — đến, tới mức.
 - **Ví dụ:**
   - **Hán tự:** 他忙得甚至沒時間吃飯。
@@ -857,9 +847,8 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从攴丩聲): Bên trái là chữ Củ (丩 *jiū* - hai sợi dây quấn vào nhau, chỉ âm). Bên phải là bộ Phộc (攵, gồm Bốc 卜 - cây gậy và Hựu 又 - bàn tay: tay cầm gậy).
     - *Câu chuyện:* Thuyết văn giải 收 là "bắt giữ" (捕). Tay cầm gậy (攵) dồn lại rồi lấy dây (丩) buộc — bắt giữ, gom về. Từ đó: thu gom, thu hoạch mùa màng (收成), nhận (收到), thu nhập (收入).
     - *Mẹo nhớ:* Tay cầm gậy (攵) dồn lại, dây (丩) buộc về = Thu (收) — gom về, nhận.
-  - **入** (rù):
-    - *Cấu tạo:* Chữ tượng hình: Hình một mũi nhọn (như đầu mũi tên hoặc mũi dùi), hai nét chụm lại ở đỉnh.
-    - *Câu chuyện:* Vật có mũi nhọn thì dễ đâm, chui vào bên trong. Nghĩa là vào (進入), đưa vào (收入 - khoản tiền đi vào túi). Đừng nhầm với 人 (người): 入 nét trái ngắn, nét phải dài.
+  - **入** (rù) — Hình mũi nhọn, hai nét chụm ở đỉnh:
+    - Chữ vẽ một mũi nhọn như đầu mũi tên, hai nét chụm lại ở đỉnh. Vật có mũi nhọn thì dễ đâm, chui vào bên trong, nên 入 là vào: 進入 (đi vào), 收入 (thu nhập – tiền đi vào túi). Đừng nhầm với 人 (người): ở 入, nét trái ngắn, nét phải dài.
     - *Mẹo nhớ:* Mũi nhọn (入) chui vào bên trong = Nhập (入) — vào.
 - **Ví dụ:**
   - **Hán tự:** 他的收入不太高。
@@ -897,9 +886,8 @@
     - *Cấu tạo:* Chữ tượng hình (Thuyết văn: 象艸木生出土上): Dưới là nét ngang (一 - mặt đất). Trên là mầm cây (屮) đội đất mọc lên.
     - *Câu chuyện:* Mầm cây (屮) nhú lên khỏi mặt đất (一) → sinh ra, mọc ra. Từ đó: sinh con (生孩子), sống (生活), sống/tươi (生肉), người học (學生). Trong 先生, 生 đọc nhẹ *sheng*: “người sinh ra trước” → thầy, ông, chồng.
     - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
-  - **計** (jì):
-    - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从言从十): Bên trái là bộ Ngôn (言 - lời nói). Bên phải là chữ Thập (十 - số mười, con số tròn đủ). Giản thể 计.
-    - *Câu chuyện:* Thuyết văn: “計，會也。筭也” — gộp lại, tính toán. Miệng (言) đếm từng số cho đến mười (十) → tính toán, mưu tính, kế hoạch. 設計 = sắp đặt (設) và tính toán (計) → thiết kế.
+  - **計** (jì) — 言 (bộ Ngôn – lời nói) + 十 (Thập – mười) · giản thể 计:
+    - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Thập (十 – số mười, con số tròn đủ). Miệng đếm từng số cho tới mười: đó là tính toán, rồi mưu tính, kế hoạch. 設計 là sắp đặt và tính toán, tức thiết kế; 生計 là kế sinh nhai.
     - *Mẹo nhớ:* Miệng (言) đếm đến mười (十) = Kế (計) — tính toán.
 - **Ví dụ:**
   - **Hán tự:** 他靠開計程車維持生計。
@@ -933,13 +921,11 @@
 - **Ý nghĩa:** thực tế, hiện thực
 - **Tổng quan:** Ngọc (王) lộ ra trước mắt (見) và nhà (宀) đầy của cải (貫) — 現實: thực tế.
 - **Phân tích chữ Hán:**
-  - **現** (xiàn):
-    - *Cấu tạo:* Chữ hình thanh kiêm hội ý: Bên trái là bộ Ngọc (玉 → viết thành 王 khi đứng bên trái, không phải chữ Vương - vua). Bên phải là chữ Kiến (見 *jiàn* - chỉ âm), gồm Mục (目 - con mắt) đặt trên Nhân (儿 - đôi chân người): một người mở to mắt nhìn.
-    - *Câu chuyện:* Viên ngọc (王) thô được mài ra thì ánh sáng ngọc lộ ra, ai cũng nhìn thấy (見). Nghĩa gốc là hiện ra, lộ ra trước mắt; mở rộng thành "đang có mặt ngay lúc này" = hiện tại, hiện nay (現在).
+  - **現** (xiàn) — 王 (bộ Ngọc – viên ngọc) + 見 (Kiến – nhìn thấy):
+    - Bên trái là bộ Ngọc, viết như 王 khi đứng bên trái (không phải chữ Vương – vua). Bên phải là chữ Kiến (見 – nhìn thấy), cũng gợi âm (*jiàn*, gần giống *xiàn*). Viên ngọc mài ra thì ánh sáng lộ ra, ai cũng thấy: hiện ra, bày ra (展現). Có mặt ngay trước mắt là hiện tại, thực tế (現實).
     - *Mẹo nhớ:* Ánh ngọc (王) lóe ra trước mắt người nhìn (見) = Hiện (現) — hiện ra, ngay bây giờ.
-  - **實** (shí):
-    - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从宀从貫。貫，貨貝也): Trên là bộ Miên (宀 - mái nhà). Dưới là chữ Quán (貫 - xâu tiền: dây xỏ qua vỏ sò 貝).
-    - *Câu chuyện:* Thuyết văn: “實，富也” — dưới mái nhà (宀) đầy những xâu tiền (貫) → giàu có, đầy đặn. Đầy ắp, không rỗng → thật, thực (實際). 其實 = cái đó (其) thực ra (實) → thật ra.
+  - **實** (shí) — 宀 (Miên – mái nhà) + 貫 (Quán – xâu tiền) · giản thể 实:
+    - Trên là bộ Miên (宀 – mái nhà), dưới là chữ Quán (貫 – xâu tiền xỏ dây). Dưới mái nhà đầy những xâu tiền là giàu có, đầy đặn. Đầy ắp, không rỗng thì là thật, thực: 現實 – hiện thực, 確實 – quả thật.
     - *Mẹo nhớ:* Trong nhà (宀) đầy xâu tiền (貫) = Thực (實) — đầy, thật.
 - **Ví dụ:**
   - **Hán tự:** 他的想法不太現實。
@@ -1077,9 +1063,8 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn ghi dạng 値: 从人直聲): Bên trái là bộ Nhân (亻 - người) chỉ nghĩa. Bên phải là chữ Trực (直 *zhí* - nhìn thẳng: 十 + 目) chỉ âm.
     - *Câu chuyện:* Thuyết văn: “値，措也” — đặt vào, đặt cho khớp. Người (亻) đặt vật cho thẳng (直), cân xứng với nhau → tương xứng, đáng giá; giá trị (價值). 產值 = giá trị (值) sản xuất (產).
     - *Mẹo nhớ:* Người (亻) đặt thẳng (直) cho cân xứng = Trị (值) — giá trị.
-  - **得** (dé):
-    - *Cấu tạo:* Chữ hội ý: Bên trái là bộ Xích (彳 - bước đi). Bên phải trên là Đán (旦 - gốc Giáp cốt văn là Bối 貝: vỏ sò, tiền), dưới là Thốn (寸 - bàn tay).
-    - *Câu chuyện:* Giáp cốt văn vẽ bàn tay (寸) nhặt được vỏ sò quý (貝→旦) trên đường đi (彳). Nghĩa là được, đạt được (得到); làm trợ từ *de* nối động từ với bổ ngữ (忙得過來 - bận mà vẫn xoay xở được).
+  - **得** (dé) — 彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay):
+    - Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.
     - *Mẹo nhớ:* Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được.
 - **Ví dụ:**
   - **Hán tự:** 這本書很值得看。
@@ -1153,9 +1138,8 @@
 - **Ý nghĩa:** cảm động, xúc động
 - **Tổng quan:** Điều chạm tới mọi (咸) trái tim (心) và sức (力) đẩy vật nặng (重) — 感動: cảm động.
 - **Phân tích chữ Hán:**
-  - **感** (gǎn):
-    - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从心咸聲): Dưới là bộ Tâm (心 - trái tim) chỉ nghĩa. Trên là chữ Hàm (咸 *xián* - tất cả, đều) chỉ âm (*xián* → *gǎn*). ★ 咸: Thuyết văn phân tích 从口从戌 — miệng (口) và chữ Tuất (戌 - binh khí), nghĩa “皆也” (đều, hết thảy).
-    - *Câu chuyện:* Thuyết văn: “感，動人心也” — làm lay động lòng người. Một điều chạm tới tất cả (咸) trái tim (心) → cảm động, cảm nhận. 感情 = những gì lòng (感) cảm nhận và tình (情) dành cho nhau → tình cảm.
+  - **感** (gǎn) — 咸 (Hàm – tất cả) + 心 (tim):
+    - Dưới là bộ Tâm (心 – trái tim), trên là chữ Hàm (咸 – tất cả, đều), đọc *xián*, gợi âm *gǎn*. Một điều chạm tới tất cả (咸) trái tim (心) thì làm lòng người lay động → cảm động (感動), cảm nhận. 感情 là những gì lòng cảm nhận dành cho nhau, tức tình cảm.
     - *Mẹo nhớ:* Chạm tới tất cả (咸) trái tim (心) = Cảm (感) — cảm động, cảm nhận.
   - **動** (dòng):
     - *Cấu tạo:* Chữ hình thanh kiêm hội ý (重 *zhòng* chỉ âm, 力 chỉ nghĩa). Bên trái là chữ Trọng (重 - nặng nề). Bên phải là chữ Lực (力 - sức lực). ★ 重 (Trọng): Hàng hóa nặng, đồ đạc to lớn. ★ 力 (Lực): Sức lực, cơ bắp cánh tay.
@@ -1201,10 +1185,9 @@
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从月良聲): Bên phải là bộ Nguyệt (月 - mặt trăng) chỉ nghĩa. Bên trái là chữ Lương (良 *liáng* - tốt lành; Thuyết văn: 从畗省，亡聲) viết gọn, chỉ âm (*liáng* → *lǎng*).
     - *Câu chuyện:* Thuyết văn: “朗，明也” — sáng. Cách nhớ: trăng (月) đẹp (良) trong vắt → sáng sủa, trong trẻo (明朗, 晴朗), đọc to rõ ràng (朗讀). Trong 伯朗, 朗 chỉ dùng để phiên âm chữ “Brown”.
     - *Mẹo nhớ:* Trăng (月) đẹp (良) sáng tỏ = Lãng (朗) — sáng sủa.
-  - **大** (dà):
-    - *Cấu tạo:* Chữ tượng hình. ★ 大: Vẽ hình một người đang đứng giang rộng hai tay và hai chân ra hết cỡ để biểu thị sự to lớn.
-    - *Câu chuyện:* Người trưởng thành đứng dang hết tay chân ra để diễn tả "to cỡ này!". Nghĩa là to lớn, người lớn (長大 - lớn lên), và là bộ phận của nhiều chữ: 天, 夫, 太.
-    - *Mẹo nhớ:* Hình người dang hai tay hai chân = 大 — to lớn.
+  - **大** (dà) — Hình vẽ người dang rộng tay chân:
+    - Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.
+    - *Mẹo nhớ:* Người dang hai tay hai chân = Đại (大) — to lớn.
   - **道** (dào):
     - *Cấu tạo:* Chữ hội ý (Thuyết văn: 从辵从首): Ngoài là bộ Sước (辶 - bước đi). Trong là chữ Thủ (首 - cái đầu: tóc 丷 trên, mắt 目 dưới).
     - *Câu chuyện:* Thuyết văn: “道，所行道也” — con đường để đi. Đầu (首) hướng về đâu thì chân (辶) đi tới đó → con đường; con đường đúng để sống → đạo lý (道德); còn có nghĩa “nói” (知道, 道歉).

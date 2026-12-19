@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Check one lesson's explanations against the etymology writing standard.
-// Usage: node scripts/etymology/verify-lesson.js <lesson> [--base <git-ref>]
+// Usage: node scripts/etymology/verify-lesson.js <lesson> [--base <git-ref>] [--changed 4_2,4_3]
+// --changed lists other lessons allowed to differ from the base (book-wide rewrites).
 // Exit 0 when every check passes, 1 otherwise.
 const { execFileSync } = require("child_process");
-const { ROOT, loadData, parseData, canonicalLessonsFor, standardProblems } = require("./lesson-data");
+const { ROOT, loadData, parseData, canonicalLessonsFor, standardProblems, isStoryStyle, storyProblems } = require("./lesson-data");
 
 const CJK_IN_PARENS = /\([^)]*[⺀-鿿\u{20000}-\u{3ffff}][^)]*\)/u;
 const PLACEHOLDER = /(TODO|TBD|FIXME|\?\?\?|lorem|\[\s*[.…]*\s*\])/i;
@@ -13,6 +14,8 @@ function main() {
   const args = process.argv.slice(2);
   const lesson = args[0];
   const base = args.includes("--base") ? args[args.indexOf("--base") + 1] : "HEAD";
+  const changed = new Set(args.includes("--changed") ? args[args.indexOf("--changed") + 1].split(",") : []);
+  changed.add(lesson);
   if (!/^\d+_\d+$/.test(lesson || "")) {
     console.error("usage: verify-lesson.js <lesson> [--base <git-ref>]");
     process.exit(2);
@@ -25,7 +28,7 @@ function main() {
 
   // Only this lesson changed relative to the base commit.
   const baseData = parseData(execFileSync("git", ["show", `${base}:js/data.js`], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20 }));
-  const others = (d) => d.filter((e) => String(e.lesson) !== lesson).map((e) => JSON.stringify(e));
+  const others = (d) => d.filter((e) => !changed.has(String(e.lesson))).map((e) => JSON.stringify(e));
   const a = others(baseData), b = others(data);
   if (a.length !== b.length) err(`other-lesson entry count changed: ${a.length} -> ${b.length}`);
   else a.forEach((s, i) => { if (s !== b[i]) err(`other-lesson entry changed at index ${i}: ${JSON.parse(b[i]).id}`); });
@@ -51,7 +54,7 @@ function main() {
         if (!c[k] || !String(c[k]).trim()) err(`${tag}: empty ${k}`);
         else if (PLACEHOLDER.test(c[k])) err(`${tag}: placeholder-like text in ${k}`);
       }
-      for (const p of standardProblems(c)) err(`${tag}: ${p}`);
+      for (const p of (isStoryStyle(c) ? storyProblems(c) : standardProblems(c))) err(`${tag}: ${p}`);
     }
     for (const k of ["meaning", "summary", "hanViet"]) if (PLACEHOLDER.test(e[k] || "")) err(`${id}: placeholder-like text in ${k}`);
   });
@@ -62,7 +65,8 @@ function main() {
   for (const e of data) {
     if (!scope.has(String(e.lesson))) continue;
     for (const c of e.characters || []) {
-      if (String(e.lesson) !== lesson && standardProblems(c).length) continue; // superseded older text
+      const below = isStoryStyle(c) ? storyProblems(c).length : standardProblems(c).length;
+      if (String(e.lesson) !== lesson && below) continue; // superseded older text
       const key = [c.structure, c.story, c.mnemonic].join("\u0000");
       if (!seen.has(c.char)) seen.set(c.char, new Map());
       const m = seen.get(c.char);

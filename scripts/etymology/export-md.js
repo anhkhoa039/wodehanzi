@@ -3,7 +3,7 @@
 // Usage: node scripts/etymology/export-md.js <lesson>   e.g. 4_1
 const fs = require("fs");
 const path = require("path");
-const { ROOT, loadData, BOOK_LESSON_NAMES } = require("./lesson-data");
+const { ROOT, loadData, BOOK_LESSON_NAMES, isStoryStyle } = require("./lesson-data");
 
 function render(lesson, entries) {
   const [book, num] = lesson.split("_");
@@ -17,6 +17,12 @@ function render(lesson, entries) {
       "- **Phân tích chữ Hán:**",
     ];
     for (const c of e.characters || []) {
+      if (isStoryStyle(c)) {
+        lines.push(`  - **${c.char}** (${c.pinyin}) — ${c.structure}:`);
+        lines.push(`    - ${c.story}`);
+        lines.push(`    - *Mẹo nhớ:* ${c.mnemonic}`);
+        continue;
+      }
       lines.push(`  - **${c.char}** (${c.pinyin}):`);
       lines.push(`    - *Cấu tạo:* ${c.structure}`);
       lines.push(`    - *Câu chuyện:* ${c.story}`);
