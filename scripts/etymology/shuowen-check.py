@@ -21,7 +21,7 @@ SW_DIR = ROOT / "data" / "shuowen"
 PUNCT = re.compile(r"[\s，,。．.、：:；;！!？?「」『』“”‘’\"'（）()《》〈〉·—\-]")
 MARKUP = re.compile(r"\[\[File:[^\]]*\]\]|\[\[[^\]|]*\|([^\]]*)\]\]|\[\[([^\]]*)\]\]|<[^>]+>|\{\{[^}]*\}\}")
 # Variant forms used interchangeably by authors and editions.
-VARIANTS = str.maketrans({"從": "从", "眞": "真", "旣": "既", "爲": "為", "囘": "回", "於": "于"})
+VARIANTS = str.maketrans({"從": "从", "眞": "真", "𤤴": "珏", "旣": "既", "爲": "為", "囘": "回", "於": "于"})
 
 
 def norm(s):
