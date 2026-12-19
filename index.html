@@ -19,6 +19,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="TOCFL 漢字">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/refresh.css">
 </head>
 <body>
     <!-- Skip Link for Accessibility -->
@@ -148,7 +149,7 @@
                     </select>
                     <button class="nav-quick-add-btn" id="nav-quick-add-btn" title="Thêm từ vựng mới vào bài này" aria-label="Thêm từ mới vào bài">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-                        <span>+ Từ</span>
+                        <span>Từ</span>
                     </button>
                 </div>
                 <div class="nav-search" id="nav-search">
@@ -162,28 +163,30 @@
         </div>
     </nav>
 
-    <!-- Progress Bar -->
-    <div class="progress-bar-container" id="progress-bar-container" role="progressbar" aria-label="Tiến độ học tập bài hiện tại" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
-        <div class="progress-bar" id="progress-bar"></div>
-    </div>
-
     <!-- Study View -->
     <main class="view study-view active" id="view-study" tabindex="-1">
         <div class="study-header">
-            <div class="study-header-main">
-                <div class="study-title-group">
+            <div class="lesson-bar">
+                <div class="lesson-bar-info">
                     <h1 id="study-title">第三課 — Phân tích chữ Hán</h1>
-                    <div class="study-mastery-badge" id="study-mastery-badge" title="Tiến độ đã thuộc trong danh sách">
-                        <span class="badge-icon" aria-hidden="true">🎯</span>
-                        <span id="study-mastery-text" aria-live="polite">0/0 từ (0%)</span>
+                    <div class="lesson-progress">
+                        <div class="lesson-progress-track" id="progress-bar-container" role="progressbar" aria-label="Tiến độ đã thuộc của bài" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                            <div class="lesson-progress-fill" id="progress-bar"></div>
+                        </div>
+                        <span class="lesson-progress-text" id="study-mastery-text" aria-live="polite">0/0 từ (0%)</span>
                     </div>
                 </div>
-                <button class="btn-primary-action btn-add-word" id="btn-open-add-word" title="Thêm từ vựng thủ công vào bài học" aria-label="Thêm từ mới vào bài học">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                    <span>Thêm từ mới</span>
-                </button>
+                <div class="lesson-bar-actions">
+                    <button class="btn-ghost" id="btn-open-add-word" title="Thêm từ vựng thủ công vào bài học" aria-label="Thêm từ mới vào bài học">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        <span>Thêm từ</span>
+                    </button>
+                    <button class="btn-primary-action" id="btn-start-flashcard" title="Ôn các từ của bài bằng Flashcard">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                        <span>Ôn Flashcard</span>
+                    </button>
+                </div>
             </div>
-            <p class="study-subtitle">Nhấn vào mỗi thẻ để khám phá từ nguyên hoặc nhấn 🔊 để nghe phát âm chuẩn</p>
 
             <!-- Quick Filter Bar -->
             <div class="study-filter-bar" role="toolbar" aria-label="Bộ lọc trạng thái học">
@@ -191,11 +194,12 @@
                     Tất cả <span class="filter-count" id="count-all">0</span>
                 </button>
                 <button class="study-filter-btn" data-filter="unmastered" id="filter-unmastered">
-                    ⏳ Cần ôn <span class="filter-count" id="count-unmastered">0</span>
+                    Cần ôn <span class="filter-count" id="count-unmastered">0</span>
                 </button>
                 <button class="study-filter-btn" data-filter="mastered" id="filter-mastered">
-                    ✓ Đã thuộc <span class="filter-count" id="count-mastered">0</span>
+                    Đã thuộc <span class="filter-count" id="count-mastered">0</span>
                 </button>
+                <span class="study-hint">Nhấn vào thẻ để xem chiết tự · 🔊 để nghe</span>
             </div>
         </div>
         <div class="study-grid" id="study-grid">

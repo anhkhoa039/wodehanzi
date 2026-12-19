@@ -62,6 +62,40 @@
   function $(sel) { return document.querySelector(sel); }
   function $$(sel) { return document.querySelectorAll(sel); }
 
+  // Short lesson label shown on cards when several lessons are listed together.
+  function lessonTag(lesson) {
+    const l = String(lesson);
+    if (l.startsWith("Mock")) return "Đề " + l.replace("Mock", "");
+    if (l.startsWith("A1_")) return "A1";
+    if (/^[34]_/.test(l)) return "B" + l.split("_")[0] + " · 第" + l.split("_")[1] + "課";
+    return "第" + l + "課";
+  }
+
+  // Etymology text uses *pinyin* for readings and "chỉ âm" / "chỉ nghĩa" for the
+  // phonetic and semantic parts; render them as styled inline elements.
+  function formatEtymology(text) {
+    return escapeHtml(text)
+      .replace(/\*([^*\n]+?)\*/g, '<em class="ety-py">$1</em>')
+      .replace(/(chỉ âm|biểu âm)/g, '<mark class="ety-phon">$1</mark>')
+      .replace(/(chỉ nghĩa|biểu ý)/g, '<mark class="ety-sem">$1</mark>');
+  }
+
+  // Split "Chữ hình thanh (Thuyết văn: 从水青聲): Bên trái …" into the Lục thư
+  // label, the source note in brackets, the main description and ★ notes.
+  function parseStructure(structure) {
+    const text = String(structure || "").trim();
+    const m = text.match(/^((?:Chữ )?(?:tượng hình|chỉ sự|hội ý|hình thanh|giả tá|chuyển chú)[^(:：]*?)\s*(?:\(([^()]*(?:\([^()]*\)[^()]*)*)\))?\s*[:：]\s*([\s\S]*)$/i);
+    let label = "", source = "", body = text;
+    if (m) {
+      label = m[1].replace(/^Chữ\s+/i, "").trim();
+      label = label.charAt(0).toUpperCase() + label.slice(1);
+      source = (m[2] || "").trim();
+      body = m[3].trim();
+    }
+    const parts = body.split(/\s*★\s*/);
+    return { label, source, body: parts[0], notes: parts.slice(1).filter(Boolean) };
+  }
+
   function escapeHtml(str) {
     if (!str) return '';
     return String(str)
@@ -321,24 +355,26 @@
       return;
     }
 
+    const showTag = currentLesson === "all" || searchQuery.trim() !== "";
     grid.innerHTML = data.map((item, i) => `
-      <div class="study-card ${isMastered(item.id) ? 'mastered' : ''} ${item.isCustom ? 'custom-word' : ''}" 
-           data-id="${item.id}" 
-           tabindex="0" 
+      <div class="study-card ${isMastered(item.id) ? 'mastered' : ''} ${item.isCustom ? 'custom-word' : ''}"
+           data-id="${item.id}"
+           tabindex="0"
            role="button"
-           aria-label="Từ: ${escapeHtml(item.hanzi)}, Pinyin: ${escapeHtml(item.pinyin)}, Nghĩa: ${escapeHtml(item.meaning)}. Nhấn để xem chi tiết."
-           style="animation-delay: ${Math.min(i * 0.04, 0.5)}s">
+           aria-label="Từ: ${escapeHtml(item.hanzi)}, Pinyin: ${escapeHtml(item.pinyin)}, Nghĩa: ${escapeHtml(item.meaning)}${isMastered(item.id) ? ', đã thuộc' : ''}. Nhấn để xem chi tiết."
+           style="animation-delay: ${Math.min(i * 0.02, 0.3)}s">
         <button class="card-audio-btn" data-speak="${escapeHtml(item.hanzi)}" title="Phát âm ${escapeHtml(item.hanzi)}" aria-label="Phát âm ${escapeHtml(item.hanzi)}">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
         </button>
         <div class="study-card-inner">
-          <span class="card-lesson-tag">${String(item.lesson).startsWith("Mock") ? 'Đề ' + item.lesson.replace("Mock", "") : String(item.lesson).startsWith("A1_") ? 'A1' : /^[34]_/.test(String(item.lesson)) ? 'B' + item.lesson.split("_")[0] + ' - 第' + item.lesson.split("_")[1] + '課' : '第' + item.lesson + '課'}${item.isCustom ? ' <span class="badge-custom-pill">Tự thêm</span>' : ''}</span>
+          ${showTag || item.isCustom ? `<span class="card-lesson-tag">${showTag ? lessonTag(item.lesson) : ''}${item.isCustom ? ' <span class="badge-custom-pill">Tự thêm</span>' : ''}</span>` : ''}
           <div class="card-hanzi">${item.hanzi}</div>
           <div class="card-pinyin">${item.pinyin}</div>
-          <div class="card-hv">${item.hanViet}</div>
           <div class="card-meaning">${item.meaning}</div>
-          <div class="card-mnemonic-preview">${item.summary}</div>
-          <div class="card-expand-hint" aria-hidden="true">Nhấn để xem chi tiết →</div>
+          <div class="card-footer">
+            <span class="card-hv">${item.hanViet}</span>
+            ${isMastered(item.id) ? '<span class="card-mastered-tag" aria-hidden="true">✓ Đã thuộc</span>' : ''}
+          </div>
         </div>
       </div>
     `).join("");
@@ -514,18 +550,46 @@
       <div class="modal-section-title">📐 Phân tích từng chữ</div>`;
 
     item.characters.forEach((c) => {
+      const st = parseStructure(c.structure);
       html += `
         <div class="modal-char-block">
           <div class="mcb-header">
             <span class="mcb-char">${c.char}</span>
-            <span class="mcb-pinyin">${c.pinyin}</span>
+            <div class="mcb-meta">
+              <span class="mcb-pinyin">${escapeHtml(c.pinyin)}</span>
+              ${st.label ? `<span class="mcb-type">${escapeHtml(st.label)}</span>` : ''}
+            </div>
             <button class="char-audio-btn" data-speak="${escapeHtml(c.char)}" title="Phát âm ${c.char}" aria-label="Phát âm ${c.char}">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
             </button>
           </div>
-          <div class="mcb-label"><strong>Cấu tạo:</strong> ${c.structure || ''}</div>
-          ${c.story ? `<div class="mcb-story"><strong>Câu chuyện:</strong> ${c.story}</div>` : ''}
-          ${c.mnemonic ? `<div class="mcb-mnemonic">💡 ${c.mnemonic}</div>` : ''}
+          <ol class="mcb-steps">
+            <li class="mcb-step">
+              <span class="mcb-step-num" aria-hidden="true">1</span>
+              <div class="mcb-step-body">
+                <div class="mcb-step-title">Cấu tạo</div>
+                ${st.source ? `<div class="mcb-source">${formatEtymology(st.source)}</div>` : ''}
+                <p>${formatEtymology(st.body)}</p>
+                ${st.notes.length ? `<ul class="mcb-notes">${st.notes.map(n => `<li>${formatEtymology(n)}</li>`).join('')}</ul>` : ''}
+              </div>
+            </li>
+            ${c.story ? `
+            <li class="mcb-step">
+              <span class="mcb-step-num" aria-hidden="true">2</span>
+              <div class="mcb-step-body">
+                <div class="mcb-step-title">Câu chuyện</div>
+                <p>${formatEtymology(c.story)}</p>
+              </div>
+            </li>` : ''}
+            ${c.mnemonic ? `
+            <li class="mcb-step mcb-step-mnemonic">
+              <span class="mcb-step-num" aria-hidden="true">${c.story ? 3 : 2}</span>
+              <div class="mcb-step-body">
+                <div class="mcb-step-title">Mẹo nhớ</div>
+                <p>${formatEtymology(c.mnemonic)}</p>
+              </div>
+            </li>` : ''}
+          </ol>
         </div>
       `;
     });
@@ -554,10 +618,10 @@
               </button>
             </div>
           </div>
-          <div class="modal-summary" style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:16px;">
-            <div style="font-size:18px;font-weight:700;color:var(--text-hanzi);margin-bottom:4px;font-family:var(--font-hanzi);">${item.example.hanzi}</div>
-            <div style="font-size:14px;color:var(--accent-2);margin-bottom:6px;font-style:italic;">${item.example.pinyin}</div>
-            <div style="font-size:14px;color:var(--text-secondary);">${item.example.meaning}</div>
+          <div class="modal-example">
+            <div class="modal-example-hanzi">${item.example.hanzi}</div>
+            <div class="modal-example-pinyin">${item.example.pinyin}</div>
+            <div class="modal-example-meaning">${item.example.meaning}</div>
           </div>
         </div>
       `;
@@ -1517,6 +1581,11 @@
     const btnOpenAddWord = $("#btn-open-add-word");
     if (btnOpenAddWord) {
       btnOpenAddWord.addEventListener("click", () => openAddWordModal(currentLesson));
+    }
+
+    const btnStartFlashcard = $("#btn-start-flashcard");
+    if (btnStartFlashcard) {
+      btnStartFlashcard.addEventListener("click", () => setView("flashcard"));
     }
 
     const navQuickAddBtn = $("#nav-quick-add-btn");
