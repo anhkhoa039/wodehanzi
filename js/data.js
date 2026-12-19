@@ -45084,7 +45084,7 @@ const LESSON_DATA = [
     "id": "b4_1-19",
     "hanzi": "刺激",
     "pinyin": "cìjī",
-    "hanViet": "Thứ Kích",
+    "hanViet": "Thích Kích",
     "meaning": "kích thích; gay cấn",
     "lesson": "4_1",
     "characters": [
@@ -45093,7 +45093,7 @@ const LESSON_DATA = [
         "pinyin": "cì",
         "structure": "Chữ hình thanh kiêm hội ý (Thuyết văn: 从刀从朿，朿亦聲): Bên phải là bộ Đao (刂/刀 - con dao) chỉ nghĩa. Bên trái là chữ Thứ (朿 *cì* - gai nhọn của cây; Thuyết văn: 木芒也) vừa góp nghĩa “mũi nhọn” vừa chỉ âm (*cì* → *cì*). ★ 朿 trông như chữ Mộc (木 - cây) có thêm gai nhọn chĩa ra.",
         "story": "Thuyết văn: “刺，直傷也” — đâm thẳng làm bị thương. Dao (刂) cộng gai nhọn (朿) → đâm, chích. Bị chích thì giật mình, tê rần cả người → 刺激: kích thích, cảm giác mạnh, gay cấn.",
-        "mnemonic": "Gai nhọn (朿) cộng dao (刂) đâm thẳng = Thứ (刺) — đâm, chích."
+        "mnemonic": "Gai nhọn (朿) cộng dao (刂) đâm thẳng = Thích (刺) — đâm, chích (thích khách, kích thích)."
       },
       {
         "char": "激",

@@ -376,7 +376,7 @@
 
 ---
 
-## 19. 刺激 (cìjī) [Thứ Kích]
+## 19. 刺激 (cìjī) [Thích Kích]
 
 - **Ý nghĩa:** kích thích; gay cấn
 - **Tổng quan:** Gai nhọn (朿) và dao (刂) đâm vào, nước (氵) bị chặn toé lên — 刺激: kích thích, gay cấn.
@@ -384,7 +384,7 @@
   - **刺** (cì):
     - *Cấu tạo:* Chữ hình thanh kiêm hội ý (Thuyết văn: 从刀从朿，朿亦聲): Bên phải là bộ Đao (刂/刀 - con dao) chỉ nghĩa. Bên trái là chữ Thứ (朿 *cì* - gai nhọn của cây; Thuyết văn: 木芒也) vừa góp nghĩa “mũi nhọn” vừa chỉ âm (*cì* → *cì*). ★ 朿 trông như chữ Mộc (木 - cây) có thêm gai nhọn chĩa ra.
     - *Câu chuyện:* Thuyết văn: “刺，直傷也” — đâm thẳng làm bị thương. Dao (刂) cộng gai nhọn (朿) → đâm, chích. Bị chích thì giật mình, tê rần cả người → 刺激: kích thích, cảm giác mạnh, gay cấn.
-    - *Mẹo nhớ:* Gai nhọn (朿) cộng dao (刂) đâm thẳng = Thứ (刺) — đâm, chích.
+    - *Mẹo nhớ:* Gai nhọn (朿) cộng dao (刂) đâm thẳng = Thích (刺) — đâm, chích (thích khách, kích thích).
   - **激** (jī):
     - *Cấu tạo:* Chữ hình thanh (Thuyết văn: 从水敫聲): Bên trái là bộ Thủy (氵 - nước) chỉ nghĩa. Bên phải là chữ Kiểu (敫 *jiǎo* - ánh sáng toả ra; gồm Bạch 白, Phương 方 và Phộc 攵 - tay cầm gậy) chỉ âm (*jiǎo* → *jī*).
     - *Câu chuyện:* Thuyết văn: “激，水礙衺疾波也” — dòng nước (氵) bị vật cản chặn lại thì bắn chéo lên thành sóng mạnh. Từ nước bị dội tung lên → kích thích, dâng trào. 激動 = cảm xúc bị dội lên (激) và lay động (動) → xúc động mạnh.
