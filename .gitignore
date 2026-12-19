@@ -44,3 +44,7 @@ repomix-output.xml
 /ck.md
 __pycache__/
 *.tmp
+
+# Local-only source data (third-party crawl, Shuowen reference text)
+data/crawled/chinese-ez-book4.json
+data/shuowen/
