@@ -332,7 +332,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
         </button>
         <div class="study-card-inner">
-          <span class="card-lesson-tag">${String(item.lesson).startsWith("Mock") ? 'Đề ' + item.lesson.replace("Mock", "") : String(item.lesson).startsWith("A1_") ? 'A1' : String(item.lesson).startsWith("3_") ? 'B3 - 第' + item.lesson.replace("3_", "") + '課' : '第' + item.lesson + '課'}${item.isCustom ? ' <span class="badge-custom-pill">Tự thêm</span>' : ''}</span>
+          <span class="card-lesson-tag">${String(item.lesson).startsWith("Mock") ? 'Đề ' + item.lesson.replace("Mock", "") : String(item.lesson).startsWith("A1_") ? 'A1' : /^[34]_/.test(String(item.lesson)) ? 'B' + item.lesson.split("_")[0] + ' - 第' + item.lesson.split("_")[1] + '課' : '第' + item.lesson + '課'}${item.isCustom ? ' <span class="badge-custom-pill">Tự thêm</span>' : ''}</span>
           <div class="card-hanzi">${item.hanzi}</div>
           <div class="card-pinyin">${item.pinyin}</div>
           <div class="card-hv">${item.hanViet}</div>
