@@ -1,6 +1,6 @@
 # 🀄 TOCFL X 漢字記憶 — Chinese Learning Hub
 
-Ứng dụng web học và tra cứu từ vựng tiếng Trung chuẩn **TOCFL Band A (A1 & A2)** và **Giáo trình Đương đại (當代中文課程 Book 2 & Book 3)**, tập trung vào phương pháp **chiết tự chữ Hán (Etymology)**, câu chuyện tượng hình, âm Hán Việt và các chế độ luyện tập tương tác.
+Ứng dụng web học và tra cứu từ vựng tiếng Trung chuẩn **TOCFL Band A (A1 & A2)** và **Giáo trình Đương đại (當代中文課程 Book 2, Book 3 & Book 4)**, tập trung vào phương pháp **chiết tự chữ Hán (Etymology)**, câu chuyện tượng hình, âm Hán Việt và các chế độ luyện tập tương tác.
 
 Hỗ trợ chạy hoàn toàn tĩnh (**Static Web / GitHub Pages**) không cần backend phức tạp.
 
@@ -8,11 +8,12 @@ Hỗ trợ chạy hoàn toàn tĩnh (**Static Web / GitHub Pages**) không cần
 
 ## 🌟 Tính năng nổi bật
 
-- **🀄 Kho từ vựng phong phú (1.620+ từ vựng)**:
+- **🀄 Kho từ vựng phong phú (1.870+ từ vựng)**:
+  - **Giáo trình Đương đại 4 (當代 4)**: Bài 1–4 với 258 từ vựng, giải thích chiết tự theo lối kể chuyện dễ hiểu. Khi mở trang, ứng dụng mặc định hiển thị **Book 4 – 第四課**.
   - **Giáo trình Đương đại 3 (當代 3)**: Toàn bộ 12 bài học với 776 từ vựng được biên soạn chi tiết.
-  - **Giáo trình Đương đại 2 (當代 2)**: Các bài học trọng tâm.
-  - **TOCFL A1**: 12 chủ đề từ vựng cốt lõi.
-  - **Đề thi mẫu (Mock Tests)**: Band A Mock Test 1 & 2.
+  - **Giáo trình Đương đại 2 (當代 2)**: Bài 3–15 với 544 từ vựng.
+  - **TOCFL A1**: 7 chủ đề với 161 từ vựng cốt lõi.
+  - **Đề thi mẫu (Mock Tests)**: Band A Mock Test 1 & 2 (139 từ vựng).
 - **📐 Chiết tự & Phân tích chữ Hán chuyên sâu**:
   - Tách bộ thủ và cấu tạo từng chữ (Structure).
   - Câu chuyện nguồn gốc tượng hình/hội ý sinh động (Story).
@@ -94,11 +95,12 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 │   └── icons/              # Toàn bộ icon, favicon, touch-icon, PWA icons
 │
 ├── css/
-│   └── style.css           # Hệ thống thiết kế (Design System) Modern Zen & Dark Mode
+│   ├── style.css           # Hệ thống thiết kế (Design System) Modern Zen & Dark Mode
+│   └── refresh.css         # Lớp giao diện tinh gọn ghi đè lên style.css
 │
 ├── js/
 │   ├── app.js              # Logic điều khiển, flashcard, quiz, game ghép cặp, swipe mobile
-│   ├── data.js             # Cơ sở dữ liệu 1.620+ từ vựng chiết tự & ví dụ
+│   ├── data.js             # Cơ sở dữ liệu 1.870+ từ vựng chiết tự & ví dụ
 │   ├── mindmaps.js         # Bảng chia chủ đề (nhánh → id từ) cho màn hình Sơ đồ, theo từng bài
 │   ├── mindmap.js          # Vẽ sơ đồ toả tròn bằng SVG, kéo/phóng to, mở chi tiết từ
 │   └── ai-import.js        # Module tích hợp Gemini AI phân tích từ vựng mới
@@ -106,7 +108,8 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 ├── data/                   # Tài liệu học tập và cơ sở dữ liệu có cấu trúc
 │   ├── lessons/            # Toàn bộ bài học Markdown theo giáo trình
 │   │   ├── book2/          # Giáo trình Đương đại 2 (Bài 1 - 15)
-│   │   └── book3/          # Giáo trình Đương đại 3 (Bài 1 - 12)
+│   │   ├── book3/          # Giáo trình Đương đại 3 (Bài 1 - 12)
+│   │   └── book4/          # Giáo trình Đương đại 4 (Bài 1 - 4, file -explain.md sinh từ data.js)
 │   ├── a1-vocab/           # Từ vựng TOCFL A1 phân loại theo chủ đề
 │   ├── mock-tests/         # Đề thi thử & tài liệu giải thích Band A
 │   └── crawled/            # Dữ liệu từ vựng thô tham khảo (JSON)
@@ -115,12 +118,28 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 │   └── prompts/            # Prompt mẫu phân tích chiết tự và từ nguyên học
 │
 └── scripts/                # Các script tiện ích bảo trì & đồng bộ dữ liệu
+    ├── etymology/          # Công cụ biên soạn chiết tự theo bài (xem bên dưới)
     ├── cleanup_a1.js
     ├── cleanup_a1_fix.js
     ├── fix_mt2.js
     ├── sync_l15_new.js
-    └── sync_mt2.js
+    ├── sync_mt2.js
+    └── update_l3_2.js
 ```
+
+### 🛠️ Công cụ biên soạn chiết tự (`scripts/etymology/`)
+
+Mã bài học có dạng `<book>_<bài>`, ví dụ `4_1`.
+
+```bash
+node scripts/etymology/apply-lesson.js <bài> <thư-mục-drafts>   # ghép các file drafts/batch-N.json vào js/data.js
+node scripts/etymology/verify-lesson.js <bài>                   # kiểm tra bài theo chuẩn viết chiết tự (exit 1 nếu lỗi)
+node scripts/etymology/export-md.js <bài>                       # sinh lại data/lessons/book<B>/第X課-explain.md từ data.js
+node scripts/etymology/restyle-chars.js <book> <thư-mục-drafts> # viết lại phần chiết tự của cả một book theo lối kể chuyện
+python3 scripts/etymology/shuowen-check.py <bài>                # đối chiếu trích dẫn 說文解字 (cần data/shuowen/, chỉ có ở máy cục bộ)
+```
+
+Kiểm tra cú pháp toàn bộ mã nguồn: `npm run validate`.
 
 
 ---
