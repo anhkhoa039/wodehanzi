@@ -5,7 +5,7 @@
 
   // --- State ---
   let currentView = "study";
-  let currentLesson = "3_1";
+  let currentLesson = "4_4";
   let searchQuery = "";
   let currentStatusFilter = "all"; // "all" | "unmastered" | "mastered"
   let masteredIds = JSON.parse(localStorage.getItem("tocfl_mastered") || "[]");
@@ -838,7 +838,7 @@
     if (currentLesson && currentLesson !== "all") {
       targetSelect.value = currentLesson;
     } else {
-      targetSelect.value = "3_1";
+      targetSelect.value = "4_4";
     }
   }
 
@@ -1773,7 +1773,7 @@
 
     const lessonSelect = $("#lesson-select");
     if (lessonSelect) {
-      currentLesson = lessonSelect.value || "3_1";
+      currentLesson = lessonSelect.value || "4_4";
     }
 
     // Preload speech synthesis voices
