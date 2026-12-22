@@ -10,6 +10,18 @@ const CJK_IN_PARENS = /\([^)]*[⺀-鿿\u{20000}-\u{3ffff}][^)]*\)/u;
 const PLACEHOLDER = /(TODO|TBD|FIXME|\?\?\?|lorem|\[\s*[.…]*\s*\])/i;
 const CJK = /[㐀-鿿\u{20000}-\u{3ffff}]/u;
 
+// Patterns such as 一下子...一下子... or the prefix 前- are matched part by part, in order.
+function containsInOrder(sentence, hanzi) {
+  const parts = hanzi.replace(/[（）()]/g, "").split(/\.{2,}|…+|-/).filter(Boolean);
+  let from = 0;
+  for (const p of parts) {
+    const at = sentence.indexOf(p, from);
+    if (at === -1) return false;
+    from = at + p.length;
+  }
+  return true;
+}
+
 function main() {
   const args = process.argv.slice(2);
   const lesson = args[0];
@@ -42,7 +54,7 @@ function main() {
       if (!e[k] || !String(e[k]).trim()) err(`${id}: empty ${k}`);
     }
     if (!e.example || !e.example.hanzi || !e.example.pinyin || !e.example.meaning) err(`${id}: incomplete example`);
-    else if (!e.example.hanzi.includes(e.hanzi.replace(/[（）()]/g, "")) && e.hanzi.length > 1) err(`${id}: example does not contain ${e.hanzi}`);
+    else if (e.hanzi.length > 1 && !containsInOrder(e.example.hanzi, e.hanzi)) err(`${id}: example does not contain ${e.hanzi}`);
     // Repeated characters (叔叔) are analysed once.
     const hanziChars = [...new Set([...e.hanzi].filter((ch) => CJK.test(ch)))];
     const given = (e.characters || []).map((c) => c.char);
