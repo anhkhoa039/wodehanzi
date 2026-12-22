@@ -60,7 +60,7 @@
     - Trên là chữ Sĩ (士 – kẻ sĩ, người có học), dưới là bộ Khẩu (口 – miệng, lời nói). Nghĩa gốc là tốt lành. Ở chữ khắc cổ nhất, phần trên không phải 士 mà là hình một vật đặt trên vật chứa, cách giải chưa thống nhất; để dễ nhớ, hãy hình dung lời nói (口) của kẻ sĩ (士) là lời hay → tốt lành, may mắn (吉祥 – cát tường). Trong 邱吉爾 (Churchill), 吉 chỉ được chọn vì âm.
     - *Mẹo nhớ:* Kẻ sĩ (士) nói lời (口) hay = Cát (吉) — tốt lành.
   - **他** (tā) — 亻 (bộ Nhân – người) + 也 (Dã):
-    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Dã (也), vốn là một dạng viết khác của 它 (*tā*), nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
+    - Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
     - *Mẹo nhớ:* Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”.
 - **Ví dụ:**
   - **Hán tự:** 我想學吉他。
@@ -288,7 +288,7 @@
     - Bên trái là bộ Lực (力 – sức), bên phải là bộ Khẩu (口 – miệng). Ra sức nói thêm vào — nghĩa gốc là thêm thắt lời nói, rồi thành thêm, cộng. Vì thế có 加班 (làm thêm giờ), 更加 (càng thêm), 加起來 (cộng lại), 加油打氣 (cổ vũ).
     - *Mẹo nhớ:* Ra sức (力) nói thêm (口) = Gia (加) — thêm vào.
   - **強** (qiáng) — 弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强:
-    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
+    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
     - *Mẹo nhớ:* Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép.
 - **Ví dụ:**
   - **Hán tự:** 我的中文口語需要加強。
@@ -957,7 +957,7 @@
 ## 53. 萬人迷 (wànrénmí) [Vạn Nhân Mê]
 
 - **Ý nghĩa:** người ai gặp cũng mê, người được rất nhiều người say mê
-- **Tổng quan:** Con bọ cạp giơ càng (萬) mượn chỉ mười nghìn, người (人) và đi lạc (辶) mê mẩn — 萬人迷: người được vạn người mê.
+- **Tổng quan:** Con bọ cạp giơ càng (萬) mượn chỉ mười nghìn, người (人) và đi lạc (辶) mê mẩn — 萬人迷: người ai gặp cũng mê.
 - **Phân tích chữ Hán:**
   - **萬** (wàn) — Hình vẽ con bọ cạp · giản thể 万:
     - Chữ này vốn là hình vẽ con bọ cạp: phía trên là hai càng (nay viết trông như bộ Thảo 艹 nhưng thật ra không phải cỏ), phía dưới là thân và đuôi. Về sau chữ được mượn để ghi số mười nghìn, rồi “rất nhiều”. 萬人迷 là người mà cả vạn người đều mê.
@@ -1125,7 +1125,7 @@
     - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Tấn (卂), đọc gần giống *xùn* nên mượn âm. Nghĩa xưa là hỏi han; lời hỏi qua đáp lại thành tin tức, thông tin. 訊息 là tin, tin nhắn.
     - *Mẹo nhớ:* Lời (言) hỏi qua đáp lại = Tấn (訊) — hỏi, tin tức.
   - **息** (xí) — 自 (Tự – cái mũi) + 心 (bộ Tâm – tim):
-    - Phía trên là chữ Tự (自 – hình cái mũi), phía dưới là bộ Tâm (心 – trái tim); 自 cũng góp phần gợi âm. Hơi đi từ lồng ngực ra qua mũi → hơi thở, rồi nghỉ ngơi. Nghĩa tin tức đến từ từ 消息 (vơi đi và lớn lên → mọi đổi thay → tin tức); 訊息 là tin, tin nhắn.
+    - Phía trên là chữ Tự (自 – hình cái mũi), phía dưới là bộ Tâm (心 – trái tim); 自 cũng góp phần gợi âm. Hơi đi từ lồng ngực ra qua mũi → hơi thở, rồi nghỉ ngơi. Nghĩa “tin tức” bắt nguồn từ cụm 消息 (vơi đi rồi lớn lên → mọi đổi thay → tin tức); 訊息 là tin, tin nhắn.
     - *Mẹo nhớ:* Hơi từ tim (心) ra qua mũi (自) = Tức (息) — hơi thở; tin tức.
 - **Ví dụ:**
   - **Hán tự:** 我傳了一個訊息給你。
@@ -1248,7 +1248,7 @@
     - Phía dưới là bộ Đao (刀 – con dao), phía trên là chữ Tích (辟), đọc gần giống *pī* nên mượn âm. Dùng dao bổ mạnh → bổ, chẻ đôi. 劈腿 vốn là xoạc chân sang hai bên; ví von người một lúc “dạng chân” sang hai mối tình → bắt cá hai tay.
     - *Mẹo nhớ:* Dao (刀) bổ làm đôi = Phách (劈) — bổ, chẻ.
   - **腿** (tuǐ) — 月 (bộ Nhục – thịt) + 退 (Thoái – lùi):
-    - Bên trái là bộ Nhục (月 – thịt, phần cơ thể; trông như chữ Nguyệt nhưng thật ra là thịt), bên phải là chữ Thoái (退 – lùi lại), đọc gần giống *tuǐ* nên mượn âm. Nghĩa là cái chân, cái đùi; để dễ nhớ, hãy hình dung phần thịt (月) giúp ta bước tới bước lui (退). Xoạc chân (劈腿) mà ra nghĩa bắt cá hai tay.
+    - Bên trái là bộ Nhục (月 – thịt, phần cơ thể; trông như chữ Nguyệt nhưng thật ra là thịt), bên phải là chữ Thoái (退 – lùi lại), đọc gần giống *tuǐ* nên mượn âm. Nghĩa là cái chân, cái đùi; để dễ nhớ, hãy hình dung phần thịt (月) giúp ta bước tới bước lui (退). Xoạc chân (劈腿) là mỗi chân một ngả, nên nói người đứng hai thuyền, bắt cá hai tay.
     - *Mẹo nhớ:* Phần thịt (月) giúp bước tới lùi (退) = Thối (腿) — chân.
 - **Ví dụ:**
   - **Hán tự:** 他劈腿了，所以他們分手了。

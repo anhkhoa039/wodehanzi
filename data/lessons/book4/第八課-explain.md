@@ -1560,7 +1560,7 @@
 ## 85. 販子 (fànzi) [Phiến Tử]
 
 - **Ý nghĩa:** kẻ buôn (người, hàng lậu); con buôn
-- **Tổng quan:** Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn lậu.
+- **Tổng quan:** Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn (người, hàng lậu); con buôn.
 - **Phân tích chữ Hán:**
   - **販** (fàn) — 貝 (bộ Bối – tiền của) + 反 (Phản – lật lại) · giản thể 贩:
     - Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Phản (反 – lật lại), đọc gần giống *fàn* nên mượn âm. Mua rẻ rồi lật tay bán đắt → buôn bán, buôn đi bán lại. Từ đó có kẻ buôn (販子) và vận chuyển hàng buôn lậu (販運).
@@ -1725,7 +1725,7 @@
 ## 94. 販運 (fànyùn) [Phiến Vận]
 
 - **Ý nghĩa:** buôn bán, vận chuyển trái phép (người, hàng lậu)
-- **Tổng quan:** Tiền (貝) lật qua lật lại và đoàn xe (軍) chuyển đi (辶) — 販運: vận chuyển hàng buôn lậu.
+- **Tổng quan:** Tiền (貝) lật qua lật lại và đoàn xe (軍) chuyển đi (辶) — 販運: buôn bán, vận chuyển trái phép (người, hàng lậu).
 - **Phân tích chữ Hán:**
   - **販** (fàn) — 貝 (bộ Bối – tiền của) + 反 (Phản – lật lại) · giản thể 贩:
     - Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Phản (反 – lật lại), đọc gần giống *fàn* nên mượn âm. Mua rẻ rồi lật tay bán đắt → buôn bán, buôn đi bán lại. Từ đó có kẻ buôn (販子) và vận chuyển hàng buôn lậu (販運).

@@ -153,7 +153,7 @@
 - **Tổng quan:** Cánh cung căng (弓) và lửa (灬) bừng bừng — 強烈: mạnh mẽ, mãnh liệt.
 - **Phân tích chữ Hán:**
   - **強** (qiáng) — 弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强:
-    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
+    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
     - *Mẹo nhớ:* Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép.
   - **烈** (liè) — 列 (Liệt – xếp hàng) + 灬 (bộ Hỏa – lửa):
     - Phía dưới là bốn chấm lửa (灬, bộ Hỏa), phía trên là chữ Liệt (列 – hàng lối), đọc giống hệt *liè* nên mượn âm. Nghĩa xưa là lửa cháy mạnh. Từ lửa dữ mà ra nghĩa mạnh, gắt, dữ dội: nắng gắt, cảm xúc mãnh liệt (強烈).
@@ -168,14 +168,14 @@
 ## 11. 頻率 (pínlǜ) [Tần Suất]
 
 - **Ý nghĩa:** tần suất
-- **Tổng quan:** Bước (步) tới lui nhiều lần và tấm lưới (率) kéo theo một khuôn — 頻率: tần suất.
+- **Tổng quan:** Bước (步) tới lui nhiều lần và tấm lưới (率) kéo cả bầy rồi đếm phần bắt được — 頻率: tần suất.
 - **Phân tích chữ Hán:**
   - **頻** (pín) — 步 (Bộ – bước chân) + 頁 (bộ Hiệt – cái đầu) · giản thể 频:
     - Bên trái là chữ Bộ (步 – bước chân), bên phải là bộ Hiệt (頁 – cái đầu). Xưa chữ này vẽ cảnh người bước tới mép nước, nhíu mày đứng lại không dám qua. Nghĩa “nhiều lần, liên tục” là nghĩa dùng về sau; để dễ nhớ, hãy hình dung người cứ bước tới rồi lại ngập ngừng hết lần này đến lần khác → tần suất (頻率).
     - *Mẹo nhớ:* Bước (步) tới rồi lại cúi đầu (頁) hết lần này lần khác = Tần (頻) — nhiều lần.
   - **率** (lǜ) — Hình vẽ tấm lưới tơ có cán ở trên và dưới:
     - Chữ 率 là hình vẽ tấm lưới bắt chim: ở giữa là lưới tơ, hai bên là mắt lưới, trên dưới là cán cầm. Nghĩa “dẫn dắt” (đọc *shuài*) và “tỷ lệ, mức” (đọc *lǜ*, như trong 頻率 – tần suất) là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung kéo lưới thì cả bầy chim bị dẫn theo, rồi đếm xem bắt được mấy phần trong cả bầy → tỷ lệ.
-    - *Mẹo nhớ:* Kéo lưới là cả bầy theo một khuôn = Suất (率) — tỷ lệ, mức.
+    - *Mẹo nhớ:* Kéo lưới (率) là cả bầy chim bị dẫn theo, đếm phần bắt được = Suất (率) — dẫn dắt; tỷ lệ.
 - **Ví dụ:**
   - **Hán tự:** 台灣地震的頻率很高。
   - **Phiên âm:** Táiwān dìzhèn de pínlǜ hěn gāo.
@@ -459,9 +459,9 @@
 ## 28. 北歐 (Běi Ōu) [Bắc Âu]
 
 - **Ý nghĩa:** Bắc Âu
-- **Tổng quan:** Hai người quay lưng (匕) về phương bắc và chữ ghi âm châu Âu (區) — 北歐: Bắc Âu.
+- **Tổng quan:** Hai người đứng quay lưng vào nhau (北), lưng hướng về phương bắc, và chữ ghi âm châu Âu (區) — 北歐: Bắc Âu.
 - **Phân tích chữ Hán:**
-  - **北** (běi) — Hình hai người đứng quay lưng vào nhau (trông như 匕):
+  - **北** (běi) — Hình hai người đứng quay lưng vào nhau (nửa phải trông như 匕):
     - Chữ 北 là hình hai người đứng quay lưng vào nhau. Nghĩa gốc là quay lưng, trái ngược; nghĩa này nay viết bằng chữ 背. Sau 北 được mượn chỉ hướng bắc. Để dễ nhớ: nhà xưa quay mặt về nam đón nắng, lưng quay về bắc.
     - *Mẹo nhớ:* Hai người quay lưng nhau, lưng quay về phương bắc = Bắc (北) — phía bắc.
   - **歐** (ōu) — 區 (Khu – khu vực) + 欠 (bộ Khiếm – há miệng) · giản thể 欧:
@@ -534,7 +534,7 @@
 ## 32. 地球科學 (dìqiú kēxué) [Địa Cầu Khoa Học]
 
 - **Ý nghĩa:** khoa học trái đất
-- **Tổng quan:** Đất (土) tròn như quả bóng (求), lúa (禾) đong theo hạng và đứa trẻ (子) đi học — 地球科學: khoa học trái đất.
+- **Tổng quan:** Đất (土) tròn như viên ngọc (王) mài thành quả cầu, lúa (禾) đong theo hạng và đứa trẻ (子) đi học — 地球科學: khoa học trái đất.
 - **Phân tích chữ Hán:**
   - **地** (dì) — 土 (bộ Thổ – đất) + 也 (Dã):
     - Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).

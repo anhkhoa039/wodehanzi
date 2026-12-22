@@ -690,7 +690,7 @@
     - Bên trái là chữ Miễn (免), đọc *miǎn* nên cho âm của chữ; bên phải là bộ Lực (力 – sức). Nghĩa là gắng sức, cố gắng. Cố gắng quá sức mình thì thành gượng ép → 勉強: gượng, miễn cưỡng, chỉ vừa đủ.
     - *Mẹo nhớ:* Dồn sức (力) mà cố = Miễn (勉) — gắng sức.
   - **強** (qiǎng) — 弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强:
-    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
+    - Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).
     - *Mẹo nhớ:* Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép.
 - **Ví dụ:**
   - **Hán tự:** 他的薪水勉強夠用。

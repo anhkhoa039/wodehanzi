@@ -53605,7 +53605,7 @@ const LESSON_DATA = [
         "char": "強",
         "pinyin": "qiǎng",
         "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
-        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
         "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
       }
     ],
@@ -55237,7 +55237,7 @@ const LESSON_DATA = [
         "char": "強",
         "pinyin": "qiáng",
         "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
-        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
         "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
       },
       {
@@ -55275,10 +55275,10 @@ const LESSON_DATA = [
         "pinyin": "lǜ",
         "structure": "Hình vẽ tấm lưới tơ có cán ở trên và dưới",
         "story": "Chữ 率 là hình vẽ tấm lưới bắt chim: ở giữa là lưới tơ, hai bên là mắt lưới, trên dưới là cán cầm. Nghĩa “dẫn dắt” (đọc *shuài*) và “tỷ lệ, mức” (đọc *lǜ*, như trong 頻率 – tần suất) là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung kéo lưới thì cả bầy chim bị dẫn theo, rồi đếm xem bắt được mấy phần trong cả bầy → tỷ lệ.",
-        "mnemonic": "Kéo lưới là cả bầy theo một khuôn = Suất (率) — tỷ lệ, mức."
+        "mnemonic": "Kéo lưới (率) là cả bầy chim bị dẫn theo, đếm phần bắt được = Suất (率) — dẫn dắt; tỷ lệ."
       }
     ],
-    "summary": "Bước (步) tới lui nhiều lần và tấm lưới (率) kéo theo một khuôn — 頻率: tần suất.",
+    "summary": "Bước (步) tới lui nhiều lần và tấm lưới (率) kéo cả bầy rồi đếm phần bắt được — 頻率: tần suất.",
     "example": {
       "hanzi": "台灣地震的頻率很高。",
       "pinyin": "Táiwān dìzhèn de pínlǜ hěn gāo.",
@@ -55741,7 +55741,7 @@ const LESSON_DATA = [
       {
         "char": "北",
         "pinyin": "běi",
-        "structure": "Hình hai người đứng quay lưng vào nhau (trông như 匕)",
+        "structure": "Hình hai người đứng quay lưng vào nhau (nửa phải trông như 匕)",
         "story": "Chữ 北 là hình hai người đứng quay lưng vào nhau. Nghĩa gốc là quay lưng, trái ngược; nghĩa này nay viết bằng chữ 背. Sau 北 được mượn chỉ hướng bắc. Để dễ nhớ: nhà xưa quay mặt về nam đón nắng, lưng quay về bắc.",
         "mnemonic": "Hai người quay lưng nhau, lưng quay về phương bắc = Bắc (北) — phía bắc."
       },
@@ -55753,7 +55753,7 @@ const LESSON_DATA = [
         "mnemonic": "Há miệng (欠) đọc âm “Âu” = Âu (歐) — châu Âu."
       }
     ],
-    "summary": "Hai người quay lưng (匕) về phương bắc và chữ ghi âm châu Âu (區) — 北歐: Bắc Âu.",
+    "summary": "Hai người đứng quay lưng vào nhau (北), lưng hướng về phương bắc, và chữ ghi âm châu Âu (區) — 北歐: Bắc Âu.",
     "example": {
       "hanzi": "北歐的冬天很冷。",
       "pinyin": "Běi Ōu de dōngtiān hěn lěng.",
@@ -55894,7 +55894,7 @@ const LESSON_DATA = [
         "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
       }
     ],
-    "summary": "Đất (土) tròn như quả bóng (求), lúa (禾) đong theo hạng và đứa trẻ (子) đi học — 地球科學: khoa học trái đất.",
+    "summary": "Đất (土) tròn như viên ngọc (王) mài thành quả cầu, lúa (禾) đong theo hạng và đứa trẻ (子) đi học — 地球科學: khoa học trái đất.",
     "example": {
       "hanzi": "他在大學念地球科學。",
       "pinyin": "Tā zài dàxué niàn dìqiú kēxué.",
@@ -57781,7 +57781,7 @@ const LESSON_DATA = [
         "char": "他",
         "pinyin": "tā",
         "structure": "亻 (bộ Nhân – người) + 也 (Dã)",
-        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Dã (也), vốn là một dạng viết khác của 它 (*tā*), nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
         "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”."
       }
     ],
@@ -58157,7 +58157,7 @@ const LESSON_DATA = [
         "char": "強",
         "pinyin": "qiáng",
         "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
-        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu, phần 弓 và 口 chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
         "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
       }
     ],
@@ -59311,7 +59311,7 @@ const LESSON_DATA = [
         "mnemonic": "Bước chân (辶) lạc giữa tám ngả (米) = Mê (迷) — lạc lối, say mê."
       }
     ],
-    "summary": "Con bọ cạp giơ càng (萬) mượn chỉ mười nghìn, người (人) và đi lạc (辶) mê mẩn — 萬人迷: người được vạn người mê.",
+    "summary": "Con bọ cạp giơ càng (萬) mượn chỉ mười nghìn, người (人) và đi lạc (辶) mê mẩn — 萬人迷: người ai gặp cũng mê.",
     "example": {
       "hanzi": "他又高又帥，是學校的萬人迷。",
       "pinyin": "Tā yòu gāo yòu shuài, shì xuéxiào de wànrénmí.",
@@ -59570,7 +59570,7 @@ const LESSON_DATA = [
         "char": "息",
         "pinyin": "xí",
         "structure": "自 (Tự – cái mũi) + 心 (bộ Tâm – tim)",
-        "story": "Phía trên là chữ Tự (自 – hình cái mũi), phía dưới là bộ Tâm (心 – trái tim); 自 cũng góp phần gợi âm. Hơi đi từ lồng ngực ra qua mũi → hơi thở, rồi nghỉ ngơi. Nghĩa tin tức đến từ từ 消息 (vơi đi và lớn lên → mọi đổi thay → tin tức); 訊息 là tin, tin nhắn.",
+        "story": "Phía trên là chữ Tự (自 – hình cái mũi), phía dưới là bộ Tâm (心 – trái tim); 自 cũng góp phần gợi âm. Hơi đi từ lồng ngực ra qua mũi → hơi thở, rồi nghỉ ngơi. Nghĩa “tin tức” bắt nguồn từ cụm 消息 (vơi đi rồi lớn lên → mọi đổi thay → tin tức); 訊息 là tin, tin nhắn.",
         "mnemonic": "Hơi từ tim (心) ra qua mũi (自) = Tức (息) — hơi thở; tin tức."
       }
     ],
@@ -59773,7 +59773,7 @@ const LESSON_DATA = [
         "char": "腿",
         "pinyin": "tuǐ",
         "structure": "月 (bộ Nhục – thịt) + 退 (Thoái – lùi)",
-        "story": "Bên trái là bộ Nhục (月 – thịt, phần cơ thể; trông như chữ Nguyệt nhưng thật ra là thịt), bên phải là chữ Thoái (退 – lùi lại), đọc gần giống *tuǐ* nên mượn âm. Nghĩa là cái chân, cái đùi; để dễ nhớ, hãy hình dung phần thịt (月) giúp ta bước tới bước lui (退). Xoạc chân (劈腿) mà ra nghĩa bắt cá hai tay.",
+        "story": "Bên trái là bộ Nhục (月 – thịt, phần cơ thể; trông như chữ Nguyệt nhưng thật ra là thịt), bên phải là chữ Thoái (退 – lùi lại), đọc gần giống *tuǐ* nên mượn âm. Nghĩa là cái chân, cái đùi; để dễ nhớ, hãy hình dung phần thịt (月) giúp ta bước tới bước lui (退). Xoạc chân (劈腿) là mỗi chân một ngả, nên nói người đứng hai thuyền, bắt cá hai tay.",
         "mnemonic": "Phần thịt (月) giúp bước tới lùi (退) = Thối (腿) — chân."
       }
     ],
@@ -62617,7 +62617,7 @@ const LESSON_DATA = [
         "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
       }
     ],
-    "summary": "Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn lậu.",
+    "summary": "Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn (người, hàng lậu); con buôn.",
     "example": {
       "hanzi": "人口販子騙了很多難民。",
       "pinyin": "Rénkǒu fànzi piànle hěn duō nànmín.",
@@ -62894,7 +62894,7 @@ const LESSON_DATA = [
         "mnemonic": "Đoàn xe (軍) lăn bánh đi (辶) = Vận (運) — chuyển, vận may."
       }
     ],
-    "summary": "Tiền (貝) lật qua lật lại và đoàn xe (軍) chuyển đi (辶) — 販運: vận chuyển hàng buôn lậu.",
+    "summary": "Tiền (貝) lật qua lật lại và đoàn xe (軍) chuyển đi (辶) — 販運: buôn bán, vận chuyển trái phép (người, hàng lậu).",
     "example": {
       "hanzi": "警察抓到了販運人口的人。",
       "pinyin": "Jǐngchá zhuādàole fànyùn rénkǒu de rén.",
