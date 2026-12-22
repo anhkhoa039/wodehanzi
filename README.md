@@ -8,8 +8,8 @@ Hỗ trợ chạy hoàn toàn tĩnh (**Static Web / GitHub Pages**) không cần
 
 ## 🌟 Tính năng nổi bật
 
-- **🀄 Kho từ vựng phong phú (1.870+ từ vựng)**:
-  - **Giáo trình Đương đại 4 (當代 4)**: Bài 1–4 với 258 từ vựng, giải thích chiết tự theo lối kể chuyện dễ hiểu. Khi mở trang, ứng dụng mặc định hiển thị **Book 4 – 第四課**.
+- **🀄 Kho từ vựng phong phú (2.210+ từ vựng)**:
+  - **Giáo trình Đương đại 4 (當代 4)**: Bài 1–8 với 596 từ vựng, giải thích chiết tự theo lối kể chuyện dễ hiểu. Khi mở trang, ứng dụng mặc định hiển thị **Book 4 – 第八課**.
   - **Giáo trình Đương đại 3 (當代 3)**: Toàn bộ 12 bài học với 776 từ vựng được biên soạn chi tiết.
   - **Giáo trình Đương đại 2 (當代 2)**: Bài 3–15 với 544 từ vựng.
   - **TOCFL A1**: 7 chủ đề với 161 từ vựng cốt lõi.
@@ -100,7 +100,7 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 │
 ├── js/
 │   ├── app.js              # Logic điều khiển, flashcard, quiz, game ghép cặp, swipe mobile
-│   ├── data.js             # Cơ sở dữ liệu 1.870+ từ vựng chiết tự & ví dụ
+│   ├── data.js             # Cơ sở dữ liệu 2.210+ từ vựng chiết tự & ví dụ
 │   ├── mindmaps.js         # Bảng chia chủ đề (nhánh → id từ) cho màn hình Sơ đồ, theo từng bài
 │   ├── mindmap.js          # Vẽ sơ đồ toả tròn bằng SVG, kéo/phóng to, mở chi tiết từ
 │   └── ai-import.js        # Module tích hợp Gemini AI phân tích từ vựng mới
@@ -109,7 +109,7 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 │   ├── lessons/            # Toàn bộ bài học Markdown theo giáo trình
 │   │   ├── book2/          # Giáo trình Đương đại 2 (Bài 1 - 15)
 │   │   ├── book3/          # Giáo trình Đương đại 3 (Bài 1 - 12)
-│   │   └── book4/          # Giáo trình Đương đại 4 (Bài 1 - 4, file -explain.md sinh từ data.js)
+│   │   └── book4/          # Giáo trình Đương đại 4 (Bài 1 - 8, file -explain.md sinh từ data.js)
 │   ├── a1-vocab/           # Từ vựng TOCFL A1 phân loại theo chủ đề
 │   ├── mock-tests/         # Đề thi thử & tài liệu giải thích Band A
 │   └── crawled/            # Dữ liệu từ vựng thô tham khảo (JSON)

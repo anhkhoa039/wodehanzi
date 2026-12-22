@@ -52440,5 +52440,10509 @@ const LESSON_DATA = [
       "pinyin": "Shìjiè shàng méiyǒu shíquán shíměi de rén.",
       "meaning": "Trên đời không có ai thập toàn thập mỹ."
     }
+  },
+  {
+    "id": "b4_5-01",
+    "hanzi": "夢",
+    "pinyin": "mèng",
+    "hanViet": "Mộng",
+    "meaning": "giấc mơ",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "夢",
+        "pinyin": "mèng",
+        "structure": "瞢 (Mông – mắt mờ, viết gọn) + 夕 (Tịch – đêm)",
+        "story": "Phía dưới là chữ Tịch (夕 – ban đêm). Phía trên là chữ Mông (瞢 – mắt mờ) viết gọn, đọc gần giống *mèng*; phần đầu trông như bộ Thảo (艹) nhưng thật ra không phải cỏ. Ban đêm, mắt nhắm mờ mà vẫn thấy cảnh vật: đó là giấc mơ. Rộng ra là điều mình mơ tới, ước mơ (夢想).",
+        "mnemonic": "Đêm (夕) mắt mờ (瞢) vẫn thấy cảnh = Mộng (夢) — giấc mơ, ước mơ."
+      }
+    ],
+    "summary": "Mắt mờ (瞢) trong đêm (夕) mà vẫn thấy hình ảnh — 夢: giấc mơ.",
+    "example": {
+      "hanzi": "我昨天晚上做了一個好夢。",
+      "pinyin": "Wǒ zuótiān wǎnshang zuòle yí ge hǎo mèng.",
+      "meaning": "Tối qua tôi mơ một giấc mơ đẹp."
+    }
+  },
+  {
+    "id": "b4_5-02",
+    "hanzi": "排隊",
+    "pinyin": "páiduì",
+    "hanViet": "Bài Đội",
+    "meaning": "xếp hàng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "排",
+        "pinyin": "pái",
+        "structure": "扌 (bộ Thủ – tay) + 非 (Phi – không phải)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Phi (非), đọc gần giống *pái* nên mượn âm; để dễ nhớ, hãy xem 非 như hai hàng nét quay lưng về hai phía. Nghĩa xưa là lấy tay đẩy, chen ra. Đẩy người ra hai bên cho đứng ngay ngắn thì thành hàng → xếp hàng (排隊); đẩy hẳn ra ngoài thì là bài trừ, gạt bỏ (排外 – bài ngoại).",
+        "mnemonic": "Tay (扌) đẩy người ra hai hàng (非) = Bài (排) — xếp hàng, đẩy ra."
+      },
+      {
+        "char": "隊",
+        "pinyin": "duì",
+        "structure": "阝 (bộ Phụ – gò đất) + 㒸 (Toại) · giản thể 队",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, sườn đồi), bên phải là chữ Toại (㒸), đọc gần giống *duì* nên mượn âm. Nghĩa xưa là rơi từ trên cao xuống (sau viết thành 墜); nghĩa “hàng, đội” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung một đoàn người nối nhau đi xuống sườn đồi thành hàng → hàng, đội nhóm (排隊, 校隊 – đội tuyển trường, 隊員 – đội viên).",
+        "mnemonic": "Đoàn người nối nhau xuống sườn đồi (阝) = Đội (隊) — hàng, đội."
+      }
+    ],
+    "summary": "Tay (扌) đẩy người ra thành hàng và đoàn người nối nhau xuống sườn đồi (阝) — 排隊: xếp hàng.",
+    "example": {
+      "hanzi": "這家店每天都有很多人排隊。",
+      "pinyin": "Zhè jiā diàn měitiān dōu yǒu hěn duō rén páiduì.",
+      "meaning": "Tiệm này ngày nào cũng có nhiều người xếp hàng."
+    }
+  },
+  {
+    "id": "b4_5-03",
+    "hanzi": "校刊",
+    "pinyin": "xiàokān",
+    "hanViet": "Hiệu San",
+    "meaning": "báo trường, nội san",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "校",
+        "pinyin": "xiào",
+        "structure": "木 (bộ Mộc – gỗ) + 交 (Giao – đan chéo)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Giao (交 – đan chéo), đọc gần giống *xiào* nên gợi âm. Nghĩa xưa là cái gông, cái cùm bằng gỗ; nghĩa “trường học” là nghĩa mượn, không do gông gỗ mà ra (校刊 – báo trường, 校友 – cựu học sinh, 校隊 – đội tuyển trường). Để dễ nhớ, hãy hình dung hàng rào gỗ đan chéo bao quanh sân trường.",
+        "mnemonic": "Gỗ (木) ghép chéo (交) rào thành sân trường = Hiệu (校) — trường học."
+      },
+      {
+        "char": "刊",
+        "pinyin": "kān",
+        "structure": "干 (Can) + 刂 (bộ Đao – dao)",
+        "story": "Bên trái là chữ Can (干), đọc gần giống *kān* nên gợi âm; bên phải là bộ Đao (刂 – con dao). Nghĩa xưa là dùng dao gọt, khắc. Ngày xưa chữ được khắc lên thẻ tre, bản gỗ để in ra, nên 刊 thành in, đăng, rồi chỉ ấn phẩm ra định kỳ (校刊 – báo trường).",
+        "mnemonic": "Dao (刂) khắc chữ lên bản gỗ để in = San (刊) — in, ấn phẩm."
+      }
+    ],
+    "summary": "Gỗ (木) ghép chéo rào thành trường và dao (刂) khắc chữ để in — 校刊: báo trường, nội san.",
+    "example": {
+      "hanzi": "她在校刊寫文章。",
+      "pinyin": "Tā zài xiàokān xiě wénzhāng.",
+      "meaning": "Cô ấy viết bài cho báo trường."
+    }
+  },
+  {
+    "id": "b4_5-04",
+    "hanzi": "採訪",
+    "pinyin": "cǎifǎng",
+    "hanViet": "Thải Phỏng",
+    "meaning": "phỏng vấn, đi lấy tin",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "採",
+        "pinyin": "cǎi",
+        "structure": "扌 (bộ Thủ – tay) + 采 (Thái – hái) · giản thể 采",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thái (采 – hái; trên là bàn tay, dưới là cái cây), vừa cho nghĩa vừa cho âm *cǎi*. Tay hái quả trên cây → hái, lượm, rồi rộng ra là thu thập. Phóng viên đi thu lượm tin tức, lời kể → 採訪 (phỏng vấn, lấy tin).",
+        "mnemonic": "Tay (扌) hái quả trên cây (采) = Thải (採) — hái, thu thập."
+      },
+      {
+        "char": "訪",
+        "pinyin": "fǎng",
+        "structure": "言 (bộ Ngôn – lời nói) + 方 (Phương – phương hướng) · giản thể 访",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Phương (方 – phương hướng), đọc *fāng* gần giống *fǎng* nên gợi âm. Nghĩa xưa là hỏi ý kiến rộng khắp. Đi khắp các phương để hỏi han → thăm hỏi, dò hỏi, phỏng vấn (採訪).",
+        "mnemonic": "Đi khắp phương (方) để hỏi chuyện (言) = Phỏng (訪) — thăm hỏi."
+      }
+    ],
+    "summary": "Tay (扌) hái lượm và lời hỏi (言) khắp các phương — 採訪: phỏng vấn, đi lấy tin.",
+    "example": {
+      "hanzi": "校刊的同學來採訪我們老師。",
+      "pinyin": "Xiàokān de tóngxué lái cǎifǎng wǒmen lǎoshī.",
+      "meaning": "Các bạn báo trường đến phỏng vấn thầy giáo chúng tôi."
+    }
+  },
+  {
+    "id": "b4_5-05",
+    "hanzi": "校友",
+    "pinyin": "xiàoyǒu",
+    "hanViet": "Hiệu Hữu",
+    "meaning": "cựu học sinh, cựu sinh viên",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "校",
+        "pinyin": "xiào",
+        "structure": "木 (bộ Mộc – gỗ) + 交 (Giao – đan chéo)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Giao (交 – đan chéo), đọc gần giống *xiào* nên gợi âm. Nghĩa xưa là cái gông, cái cùm bằng gỗ; nghĩa “trường học” là nghĩa mượn, không do gông gỗ mà ra (校刊 – báo trường, 校友 – cựu học sinh, 校隊 – đội tuyển trường). Để dễ nhớ, hãy hình dung hàng rào gỗ đan chéo bao quanh sân trường.",
+        "mnemonic": "Gỗ (木) ghép chéo (交) rào thành sân trường = Hiệu (校) — trường học."
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "structure": "又 (tay) + 又 (tay)",
+        "story": "Chữ vẽ hai bàn tay (又 – Hựu, bàn tay phải) nắm lấy nhau, cùng hướng về một phía. Hai người chìa tay giúp đỡ nhau thì thành bạn bè. Vì thế 友 là bạn: 網友 (bạn trên mạng), 交友 (kết bạn).",
+        "mnemonic": "Hai bàn tay (又又) nắm lấy nhau = Hữu (友) — bạn bè."
+      }
+    ],
+    "summary": "Gỗ (木) ghép chéo rào thành trường và hai bàn tay (又) nắm lấy nhau — 校友: cựu học sinh, cựu sinh viên.",
+    "example": {
+      "hanzi": "他是我們學校的校友。",
+      "pinyin": "Tā shì wǒmen xuéxiào de xiàoyǒu.",
+      "meaning": "Anh ấy là cựu học sinh của trường chúng tôi."
+    }
+  },
+  {
+    "id": "b4_5-06",
+    "hanzi": "博士",
+    "pinyin": "bóshì",
+    "hanViet": "Bác Sĩ",
+    "meaning": "tiến sĩ",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "博",
+        "pinyin": "bó",
+        "structure": "十 (Thập – mười) + 尃 (Phu – trải ra)",
+        "story": "Bên trái là chữ Thập (十 – số mười, đủ cả mười phương), bên phải là chữ Phu (尃 – trải rộng ra), cũng gợi âm *bó*. Trải rộng ra khắp mười phương → rộng lớn, thông suốt mọi điều, như trong uyên bác. Người học rộng biết nhiều được gọi là 博士 (tiến sĩ).",
+        "mnemonic": "Trải rộng (尃) khắp mười phương (十) = Bác (博) — rộng, uyên bác."
+      },
+      {
+        "char": "士",
+        "pinyin": "shì",
+        "structure": "一 (Nhất – một) + 十 (Thập – mười)",
+        "story": "Chữ gồm Nhất (一, một) và Thập (十, mười). Cách giải xưa dẫn lời Khổng Tử: người biết suy từ một đến mười rồi quy về một mối là kẻ sĩ; nhiều học giả nay lại cho rằng chữ vẽ cây rìu dựng đứng của người chiến sĩ. Nghĩa: người có học, người làm một nghề (護士 - y tá, 碩士 - thạc sĩ). Trong 爵士 (nhạc jazz), 士 được chọn vì âm.",
+        "mnemonic": "Suy từ một (一) đến mười (十) mà quy về một = Sĩ (士) — người có học."
+      }
+    ],
+    "summary": "Hiểu biết trải rộng (尃) khắp mười phương (十) của một người học (士) — 博士: tiến sĩ.",
+    "example": {
+      "hanzi": "他在美國念博士。",
+      "pinyin": "Tā zài Měiguó niàn bóshì.",
+      "meaning": "Anh ấy đang học tiến sĩ ở Mỹ."
+    }
+  },
+  {
+    "id": "b4_5-07",
+    "hanzi": "學位",
+    "pinyin": "xuéwèi",
+    "hanViet": "Học Vị",
+    "meaning": "học vị, bằng cấp",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "位",
+        "pinyin": "wèi",
+        "structure": "亻 (bộ Nhân – người) + 立 (Lập – đứng)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Lập (立 – đứng). Xưa, các quan đứng thành hàng hai bên sân chầu, mỗi người một chỗ: người đứng đúng chỗ của mình → chỗ, vị trí (位置). 位 còn là lượng từ kính trọng cho người: 一位老師 – một vị thầy.",
+        "mnemonic": "Người (亻) đứng (立) đúng chỗ = Vị (位) — vị trí."
+      }
+    ],
+    "summary": "Đứa trẻ (子) dưới mái nhà học hành và người (亻) đứng (立) đúng chỗ của mình — 學位: học vị, bằng cấp.",
+    "example": {
+      "hanzi": "他拿到了博士學位。",
+      "pinyin": "Tā nádàole bóshì xuéwèi.",
+      "meaning": "Anh ấy đã lấy được học vị tiến sĩ."
+    }
+  },
+  {
+    "id": "b4_5-08",
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "hanViet": "Khảo",
+    "meaning": "thi, kiểm tra",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "考",
+        "pinyin": "kǎo",
+        "structure": "耂 (Lão – người già) + 丂 (Khảo)",
+        "story": "Trên là chữ Lão viết gọn (耂 - người già), dưới là 丂 (đọc *kǎo*), gợi âm; trong hình vẽ cổ, chỗ này vốn là cây gậy người già chống. Nghĩa gốc là người già. Nghĩa “xét hỏi, thi” vốn của một chữ khác (攷), sau mượn 考 để viết → thi, kiểm tra (考試), xem xét (參考 - tham khảo).",
+        "mnemonic": "Người già (耂) chống gậy (丂) đi xét hỏi = Khảo (考) — thi, xét."
+      }
+    ],
+    "summary": "Người già (耂) từng trải xem xét kỹ lưỡng — 考: thi, kiểm tra.",
+    "example": {
+      "hanzi": "他明天要考中文。",
+      "pinyin": "Tā míngtiān yào kǎo Zhōngwén.",
+      "meaning": "Ngày mai anh ấy thi tiếng Trung."
+    }
+  },
+  {
+    "id": "b4_5-09",
+    "hanzi": "司機",
+    "pinyin": "sījī",
+    "hanViet": "Tư Cơ",
+    "meaning": "tài xế",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "司",
+        "pinyin": "sī",
+        "structure": "Chữ Hậu (后) lật ngược: nét gập + 口 (miệng)",
+        "story": "Chữ gồm một nét gập hình người ở trên và bộ Khẩu (口 – miệng). Sách xưa giải đây là chữ Hậu (后 – vua) viết lật ngược, nghĩa là bề tôi lo việc bên ngoài; nguồn gốc thật vẫn còn bàn cãi. Để dễ nhớ: vua ban lệnh, người quay lại nhận lệnh bằng miệng rồi đi làm, tức coi sóc, phụ trách. 公司 = nơi cùng lo việc chung → công ty.",
+        "mnemonic": "Chữ Hậu (后) lật ngược, nhận lệnh đi làm = Ty (司) — coi sóc, phụ trách."
+      },
+      {
+        "char": "機",
+        "pinyin": "jī",
+        "structure": "木 (bộ Mộc – gỗ) + 幾 (Cơ) · giản thể 机",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Cơ (幾), đọc gần giống *jī* nên mượn âm. Nghĩa xưa là cái lẫy bằng gỗ của nỏ — bộ phận bấm vào thì mũi tên bật đi. Từ đó 機 chỉ máy móc (司機 – người lo việc lái máy, tài xế), và cả khoảnh khắc then chốt, thời cơ (轉機 – bước ngoặt, 有機可乘 – có cơ hội để lợi dụng).",
+        "mnemonic": "Lẫy nỏ bằng gỗ (木) bấm đúng lúc = Cơ (機) — máy, thời cơ."
+      }
+    ],
+    "summary": "Người trông coi (司) chiếc máy như lẫy nỏ bằng gỗ (木) — 司機: tài xế.",
+    "example": {
+      "hanzi": "計程車司機很熟這個城市。",
+      "pinyin": "Jìchéngchē sījī hěn shú zhège chéngshì.",
+      "meaning": "Tài xế taxi rất rành thành phố này."
+    }
+  },
+  {
+    "id": "b4_5-10",
+    "hanzi": "學士",
+    "pinyin": "xuéshì",
+    "hanViet": "Học Sĩ",
+    "meaning": "cử nhân",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "士",
+        "pinyin": "shì",
+        "structure": "一 (Nhất – một) + 十 (Thập – mười)",
+        "story": "Chữ gồm Nhất (一, một) và Thập (十, mười). Cách giải xưa dẫn lời Khổng Tử: người biết suy từ một đến mười rồi quy về một mối là kẻ sĩ; nhiều học giả nay lại cho rằng chữ vẽ cây rìu dựng đứng của người chiến sĩ. Nghĩa: người có học, người làm một nghề (護士 - y tá, 碩士 - thạc sĩ). Trong 爵士 (nhạc jazz), 士 được chọn vì âm.",
+        "mnemonic": "Suy từ một (一) đến mười (十) mà quy về một = Sĩ (士) — người có học."
+      }
+    ],
+    "summary": "Đứa trẻ (子) dưới mái nhà học hành thành người có học (士) — 學士: cử nhân.",
+    "example": {
+      "hanzi": "她有英文系的學士學位。",
+      "pinyin": "Tā yǒu Yīngwénxì de xuéshì xuéwèi.",
+      "meaning": "Cô ấy có bằng cử nhân khoa tiếng Anh."
+    }
+  },
+  {
+    "id": "b4_5-11",
+    "hanzi": "地攤",
+    "pinyin": "dìtān",
+    "hanViet": "Địa Than",
+    "meaning": "sạp hàng vỉa hè",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "攤",
+        "pinyin": "tān",
+        "structure": "扌 (bộ Thủ – tay) + 難 (Nan – khó) · giản thể 摊",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Nan (難 – khó), đọc *nán* gần giống *tān* nên chỉ mượn âm. Nghĩa xưa là lấy tay mở ra, trải ra. Trải tấm bạt rồi bày hàng lên → sạp hàng (地攤 – sạp vỉa hè, 擺地攤 – bày hàng vỉa hè); cuốn bạt lại là dọn sạp, nghỉ bán (收攤).",
+        "mnemonic": "Tay (扌) trải bạt bày hàng = Than (攤) — trải ra, sạp hàng."
+      }
+    ],
+    "summary": "Mặt đất (土) và tay (扌) trải bạt bày hàng — 地攤: sạp hàng vỉa hè.",
+    "example": {
+      "hanzi": "夜市有很多地攤。",
+      "pinyin": "Yèshì yǒu hěn duō dìtān.",
+      "meaning": "Chợ đêm có rất nhiều sạp hàng vỉa hè."
+    }
+  },
+  {
+    "id": "b4_5-12",
+    "hanzi": "現象",
+    "pinyin": "xiànxiàng",
+    "hanViet": "Hiện Tượng",
+    "meaning": "hiện tượng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "現",
+        "pinyin": "xiàn",
+        "structure": "王 (bộ Ngọc – viên ngọc) + 見 (Kiến – nhìn thấy)",
+        "story": "Bên trái là bộ Ngọc, viết như 王 khi đứng bên trái (không phải chữ Vương – vua). Bên phải là chữ Kiến (見 – nhìn thấy), cũng gợi âm (*jiàn*, gần giống *xiàn*). Viên ngọc mài ra thì ánh sáng lộ ra, ai cũng thấy: hiện ra, bày ra (展現). Có mặt ngay trước mắt là hiện tại, thực tế (現實).",
+        "mnemonic": "Ánh ngọc (王) lóe ra trước mắt người nhìn (見) = Hiện (現) — hiện ra, ngay bây giờ."
+      },
+      {
+        "char": "象",
+        "pinyin": "xiàng",
+        "structure": "Hình vẽ con voi",
+        "story": "Cả chữ là hình vẽ con voi dựng đứng: trên là cái đầu với vòi dài, dưới là thân và chân. Nghĩa gốc là con voi. Về sau 象 được mượn để chỉ hình dáng, vẻ bề ngoài mà mắt nhìn thấy (現象 – hiện tượng, cái hiện ra bên ngoài). Để dễ nhớ, hãy hình dung dáng con voi ai nhìn một lần cũng nhớ mãi.",
+        "mnemonic": "Dáng con voi ai nhìn cũng nhận ra = Tượng (象) — voi, hình dáng."
+      }
+    ],
+    "summary": "Ngọc (王) lộ ra trước mắt (見) và dáng con voi (象) ai cũng nhận ra — 現象: hiện tượng.",
+    "example": {
+      "hanzi": "這是一個很奇怪的現象。",
+      "pinyin": "Zhè shì yí ge hěn qíguài de xiànxiàng.",
+      "meaning": "Đây là một hiện tượng rất kỳ lạ."
+    }
+  },
+  {
+    "id": "b4_5-13",
+    "hanzi": "稀奇",
+    "pinyin": "xīqí",
+    "hanViet": "Hi Kỳ",
+    "meaning": "hiếm có, lạ lùng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "稀",
+        "pinyin": "xī",
+        "structure": "禾 (bộ Hòa – lúa) + 希 (Hi – mong)",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Hi (希 – mong), đọc *xī* nên cho âm của chữ. Nghĩa gốc là lúa mọc thưa thớt. Thưa thì ít, ít thì hiếm → thưa, loãng, hiếm (稀奇 – hiếm có, lạ lùng).",
+        "mnemonic": "Lúa (禾) mọc thưa, ít ỏi = Hi (稀) — thưa, hiếm."
+      },
+      {
+        "char": "奇",
+        "pinyin": "qí",
+        "structure": "大 (Đại – to) + 可 (Khả – có thể)",
+        "story": "Phía trên là chữ Đại (大 – to lớn), phía dưới là chữ Khả (可 – có thể), cũng góp phần gợi âm. Nghĩa xưa là khác thường, lạ. Để dễ nhớ, hãy hình dung một điều to tát đến mức ai cũng hỏi “có thể sao?” → kỳ lạ, hiếm thấy (稀奇).",
+        "mnemonic": "Chuyện to (大) đến mức hỏi “có thể (可) sao?” = Kỳ (奇) — lạ."
+      }
+    ],
+    "summary": "Lúa (禾) mọc thưa và chuyện to (大) đến khó tin — 稀奇: hiếm có, lạ lùng.",
+    "example": {
+      "hanzi": "在台灣，下雪是很稀奇的事。",
+      "pinyin": "Zài Táiwān, xiàxuě shì hěn xīqí de shì.",
+      "meaning": "Ở Đài Loan, tuyết rơi là chuyện rất hiếm."
+    }
+  },
+  {
+    "id": "b4_5-14",
+    "hanzi": "搶",
+    "pinyin": "qiǎng",
+    "hanViet": "Thương",
+    "meaning": "tranh giành, giành lấy",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "搶",
+        "pinyin": "qiǎng",
+        "structure": "扌 (bộ Thủ – tay) + 倉 (Thương – kho lúa) · giản thể 抢",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thương (倉 – kho lúa), đọc gần giống *qiǎng* nên mượn âm. Để dễ nhớ, hãy hình dung kho lúa vừa mở cửa, ai cũng thò tay vào giành phần → giành, cướp, tranh nhau (搶 – tranh mua đồ rẻ).",
+        "mnemonic": "Tay (扌) thò vào kho lúa (倉) giành phần = Thương (搶) — giành."
+      }
+    ],
+    "summary": "Bàn tay (扌) thò vào kho lúa (倉) giành phần — 搶: tranh giành, giành lấy.",
+    "example": {
+      "hanzi": "大家都在搶便宜的東西。",
+      "pinyin": "Dàjiā dōu zài qiǎng piányi de dōngxi.",
+      "meaning": "Mọi người đều đang tranh nhau mua đồ rẻ."
+    }
+  },
+  {
+    "id": "b4_5-15",
+    "hanzi": "批評",
+    "pinyin": "pīpíng",
+    "hanViet": "Phê Bình",
+    "meaning": "phê bình, chê trách",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "批",
+        "pinyin": "pī",
+        "structure": "扌 (bộ Thủ – tay) + 比 (Tỉ – so sánh)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Tỉ (比 – so sánh), đọc gần giống *pī* nên mượn âm. Nghĩa xưa là lấy tay vỗ, gạt. Về sau 批 là cầm bút ghi lời nhận xét lên giấy tờ, như thầy phê vào bài → phê, nhận xét (批評 – phê bình).",
+        "mnemonic": "Tay (扌) cầm bút phê lời so sánh (比) = Phê (批) — nhận xét."
+      },
+      {
+        "char": "評",
+        "pinyin": "píng",
+        "structure": "言 (bộ Ngôn – lời nói) + 平 (Bình – bằng phẳng) · giản thể 评",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Bình (平 – bằng phẳng, công bằng), vừa cho âm *píng* vừa cho nghĩa. Lời nói cân bằng, công bằng để xét hay dở → bình luận, đánh giá (批評 – phê bình).",
+        "mnemonic": "Lời nói (言) cân bằng, công bằng (平) = Bình (評) — đánh giá."
+      }
+    ],
+    "summary": "Tay (扌) cầm bút phê và lời nói (言) công bằng (平) — 批評: phê bình, chê trách.",
+    "example": {
+      "hanzi": "老師批評他上課不專心。",
+      "pinyin": "Lǎoshī pīpíng tā shàngkè bù zhuānxīn.",
+      "meaning": "Giáo viên phê bình cậu ấy không tập trung trong giờ học."
+    }
+  },
+  {
+    "id": "b4_5-16",
+    "hanzi": "浪費",
+    "pinyin": "làngfèi",
+    "hanViet": "Lãng Phí",
+    "meaning": "lãng phí",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "浪",
+        "pinyin": "làng",
+        "structure": "氵 (bộ Thủy – nước) + 良 (Lương – tốt)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Lương (良 – tốt), đọc gần giống *làng* nên mượn âm. Nghĩa thường dùng là sóng nước. Sóng tràn lan không bờ bến → buông thả, phung phí: 浪費 là để của cải trôi đi như sóng, tức lãng phí.",
+        "mnemonic": "Nước (氵) tràn đi thành sóng = Lãng (浪) — sóng, phung phí."
+      },
+      {
+        "char": "費",
+        "pinyin": "fèi",
+        "structure": "弗 (Phất – chẳng) + 貝 (bộ Bối – tiền) · giản thể 费",
+        "story": "Phía trên là chữ Phất (弗 – chẳng, không), đọc *fú* gần giống *fèi* nên gợi âm; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là tiêu tán tiền của. Tiền (貝) tiêu ra rồi chẳng (弗) còn lại → tiêu tốn, chi phí, hao phí (浪費 – lãng phí).",
+        "mnemonic": "Tiền (貝) tiêu ra chẳng (弗) còn = Phí (費) — tiêu tốn."
+      }
+    ],
+    "summary": "Của cải trôi như sóng nước (氵) và tiền (貝) tiêu ra chẳng còn — 浪費: lãng phí.",
+    "example": {
+      "hanzi": "別浪費食物。",
+      "pinyin": "Bié làngfèi shíwù.",
+      "meaning": "Đừng lãng phí thức ăn."
+    }
+  },
+  {
+    "id": "b4_5-17",
+    "hanzi": "畢竟",
+    "pinyin": "bìjìng",
+    "hanViet": "Tất Cánh",
+    "meaning": "suy cho cùng, dù sao thì",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "畢",
+        "pinyin": "bì",
+        "structure": "田 (lưới) + cán cầm phía dưới · giản thể 毕",
+        "story": "Cả chữ là hình vẽ chiếc lưới săn có cán: phần trên trông như chữ Điền (田 – ruộng) nhưng thật ra là tấm lưới, phần dưới là cán để cầm. Nghĩa gốc là lưới bắt chim thú. Nay 畢 dùng với nghĩa xong, hết (畢業 – tốt nghiệp); để dễ nhớ, hãy hình dung lưới chụp xuống là gom trọn, không sót con nào.",
+        "mnemonic": "Lưới (田) chụp xuống gom trọn = Tất (畢) — xong, hết."
+      },
+      {
+        "char": "竟",
+        "pinyin": "jìng",
+        "structure": "音 (Âm – tiếng nhạc) + 儿 (người)",
+        "story": "Phía trên là chữ Âm (音 – âm thanh, tiếng nhạc), phía dưới là 儿 (hình người). Nghĩa xưa là một bản nhạc tấu đến hết. Từ “hết bài” mà ra “đến cùng, rốt cuộc”: 畢竟 là xong hết, đến cùng → suy cho cùng, dù sao thì.",
+        "mnemonic": "Người (儿) tấu nhạc (音) đến hết bài = Cánh (竟) — đến cùng."
+      }
+    ],
+    "summary": "Lưới (田) gom trọn và người (儿) tấu nhạc (音) đến hết bài — 畢竟: suy cho cùng, dù sao thì.",
+    "example": {
+      "hanzi": "別生氣，他畢竟還是個孩子。",
+      "pinyin": "Bié shēngqì, tā bìjìng hái shì ge háizi.",
+      "meaning": "Đừng giận, suy cho cùng nó vẫn còn là trẻ con."
+    }
+  },
+  {
+    "id": "b4_5-18",
+    "hanzi": "貢獻",
+    "pinyin": "gòngxiàn",
+    "hanViet": "Cống Hiến",
+    "meaning": "cống hiến, đóng góp",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "貢",
+        "pinyin": "gòng",
+        "structure": "工 (Công – việc) + 貝 (bộ Bối – tiền) · giản thể 贡",
+        "story": "Phía trên là chữ Công (工 – việc làm, công sức), đọc *gōng* gần giống *gòng* nên gợi âm; phía dưới là bộ Bối (貝 – vỏ sò, của cải). Nghĩa xưa là dâng công sức và của cải lên trên, như nước nhỏ cống nạp → dâng, góp (貢獻 – cống hiến).",
+        "mnemonic": "Dâng công sức (工) và của cải (貝) = Cống (貢) — dâng góp."
+      },
+      {
+        "char": "獻",
+        "pinyin": "xiàn",
+        "structure": "鬳 (Nghiễn – nồi hấp) + 犬 (Khuyển – chó) · giản thể 献",
+        "story": "Bên trái là chữ Nghiễn (鬳 – cái nồi hấp), đọc gần giống *xiàn* nên gợi âm; bên phải là chữ Khuyển (犬 – con chó). Nghĩa xưa là chọn con chó béo nấu trong nồi để dâng cúng nơi tông miếu. Từ “dâng cúng” mà ra dâng tặng, đem hết sức ra góp (貢獻 – cống hiến).",
+        "mnemonic": "Nồi (鬳) thịt chó (犬) dâng lên tổ tiên = Hiến (獻) — dâng."
+      }
+    ],
+    "summary": "Dâng của cải (貝) và nồi lễ vật (鬳) lên trên — 貢獻: cống hiến, đóng góp.",
+    "example": {
+      "hanzi": "他對公司有很大的貢獻。",
+      "pinyin": "Tā duì gōngsī yǒu hěn dà de gòngxiàn.",
+      "meaning": "Anh ấy có đóng góp rất lớn cho công ty."
+    }
+  },
+  {
+    "id": "b4_5-19",
+    "hanzi": "的確",
+    "pinyin": "díquè",
+    "hanViet": "Đích Xác",
+    "meaning": "quả thực, đúng là",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "的",
+        "pinyin": "dí",
+        "structure": "白 (Bạch – trắng, sáng) + 勺 (Thược – cái muôi)",
+        "story": "Bên trái là chữ Bạch (白 – trắng, sáng rõ), bên phải là chữ Thược (勺 – cái muôi), ở đây chỉ để ghi âm. Nghĩa xưa là sáng rõ, rồi chỉ chấm hồng tâm nổi rõ giữa tấm bia bắn (目的 – mục đích). Bắn trúng hồng tâm là đúng không sai → chắc chắn, thật: 的確 (đọc *dí*) là quả thực.",
+        "mnemonic": "Chấm hồng tâm sáng rõ (白) trên bia = Đích (的) — trúng, đúng thật."
+      },
+      {
+        "char": "確",
+        "pinyin": "què",
+        "structure": "石 (Thạch – đá) + 隺 (Hạc) · giản thể 确",
+        "story": "Bên trái là bộ Thạch (石 – hòn đá), bên phải là chữ Hạc (隺 – chim bay vút cao), gợi âm *hè* → *què*. 確 là chữ có muộn; sách cổ chỉ ghi những chữ cùng nghĩa “cứng chắc”, “đá rắn”, nên nghĩa chắc chắn gắn với đá. Để dễ nhớ: đá (石) cứng, chim (隺) đứng trên đá vững không lay → chắc chắn, quả thật (確實).",
+        "mnemonic": "Đá (石) cứng mà chim cao (隺) đứng vững = Xác (確) — chắc chắn, đúng thật."
+      }
+    ],
+    "summary": "Chấm hồng tâm sáng rõ (白) và đá (石) chắc nịch — 的確: quả thực, đúng là.",
+    "example": {
+      "hanzi": "這家店的東西的確很便宜。",
+      "pinyin": "Zhè jiā diàn de dōngxi díquè hěn piányi.",
+      "meaning": "Đồ ở tiệm này quả thực rất rẻ."
+    }
+  },
+  {
+    "id": "b4_5-20",
+    "hanzi": "盲目",
+    "pinyin": "mángmù",
+    "hanViet": "Manh Mục",
+    "meaning": "mù quáng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "盲",
+        "pinyin": "máng",
+        "structure": "亡 (Vong – mất) + 目 (Mục – mắt)",
+        "story": "Phía trên là chữ Vong (亡 – mất), đọc gần giống *máng* nên vừa gợi âm vừa cho nghĩa; phía dưới là chữ Mục (目 – con mắt). Nghĩa xưa là mắt không có con ngươi. Mắt mất khả năng nhìn → mù; không nhìn rõ mà cứ làm theo → mù quáng (盲目).",
+        "mnemonic": "Mắt (目) mất (亡) ánh nhìn = Manh (盲) — mù."
+      },
+      {
+        "char": "目",
+        "pinyin": "mù",
+        "structure": "Hình vẽ con mắt dựng đứng",
+        "story": "Chữ vẽ con mắt: chữ cổ vẽ mắt nằm ngang có con ngươi ở giữa, về sau dựng đứng thành 目. Mắt thấy những gì ngay trước mặt, nên 目 còn là điều trông thấy, đề mục, danh mục. 目前 = ngay trước mắt → hiện tại; 曲目 là danh mục bài nhạc.",
+        "mnemonic": "Con mắt dựng đứng = Mục (目) — mắt, trước mắt."
+      }
+    ],
+    "summary": "Mắt (目) mất (亡) ánh nhìn — 盲目: mù quáng.",
+    "example": {
+      "hanzi": "買東西不要盲目跟別人一樣。",
+      "pinyin": "Mǎi dōngxi búyào mángmù gēn biérén yíyàng.",
+      "meaning": "Mua đồ đừng mù quáng làm theo người khác."
+    }
+  },
+  {
+    "id": "b4_5-21",
+    "hanzi": "升學",
+    "pinyin": "shēngxué",
+    "hanViet": "Thăng Học",
+    "meaning": "học lên cấp cao hơn",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "升",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ cái đấu đong có cán",
+        "story": "Cả chữ là hình cái đấu đong có cán cầm, giống chữ Đấu (斗). Nghĩa xưa là cái thăng, một đơn vị đong lúa gạo. Về sau 升 được dùng với nghĩa đi lên, tăng lên; để dễ nhớ, hãy hình dung tay múc đầy đấu rồi nhấc lên → lên cao (升高 – dâng cao), lên cấp học trên (升學).",
+        "mnemonic": "Múc đầy đấu rồi nhấc lên = Thăng (升) — lên cao."
+      },
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      }
+    ],
+    "summary": "Cái đấu (斗) nhấc lên cao và đứa trẻ (子) học hành — 升學: học lên cấp cao hơn.",
+    "example": {
+      "hanzi": "高中生都有升學的壓力。",
+      "pinyin": "Gāozhōngshēng dōu yǒu shēngxué de yālì.",
+      "meaning": "Học sinh trung học đều có áp lực học lên cao."
+    }
+  },
+  {
+    "id": "b4_5-22",
+    "hanzi": "逃避",
+    "pinyin": "táobì",
+    "hanViet": "Đào Tị",
+    "meaning": "trốn tránh",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "逃",
+        "pinyin": "táo",
+        "structure": "辶 (bộ Sước – bước đi) + 兆 (Triệu – điềm)",
+        "story": "Bộ Sước (辶 – bước đi) ôm bên dưới, chữ Triệu (兆 – điềm báo) ở trên, đọc gần giống *táo* nên gợi âm. Nghĩa là chạy trốn, bỏ đi. Để dễ nhớ, hãy hình dung thấy điềm (兆) chẳng lành thì vội bước (辶) đi → chạy trốn (逃生 – thoát nạn, 逃離 – chạy khỏi), né tránh (逃避).",
+        "mnemonic": "Thấy điềm (兆) xấu là bước (辶) chạy = Đào (逃) — chạy trốn."
+      },
+      {
+        "char": "避",
+        "pinyin": "bì",
+        "structure": "辶 (Sước – bước đi) + 辟 (Tích)",
+        "story": "Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Tích (辟 – luật, xử phạt), đọc đúng *bì* nên cho âm. Bước chân quay đi cho khỏi chạm vào → tránh, né (避開). 辟 ở đây chủ yếu để ghi âm; để dễ nhớ, hãy hình dung đôi chân (辶) lánh xa nơi xử phạt (辟).",
+        "mnemonic": "Bước chân (辶) lánh xa luật phạt (辟) = Tị (避) — tránh."
+      }
+    ],
+    "summary": "Thấy điềm (兆) xấu vội bước đi (辶) và tránh né — 逃避: trốn tránh.",
+    "example": {
+      "hanzi": "逃避不能解決問題。",
+      "pinyin": "Táobì bù néng jiějué wèntí.",
+      "meaning": "Trốn tránh không giải quyết được vấn đề."
+    }
+  },
+  {
+    "id": "b4_5-23",
+    "hanzi": "就業",
+    "pinyin": "jiùyè",
+    "hanViet": "Tựu Nghiệp",
+    "meaning": "có việc làm, việc làm",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "就",
+        "pinyin": "jiù",
+        "structure": "京 (Kinh – gò cao) + 尤 (Vưu – nổi trội)",
+        "story": "Bên trái là chữ Kinh (京 – gò đất cao), bên phải là chữ Vưu (尤 – khác thường, nổi trội). Lên chỗ cao, vượt hơn người — tức đi tới, đến gần, nhận lấy một vị trí. Vì thế 就讀 là đến theo học, còn 高就 là “đến chỗ cao”, cách hỏi kính trọng người khác làm việc ở đâu.",
+        "mnemonic": "Lên gò cao (京) vượt trội (尤) = Tựu (就) — đến, nhận lấy."
+      },
+      {
+        "char": "業",
+        "pinyin": "yè",
+        "structure": "Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业",
+        "story": "Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.",
+        "mnemonic": "Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học."
+      }
+    ],
+    "summary": "Tìm đến chỗ cao (京) mà ở và nghề nghiệp (業) — 就業: có việc làm, việc làm.",
+    "example": {
+      "hanzi": "大學生畢業以後要面對就業問題。",
+      "pinyin": "Dàxuéshēng bìyè yǐhòu yào miànduì jiùyè wèntí.",
+      "meaning": "Sinh viên tốt nghiệp xong phải đối mặt với vấn đề việc làm."
+    }
+  },
+  {
+    "id": "b4_5-24",
+    "hanzi": "延後",
+    "pinyin": "yánhòu",
+    "hanViet": "Diên Hậu",
+    "meaning": "hoãn lại, dời lại",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "延",
+        "pinyin": "yán",
+        "structure": "廴 (bộ Dẫn – bước dài) + 止 (Chỉ – bàn chân) + nét phẩy",
+        "story": "Bộ Dẫn (廴 – bước dài) ôm bên dưới, bên trong là chữ Chỉ (止 – bàn chân) với một nét phẩy trên đầu; nét phẩy này ngày xưa dùng để ghi âm. Bàn chân cứ bước dài mãi → đi xa, kéo dài. Kéo dài thời gian ra thì việc bị dời lại sau → hoãn lại (延後).",
+        "mnemonic": "Bàn chân (止) bước dài (廴) mãi = Diên (延) — kéo dài."
+      },
+      {
+        "char": "後",
+        "pinyin": "hòu",
+        "structure": "彳 (bước đi) + 幺 (dây nhỏ) + 夊 (lê chậm) · giản thể 后",
+        "story": "Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là bộ Yêu (幺 – sợi dây nhỏ), dưới là bộ Tuy (夊 – bước chân lê chậm). Đi mà chân như bị sợi dây buộc lại, cứ lê từng bước chậm thì tụt lại phía sau. Vì thế 後 nghĩa là sau, phía sau, sau khi (下課後).",
+        "mnemonic": "Đi (彳) mà chân bị dây (幺) buộc, lê chậm (夊) = Hậu (後) — sau."
+      }
+    ],
+    "summary": "Bàn chân (止) bước dài kéo thời gian ra và bước lê chậm (夊) đi sau — 延後: hoãn lại, dời lại.",
+    "example": {
+      "hanzi": "因為颱風，比賽延後了。",
+      "pinyin": "Yīnwèi táifēng, bǐsài yánhòu le.",
+      "meaning": "Vì bão, trận đấu bị hoãn lại."
+    }
+  },
+  {
+    "id": "b4_5-25",
+    "hanzi": "啃老族",
+    "pinyin": "kěnlǎozú",
+    "hanViet": "Khẩn Lão Tộc",
+    "meaning": "người lớn rồi vẫn ăn bám bố mẹ",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "啃",
+        "pinyin": "kěn",
+        "structure": "口 (bộ Khẩu – miệng) + 肯 (Khẳng – chịu)",
+        "story": "Bên trái là bộ Khẩu (口 – cái miệng), bên phải là chữ Khẳng (肯 – chịu, bằng lòng), đọc *kěn* nên cho âm của chữ. Đây là chữ ra đời muộn, nghĩa là gặm, cắn từng chút (như gặm xương). Gặm dần của cải của bố mẹ (老) → 啃老族, người lớn rồi vẫn ăn bám.",
+        "mnemonic": "Miệng (口) gặm từng chút = Khẩn (啃) — gặm."
+      },
+      {
+        "char": "老",
+        "pinyin": "lǎo",
+        "structure": "耂 (người có râu tóc) + 匕 (Hóa)",
+        "story": "Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).",
+        "mnemonic": "Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già."
+      },
+      {
+        "char": "族",
+        "pinyin": "zú",
+        "structure": "㫃 (Yển – lá cờ) + 矢 (Thỉ – mũi tên)",
+        "story": "Phía trên là lá cờ (㫃 – Yển), phía dưới là mũi tên (矢 – Thỉ). Hình vẽ xưa cho thấy những mũi tên tụ dưới một lá cờ — đội quân của một dòng họ. Từ đó 族 là nhóm người cùng gốc (gia tộc, dân tộc), rồi nhóm người giống nhau: 上班族 là dân công sở.",
+        "mnemonic": "Mũi tên (矢) tụ dưới cờ (㫃) = Tộc (族) — dòng họ, nhóm người."
+      }
+    ],
+    "summary": "Miệng (口) gặm dần của người già (老) và một nhóm người dưới lá cờ (㫃) — 啃老族: người lớn rồi vẫn ăn bám bố mẹ.",
+    "example": {
+      "hanzi": "他三十歲了還不工作，是啃老族。",
+      "pinyin": "Tā sānshí suì le hái bù gōngzuò, shì kěnlǎozú.",
+      "meaning": "Anh ta ba mươi tuổi rồi mà vẫn không đi làm, là kẻ ăn bám bố mẹ."
+    }
+  },
+  {
+    "id": "b4_5-26",
+    "hanzi": "收攤",
+    "pinyin": "shōutān",
+    "hanViet": "Thu Than",
+    "meaning": "dọn hàng, nghỉ bán",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "收",
+        "pinyin": "shōu",
+        "structure": "丩 (Củ – dây quấn) + 攵 (bộ Phộc – tay cầm gậy)",
+        "story": "Bên trái là chữ Củ (丩, *jiū*, hai sợi dây quấn vào nhau) gợi âm cho *shōu*; bên phải là bộ Phộc (攵, tay cầm gậy). Nghĩa xưa là bắt giữ: tay cầm gậy dồn lại rồi lấy dây buộc về. Từ đó có nghĩa thu gom, thu hoạch (收成), nhận (收到), thu nhập (收入).",
+        "mnemonic": "Tay cầm gậy (攵) dồn lại, dây (丩) buộc về = Thu (收) — gom về, nhận."
+      },
+      {
+        "char": "攤",
+        "pinyin": "tān",
+        "structure": "扌 (bộ Thủ – tay) + 難 (Nan – khó) · giản thể 摊",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Nan (難 – khó), đọc *nán* gần giống *tān* nên chỉ mượn âm. Nghĩa xưa là lấy tay mở ra, trải ra. Trải tấm bạt rồi bày hàng lên → sạp hàng (地攤 – sạp vỉa hè, 擺地攤 – bày hàng vỉa hè); cuốn bạt lại là dọn sạp, nghỉ bán (收攤).",
+        "mnemonic": "Tay (扌) trải bạt bày hàng = Than (攤) — trải ra, sạp hàng."
+      }
+    ],
+    "summary": "Tay cầm gậy (攵) thu gom và tay (扌) cuốn tấm bạt bày hàng — 收攤: dọn hàng, nghỉ bán.",
+    "example": {
+      "hanzi": "下雨了，老闆早點收攤了。",
+      "pinyin": "Xiàyǔ le, lǎobǎn zǎo diǎn shōutān le.",
+      "meaning": "Trời mưa, ông chủ dọn hàng sớm."
+    }
+  },
+  {
+    "id": "b4_5-27",
+    "hanzi": "清潔隊員",
+    "pinyin": "qīngjié duìyuán",
+    "hanViet": "Thanh Khiết Đội Viên",
+    "meaning": "nhân viên vệ sinh môi trường",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "清",
+        "pinyin": "qīng",
+        "structure": "氵 (nước) + 青 (Thanh)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Thanh (青 – màu xanh, cũng đọc là *qīng*). Nước đã lắng xuống, trong xanh như màu cỏ non — đó là trong, sạch, không tạp. Rộng ra là thanh vắng, lặng lẽ (冷清 – vắng vẻ, quạnh quẽ).",
+        "mnemonic": "Nước (氵) trong xanh (青) = Thanh (清) — trong, thanh vắng."
+      },
+      {
+        "char": "潔",
+        "pinyin": "jié",
+        "structure": "氵 (bộ Thủy – nước) + 絜 (Khiết) · giản thể 洁",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Khiết (絜), đọc *jié* nên cho âm của chữ. Nghĩa là nước trong, không vẩn đục. Nước trong thì sạch → sạch sẽ, trong sạch (清潔 – sạch sẽ, 清潔隊員 – nhân viên vệ sinh).",
+        "mnemonic": "Nước (氵) trong không vẩn = Khiết (潔) — sạch."
+      },
+      {
+        "char": "隊",
+        "pinyin": "duì",
+        "structure": "阝 (bộ Phụ – gò đất) + 㒸 (Toại) · giản thể 队",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, sườn đồi), bên phải là chữ Toại (㒸), đọc gần giống *duì* nên mượn âm. Nghĩa xưa là rơi từ trên cao xuống (sau viết thành 墜); nghĩa “hàng, đội” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung một đoàn người nối nhau đi xuống sườn đồi thành hàng → hàng, đội nhóm (排隊, 校隊 – đội tuyển trường, 隊員 – đội viên).",
+        "mnemonic": "Đoàn người nối nhau xuống sườn đồi (阝) = Đội (隊) — hàng, đội."
+      },
+      {
+        "char": "員",
+        "pinyin": "yuán",
+        "structure": "口 (vòng tròn) + 貝 (bộ Bối – tiền) · giản thể 员",
+        "story": "Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là một vòng tròn, cũng gợi âm *yuán*; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là số lượng, đếm từng món của cải. Về sau dùng để đếm người, rồi chỉ từng người trong một tập thể → thành viên, nhân viên (隊員 – đội viên, 救災人員 – nhân viên cứu hộ, 裁員 – cắt giảm nhân sự).",
+        "mnemonic": "Đếm từng người như đếm tiền (貝) = Viên (員) — thành viên."
+      }
+    ],
+    "summary": "Nước (氵) trong sạch, đoàn người nối hàng (阝) và từng người được đếm như tiền (貝) — 清潔隊員: nhân viên vệ sinh môi trường.",
+    "example": {
+      "hanzi": "清潔隊員每天早上打掃街道。",
+      "pinyin": "Qīngjié duìyuán měitiān zǎoshang dǎsǎo jiēdào.",
+      "meaning": "Nhân viên vệ sinh quét đường mỗi sáng."
+    }
+  },
+  {
+    "id": "b4_5-28",
+    "hanzi": "擺地攤",
+    "pinyin": "bǎi dìtān",
+    "hanViet": "Bãi Địa Than",
+    "meaning": "bày hàng bán vỉa hè",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "擺",
+        "pinyin": "bǎi",
+        "structure": "扌 (bộ Thủ – tay) + 罷 (Bãi – thả ra) · giản thể 摆",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Bãi (罷 – thôi, thả ra; phía trên có hình cái lưới), đọc gần giống *bǎi* nên mượn âm. Đây là chữ ra đời muộn, nghĩa là bày ra, đặt, sắp xếp (擺飾 – đồ bày biện). Để dễ nhớ, hãy hình dung bàn tay gỡ đồ ra khỏi lưới rồi bày từng món lên.",
+        "mnemonic": "Tay (扌) gỡ đồ khỏi lưới (罷) bày ra = Bãi (擺) — bày, đặt."
+      },
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "攤",
+        "pinyin": "tān",
+        "structure": "扌 (bộ Thủ – tay) + 難 (Nan – khó) · giản thể 摊",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Nan (難 – khó), đọc *nán* gần giống *tān* nên chỉ mượn âm. Nghĩa xưa là lấy tay mở ra, trải ra. Trải tấm bạt rồi bày hàng lên → sạp hàng (地攤 – sạp vỉa hè, 擺地攤 – bày hàng vỉa hè); cuốn bạt lại là dọn sạp, nghỉ bán (收攤).",
+        "mnemonic": "Tay (扌) trải bạt bày hàng = Than (攤) — trải ra, sạp hàng."
+      }
+    ],
+    "summary": "Tay (扌) bày đồ, mặt đất (土) và tay (扌) trải bạt — 擺地攤: bày hàng bán vỉa hè.",
+    "example": {
+      "hanzi": "他下班以後去夜市擺地攤。",
+      "pinyin": "Tā xiàbān yǐhòu qù yèshì bǎi dìtān.",
+      "meaning": "Tan làm, anh ấy đi bày hàng ở chợ đêm."
+    }
+  },
+  {
+    "id": "b4_5-29",
+    "hanzi": "大多數",
+    "pinyin": "dàduōshù",
+    "hanViet": "Đại Đa Số",
+    "meaning": "đại đa số, phần lớn",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "structure": "Hình vẽ người dang rộng tay chân",
+        "story": "Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.",
+        "mnemonic": "Người dang hai tay hai chân = Đại (大) — to lớn."
+      },
+      {
+        "char": "多",
+        "pinyin": "duō",
+        "structure": "夕 + 夕 (hai miếng thịt chồng lên nhau)",
+        "story": "Chữ trông như hai chữ Tịch (夕, buổi tối) chồng lên nhau, nhưng trong dạng chữ cổ nhất thật ra là hai miếng thịt xếp chồng trên mâm cúng. Thịt chất lên nhau → nhiều (很多, 許多). Trong 多才多藝, 多 nghĩa là có nhiều: nhiều tài, nhiều nghề.",
+        "mnemonic": "Thịt (夕) chồng lên thịt (夕) = Đa (多) — nhiều."
+      },
+      {
+        "char": "數",
+        "pinyin": "shù",
+        "structure": "婁 (Lâu) + 攵 (bộ Phộc – tay cầm gậy) · giản thể 数",
+        "story": "Bên trái là chữ Lâu (婁), đọc gần giống *shù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm que gõ). Nghĩa gốc là đếm, tính: tay cầm que gõ từng cái mà đếm. Đọc *shǔ* là đếm (難以數計 – không đếm xuể); đọc *shù* là con số, số lượng (人數 – số người, 大多數 – đại đa số).",
+        "mnemonic": "Tay cầm que (攵) gõ từng cái mà đếm = Số (數) — đếm, con số."
+      }
+    ],
+    "summary": "Người dang tay (大), hai miếng thịt (夕) chồng lên và tay cầm que (攵) đếm — 大多數: đại đa số, phần lớn.",
+    "example": {
+      "hanzi": "大多數的人都喜歡放假。",
+      "pinyin": "Dàduōshù de rén dōu xǐhuan fàngjià.",
+      "meaning": "Đại đa số mọi người đều thích nghỉ lễ."
+    }
+  },
+  {
+    "id": "b4_5-30",
+    "hanzi": "話說回來",
+    "pinyin": "huàshuō huílái",
+    "hanViet": "Thoại Thuyết Hồi Lai",
+    "meaning": "nói đi cũng phải nói lại",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "話",
+        "pinyin": "huà",
+        "structure": "言 (bộ Ngôn – lời nói) + 舌 (phần ghi âm) · giản thể 话",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói). Bên phải trông như chữ Thiệt (舌 – cái lưỡi) nhưng thật ra là một phần khác bị viết gọn lại, dùng để ghi âm. Nghĩa là lời nói, câu chuyện. Để dễ nhớ, cứ hình dung lời (言) phát ra từ đầu lưỡi → lời nói (話說回來 – nói đi cũng phải nói lại).",
+        "mnemonic": "Lời (言) phát ra từ đầu lưỡi = Thoại (話) — lời nói."
+      },
+      {
+        "char": "說",
+        "pinyin": "shuō",
+        "structure": "言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说",
+        "story": "Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).",
+        "mnemonic": "Lời (言) của người mở miệng (兌) = Thuyết (說) — nói."
+      },
+      {
+        "char": "回",
+        "pinyin": "huí",
+        "structure": "Hình vẽ vòng xoáy cuộn tròn",
+        "story": "Cả chữ là hình một vòng xoáy: vòng ngoài bọc vòng trong, như dòng nước cuộn tròn. Nghĩa xưa là xoay vòng. Xoay một vòng thì quay về chỗ cũ → quay lại, trở về. Trong 話說回來, lời nói “quay trở lại” nhìn mặt bên kia của vấn đề → nói đi cũng phải nói lại.",
+        "mnemonic": "Vòng xoáy cuộn quay về chỗ cũ = Hồi (回) — trở về."
+      },
+      {
+        "char": "來",
+        "pinyin": "lái",
+        "structure": "Hình vẽ cây lúa mì · giản thể 来",
+        "story": "Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).",
+        "mnemonic": "Cây lúa mì từ xa đưa đến = Lai (來) — đến."
+      }
+    ],
+    "summary": "Lời (言) đã nói và vòng xoáy (回) quay về chỗ cũ — 話說回來: nói đi cũng phải nói lại.",
+    "example": {
+      "hanzi": "這家店很貴，話說回來，東西真的很好吃。",
+      "pinyin": "Zhè jiā diàn hěn guì, huàshuō huílái, dōngxi zhēn de hěn hǎochī.",
+      "meaning": "Tiệm này đắt, nói đi cũng phải nói lại, đồ ăn thật sự rất ngon."
+    }
+  },
+  {
+    "id": "b4_5-31",
+    "hanzi": "自食其力",
+    "pinyin": "zìshí qílì",
+    "hanViet": "Tự Thực Kỳ Lực",
+    "meaning": "tự lực cánh sinh, tự nuôi sống mình",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "自",
+        "pinyin": "zì",
+        "structure": "Hình vẽ cái mũi",
+        "story": "自 là hình vẽ chiếc mũi người nhìn từ phía trước. Người xưa khi nói về mình thường chỉ tay vào mũi, nên 自 chuyển sang nghĩa bản thân, tự mình. 自在 = tự mình thoải mái, ung dung.",
+        "mnemonic": "Chỉ tay vào mũi chính mình = Tự (自) — bản thân."
+      },
+      {
+        "char": "食",
+        "pinyin": "shí",
+        "structure": "亼 (nắp đậy) + 皀 (bát cơm thơm)",
+        "story": "Phía trên là hình cái nắp đậy (亼), phía dưới trông như chữ Lương (良) nhưng thật ra là hình bát cơm đầy, thơm (皀). Bát cơm có nắp đậy → đồ ăn, rồi thành động từ ăn. 自食其力 là tự ăn bằng sức của chính mình → tự nuôi sống bản thân.",
+        "mnemonic": "Bát cơm (皀) có nắp đậy (亼) = Thực (食) — ăn, đồ ăn."
+      },
+      {
+        "char": "其",
+        "pinyin": "qí",
+        "structure": "Hình vẽ cái nia đặt trên giá kê (丌)",
+        "story": "其 vốn là hình vẽ cái nia đan tre (phần trên) đặt trên giá kê (丌 – Cơ). Chữ này sớm bị mượn âm làm từ “nó, của nó, cái đó”, nên người ta thêm bộ Trúc (竹) thành 箕 để viết lại “cái nia”. Trong 與其, 其 là “cái đó, việc đó”.",
+        "mnemonic": "Cái nia đặt trên giá kê (丌) = Kỳ (其) — nó, cái đó."
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "structure": "Hình vẽ bó gân hoặc cái cày",
+        "story": "力 là một hình vẽ cổ. Có người cho là bó gân trên cánh tay, có người cho là cái cày gỗ có cán và lưỡi; nguồn gốc còn tranh cãi, nhưng cả hai đều gợi việc dùng sức. Vì thế 力 nghĩa là sức, lực: sức ép đè lên người (壓力), sức mạnh dùng để đánh (暴力), sức nhìn của mắt (視力).",
+        "mnemonic": "Cán cày cắm xuống đất, gồng gân mà kéo = Lực (力) — sức."
+      }
+    ],
+    "summary": "Chiếc mũi (自) chỉ chính mình, bát cơm có nắp (亼) và cánh tay gồng sức (力) — 自食其力: tự lực cánh sinh, tự nuôi sống mình.",
+    "example": {
+      "hanzi": "他大學的時候就自食其力了。",
+      "pinyin": "Tā dàxué de shíhou jiù zìshí qílì le.",
+      "meaning": "Từ hồi đại học anh ấy đã tự lực cánh sinh rồi."
+    }
+  },
+  {
+    "id": "b4_5-32",
+    "hanzi": "下一期",
+    "pinyin": "xiàyìqí",
+    "hanViet": "Hạ Nhất Kỳ",
+    "meaning": "kỳ tới, số tới",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "structure": "一 (vạch ngang) + nét chỉ xuống dưới",
+        "story": "Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).",
+        "mnemonic": "Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo."
+      },
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "期",
+        "pinyin": "qí",
+        "structure": "其 (Kỳ – cái nia) + 月 (Nguyệt – mặt trăng)",
+        "story": "Bên phải là bộ Nguyệt (月 – mặt trăng) cho nghĩa, bên trái là chữ Kỳ (其 – cái nia), đọc giống hệt *qí*. Người xưa hẹn ngày gặp theo tuần trăng, nên 期 là kỳ hạn, thời kỳ (學期). Hẹn rồi thì ngóng chờ: mong đợi (期待).",
+        "mnemonic": "Hẹn nhau theo tuần trăng (月), mang nia (其) đến chợ = Kỳ (期) — kỳ hạn, mong đợi."
+      }
+    ],
+    "summary": "Nét chỉ xuống dưới vạch (一) và vầng trăng (月) hẹn kỳ — 下一期: kỳ tới, số tới.",
+    "example": {
+      "hanzi": "下一期的校刊什麼時候出來？",
+      "pinyin": "Xià yì qí de xiàokān shénme shíhou chūlái?",
+      "meaning": "Số báo trường kỳ tới khi nào ra?"
+    }
+  },
+  {
+    "id": "b4_5-33",
+    "hanzi": "段",
+    "pinyin": "duàn",
+    "hanViet": "Đoạn",
+    "meaning": "khoảng, đoạn (thời gian)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "段",
+        "pinyin": "duàn",
+        "structure": "耑 (Đoan, viết gọn) + 殳 (Thù – tay cầm gậy)",
+        "story": "Bên phải là bộ Thù (殳 – tay cầm gậy đánh). Bên trái là chữ Đoan (耑 – đầu mầm cây) viết gọn, gợi âm *duān* → *duàn*. Nghĩa gốc là nện, đập vật; nghĩa “khúc, đoạn” có về sau. Để dễ nhớ, hãy hình dung tay cầm gậy (殳) đập vật dài ra thành từng khúc → đoạn, khúc (路段 – đoạn đường).",
+        "mnemonic": "Gậy (殳) đập vật ra từng đầu khúc (耑) = Đoạn (段) — khúc, đoạn."
+      }
+    ],
+    "summary": "Tay cầm búa (殳) chặt thành từng khúc — 段: khoảng, đoạn (thời gian).",
+    "example": {
+      "hanzi": "這段時間我很忙。",
+      "pinyin": "Zhè duàn shíjiān wǒ hěn máng.",
+      "meaning": "Khoảng thời gian này tôi rất bận."
+    }
+  },
+  {
+    "id": "b4_5-34",
+    "hanzi": "物價",
+    "pinyin": "wùjià",
+    "hanViet": "Vật Giá",
+    "meaning": "vật giá, giá cả hàng hóa",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "物",
+        "pinyin": "wù",
+        "structure": "牛 (bộ Ngưu – trâu bò) + 勿 (Vật)",
+        "story": "Bên trái là bộ Ngưu (牛 – trâu bò), bên phải là chữ Vật (勿), đọc y hệt *wù* nên gợi âm. Người xưa coi trâu bò là vật lớn, nên lấy 牛 đại diện cho mọi vật → vật, các loài. 動物 là vật biết chuyển động → động vật, con vật.",
+        "mnemonic": "Con trâu (牛) cắm cờ (勿) = Vật (物) — vạn vật."
+      },
+      {
+        "char": "價",
+        "pinyin": "jià",
+        "structure": "亻 (bộ Nhân – người) + 賈 (Cổ – buôn bán) · giản thể 价",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cổ (賈 – buôn bán), vừa cho nghĩa vừa gợi âm *jià*. Nghĩa là giá trị của một món hàng. Người (亻) đi buôn bán (賈) thì phải định giá từng món → giá cả (物價 – vật giá, 地價 – giá đất, 房價 – giá nhà).",
+        "mnemonic": "Người (亻) buôn bán (賈) định giá hàng = Giá (價) — giá cả."
+      }
+    ],
+    "summary": "Con bò (牛) làm vật đem đổi và người (亻) buôn bán (賈) định giá — 物價: vật giá, giá cả hàng hóa.",
+    "example": {
+      "hanzi": "台北的物價比較高。",
+      "pinyin": "Táiběi de wùjià bǐjiào gāo.",
+      "meaning": "Vật giá ở Đài Bắc khá cao."
+    }
+  },
+  {
+    "id": "b4_5-35",
+    "hanzi": "上漲",
+    "pinyin": "shàngzhǎng",
+    "hanViet": "Thượng Trướng",
+    "meaning": "tăng lên (giá cả, mực nước)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "上",
+        "pinyin": "shàng",
+        "structure": "Nét ngắn đặt trên một vạch mốc",
+        "story": "Người xưa vẽ một vạch ngang làm mốc, rồi đặt một nét ngắn phía trên để chỉ “ở trên”. Từ “ở trên” mà ra “đi lên, bước vào, bắt đầu một việc”: 上班 là vào ca làm (上班族 – dân công sở), 上癮 là bị cuốn vào thành nghiện. Còn 線上 là “trên mạng” — trực tuyến.",
+        "mnemonic": "Nét ngắn nằm trên vạch mốc = Thượng (上) — trên, lên."
+      },
+      {
+        "char": "漲",
+        "pinyin": "zhǎng",
+        "structure": "氵 (bộ Thủy – nước) + 張 (Trương – giương ra) · giản thể 涨",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Trương (張 – giương ra, căng ra), đọc *zhāng* gần giống *zhǎng* nên gợi âm. Nước dâng lên, căng tràn ra → nước lên, rồi nói chung là tăng lên (漲 – tăng, 上漲 – giá tăng, 高漲 – tăng vọt).",
+        "mnemonic": "Nước (氵) dâng căng ra (張) = Trướng (漲) — dâng, tăng."
+      }
+    ],
+    "summary": "Nét ngắn đặt trên vạch mốc (上) và nước (氵) dâng căng ra (張) — 上漲: tăng lên (giá cả, mực nước).",
+    "example": {
+      "hanzi": "最近菜價上漲了。",
+      "pinyin": "Zuìjìn càijià shàngzhǎng le.",
+      "meaning": "Gần đây giá rau đã tăng."
+    }
+  },
+  {
+    "id": "b4_5-36",
+    "hanzi": "所得",
+    "pinyin": "suǒdé",
+    "hanViet": "Sở Đắc",
+    "meaning": "thu nhập",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "所",
+        "pinyin": "suǒ",
+        "structure": "戶 (Hộ – cánh cửa) + 斤 (bộ Cân – rìu)",
+        "story": "Bên trái là chữ Hộ (戶 – cánh cửa), đọc *hù*, gợi âm *suǒ*; bên phải là bộ Cân (斤 – cái rìu). Nghĩa gốc là tiếng rìu chặt cây; nghĩa “nơi chốn” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung chỗ có cánh cửa, có người cầm rìu dựng nhà: một nơi, một chỗ. Từ đó 所 thành lượng từ cho trường học, cơ quan, và có trong 所謂 – cái gọi là.",
+        "mnemonic": "Cánh cửa (戶) cạnh cái rìu (斤) dựng nên một chỗ = Sở (所) — nơi chốn."
+      },
+      {
+        "char": "得",
+        "pinyin": "dé",
+        "structure": "彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.",
+        "mnemonic": "Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được."
+      }
+    ],
+    "summary": "Cánh cửa (戶) nơi chốn và bước đi (彳) nhặt được của — 所得: thu nhập.",
+    "example": {
+      "hanzi": "他的所得不夠維持生活。",
+      "pinyin": "Tā de suǒdé bú gòu wéichí shēnghuó.",
+      "meaning": "Thu nhập của anh ấy không đủ duy trì cuộc sống."
+    }
+  },
+  {
+    "id": "b4_5-37",
+    "hanzi": "漲",
+    "pinyin": "zhǎng",
+    "hanViet": "Trướng",
+    "meaning": "tăng, lên (giá, nước)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "漲",
+        "pinyin": "zhǎng",
+        "structure": "氵 (bộ Thủy – nước) + 張 (Trương – giương ra) · giản thể 涨",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Trương (張 – giương ra, căng ra), đọc *zhāng* gần giống *zhǎng* nên gợi âm. Nước dâng lên, căng tràn ra → nước lên, rồi nói chung là tăng lên (漲 – tăng, 上漲 – giá tăng, 高漲 – tăng vọt).",
+        "mnemonic": "Nước (氵) dâng căng ra (張) = Trướng (漲) — dâng, tăng."
+      }
+    ],
+    "summary": "Nước (氵) dâng căng ra (張) — 漲: tăng, lên (giá, nước).",
+    "example": {
+      "hanzi": "房租又漲了。",
+      "pinyin": "Fángzū yòu zhǎng le.",
+      "meaning": "Tiền thuê nhà lại tăng rồi."
+    }
+  },
+  {
+    "id": "b4_5-38",
+    "hanzi": "勉強",
+    "pinyin": "miǎnqiǎng",
+    "hanViet": "Miễn Cưỡng",
+    "meaning": "gượng, miễn cưỡng; vừa đủ",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "勉",
+        "pinyin": "miǎn",
+        "structure": "免 (Miễn – tránh khỏi) + 力 (bộ Lực – sức)",
+        "story": "Bên trái là chữ Miễn (免), đọc *miǎn* nên cho âm của chữ; bên phải là bộ Lực (力 – sức). Nghĩa là gắng sức, cố gắng. Cố gắng quá sức mình thì thành gượng ép → 勉強: gượng, miễn cưỡng, chỉ vừa đủ.",
+        "mnemonic": "Dồn sức (力) mà cố = Miễn (勉) — gắng sức."
+      },
+      {
+        "char": "強",
+        "pinyin": "qiǎng",
+        "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
+      }
+    ],
+    "summary": "Dồn sức (力) mà cố và cây cung (弓) cứng ép mình — 勉強: gượng, miễn cưỡng; vừa đủ.",
+    "example": {
+      "hanzi": "他的薪水勉強夠用。",
+      "pinyin": "Tā de xīnshuǐ miǎnqiǎng gòu yòng.",
+      "meaning": "Lương của anh ấy vừa đủ dùng."
+    }
+  },
+  {
+    "id": "b4_5-39",
+    "hanzi": "根本",
+    "pinyin": "gēnběn",
+    "hanViet": "Căn Bản",
+    "meaning": "hoàn toàn (không), căn bản",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "根",
+        "pinyin": "gēn",
+        "structure": "木 (bộ Mộc – cây) + 艮 (Cấn)",
+        "story": "Bên trái là bộ Mộc (木 – cây), bên phải là chữ Cấn (艮), đọc gần giống *gēn* nên gợi âm. Nghĩa là rễ cây, gốc cây. Rễ là gốc của cả cái cây → gốc rễ, căn bản; 根本 dùng với từ phủ định nghĩa là “từ gốc đã không” → hoàn toàn không.",
+        "mnemonic": "Phần rễ bám đất của cây (木) = Căn (根) — rễ, gốc."
+      },
+      {
+        "char": "本",
+        "pinyin": "běn",
+        "structure": "木 (Mộc – cây) + một vạch (一) ở gốc",
+        "story": "Chữ Mộc (木 – cây) thêm một vạch ngang ở phía dưới, đánh dấu chỗ gốc cây. Gốc cây → gốc, căn bản, cái vốn có từ đầu: vốn dĩ (原本), bản thân, tự nó (本身).",
+        "mnemonic": "Vạch (一) đánh dấu gốc cây (木) = Bản (本) — gốc, vốn."
+      }
+    ],
+    "summary": "Rễ cây (木) và gốc cây được đánh dấu (一) — 根本: hoàn toàn (không), căn bản.",
+    "example": {
+      "hanzi": "我根本不認識他。",
+      "pinyin": "Wǒ gēnběn bú rènshi tā.",
+      "meaning": "Tôi hoàn toàn không quen anh ta."
+    }
+  },
+  {
+    "id": "b4_5-40",
+    "hanzi": "組織",
+    "pinyin": "zǔzhī",
+    "hanViet": "Tổ Chức",
+    "meaning": "tổ chức",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "組",
+        "pinyin": "zǔ",
+        "structure": "糹 (bộ Mịch – sợi tơ) + 且 (Thả) · giản thể 组",
+        "story": "Bên trái là bộ Mịch (糹 – sợi tơ), bên phải là chữ Thả (且), đọc gần giống *zǔ* nên gợi âm. Nghĩa xưa là dải lụa bện để đeo ấn. Nhiều sợi tơ bện lại thành một dải → ghép lại, hợp thành nhóm (組織 – tổ chức).",
+        "mnemonic": "Nhiều sợi tơ (糸) bện thành dải = Tổ (組) — ghép, nhóm."
+      },
+      {
+        "char": "織",
+        "pinyin": "zhī",
+        "structure": "糹 (bộ Mịch – sợi tơ) + 戠 (phần ghi âm) · giản thể 织",
+        "story": "Bên trái là bộ Mịch (糹 – sợi tơ); bên phải là 戠 (cũng có trong 職, 識), đọc gần giống *zhī* nên chỉ để ghi âm. Nghĩa là dệt vải lụa. Dệt là đan các sợi ngang dọc thành tấm có trật tự → sắp xếp người thành một khối (組織 – tổ chức).",
+        "mnemonic": "Đan sợi tơ (糸) ngang dọc thành tấm = Chức (織) — dệt."
+      }
+    ],
+    "summary": "Sợi tơ (糸) bện thành dải và đan ngang dọc thành tấm — 組織: tổ chức.",
+    "example": {
+      "hanzi": "他在一個國際組織工作。",
+      "pinyin": "Tā zài yí ge guójì zǔzhī gōngzuò.",
+      "meaning": "Anh ấy làm việc cho một tổ chức quốc tế."
+    }
+  },
+  {
+    "id": "b4_5-41",
+    "hanzi": "抗議",
+    "pinyin": "kàngyì",
+    "hanViet": "Kháng Nghị",
+    "meaning": "phản đối, kháng nghị",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "抗",
+        "pinyin": "kàng",
+        "structure": "扌 (bộ Thủ – tay) + 亢 (Kháng)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Kháng (亢), đọc *kàng* nên cho âm của chữ. Nghĩa xưa là giơ tay chống đỡ, che chắn. Đưa tay ra chống lại → chống, kháng cự, phản đối (抗議 – kháng nghị).",
+        "mnemonic": "Giơ tay (扌) chống đỡ = Kháng (抗) — chống lại."
+      },
+      {
+        "char": "議",
+        "pinyin": "yì",
+        "structure": "言 (bộ Ngôn – lời nói) + 義 (Nghĩa – lẽ phải) · giản thể 议",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Nghĩa (義 – lẽ phải), đọc *yì* nên cho âm. Dùng lời nói (言) bàn xem đâu là lẽ phải (義) → bàn bạc, bàn luận, ý kiến (會議 – hội nghị, 抗議 – nêu ý kiến phản đối).",
+        "mnemonic": "Lời nói (言) bàn về lẽ phải (義) = Nghị (議) — bàn bạc."
+      }
+    ],
+    "summary": "Giơ tay (扌) chống lại và lời nói (言) bàn về lẽ phải (義) — 抗議: phản đối, kháng nghị.",
+    "example": {
+      "hanzi": "很多人到街上抗議。",
+      "pinyin": "Hěn duō rén dào jiē shàng kàngyì.",
+      "meaning": "Nhiều người xuống đường phản đối."
+    }
+  },
+  {
+    "id": "b4_5-42",
+    "hanzi": "地價",
+    "pinyin": "dìjià",
+    "hanViet": "Địa Giá",
+    "meaning": "giá đất",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "價",
+        "pinyin": "jià",
+        "structure": "亻 (bộ Nhân – người) + 賈 (Cổ – buôn bán) · giản thể 价",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cổ (賈 – buôn bán), vừa cho nghĩa vừa gợi âm *jià*. Nghĩa là giá trị của một món hàng. Người (亻) đi buôn bán (賈) thì phải định giá từng món → giá cả (物價 – vật giá, 地價 – giá đất, 房價 – giá nhà).",
+        "mnemonic": "Người (亻) buôn bán (賈) định giá hàng = Giá (價) — giá cả."
+      }
+    ],
+    "summary": "Đất (土) và người (亻) buôn bán (賈) định giá — 地價: giá đất.",
+    "example": {
+      "hanzi": "市中心的地價很高。",
+      "pinyin": "Shì zhōngxīn de dìjià hěn gāo.",
+      "meaning": "Giá đất ở trung tâm thành phố rất cao."
+    }
+  },
+  {
+    "id": "b4_5-43",
+    "hanzi": "房價",
+    "pinyin": "fángjià",
+    "hanViet": "Phòng Giá",
+    "meaning": "giá nhà",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "房",
+        "pinyin": "fáng",
+        "structure": "戶 (bộ Hộ – cánh cửa) + 方 (Phương – vuông)",
+        "story": "Phía trên bên trái là bộ Hộ (戶 – cánh cửa một cánh), bên trong là chữ Phương (方), đọc gần giống *fáng* nên mượn âm. Nghĩa xưa là gian buồng có cửa riêng nằm bên cạnh gian chính; từ đó có nghĩa căn phòng, rồi rộng ra là nhà cửa (房價 – giá nhà). Để dễ nhớ, hãy hình dung mở cánh cửa ra là thấy một căn phòng vuông vức.",
+        "mnemonic": "Cánh cửa (戶) mở vào căn phòng vuông (方) = Phòng (房) — phòng, nhà."
+      },
+      {
+        "char": "價",
+        "pinyin": "jià",
+        "structure": "亻 (bộ Nhân – người) + 賈 (Cổ – buôn bán) · giản thể 价",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cổ (賈 – buôn bán), vừa cho nghĩa vừa gợi âm *jià*. Nghĩa là giá trị của một món hàng. Người (亻) đi buôn bán (賈) thì phải định giá từng món → giá cả (物價 – vật giá, 地價 – giá đất, 房價 – giá nhà).",
+        "mnemonic": "Người (亻) buôn bán (賈) định giá hàng = Giá (價) — giá cả."
+      }
+    ],
+    "summary": "Cánh cửa (戶) mở vào căn phòng và người (亻) đi mua bán — 房價: giá nhà.",
+    "example": {
+      "hanzi": "台北的房價太高了，年輕人買不起。",
+      "pinyin": "Táiběi de fángjià tài gāo le, niánqīngrén mǎi bu qǐ.",
+      "meaning": "Giá nhà ở Đài Bắc quá cao, người trẻ mua không nổi."
+    }
+  },
+  {
+    "id": "b4_5-44",
+    "hanzi": "高漲",
+    "pinyin": "gāozhǎng",
+    "hanViet": "Cao Trướng",
+    "meaning": "tăng vọt",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "高",
+        "pinyin": "gāo",
+        "structure": "Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa",
+        "story": "高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.",
+        "mnemonic": "Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao."
+      },
+      {
+        "char": "漲",
+        "pinyin": "zhǎng",
+        "structure": "氵 (bộ Thủy – nước) + 張 (Trương – giương ra) · giản thể 涨",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Trương (張 – giương ra, căng ra), đọc *zhāng* gần giống *zhǎng* nên gợi âm. Nước dâng lên, căng tràn ra → nước lên, rồi nói chung là tăng lên (漲 – tăng, 上漲 – giá tăng, 高漲 – tăng vọt).",
+        "mnemonic": "Nước (氵) dâng căng ra (張) = Trướng (漲) — dâng, tăng."
+      }
+    ],
+    "summary": "Tòa lầu cao (高) và nước (氵) dâng lên — 高漲: tăng vọt.",
+    "example": {
+      "hanzi": "房價高漲，很多人買不起房子。",
+      "pinyin": "Fángjià gāozhǎng, hěn duō rén mǎi bu qǐ fángzi.",
+      "meaning": "Giá nhà tăng vọt, nhiều người không mua nổi nhà."
+    }
+  },
+  {
+    "id": "b4_5-45",
+    "hanzi": "造成",
+    "pinyin": "zàochéng",
+    "hanViet": "Tạo Thành",
+    "meaning": "gây ra, dẫn đến",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "造",
+        "pinyin": "zào",
+        "structure": "辶 (bộ Sước – bước đi) + 告 (Cáo – báo)",
+        "story": "Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Cáo (告 – báo, đọc gần giống *zào*). Nghĩa xưa là đi đến nơi: bước tới để trình báo. Từ “đi tới mục tiêu” mở rộng thành làm ra, tạo nên (建造 – xây dựng, 改造 – cải tạo, 塑造 – nhào nặn).",
+        "mnemonic": "Bước tới (辶) trình báo (告) việc đã làm ra = Tạo (造) — làm ra."
+      },
+      {
+        "char": "成",
+        "pinyin": "chéng",
+        "structure": "戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh)",
+        "story": "Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.",
+        "mnemonic": "Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành."
+      }
+    ],
+    "summary": "Bước tới (辶) trình việc làm ra và rìu (戊) nện đinh (丁) cho xong — 造成: gây ra, dẫn đến.",
+    "example": {
+      "hanzi": "大雨造成了很多地方淹水。",
+      "pinyin": "Dà yǔ zàochéngle hěn duō dìfāng yānshuǐ.",
+      "meaning": "Mưa lớn đã gây ngập ở nhiều nơi."
+    }
+  },
+  {
+    "id": "b4_5-46",
+    "hanzi": "統計",
+    "pinyin": "tǒngjì",
+    "hanViet": "Thống Kê",
+    "meaning": "thống kê",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "統",
+        "pinyin": "tǒng",
+        "structure": "糹 (bộ Mịch – sợi tơ) + 充 (Sung – đầy) · giản thể 统",
+        "story": "Bên trái là bộ Mịch (糹 – sợi tơ), bên phải là chữ Sung (充), dùng để gợi âm. Nghĩa xưa là đầu mối của cuộn tơ: nắm được đầu mối thì gom được cả cuộn → gom chung một mối, thống nhất, cai quản. 統計 là gom hết số liệu về một chỗ rồi tính → thống kê.",
+        "mnemonic": "Nắm đầu mối sợi tơ (糹) gom cả cuộn = Thống (統) — gom chung, thống nhất."
+      },
+      {
+        "char": "計",
+        "pinyin": "jì",
+        "structure": "言 (bộ Ngôn – lời nói) + 十 (Thập – mười) · giản thể 计",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Thập (十 – số mười, con số tròn đủ). Miệng đếm từng số cho tới mười: đó là tính toán, rồi mưu tính, kế hoạch. 設計 là sắp đặt và tính toán, tức thiết kế; 生計 là kế sinh nhai.",
+        "mnemonic": "Miệng (言) đếm đến mười (十) = Kế (計) — tính toán."
+      }
+    ],
+    "summary": "Đầu mối sợi tơ (糹) gom lại và miệng (言) đếm đến mười (十) — 統計: thống kê.",
+    "example": {
+      "hanzi": "根據統計，台灣人很喜歡喝咖啡。",
+      "pinyin": "Gēnjù tǒngjì, Táiwān rén hěn xǐhuan hē kāfēi.",
+      "meaning": "Theo thống kê, người Đài Loan rất thích uống cà phê."
+    }
+  },
+  {
+    "id": "b4_5-47",
+    "hanzi": "窮忙",
+    "pinyin": "qióngmáng",
+    "hanViet": "Cùng Mang",
+    "meaning": "bận rộn mà vẫn nghèo",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "窮",
+        "pinyin": "qióng",
+        "structure": "穴 (bộ Huyệt – hang) + 躬 (Cung – khom mình) · giản thể 穷",
+        "story": "Phía trên là bộ Huyệt (穴 – cái hang), phía dưới là chữ Cung (躬 – khom mình), dùng để gợi âm. Nghĩa gốc là đến tận cùng, hết đường; cùng đường thì túng quẫn → nghèo (貧窮). Trong 窮忙, 窮 là nghèo: bận tối mắt mà vẫn nghèo. Để dễ nhớ, hãy hình dung khom mình chui tới tận cuối hang mà không còn lối ra.",
+        "mnemonic": "Khom mình (躬) chui tới cuối hang (穴) = Cùng (窮) — cùng đường, nghèo."
+      },
+      {
+        "char": "忙",
+        "pinyin": "máng",
+        "structure": "忄 (Tâm – trái tim) + 亡 (Vong – mất)",
+        "story": "Bên trái là bộ Tâm đứng (忄 – trái tim), bên phải là chữ Vong (亡 – mất), vừa gợi âm (*wáng* → *máng*) vừa góp nghĩa. Việc nhiều đến mức trái tim như bị đánh mất, quên hết mọi thứ khác → bận, bận rộn (忙碌).",
+        "mnemonic": "Tim (忄) bận đến mất (亡) hồn = Mang (忙) — bận."
+      }
+    ],
+    "summary": "Khom mình chui tới cuối hang (穴) và trái tim (忄) bận đến mất hồn — 窮忙: bận rộn mà vẫn nghèo.",
+    "example": {
+      "hanzi": "他每天工作很久，可是還是窮忙。",
+      "pinyin": "Tā měitiān gōngzuò hěn jiǔ, kěshì háishì qióngmáng.",
+      "meaning": "Ngày nào anh ấy cũng làm rất lâu, nhưng vẫn bận mà chẳng dư dả gì."
+    }
+  },
+  {
+    "id": "b4_5-48",
+    "hanzi": "全球",
+    "pinyin": "quánqiú",
+    "hanViet": "Toàn Cầu",
+    "meaning": "toàn cầu, khắp thế giới",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "全",
+        "pinyin": "quán",
+        "structure": "入 (Nhập – vào) + 王 (ngọc)",
+        "story": "Trên là chữ Nhập (入 – đi vào), dưới là Ngọc (王, tức 玉). Nghĩa gốc là ngọc thuần, không tì vết. Ngọc được cất vào (入) nơi giữ gìn nên còn nguyên vẹn → toàn vẹn, cả, tất cả (完全 – hoàn toàn, 全家 – cả nhà, 十全十美 – trọn vẹn, hoàn hảo).",
+        "mnemonic": "Ngọc (王) cất vào (入) còn nguyên = Toàn (全) — trọn vẹn, cả."
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "structure": "王 (bộ Ngọc – viên ngọc) + 求 (Cầu – tìm, xin)",
+        "story": "Bên trái trông như chữ Vương (王) nhưng thật ra là bộ Ngọc (viên ngọc), bên phải là chữ Cầu (求), đọc giống *qiú* nên mượn âm. Nghĩa xưa là một thứ ngọc đẹp; về sau chữ dùng cho vật tròn: quả cầu, quả bóng, rồi trái đất tròn (地球 – trái đất, 全球 – toàn cầu). Để dễ nhớ, hãy hình dung viên ngọc được mài tròn như quả cầu.",
+        "mnemonic": "Ngọc (王) mài tròn thành quả cầu = Cầu (球) — quả cầu, quả bóng."
+      }
+    ],
+    "summary": "Ngọc (王) cất vào còn nguyên vẹn và ngọc (王) mài tròn như quả cầu — 全球: toàn cầu, khắp thế giới.",
+    "example": {
+      "hanzi": "這個問題是全球的問題。",
+      "pinyin": "Zhège wèntí shì quánqiú de wèntí.",
+      "meaning": "Vấn đề này là vấn đề toàn cầu."
+    }
+  },
+  {
+    "id": "b4_5-49",
+    "hanzi": "景氣",
+    "pinyin": "jǐngqì",
+    "hanViet": "Cảnh Khí",
+    "meaning": "tình hình kinh tế",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "景",
+        "pinyin": "jǐng",
+        "structure": "日 (bộ Nhật – mặt trời) + 京 (Kinh – kinh đô)",
+        "story": "Phía trên là bộ Nhật (日 – mặt trời), phía dưới là chữ Kinh (京), đọc gần giống *jǐng* nên gợi âm. Nghĩa gốc là ánh sáng mặt trời; có ánh sáng mới thấy cảnh vật → cảnh, quang cảnh, rồi tình hình chung. 景氣 là “quang cảnh” của nền kinh tế: tình hình kinh tế.",
+        "mnemonic": "Mặt trời (日) soi sáng kinh đô (京) = Cảnh (景) — cảnh, tình hình."
+      },
+      {
+        "char": "氣",
+        "pinyin": "qì",
+        "structure": "气 (Khí – hơi) + 米 (Mễ – gạo)",
+        "story": "Bên ngoài là chữ Khí (气 – hơi, mây), cũng là phần gợi âm *qì*; bên trong là chữ Mễ (米 – gạo). Nghĩa xưa của 氣 là gạo biếu khách, về sau nó nhận luôn nghĩa “hơi, khí” của 气. Để dễ nhớ: hơi bốc lên (气) từ nồi gạo (米) đang nấu → hơi, khí, hơi thở (喘氣), rồi khí thế (加油打氣) và khí độ của người: 小氣 là “khí nhỏ” → hẹp hòi, keo kiệt.",
+        "mnemonic": "Hơi bốc lên (气) từ gạo (米) nấu = Khí (氣) — hơi, khí."
+      }
+    ],
+    "summary": "Mặt trời (日) soi sáng kinh đô và hơi bốc lên (气) từ nồi gạo — 景氣: tình hình kinh tế.",
+    "example": {
+      "hanzi": "最近景氣不好，工作很難找。",
+      "pinyin": "Zuìjìn jǐngqì bù hǎo, gōngzuò hěn nán zhǎo.",
+      "meaning": "Gần đây kinh tế không tốt, việc làm rất khó tìm."
+    }
+  },
+  {
+    "id": "b4_5-50",
+    "hanzi": "施行",
+    "pinyin": "shīxíng",
+    "hanViet": "Thi Hành",
+    "meaning": "thi hành, đưa vào áp dụng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "施",
+        "pinyin": "shī",
+        "structure": "㫃 (hình lá cờ bay) + 也 (Dã)",
+        "story": "Bên trái và phía trên là hình lá cờ tung bay (㫃; nửa trái trông như chữ Phương 方 nhưng thật ra là cán cờ), bên phải phía dưới là chữ Dã (也), dùng để gợi âm. Nghĩa xưa là lá cờ phấp phới trải ra; từ “trải ra, đem ra” mà có nghĩa đem ra dùng, thi hành (施行). Để dễ nhớ, hãy hình dung phất cờ lên là lệnh bắt đầu được thi hành.",
+        "mnemonic": "Phất cờ (㫃) ra lệnh đem ra làm = Thi (施) — thi hành, đem ra dùng."
+      },
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "structure": "Hình vẽ ngã tư đường, nay là 彳 (Xích) + 亍 (Xúc)",
+        "story": "Dạng chữ cổ nhất là hình một ngã tư đường. Về sau chữ tách thành hai nửa: bộ Xích (彳, bước chân trái) và bộ Xúc (亍, bước chân phải), như từng bước chân đi lại liên tục trên con đường. Nghĩa gốc là đường đi, đi lại, rồi làm, thực hành. 流行 = lan chảy (流) và đi khắp nơi (行) → thịnh hành.",
+        "mnemonic": "Nửa trái (彳) ghép nửa phải (亍) của ngã tư = Hành (行) — đi, đường đi."
+      }
+    ],
+    "summary": "Phất cờ (㫃) ra lệnh và bước đi trên ngã tư đường (行) — 施行: thi hành, đưa vào áp dụng.",
+    "example": {
+      "hanzi": "新的法律下個月開始施行。",
+      "pinyin": "Xīn de fǎlǜ xià ge yuè kāishǐ shīxíng.",
+      "meaning": "Luật mới bắt đầu thi hành từ tháng sau."
+    }
+  },
+  {
+    "id": "b4_5-51",
+    "hanzi": "薪資",
+    "pinyin": "xīnzī",
+    "hanViet": "Tân Tư",
+    "meaning": "tiền lương",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "薪",
+        "pinyin": "xīn",
+        "structure": "艹 (bộ Thảo – cỏ cây) + 新 (Tân – mới)",
+        "story": "Phía trên là bộ Thảo (艹 – cỏ cây), phía dưới là chữ Tân (新), đọc giống *xīn* nên mượn âm. Nghĩa gốc là củi đốt. Củi và nước là thứ cần dùng hằng ngày, nên tiền công trả cho người làm gọi là “tiền củi nước” (薪水); vì thế 薪 mang nghĩa tiền lương (薪資).",
+        "mnemonic": "Cành cây (艹) mới chặt (新) làm củi = Tân (薪) — củi, tiền lương."
+      },
+      {
+        "char": "資",
+        "pinyin": "zī",
+        "structure": "次 (Thứ – kế tiếp) + 貝 (bộ Bối – tiền xưa) · giản thể 资",
+        "story": "Phía dưới là bộ Bối (貝 – vỏ sò, thời xưa dùng làm tiền), phía trên là chữ Thứ (次), dùng để gợi âm. Nghĩa là của cải, tiền bạc, vốn liếng (資金 – vốn); từ đó có tiền chi trả và tư liệu nói chung. 薪資 là tiền lương. Để dễ nhớ, hãy hình dung tiền xếp từng thứ một thành của cải.",
+        "mnemonic": "Tiền (貝) xếp từng thứ (次) = Tư (資) — của cải, tiền."
+      }
+    ],
+    "summary": "Cành cây (艹) mới chặt làm củi và tiền (貝) xếp từng thứ — 薪資: tiền lương.",
+    "example": {
+      "hanzi": "這家公司的薪資很高。",
+      "pinyin": "Zhè jiā gōngsī de xīnzī hěn gāo.",
+      "meaning": "Lương của công ty này rất cao."
+    }
+  },
+  {
+    "id": "b4_5-52",
+    "hanzi": "多年",
+    "pinyin": "duōnián",
+    "hanViet": "Đa Niên",
+    "meaning": "nhiều năm",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "多",
+        "pinyin": "duō",
+        "structure": "夕 + 夕 (hai miếng thịt chồng lên nhau)",
+        "story": "Chữ trông như hai chữ Tịch (夕, buổi tối) chồng lên nhau, nhưng trong dạng chữ cổ nhất thật ra là hai miếng thịt xếp chồng trên mâm cúng. Thịt chất lên nhau → nhiều (很多, 許多). Trong 多才多藝, 多 nghĩa là có nhiều: nhiều tài, nhiều nghề.",
+        "mnemonic": "Thịt (夕) chồng lên thịt (夕) = Đa (多) — nhiều."
+      },
+      {
+        "char": "年",
+        "pinyin": "nián",
+        "structure": "禾 (Hòa – cây lúa) + 人 (Nhân – người)",
+        "story": "Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.",
+        "mnemonic": "Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm."
+      }
+    ],
+    "summary": "Thịt chồng thịt (夕夕) nhiều và người cõng lúa (禾) sau mỗi vụ — 多年: nhiều năm.",
+    "example": {
+      "hanzi": "我們是多年的好朋友。",
+      "pinyin": "Wǒmen shì duōnián de hǎo péngyǒu.",
+      "meaning": "Chúng tôi là bạn tốt nhiều năm."
+    }
+  },
+  {
+    "id": "b4_5-53",
+    "hanzi": "未",
+    "pinyin": "wèi",
+    "hanViet": "Vị",
+    "meaning": "chưa",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "未",
+        "pinyin": "wèi",
+        "structure": "Hình vẽ cái cây (木) có thêm một lớp cành lá",
+        "story": "Chữ vẽ một cái cây (木) có thêm một lớp cành phía trên, như cành lá đang mọc thêm. Nghĩa “chưa” là nghĩa mượn chữ để ghi; 未 cũng là chi Mùi. Trong văn viết, 未 dùng như 還沒 (未好 – chưa khỏi). Để dễ nhớ, hãy hình dung cây còn đang ra cành, chưa lớn hết.",
+        "mnemonic": "Cây (木) còn đang ra cành, chưa lớn hết = Vị (未) — chưa."
+      }
+    ],
+    "summary": "Cây (木) còn đang ra thêm cành lá — 未: chưa.",
+    "example": {
+      "hanzi": "他的病未好，還不能上班。",
+      "pinyin": "Tā de bìng wèi hǎo, hái bù néng shàngbān.",
+      "meaning": "Bệnh của anh ấy chưa khỏi, vẫn chưa thể đi làm."
+    }
+  },
+  {
+    "id": "b4_5-54",
+    "hanzi": "調高",
+    "pinyin": "tiáogāo",
+    "hanViet": "Điều Cao",
+    "meaning": "điều chỉnh tăng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "調",
+        "pinyin": "tiáo",
+        "structure": "言 (bộ Ngôn – lời nói) + 周 (Chu – vòng quanh) · giản thể 调",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Chu (周), dùng để gợi âm. Nghĩa gốc là hòa hợp: lời qua lời lại cho êm thuận; từ đó có nghĩa điều chỉnh, sửa cho vừa (調高 – chỉnh tăng lên). Đọc *diào* thì là giọng điệu, điều động.",
+        "mnemonic": "Lời (言) bàn quanh (周) cho vừa = Điều (調) — điều chỉnh."
+      },
+      {
+        "char": "高",
+        "pinyin": "gāo",
+        "structure": "Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa",
+        "story": "高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.",
+        "mnemonic": "Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao."
+      }
+    ],
+    "summary": "Lời (言) bàn quanh cho vừa và tòa lầu cao (高) — 調高: điều chỉnh tăng.",
+    "example": {
+      "hanzi": "公司今年調高了大家的薪水。",
+      "pinyin": "Gōngsī jīnnián tiáogāole dàjiā de xīnshuǐ.",
+      "meaning": "Năm nay công ty điều chỉnh tăng lương cho mọi người."
+    }
+  },
+  {
+    "id": "b4_5-55",
+    "hanzi": "裁員",
+    "pinyin": "cáiyuán",
+    "hanViet": "Tài Viên",
+    "meaning": "cắt giảm nhân sự",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "裁",
+        "pinyin": "cái",
+        "structure": "𢦏 (Tai – có cây qua 戈) + 衣 (bộ Y – áo)",
+        "story": "Phía dưới bên trái là bộ Y (衣 – áo, nét bị tách ra hai bên), phần còn lại là chữ Tai (𢦏, có cây qua 戈), dùng để gợi âm. Nghĩa gốc là cắt vải may áo; từ cắt vải mà có nghĩa cắt bớt, giảm bớt (裁員 – cắt giảm nhân sự) và phân xử (裁判 – trọng tài). Để dễ nhớ, hãy hình dung lưỡi qua xén vải may áo.",
+        "mnemonic": "Lưỡi qua (𢦏) xén vải may áo (衣) = Tài (裁) — cắt, cắt bớt."
+      },
+      {
+        "char": "員",
+        "pinyin": "yuán",
+        "structure": "口 (vòng tròn) + 貝 (bộ Bối – tiền) · giản thể 员",
+        "story": "Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là một vòng tròn, cũng gợi âm *yuán*; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là số lượng, đếm từng món của cải. Về sau dùng để đếm người, rồi chỉ từng người trong một tập thể → thành viên, nhân viên (隊員 – đội viên, 救災人員 – nhân viên cứu hộ, 裁員 – cắt giảm nhân sự).",
+        "mnemonic": "Đếm từng người như đếm tiền (貝) = Viên (員) — thành viên."
+      }
+    ],
+    "summary": "Lưỡi qua xén vải may áo (衣) và vỏ sò (貝) dưới miệng tròn — 裁員: cắt giảm nhân sự.",
+    "example": {
+      "hanzi": "景氣不好，很多公司都在裁員。",
+      "pinyin": "Jǐngqì bù hǎo, hěn duō gōngsī dōu zài cáiyuán.",
+      "meaning": "Kinh tế không tốt, nhiều công ty đều đang cắt giảm nhân sự."
+    }
+  },
+  {
+    "id": "b4_5-56",
+    "hanzi": "觀察",
+    "pinyin": "guānchá",
+    "hanViet": "Quan Sát",
+    "meaning": "quan sát",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "觀",
+        "pinyin": "guān",
+        "structure": "雚 (Quán – chim mắt to) + 見 (bộ Kiến – nhìn)",
+        "story": "Bên trái là chữ Quán (雚 - chim mào mắt tròn to, đọc *guàn*), gợi âm *guān*; bên phải là bộ Kiến (見 - nhìn). Con chim mắt to tròn nhìn chăm chú, thêm 見 → nhìn kỹ, quan sát (觀察), ngắm cảnh (觀光). 外觀 là cái nhìn thấy được ở bên ngoài → vẻ ngoài.",
+        "mnemonic": "Mắt tròn chim mào (雚) + nhìn (見) = Quan (觀) — ngắm, xem."
+      },
+      {
+        "char": "察",
+        "pinyin": "chá",
+        "structure": "宀 (bộ Miên – mái nhà) + 祭 (Tế – cúng tế)",
+        "story": "Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Tế (祭 – cúng tế). Ghép lại: làm lễ cúng dưới mái nhà thì mọi thứ phải được xem xét kỹ, không được sai sót → xem xét tỉ mỉ, quan sát (觀察), kiểm tra (警察 – cảnh sát).",
+        "mnemonic": "Cúng tế (祭) dưới mái nhà (宀) phải xem kỹ = Sát (察) — xem xét."
+      }
+    ],
+    "summary": "Mắt (見) nhìn kỹ và cúng tế dưới mái nhà (宀) phải xem xét — 觀察: quan sát.",
+    "example": {
+      "hanzi": "他很喜歡觀察別人。",
+      "pinyin": "Tā hěn xǐhuan guānchá biérén.",
+      "meaning": "Anh ấy rất thích quan sát người khác."
+    }
+  },
+  {
+    "id": "b4_5-57",
+    "hanzi": "彩券",
+    "pinyin": "cǎiquàn",
+    "hanViet": "Thải Khoán",
+    "meaning": "vé số",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "彩",
+        "pinyin": "cǎi",
+        "structure": "彡 (bộ Sam – nét vẽ) + 采 (Thải – hái)",
+        "story": "Bên phải là bộ Sam (彡), ba nét như những nét bút vẽ hoa văn; bên trái là chữ Thải (采, *cǎi*), đọc y hệt *cǎi* nên cho âm. Những nét vẽ tô lên nhau thành hoa văn nhiều màu → màu sắc, rực rỡ (彩色). Vừa tinh túy vừa rực rỡ thì thành đặc sắc, tuyệt vời (精彩).",
+        "mnemonic": "Nét vẽ hoa văn (彡), đọc như 采 = Thải (彩) — màu sắc, rực rỡ."
+      },
+      {
+        "char": "券",
+        "pinyin": "quàn",
+        "structure": "龹 (phần gợi âm) + 刀 (bộ Đao – con dao)",
+        "story": "Phía dưới là bộ Đao (刀 – con dao), phía trên là phần gợi âm (giống phần trên của 卷 *juàn*). Xưa hai bên làm giao kèo trên thẻ gỗ, dùng dao khắc dấu bên mép rồi chẻ đôi, mỗi bên giữ một nửa làm bằng → giấy làm bằng, phiếu, vé (彩券 – vé số).",
+        "mnemonic": "Dao (刀) khắc dấu chẻ đôi thẻ làm bằng = Khoán (券) — phiếu, vé."
+      }
+    ],
+    "summary": "Nét vẽ hoa văn (彡) rực rỡ và dao (刀) khắc thẻ làm bằng — 彩券: vé số.",
+    "example": {
+      "hanzi": "爸爸每個星期都買彩券。",
+      "pinyin": "Bàba měi ge xīngqí dōu mǎi cǎiquàn.",
+      "meaning": "Tuần nào bố cũng mua vé số."
+    }
+  },
+  {
+    "id": "b4_5-58",
+    "hanzi": "中獎",
+    "pinyin": "zhòngjiǎng",
+    "hanViet": "Trúng Tưởng",
+    "meaning": "trúng thưởng",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "中",
+        "pinyin": "zhòng",
+        "structure": "Hình nét dọc xuyên giữa ô vuông (口)",
+        "story": "Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.",
+        "mnemonic": "Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong."
+      },
+      {
+        "char": "獎",
+        "pinyin": "jiǎng",
+        "structure": "將 (Tương – sắp, dẫn dắt) + 犬 (bộ Khuyển – chó) · giản thể 奖",
+        "story": "Phía trên là chữ Tương (將), đọc gần giống *jiǎng* nên gợi âm; phía dưới là bộ Khuyển (犬 – con chó). Nghĩa xưa là hô xuýt cho chó hăng lên; từ “cổ vũ, khích lệ” mà có nghĩa khen thưởng, phần thưởng (獎金 – tiền thưởng). 中獎 là trúng thưởng.",
+        "mnemonic": "Hô (將) cho chó (犬) hăng lên rồi thưởng = Tưởng (獎) — khen thưởng, giải thưởng."
+      }
+    ],
+    "summary": "Nét dọc xuyên trúng giữa ô vuông (中) và hô chó (犬) hăng lên rồi thưởng — 中獎: trúng thưởng.",
+    "example": {
+      "hanzi": "他中獎了，很高興。",
+      "pinyin": "Tā zhòngjiǎng le, hěn gāoxìng.",
+      "meaning": "Anh ấy trúng thưởng rồi, rất vui."
+    }
+  },
+  {
+    "id": "b4_5-59",
+    "hanzi": "做夢",
+    "pinyin": "zuòmèng",
+    "hanViet": "Tố Mộng",
+    "meaning": "nằm mơ",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "做",
+        "pinyin": "zuò",
+        "structure": "亻 (bộ Nhân – người) + 故 (Cố – cũ, việc)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cố (故). Đây là chữ ra đời muộn, dùng như một cách viết khác của 作 (làm); cách ghép không rõ nguồn gốc. Nghĩa là làm; 做夢 là “làm một giấc mơ” → nằm mơ. Để dễ nhớ, hãy hình dung một người ngày nào cũng làm lại việc cũ.",
+        "mnemonic": "Người (亻) làm lại việc cũ (故) = Tố (做) — làm."
+      },
+      {
+        "char": "夢",
+        "pinyin": "mèng",
+        "structure": "瞢 (Mông – mắt mờ, viết gọn) + 夕 (Tịch – đêm)",
+        "story": "Phía dưới là chữ Tịch (夕 – ban đêm). Phía trên là chữ Mông (瞢 – mắt mờ) viết gọn, đọc gần giống *mèng*; phần đầu trông như bộ Thảo (艹) nhưng thật ra không phải cỏ. Ban đêm, mắt nhắm mờ mà vẫn thấy cảnh vật: đó là giấc mơ. Rộng ra là điều mình mơ tới, ước mơ (夢想).",
+        "mnemonic": "Đêm (夕) mắt mờ (瞢) vẫn thấy cảnh = Mộng (夢) — giấc mơ, ước mơ."
+      }
+    ],
+    "summary": "Người (亻) làm việc và đêm (夕) mắt mờ vẫn thấy cảnh — 做夢: nằm mơ.",
+    "example": {
+      "hanzi": "我昨天晚上做夢夢到你了。",
+      "pinyin": "Wǒ zuótiān wǎnshang zuòmèng mèngdào nǐ le.",
+      "meaning": "Tối qua tôi nằm mơ thấy bạn."
+    }
+  },
+  {
+    "id": "b4_5-60",
+    "hanzi": "發財",
+    "pinyin": "fācái",
+    "hanViet": "Phát Tài",
+    "meaning": "phát tài, làm giàu",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "發",
+        "pinyin": "fā",
+        "structure": "弓 (bộ Cung – cây cung) + 癹 (Bát – hai chân giẫm) · giản thể 发",
+        "story": "Phía dưới bên trái là bộ Cung (弓 – cây cung), phần còn lại là chữ Bát (癹 – hai bàn chân giẫm), dùng để gợi âm. Nghĩa gốc là bắn tên ra; từ “bắn ra” mà có phát ra, nảy nở, lớn mạnh lên: 發展 (phát triển), 發達 (phát đạt), 發財 (làm ra của, phát tài).",
+        "mnemonic": "Giương cung (弓) bắn tên vụt ra = Phát (發) — bắn ra, phát ra."
+      },
+      {
+        "char": "財",
+        "pinyin": "cái",
+        "structure": "貝 (Bối – tiền xưa) + 才 (Tài) · giản thể 财",
+        "story": "Bên trái là bộ Bối (貝 – vỏ sò, thời cổ dùng làm tiền) cho nghĩa, bên phải là chữ Tài (才 – mầm cây mới nhú, *cái*) gợi âm, đọc y như cả chữ. Vỏ sò là tiền thời xưa, nên 財 là tiền của, tài sản — thứ người ta quý giữ (發財 – phát tài, 招財 – chiêu tài). 才 ở đây chủ yếu để ghi âm; để dễ nhớ, hãy hình dung của cải (貝) như mầm cây (才) mới nhú rồi lớn dần.",
+        "mnemonic": "Vỏ sò (貝) sinh sôi như mầm cây (才) = Tài (財) — tiền của."
+      }
+    ],
+    "summary": "Giương cung (弓) bắn tên vụt ra và vỏ sò (貝) sinh sôi — 發財: phát tài, làm giàu.",
+    "example": {
+      "hanzi": "過年的時候，大家都說「恭喜發財」。",
+      "pinyin": "Guònián de shíhou, dàjiā dōu shuō \"gōngxǐ fācái\".",
+      "meaning": "Dịp Tết, mọi người đều nói \"cung hỷ phát tài\"."
+    }
+  },
+  {
+    "id": "b4_5-61",
+    "hanzi": "臉色",
+    "pinyin": "liǎnsè",
+    "hanViet": "Kiểm Sắc",
+    "meaning": "sắc mặt",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "臉",
+        "pinyin": "liǎn",
+        "structure": "月 (bộ Nhục – thịt) + 僉 (Thiêm – đều, cùng) · giản thể 脸",
+        "story": "Bên trái trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (thịt, cơ thể); bên phải là chữ Thiêm (僉), dùng để gợi âm (như trong 斂 *liǎn*). Đây là chữ ra đời muộn, nghĩa là khuôn mặt, gương mặt (臉色 – sắc mặt). Để dễ nhớ, hãy hình dung phần da thịt mà ai cũng nhìn thấy đầu tiên.",
+        "mnemonic": "Phần da thịt (月) ai cũng (僉) nhìn thấy = Kiểm (臉) — mặt."
+      },
+      {
+        "char": "色",
+        "pinyin": "sè",
+        "structure": "人 (Nhân – người) + 卩 (Tiết – người quỳ)",
+        "story": "Phía trên là hình người (人, nay viết thành ⺈), phía dưới trông như chữ Ba (巴) nhưng thật ra là hình người quỳ (卩). Nghĩa gốc là vẻ mặt, khí sắc hiện lên trên mặt (臉色 – sắc mặt); từ đó mở rộng thành màu sắc nói chung (膚色 – màu da). Để dễ nhớ, hãy hình dung một người nhìn sắc mặt người đang quỳ trước mình.",
+        "mnemonic": "Người (人) nhìn mặt người quỳ (卩) = Sắc (色) — sắc mặt, màu."
+      }
+    ],
+    "summary": "Da thịt (月) ai cũng nhìn thấy và người (人) nhìn mặt người quỳ (卩) — 臉色: sắc mặt.",
+    "example": {
+      "hanzi": "你的臉色不太好，是不是生病了？",
+      "pinyin": "Nǐ de liǎnsè bú tài hǎo, shì bu shì shēngbìng le?",
+      "meaning": "Sắc mặt bạn không tốt lắm, có phải bị bệnh không?"
+    }
+  },
+  {
+    "id": "b4_5-62",
+    "hanzi": "報導",
+    "pinyin": "bàodǎo",
+    "hanViet": "Báo Đạo",
+    "meaning": "bản tin; đưa tin",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "報",
+        "pinyin": "bào",
+        "structure": "幸 (hình cái cùm) + 𠬝 (Phục – tay ấn người quỳ) · giản thể 报",
+        "story": "Bên trái trông như chữ Hạnh (幸) nhưng thật ra là hình cái cùm tay; bên phải là bàn tay (又) ấn một người quỳ (卩). Nghĩa gốc là xử tội kẻ phạm tội; từ việc xử xong rồi trình lại kết quả mà có nghĩa báo lại, báo tin, đưa tin (報導), cũng như đáp lại (報答 – báo đáp).",
+        "mnemonic": "Tay bắt kẻ đeo cùm (幸) quỳ xuống (𠬝) rồi báo lên = Báo (報) — báo tin."
+      },
+      {
+        "char": "導",
+        "pinyin": "dǎo",
+        "structure": "道 (Đạo – con đường) + 寸 (bộ Thốn – bàn tay) · giản thể 导",
+        "story": "Phía trên là chữ Đạo (道 – con đường), đọc gần giống *dǎo* nên vừa gợi âm vừa gợi nghĩa; phía dưới là bộ Thốn (寸 – bàn tay). Bàn tay dắt người đi theo con đường → dẫn, dắt, hướng dẫn; từ đó có dẫn tới kết quả (導致 – dẫn đến) và dẫn tin tới người đọc (報導 – đưa tin).",
+        "mnemonic": "Tay (寸) dắt người theo đường (道) = Đạo (導) — dẫn dắt."
+      }
+    ],
+    "summary": "Tay bắt kẻ đeo cùm (幸) rồi báo lên và tay (寸) dắt người theo đường (道) — 報導: bản tin; đưa tin.",
+    "example": {
+      "hanzi": "我在電視上看到了這個報導。",
+      "pinyin": "Wǒ zài diànshì shàng kàndàole zhège bàodǎo.",
+      "meaning": "Tôi đã xem bản tin này trên tivi."
+    }
+  },
+  {
+    "id": "b4_5-63",
+    "hanzi": "指出",
+    "pinyin": "zhǐchū",
+    "hanViet": "Chỉ Xuất",
+    "meaning": "chỉ ra",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "指",
+        "pinyin": "zhǐ",
+        "structure": "扌 (bộ Thủ – tay) + 旨 (Chỉ – ý chỉ)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Chỉ (旨), đọc giống *zhǐ* nên mượn âm. Nghĩa gốc là ngón tay; dùng ngón tay trỏ vào → chỉ, chỉ ra (指出), rồi chỉ dẫn, chỉ thị (指示).",
+        "mnemonic": "Tay (扌) giơ ngón trỏ chỉ (旨) ra = Chỉ (指) — ngón tay, chỉ ra."
+      },
+      {
+        "char": "出",
+        "pinyin": "chū",
+        "structure": "Hình vẽ bàn chân (止) bước ra khỏi hố (凵)",
+        "story": "Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.",
+        "mnemonic": "Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra."
+      }
+    ],
+    "summary": "Tay (扌) giơ ngón trỏ và bàn chân bước ra khỏi hố (凵) — 指出: chỉ ra.",
+    "example": {
+      "hanzi": "老師指出了我的錯誤。",
+      "pinyin": "Lǎoshī zhǐchūle wǒ de cuòwù.",
+      "meaning": "Giáo viên đã chỉ ra lỗi sai của tôi."
+    }
+  },
+  {
+    "id": "b4_5-64",
+    "hanzi": "創業",
+    "pinyin": "chuàngyè",
+    "hanViet": "Sáng Nghiệp",
+    "meaning": "khởi nghiệp, lập nghiệp",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "創",
+        "pinyin": "chuàng",
+        "structure": "倉 (Thương – kho lúa) + 刂 (bộ Đao – con dao) · giản thể 创",
+        "story": "Bên phải là bộ Đao (刂 – con dao), bên trái là chữ Thương (倉), dùng để gợi âm. Nghĩa gốc là vết thương do dao (đọc *chuāng*, 創傷); nghĩa “mở đầu, gây dựng” (đọc *chuàng*) có về sau. Để dễ nhớ, hãy hình dung nhát dao đầu tiên khai mở một thứ mới (創業 – khởi nghiệp).",
+        "mnemonic": "Nhát dao (刂) đầu tiên mở kho (倉) mới = Sáng (創) — mở đầu, gây dựng."
+      },
+      {
+        "char": "業",
+        "pinyin": "yè",
+        "structure": "Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业",
+        "story": "Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.",
+        "mnemonic": "Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học."
+      }
+    ],
+    "summary": "Nhát dao (刂) đầu tiên mở ra và tấm ván trên giá treo chuông (業) — 創業: khởi nghiệp, lập nghiệp.",
+    "example": {
+      "hanzi": "他大學畢業以後就開始創業。",
+      "pinyin": "Tā dàxué bìyè yǐhòu jiù kāishǐ chuàngyè.",
+      "meaning": "Tốt nghiệp đại học xong anh ấy bắt đầu khởi nghiệp."
+    }
+  },
+  {
+    "id": "b4_5-65",
+    "hanzi": "餐飲業",
+    "pinyin": "cānyǐnyè",
+    "hanViet": "Xan Ẩm Nghiệp",
+    "meaning": "ngành ăn uống",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "餐",
+        "pinyin": "cān",
+        "structure": "歺 (xương thịt) + 又 (tay) + 食 (bộ Thực – ăn)",
+        "story": "Phía dưới là bộ Thực (食 – đồ ăn), phía trên là bàn tay (又) cầm miếng xương thịt (歺), phần này đọc gần giống *cān* nên gợi âm. Nghĩa gốc là nuốt, ăn; từ đó có bữa ăn, món ăn (餐廳 – nhà hàng, 餐飲業 – ngành ăn uống).",
+        "mnemonic": "Tay cầm miếng thịt (歺) đem ăn (食) = Xan (餐) — bữa ăn."
+      },
+      {
+        "char": "飲",
+        "pinyin": "yǐn",
+        "structure": "飠 (bộ Thực – ăn uống) + 欠 (bộ Khiếm – há miệng) · giản thể 饮",
+        "story": "Bên trái là bộ Thực (飠 – ăn uống), bên phải là bộ Khiếm (欠 – người há miệng). Chữ cổ vẽ một người cúi xuống vò rượu, há miệng uống; nay viết gọn thành 飠 + 欠. Nghĩa là uống, đồ uống (飲料); 餐飲業 là ngành ăn uống.",
+        "mnemonic": "Há miệng (欠) uống đồ uống (飠) = Ẩm (飲) — uống."
+      },
+      {
+        "char": "業",
+        "pinyin": "yè",
+        "structure": "Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业",
+        "story": "Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.",
+        "mnemonic": "Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học."
+      }
+    ],
+    "summary": "Tay cầm thịt đem ăn (食), há miệng (欠) uống và tấm ván trên giá treo chuông (業) — 餐飲業: ngành ăn uống.",
+    "example": {
+      "hanzi": "他在餐飲業工作了十年。",
+      "pinyin": "Tā zài cānyǐnyè gōngzuòle shí nián.",
+      "meaning": "Anh ấy đã làm trong ngành ăn uống mười năm."
+    }
+  },
+  {
+    "id": "b4_5-66",
+    "hanzi": "人生",
+    "pinyin": "rénshēng",
+    "hanViet": "Nhân Sinh",
+    "meaning": "cuộc đời, đời người",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ mầm cây (屮) nhú lên mặt đất (一)",
+        "story": "Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.",
+        "mnemonic": "Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống."
+      }
+    ],
+    "summary": "Người cất bước (人) và mầm cây (屮) đội đất nhú lên — 人生: cuộc đời, đời người.",
+    "example": {
+      "hanzi": "人生只有一次，要好好過。",
+      "pinyin": "Rénshēng zhǐ yǒu yí cì, yào hǎohǎo guò.",
+      "meaning": "Đời người chỉ có một lần, phải sống cho tốt."
+    }
+  },
+  {
+    "id": "b4_5-67",
+    "hanzi": "及",
+    "pinyin": "jí",
+    "hanViet": "Cập",
+    "meaning": "và, cùng (văn viết)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "及",
+        "pinyin": "jí",
+        "structure": "人 (Nhân – người) + 又 (Hựu – bàn tay)",
+        "story": "Chữ vẽ một người (人) ở phía trước và một bàn tay (又) từ phía sau với tới chạm vào. Đuổi kịp, tóm được → kịp, đạt tới (及時 – kịp thời); từ “với tới, gộp thêm” mà có nghĩa và, cùng với — cách nói trang trọng, hay dùng trong văn viết (老師及學生).",
+        "mnemonic": "Tay (又) với kịp người (人) = Cập (及) — kịp, và."
+      }
+    ],
+    "summary": "Bàn tay (又) với kịp người (人) phía trước — 及: và, cùng (văn viết).",
+    "example": {
+      "hanzi": "老師及學生都參加了活動。",
+      "pinyin": "Lǎoshī jí xuéshēng dōu cānjiāle huódòng.",
+      "meaning": "Giáo viên và học sinh đều tham gia hoạt động."
+    }
+  },
+  {
+    "id": "b4_5-68",
+    "hanzi": "挑戰",
+    "pinyin": "tiǎozhàn",
+    "hanViet": "Khiêu Chiến",
+    "meaning": "thử thách",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "挑",
+        "pinyin": "tiǎo",
+        "structure": "扌 (Thủ – bàn tay) + 兆 (Triệu – vết nứt)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Triệu (兆 – vết nứt trên mai rùa khi bói), mượn âm *zhào* (nay đọc *tiǎo*). Nghĩa gốc là khều, gảy. Để dễ nhớ: tay khều cho tách ra như vết nứt, thành khêu chuyện, khiêu khích; 挑戰 = khêu ra trận chiến, tức thách thức, thử thách. Đọc *tiāo* thì 挑 là gánh, chọn (挑選).",
+        "mnemonic": "Tay (扌) khều tách như vết nứt (兆) = Khiêu (挑) — khêu, khiêu khích."
+      },
+      {
+        "char": "戰",
+        "pinyin": "zhàn",
+        "structure": "單 (Đơn) + 戈 (Qua – cây kích) · giản thể 战",
+        "story": "Bên phải là bộ Qua (戈 – cây kích, binh khí), cho nghĩa đánh nhau; bên trái là chữ Đơn (單), chủ yếu để gợi âm (*dān*, nay đọc *zhàn*). Để dễ nhớ: có thuyết cho rằng 單 vốn vẽ cây gậy săn chạc đôi, vậy cầm kích và gậy săn xông ra đánh, nên 戰 là chiến đấu, chiến tranh (戰爭). 挑戰 = khêu ra trận, tức thách thức.",
+        "mnemonic": "Kích (戈) cùng gậy săn (單) ra trận = Chiến (戰) — đánh nhau."
+      }
+    ],
+    "summary": "Tay (扌) khều khích và cây kích (戈) ra trận — 挑戰: thử thách.",
+    "example": {
+      "hanzi": "出國念書是一個很大的挑戰。",
+      "pinyin": "Chūguó niànshū shì yí ge hěn dà de tiǎozhàn.",
+      "meaning": "Du học là một thử thách rất lớn."
+    }
+  },
+  {
+    "id": "b4_5-69",
+    "hanzi": "培養",
+    "pinyin": "péiyǎng",
+    "hanViet": "Bồi Dưỡng",
+    "meaning": "bồi dưỡng, vun đắp",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "培",
+        "pinyin": "péi",
+        "structure": "土 (bộ Thổ – đất) + 咅 (Phẫu)",
+        "story": "Bên trái là bộ Thổ (土 – đất), bên phải là chữ Phẫu (咅), đọc gần giống *péi* nên gợi âm. Nghĩa là đắp thêm đất vào gốc cho vững, bồi đất; từ vun gốc cây mà có nghĩa vun đắp, nuôi dạy con người (培養 – bồi dưỡng).",
+        "mnemonic": "Đắp đất (土) vun quanh gốc cây = Bồi (培) — vun đắp."
+      },
+      {
+        "char": "養",
+        "pinyin": "yǎng",
+        "structure": "羊 (Dương – con dê) + 食 (bộ Thực – ăn) · giản thể 养",
+        "story": "Phía trên là chữ Dương (羊 – con dê, con cừu), đọc gần giống *yǎng* nên gợi âm; phía dưới là bộ Thực (食 – cho ăn). Cho ăn uống đầy đủ → nuôi, nuôi dưỡng; từ nuôi con vật mà có nghĩa nuôi dạy con người, rèn cho thành (培養 – bồi dưỡng). Để dễ nhớ, hãy hình dung người chăn đang cho dê ăn.",
+        "mnemonic": "Cho dê (羊) ăn (食) = Dưỡng (養) — nuôi."
+      }
+    ],
+    "summary": "Đắp đất (土) vun gốc và cho dê (羊) ăn — 培養: bồi dưỡng, vun đắp.",
+    "example": {
+      "hanzi": "父母要培養孩子的興趣。",
+      "pinyin": "Fùmǔ yào péiyǎng háizi de xìngqù.",
+      "meaning": "Bố mẹ nên bồi dưỡng sở thích của con."
+    }
+  },
+  {
+    "id": "b4_5-70",
+    "hanzi": "實力",
+    "pinyin": "shílì",
+    "hanViet": "Thực Lực",
+    "meaning": "thực lực, năng lực thật",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "實",
+        "pinyin": "shí",
+        "structure": "宀 (Miên – mái nhà) + 貫 (Quán – xâu tiền) · giản thể 实",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là chữ Quán (貫 – xâu tiền xỏ dây). Dưới mái nhà đầy những xâu tiền là giàu có, đầy đặn. Đầy ắp, không rỗng thì là thật, thực: 現實 – hiện thực, 確實 – quả thật.",
+        "mnemonic": "Trong nhà (宀) đầy xâu tiền (貫) = Thực (實) — đầy, thật."
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "structure": "Hình vẽ bó gân hoặc cái cày",
+        "story": "力 là một hình vẽ cổ. Có người cho là bó gân trên cánh tay, có người cho là cái cày gỗ có cán và lưỡi; nguồn gốc còn tranh cãi, nhưng cả hai đều gợi việc dùng sức. Vì thế 力 nghĩa là sức, lực: sức ép đè lên người (壓力), sức mạnh dùng để đánh (暴力), sức nhìn của mắt (視力).",
+        "mnemonic": "Cán cày cắm xuống đất, gồng gân mà kéo = Lực (力) — sức."
+      }
+    ],
+    "summary": "Trong nhà (宀) đầy xâu tiền và cán cày gồng gân mà kéo (力) — 實力: thực lực, năng lực thật.",
+    "example": {
+      "hanzi": "他很有實力，一定會贏。",
+      "pinyin": "Tā hěn yǒu shílì, yídìng huì yíng.",
+      "meaning": "Anh ấy rất có thực lực, nhất định sẽ thắng."
+    }
+  },
+  {
+    "id": "b4_5-71",
+    "hanzi": "等待",
+    "pinyin": "děngdài",
+    "hanViet": "Đẳng Đãi",
+    "meaning": "chờ đợi",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "等",
+        "pinyin": "děng",
+        "structure": "⺮ (bộ Trúc – tre) + 寺 (Tự – công đường)",
+        "story": "Phía trên là bộ Trúc (⺮ – tre), ở đây là thẻ tre để viết; phía dưới là chữ Tự (寺), xưa là nơi quan làm việc. Quan xếp các thẻ tre cho ngay hàng, bằng nhau → ngang bằng, thứ bậc (等級). Nghĩa “chờ, đợi” (等待) là nghĩa có về sau; để dễ nhớ, hãy hình dung xếp hàng ở công đường chờ đến lượt mình.",
+        "mnemonic": "Thẻ tre (⺮) xếp hàng ở công đường (寺) = Đẳng (等) — ngang bằng, chờ."
+      },
+      {
+        "char": "待",
+        "pinyin": "dài",
+        "structure": "彳 (Xích – bước đi) + 寺 (Tự – công đường)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi), bên phải là chữ Tự (寺), mượn để ghi âm *dài*. 寺 xưa là nơi quan làm việc (sau mới là chùa). Đi đến công đường thì phải dừng chân đứng chờ được tiếp: chờ đợi (等待), tiếp đãi, đối xử (對待). 期待 = mong đợi.",
+        "mnemonic": "Đi (彳) đến công đường (寺) đứng chờ được tiếp = Đãi (待) — chờ, đối đãi."
+      }
+    ],
+    "summary": "Thẻ tre (⺮) xếp hàng ở công đường và bước đi (彳) đến đứng chờ — 等待: chờ đợi.",
+    "example": {
+      "hanzi": "我在門口等待你的消息。",
+      "pinyin": "Wǒ zài ménkǒu děngdài nǐ de xiāoxi.",
+      "meaning": "Tôi chờ tin của bạn ở cửa."
+    }
+  },
+  {
+    "id": "b4_5-72",
+    "hanzi": "擁有",
+    "pinyin": "yǒngyǒu",
+    "hanViet": "Ủng Hữu",
+    "meaning": "sở hữu, có",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "擁",
+        "pinyin": "yǒng",
+        "structure": "扌 (bộ Thủ – tay) + 雍 (Ung – hòa hợp) · giản thể 拥",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Ung (雍), đọc giống *yōng* nên mượn âm. Nghĩa là dùng tay ôm lấy, ôm chặt (擁抱 – ôm); ôm trọn trong tay → nắm giữ, có (擁有 – sở hữu).",
+        "mnemonic": "Tay (扌) ôm trọn vào lòng, đọc như Ung (雍) = Ủng (擁) — ôm, nắm giữ."
+      },
+      {
+        "char": "有",
+        "pinyin": "yǒu",
+        "structure": "又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt)",
+        "story": "Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).",
+        "mnemonic": "Tay (又) cầm miếng thịt (月) = Hữu (有) — có."
+      }
+    ],
+    "summary": "Tay (扌) ôm trọn vào lòng và tay (又) cầm miếng thịt (月) — 擁有: sở hữu, có.",
+    "example": {
+      "hanzi": "他擁有一家自己的咖啡店。",
+      "pinyin": "Tā yǒngyǒu yì jiā zìjǐ de kāfēi diàn.",
+      "meaning": "Anh ấy sở hữu một quán cà phê riêng."
+    }
+  },
+  {
+    "id": "b4_5-73",
+    "hanzi": "中國大陸",
+    "pinyin": "Zhōngguó Dàlù",
+    "hanViet": "Trung Quốc Đại Lục",
+    "meaning": "Trung Quốc đại lục",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "中",
+        "pinyin": "zhōng",
+        "structure": "Hình nét dọc xuyên giữa ô vuông (口)",
+        "story": "Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.",
+        "mnemonic": "Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong."
+      },
+      {
+        "char": "國",
+        "pinyin": "guó",
+        "structure": "囗 (bộ Vi – vòng thành) + 或 (Hoặc) · giản thể 国",
+        "story": "Bên ngoài là bộ Vi (囗 – vòng thành bao quanh), bên trong là chữ Hoặc (或 – ấp có lính canh). Hãy hình dung một vùng đất có người cầm giáo canh giữ (或), lại được vòng thành (囗) bao bọc bên ngoài → đất nước, quốc gia. Ta gặp chữ này trong 英國 (nước Anh), 中國 (Trung Quốc).",
+        "mnemonic": "Ấp có người cầm giáo giữ (或) trong vòng thành (囗) = Quốc (國) — nước."
+      },
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "structure": "Hình vẽ người dang rộng tay chân",
+        "story": "Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.",
+        "mnemonic": "Người dang hai tay hai chân = Đại (大) — to lớn."
+      },
+      {
+        "char": "陸",
+        "pinyin": "lù",
+        "structure": "阝 (bộ Phụ – gò đất) + 坴 (Lục – đống đất) · giản thể 陆",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, núi đất), bên phải là chữ Lục (坴 – đống đất), vừa cho nghĩa vừa gợi âm *lù*. Nghĩa gốc là vùng đất cao và bằng phẳng → đất liền, lục địa (大陸 – đại lục). 中國大陸 là phần đất liền Trung Quốc, đối với đảo Đài Loan.",
+        "mnemonic": "Gò đất (阝) nối đống đất (坴) = Lục (陸) — đất liền."
+      }
+    ],
+    "summary": "Nét xuyên giữa ô vuông (中), vòng thành (囗), người dang tay (大) và gò đất (阝) — 中國大陸: Trung Quốc đại lục.",
+    "example": {
+      "hanzi": "他是從中國大陸來的學生。",
+      "pinyin": "Tā shì cóng Zhōngguó Dàlù lái de xuéshēng.",
+      "meaning": "Cậu ấy là sinh viên đến từ Trung Quốc đại lục."
+    }
+  },
+  {
+    "id": "b4_5-74",
+    "hanzi": "存不了",
+    "pinyin": "cúnbùliǎo",
+    "hanViet": "Tồn Bất Liễu",
+    "meaning": "không để dành được",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "存",
+        "pinyin": "cún",
+        "structure": "才 (Tài – mầm cây) + 子 (Tử – đứa con)",
+        "story": "Bên trong là chữ Tử (子 – đứa trẻ), phần trên bên trái là chữ Tài (才), dùng để gợi âm. Nghĩa xưa là hỏi han, chăm sóc; chăm cho còn sống → còn, tồn tại; giữ cho còn → cất giữ, để dành (存錢 – để dành tiền). 存不了 là không để dành được.",
+        "mnemonic": "Chăm đứa con (子) cho còn mãi = Tồn (存) — còn, cất giữ."
+      },
+      {
+        "char": "不",
+        "pinyin": "bù",
+        "structure": "Hình vẽ rễ cây (hoặc đài hoa) rủ xuống",
+        "story": "Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).",
+        "mnemonic": "Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không."
+      },
+      {
+        "char": "了",
+        "pinyin": "liǎo",
+        "structure": "Hình đứa trẻ (子) không có hai tay",
+        "story": "Hình vẽ đứa trẻ (子) không có hai cánh tay; nghĩa “xong, hết” và cách đọc *le* là mượn âm, không sinh ra từ hình này. Khi đọc *le*, 了 đứng sau động từ hoặc cuối câu để báo việc đã xảy ra hay tình hình đã đổi (死定了 - chết chắc rồi). Để dễ nhớ: đứa bé buông thõng hai tay — việc đã xong.",
+        "mnemonic": "Đứa trẻ (子) buông mất hai tay, việc đã xong = Liễu (了) — rồi, xong."
+      }
+    ],
+    "summary": "Chăm đứa con (子) cho còn, rễ cây (不) không nhú lên và đứa trẻ buông tay (了) — 存不了: không để dành được.",
+    "example": {
+      "hanzi": "薪水太少，每個月都存不了錢。",
+      "pinyin": "Xīnshuǐ tài shǎo, měi ge yuè dōu cún bu liǎo qián.",
+      "meaning": "Lương quá ít, tháng nào cũng không để dành được tiền."
+    }
+  },
+  {
+    "id": "b4_5-75",
+    "hanzi": "無殼蝸牛",
+    "pinyin": "wúké wōniú",
+    "hanViet": "Vô Xác Oa Ngưu",
+    "meaning": "người không mua nổi nhà (ốc sên không vỏ)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "無",
+        "pinyin": "wú",
+        "structure": "Hình vẽ người cầm tua múa · giản thể 无",
+        "story": "Chữ cổ vẽ một người dang tay cầm tua để múa — đây là chữ gốc của 舞 (múa). Bốn chấm dưới trông như bộ Hỏa (灬) nhưng thật ra là nét còn lại của hình người múa. Hình này bị mượn âm để ghi nghĩa “không có”, nên người ta thêm chân thành 舞 để giữ nghĩa múa. Để dễ nhớ: múa xong là tan biến, chẳng còn gì → không, vô (無形中).",
+        "mnemonic": "Người múa tua (無) múa xong là tan biến = Vô (無) — không có."
+      },
+      {
+        "char": "殼",
+        "pinyin": "ké",
+        "structure": "phần gợi âm bên trái + 殳 (bộ Thù – tay cầm gậy) · giản thể 壳",
+        "story": "Bên phải là bộ Thù (殳 – tay cầm gậy gõ đập), bên trái là phần gợi âm. Nghĩa xưa là gõ từ trên xuống; nay chữ chỉ lớp vỏ cứng (蛋殼 – vỏ trứng), thứ phải gõ mới vỡ. 無殼蝸牛 là ốc sên không có vỏ: người không có nhà để ở. Để dễ nhớ, hãy hình dung cầm gậy gõ vỡ lớp vỏ cứng.",
+        "mnemonic": "Cầm gậy (殳) gõ vỡ lớp vỏ cứng = Xác (殼) — vỏ."
+      },
+      {
+        "char": "蝸",
+        "pinyin": "wō",
+        "structure": "虫 (bộ Trùng – sâu bọ) + 咼 (Oa – méo lệch) · giản thể 蜗",
+        "story": "Bên trái là bộ Trùng (虫 – sâu bọ, con vật nhỏ), bên phải là chữ Oa (咼), đọc gần giống *wō* nên gợi âm. 蝸 là con ốc sên; 蝸牛 gọi ốc sên là “con trâu” nhỏ vì hai cái râu trông như cặp sừng.",
+        "mnemonic": "Con vật nhỏ (虫) vỏ xoắn méo (咼) = Oa (蝸) — ốc sên."
+      },
+      {
+        "char": "牛",
+        "pinyin": "niú",
+        "structure": "Hình vẽ đầu con bò có hai sừng",
+        "story": "Đây là hình vẽ đầu con bò nhìn thẳng: hai sừng cong lên, nét ngang là hai tai, nét sổ dọc là mặt. Nghĩa là con bò, con trâu, và cũng là bộ Ngưu. 牛仔 là chàng chăn bò (cao bồi), nên 牛仔褲 là quần của cao bồi → quần jeans.",
+        "mnemonic": "Đầu bò có hai sừng = Ngưu (牛) — con bò."
+      }
+    ],
+    "summary": "Người múa tua (無) tan biến, gậy (殳) gõ vỡ vỏ, con vật nhỏ (虫) và đầu bò có sừng (牛) — 無殼蝸牛: người không mua nổi nhà (ốc sên không vỏ).",
+    "example": {
+      "hanzi": "房價太高，很多年輕人成了無殼蝸牛。",
+      "pinyin": "Fángjià tài gāo, hěn duō niánqīngrén chéngle wúké wōniú.",
+      "meaning": "Giá nhà quá cao, nhiều người trẻ trở thành người không mua nổi nhà."
+    }
+  },
+  {
+    "id": "b4_5-76",
+    "hanzi": "貧富不均",
+    "pinyin": "pínfù bùjūn",
+    "hanViet": "Bần Phú Bất Quân",
+    "meaning": "giàu nghèo chênh lệch",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "貧",
+        "pinyin": "pín",
+        "structure": "分 (Phân – chia) + 貝 (bộ Bối – tiền xưa) · giản thể 贫",
+        "story": "Phía trên là chữ Phân (分 – chia), vừa cho nghĩa vừa gợi âm; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Của cải bị chia nhỏ ra thì mỗi phần còn ít → nghèo (貧窮 – nghèo khó, 貧富 – giàu nghèo).",
+        "mnemonic": "Tiền (貝) bị chia (分) nhỏ ra = Bần (貧) — nghèo."
+      },
+      {
+        "char": "富",
+        "pinyin": "fù",
+        "structure": "宀 (bộ Miên – mái nhà) + 畐 (Phúc – vò đầy)",
+        "story": "Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Phúc (畐 – hình cái vò đầy), đọc gần giống *fù* nên gợi âm. Trong nhà có vò đầy ắp → đầy đủ, giàu có (貧富 – giàu nghèo, 致富 – làm giàu).",
+        "mnemonic": "Trong nhà (宀) có vò đầy (畐) = Phú (富) — giàu."
+      },
+      {
+        "char": "不",
+        "pinyin": "bù",
+        "structure": "Hình vẽ rễ cây (hoặc đài hoa) rủ xuống",
+        "story": "Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).",
+        "mnemonic": "Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không."
+      },
+      {
+        "char": "均",
+        "pinyin": "jūn",
+        "structure": "土 (bộ Thổ – đất) + 勻 (Quân – đều)",
+        "story": "Bên trái là bộ Thổ (土 – đất), bên phải là chữ Quân (勻 – đều), vừa cho nghĩa vừa gợi âm. Đất được chia đều khắp nơi → đều, đồng đều, ngang nhau (平均 – bình quân). 不均 là không đều.",
+        "mnemonic": "Đất (土) chia đều (勻) = Quân (均) — đều."
+      }
+    ],
+    "summary": "Tiền (貝) bị chia nhỏ, vò đầy trong nhà (宀), rễ cây (不) không nhú và đất (土) chia đều — 貧富不均: giàu nghèo chênh lệch.",
+    "example": {
+      "hanzi": "貧富不均是很多國家的問題。",
+      "pinyin": "Pínfù bùjūn shì hěn duō guójiā de wèntí.",
+      "meaning": "Giàu nghèo không đều là vấn đề của nhiều quốc gia."
+    }
+  },
+  {
+    "id": "b4_5-77",
+    "hanzi": "苦哈哈",
+    "pinyin": "kǔ hāhā",
+    "hanViet": "Khổ Cáp Cáp",
+    "meaning": "khổ sở, chật vật",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "苦",
+        "pinyin": "kǔ",
+        "structure": "艹 (bộ Thảo – cỏ) + 古 (Cổ – xưa)",
+        "story": "Phía trên là bộ Thảo (艹 – cỏ cây), phía dưới là chữ Cổ (古), đọc gần giống *kǔ* nên gợi âm. Nghĩa gốc là tên một loại cỏ có vị đắng; từ vị đắng mà ra cay đắng, khổ sở, vất vả (辛苦). 苦哈哈 là sống khổ sở, chật vật.",
+        "mnemonic": "Cỏ (艹) lâu đời (古) vị đắng = Khổ (苦) — đắng, khổ."
+      },
+      {
+        "char": "哈",
+        "pinyin": "hā",
+        "structure": "口 (bộ Khẩu – miệng) + 合 (Hợp – khép lại)",
+        "story": "Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Hợp (合), dùng để gợi âm. 哈 chủ yếu ghi tiếng: tiếng cười “ha ha”, tiếng hà hơi. Trong 苦哈哈, 哈哈 đứng sau làm đuôi lặp lại, nhấn mạnh vẻ khổ sở kéo dài.",
+        "mnemonic": "Miệng (口) bật tiếng ha = Cáp (哈) — tiếng ha ha."
+      }
+    ],
+    "summary": "Cỏ (艹) vị đắng và miệng (口) bật tiếng ha ha — 苦哈哈: khổ sở, chật vật.",
+    "example": {
+      "hanzi": "他每天工作到很晚，還是過得苦哈哈。",
+      "pinyin": "Tā měitiān gōngzuò dào hěn wǎn, háishì guò de kǔ hāhā.",
+      "meaning": "Ngày nào anh ấy cũng làm đến khuya mà vẫn sống khổ sở."
+    }
+  },
+  {
+    "id": "b4_5-78",
+    "hanzi": "另謀發展",
+    "pinyin": "lìngmóu fāzhǎn",
+    "hanViet": "Lánh Mưu Phát Triển",
+    "meaning": "tìm hướng phát triển khác",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "另",
+        "pinyin": "lìng",
+        "structure": "Trông như 口 (Khẩu – miệng) + 力 (Lực – sức)",
+        "story": "Chữ trông như chữ Khẩu (口) đặt trên chữ Lực (力), nhưng nguồn gốc của 另 không rõ, hai phần này không cho nghĩa trực tiếp. Nghĩa là khác, riêng, ngoài ra (另外); 另謀發展 là tìm đường phát triển ở chỗ khác. Để dễ nhớ, hãy hình dung một cái miệng dồn sức nói: “thôi, tìm chỗ khác”.",
+        "mnemonic": "Miệng (口) dồn sức (力) đòi chỗ khác = Lánh (另) — khác."
+      },
+      {
+        "char": "謀",
+        "pinyin": "móu",
+        "structure": "言 (bộ Ngôn – lời nói) + 某 (Mỗ – người nào đó) · giản thể 谋",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Mỗ (某), đọc gần giống *móu* nên gợi âm. Nghĩa gốc là bàn tính, lo liệu khi gặp việc khó → mưu tính, tìm cách (謀生 – kiếm sống). 另謀發展 là tìm cách phát triển ở nơi khác.",
+        "mnemonic": "Lời (言) bàn tính cho việc nào đó (某) = Mưu (謀) — tính kế, tìm cách."
+      },
+      {
+        "char": "發",
+        "pinyin": "fā",
+        "structure": "弓 (bộ Cung – cây cung) + 癹 (Bát – hai chân giẫm) · giản thể 发",
+        "story": "Phía dưới bên trái là bộ Cung (弓 – cây cung), phần còn lại là chữ Bát (癹 – hai bàn chân giẫm), dùng để gợi âm. Nghĩa gốc là bắn tên ra; từ “bắn ra” mà có phát ra, nảy nở, lớn mạnh lên: 發展 (phát triển), 發達 (phát đạt), 發財 (làm ra của, phát tài).",
+        "mnemonic": "Giương cung (弓) bắn tên vụt ra = Phát (發) — bắn ra, phát ra."
+      },
+      {
+        "char": "展",
+        "pinyin": "zhǎn",
+        "structure": "尸 (Thi – thân người) + 工 (Công – đồ vật) + 衣 (Y – áo)",
+        "story": "Trên là bộ Thi (尸 – thân người), bên trong là chữ Công (工 – đồ vật), phía dưới là chữ Y (衣 – áo quần) viết gọn. Hãy hình dung một người mang hết áo quần và đồ đạc ra xòe rộng để phơi nắng hoặc bày cho mọi người xem. Từ đó có nghĩa trải ra, bày ra, trưng bày (展現 – thể hiện, bày ra).",
+        "mnemonic": "Người (尸) mang áo (衣) và đồ (工) ra phơi bày = Triển (展) — trưng bày."
+      }
+    ],
+    "summary": "Miệng (口) dồn sức đòi chỗ khác, lời (言) bàn tính, giương cung (弓) bắn ra và người (尸) bày đồ ra — 另謀發展: tìm hướng phát triển khác.",
+    "example": {
+      "hanzi": "他覺得這家公司沒有機會，決定另謀發展。",
+      "pinyin": "Tā juéde zhè jiā gōngsī méiyǒu jīhuì, juédìng lìngmóu fāzhǎn.",
+      "meaning": "Anh ấy thấy công ty này không có cơ hội nên quyết định tìm hướng khác."
+    }
+  },
+  {
+    "id": "b4_5-79",
+    "hanzi": "恨不得",
+    "pinyin": "hènbùdé",
+    "hanViet": "Hận Bất Đắc",
+    "meaning": "rất muốn, chỉ mong",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "恨",
+        "pinyin": "hèn",
+        "structure": "忄 (bộ Tâm – lòng) + 艮 (Cấn – dừng lại)",
+        "story": "Bên trái là bộ Tâm đứng (忄 – lòng, cảm xúc), bên phải là chữ Cấn (艮), đọc gần giống *hèn* nên gợi âm. Nghĩa là oán hận, tiếc hận trong lòng. 恨不得 là “hận vì không làm được ngay” → nóng lòng, rất muốn, chỉ mong.",
+        "mnemonic": "Lòng (忄) bị chặn lại (艮) không yên = Hận (恨) — oán, tiếc."
+      },
+      {
+        "char": "不",
+        "pinyin": "bù",
+        "structure": "Hình vẽ rễ cây (hoặc đài hoa) rủ xuống",
+        "story": "Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).",
+        "mnemonic": "Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không."
+      },
+      {
+        "char": "得",
+        "pinyin": "dé",
+        "structure": "彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.",
+        "mnemonic": "Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được."
+      }
+    ],
+    "summary": "Lòng (忄) bị chặn lại, rễ cây (不) không nhú lên và tay (寸) nhặt được tiền — 恨不得: rất muốn, chỉ mong.",
+    "example": {
+      "hanzi": "我恨不得馬上放假。",
+      "pinyin": "Wǒ hènbùdé mǎshàng fàngjià.",
+      "meaning": "Tôi chỉ mong được nghỉ ngay lập tức."
+    }
+  },
+  {
+    "id": "b4_5-80",
+    "hanzi": "一夜致富",
+    "pinyin": "yíyè zhìfù",
+    "hanViet": "Nhất Dạ Trí Phú",
+    "meaning": "giàu lên sau một đêm",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yí",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "夜",
+        "pinyin": "yè",
+        "structure": "亦 (Diệc, viết gọn) + 夕 (Tịch – buổi tối)",
+        "story": "Bên trong có chữ Tịch (夕 – vầng trăng khuyết, buổi tối), phần còn lại là chữ Diệc (亦) viết gọn, đọc gần giống *yè* nên gợi âm. Trăng lên là lúc mọi người nghỉ ngơi → đêm, ban đêm (一夜 – một đêm). 一夜致富 là giàu lên chỉ sau một đêm.",
+        "mnemonic": "Trăng (夕) lên lúc mọi người nghỉ = Dạ (夜) — đêm."
+      },
+      {
+        "char": "致",
+        "pinyin": "zhì",
+        "structure": "至 (Chí – đến) + 攵 (vốn là 夊 – bước chân)",
+        "story": "Bên trái là chữ Chí (至 – đến nơi), bên phải trông như bộ Phộc (攵) nhưng thật ra vốn là hình bàn chân bước đi (夊). Bước chân đưa tới nơi → đưa đến, dẫn tới kết quả (導致 – dẫn đến), đạt tới (致富 – làm giàu).",
+        "mnemonic": "Bước chân (夊) đi đến nơi (至) = Trí (致) — đưa đến, đạt tới."
+      },
+      {
+        "char": "富",
+        "pinyin": "fù",
+        "structure": "宀 (bộ Miên – mái nhà) + 畐 (Phúc – vò đầy)",
+        "story": "Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Phúc (畐 – hình cái vò đầy), đọc gần giống *fù* nên gợi âm. Trong nhà có vò đầy ắp → đầy đủ, giàu có (貧富 – giàu nghèo, 致富 – làm giàu).",
+        "mnemonic": "Trong nhà (宀) có vò đầy (畐) = Phú (富) — giàu."
+      }
+    ],
+    "summary": "Một nét ngang (一), trăng (夕) lên, bước chân đến nơi (至) và vò đầy trong nhà (宀) — 一夜致富: giàu lên sau một đêm.",
+    "example": {
+      "hanzi": "很多人買彩券，希望一夜致富。",
+      "pinyin": "Hěn duō rén mǎi cǎiquàn, xīwàng yíyè zhìfù.",
+      "meaning": "Nhiều người mua vé số, mong giàu lên sau một đêm."
+    }
+  },
+  {
+    "id": "b4_5-81",
+    "hanzi": "一片天",
+    "pinyin": "yípiàntiān",
+    "hanViet": "Nhất Phiến Thiên",
+    "meaning": "một bầu trời riêng (chỗ đứng của riêng mình)",
+    "lesson": "4_5",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yí",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "片",
+        "pinyin": "piàn",
+        "structure": "Hình vẽ nửa phải của 木 (cây) bổ dọc",
+        "story": "片 là hình vẽ nửa bên phải của chữ Mộc (木 – cây): thân cây bị bổ dọc làm đôi, mỗi nửa là một tấm ván mỏng, dẹt. Vì thế 片 là tấm, mảnh, khoảnh (照片 – tấm ảnh). 片 còn dùng để chỉ phim: 恐怖片 (phim kinh dị), 愛情片 (phim tình cảm).",
+        "mnemonic": "Nửa cây gỗ (木) bổ dọc = Phiến (片) — tấm, mảnh, phim."
+      },
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "structure": "大 (người dang tay) + nét ngang trên đầu",
+        "story": "Phía dưới là chữ Đại (大 – người dang rộng tay), trên đỉnh đầu vẽ thêm một nét ngang. Khoảng không vô tận phía trên đầu người chính là bầu trời. Từ trời mà ra nghĩa “ngày”; còn 聊天 là nói chuyện trên trời dưới đất — tán gẫu đủ thứ (聊天室 – phòng chat).",
+        "mnemonic": "Khoảng không trên đầu người (大) = Thiên (天) — trời."
+      }
+    ],
+    "summary": "Một nét ngang (一), nửa cây gỗ bổ dọc (片) và khoảng không trên đầu người (大) — 一片天: một bầu trời riêng (chỗ đứng của riêng mình).",
+    "example": {
+      "hanzi": "他想在國外闖出一片天。",
+      "pinyin": "Tā xiǎng zài guówài chuǎng chū yípiàntiān.",
+      "meaning": "Anh ấy muốn tạo dựng một bầu trời riêng ở nước ngoài."
+    }
+  },
+  {
+    "id": "b4_6-01",
+    "hanzi": "地震",
+    "pinyin": "dìzhèn",
+    "hanViet": "Địa Chấn",
+    "meaning": "động đất",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "震",
+        "pinyin": "zhèn",
+        "structure": "雨 (bộ Vũ – mưa) + 辰 (Thần)",
+        "story": "Phía trên là bộ Vũ (雨 – mưa, chỉ chuyện trời đất), phía dưới là chữ Thần (辰), đọc gần giống *zhèn* nên mượn âm. Nghĩa xưa là sấm sét: trong cơn mưa giông, tiếng sét nổ làm mọi thứ rung lên. Từ đó 震 là rung mạnh, chấn động: đất rung là động đất (地震), lòng người rung lên vì tin dữ là sửng sốt (震驚).",
+        "mnemonic": "Mưa giông (雨) sấm nổ rung trời = Chấn (震) — rung chuyển."
+      }
+    ],
+    "summary": "Đất (土) rung lên như có sấm giữa trời mưa (雨) — 地震: động đất.",
+    "example": {
+      "hanzi": "台灣常常有地震。",
+      "pinyin": "Táiwān chángcháng yǒu dìzhèn.",
+      "meaning": "Đài Loan thường xuyên có động đất."
+    }
+  },
+  {
+    "id": "b4_6-02",
+    "hanzi": "搖",
+    "pinyin": "yáo",
+    "hanViet": "Dao",
+    "meaning": "rung lắc, lắc lư",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "搖",
+        "pinyin": "yáo",
+        "structure": "扌 (bộ Thủ – tay) + 䍃 (Dao) · giản thể 摇",
+        "story": "Bên trái là bộ Thủ (扌, bàn tay) cho nghĩa; bên phải là chữ Dao (䍃, *yáo*) cho âm, đọc y hệt *yáo*. Tay lắc qua lắc lại → lay, lắc (搖頭 - lắc đầu). 搖滾 là cách dịch nghĩa “rock and roll”: 搖 ứng với “rock”, lắc lư.",
+        "mnemonic": "Tay (扌) lắc lư, âm Dao (䍃) = Dao (搖) — lắc, lay động."
+      }
+    ],
+    "summary": "Bàn tay (扌) lắc qua lắc lại — 搖: rung lắc, lắc lư.",
+    "example": {
+      "hanzi": "地震的時候，房子搖得很厲害。",
+      "pinyin": "Dìzhèn de shíhou, fángzi yáo de hěn lìhai.",
+      "meaning": "Lúc động đất, nhà rung lắc rất dữ dội."
+    }
+  },
+  {
+    "id": "b4_6-03",
+    "hanzi": "厲害",
+    "pinyin": "lìhài",
+    "hanViet": "Lệ Hại",
+    "meaning": "dữ dội, nghiêm trọng",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "厲",
+        "pinyin": "lì",
+        "structure": "厂 (bộ Hán – sườn núi đá) + 萬 · giản thể 厉",
+        "story": "Bên ngoài là bộ Hán (厂 – sườn núi đá), bên trong là 萬, viết gọn từ chữ Sái (蠆 – con bọ cạp), phần gợi âm. Nghĩa gốc là đá mài thô ráp. Hãy hình dung đá núi sắc ráp, chạm vào đau như bị bọ cạp chích — gay gắt, dữ dội; 厲害 là ghê gớm, rồi thành giỏi, lợi hại.",
+        "mnemonic": "Đá núi (厂) sắc như bọ cạp (萬) = Lệ (厲) — gay gắt, dữ dội."
+      },
+      {
+        "char": "害",
+        "pinyin": "hài",
+        "structure": "宀 (mái nhà) + 丯 (Giới – cỏ rối) + 口 (miệng)",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là bộ Khẩu (口 – miệng, lời nói), xen giữa là chữ Giới (丯 – cỏ mọc rối), phần gợi âm. Lời nói rối như cỏ dưới mái nhà — lời hại người khởi từ trong nhà — nên 害 là gây hại, tổn thương. 厲害 là dữ dội tới mức gây hại, rồi thành ghê gớm, giỏi.",
+        "mnemonic": "Lời (口) rối như cỏ (丯) trong nhà (宀) = Hại (害) — tổn hại."
+      }
+    ],
+    "summary": "Dữ như đá mài (厂) và gây hại trong nhà (宀) — 厲害: dữ dội, nghiêm trọng.",
+    "example": {
+      "hanzi": "他感冒得很厲害。",
+      "pinyin": "Tā gǎnmào de hěn lìhài.",
+      "meaning": "Anh ấy bị cảm rất nặng."
+    }
+  },
+  {
+    "id": "b4_6-04",
+    "hanzi": "經常",
+    "pinyin": "jīngcháng",
+    "hanViet": "Kinh Thường",
+    "meaning": "thường xuyên",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "經",
+        "pinyin": "jīng",
+        "structure": "糸 (bộ Mịch – sợi tơ) + 巠 (Kinh) · giản thể 经",
+        "story": "Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Kinh (巠 – sợi dọc trên khung cửi), vừa cho nghĩa vừa đọc *jīng*. Nghĩa gốc là sợi dọc khi dệt, chạy suốt từ đầu đến cuối tấm vải, nên 經 có nghĩa đi suốt qua, trải qua (經過), và cái làm khung chuẩn. 經理 là người quản lý, như trong 業務經理.",
+        "mnemonic": "Sợi tơ (糸) dọc căng suốt khung cửi (巠) = Kinh (經) — trải qua."
+      },
+      {
+        "char": "常",
+        "pinyin": "cháng",
+        "structure": "尚 (Thượng) + 巾 (bộ Cân – tấm vải)",
+        "story": "Phía dưới là bộ Cân (巾 – tấm vải), phía trên là chữ Thượng (尚, đọc gần giống *cháng*), dùng để gợi âm. Nghĩa xưa là tấm váy; nghĩa “thường, luôn luôn” là mượn âm, không đến từ hình tấm váy. Để dễ nhớ, hãy hình dung tấm vải ngày nào cũng mặc → việc lặp lại hằng ngày → thường (日常 – thường ngày).",
+        "mnemonic": "Tấm vải (巾) ngày nào cũng mặc = Thường (常) — thường, luôn luôn."
+      }
+    ],
+    "summary": "Sợi dọc (糸) trên khung cửi và tấm vải (巾) dùng hằng ngày — 經常: thường xuyên.",
+    "example": {
+      "hanzi": "他經常加班。",
+      "pinyin": "Tā jīngcháng jiābān.",
+      "meaning": "Anh ấy thường xuyên tăng ca."
+    }
+  },
+  {
+    "id": "b4_6-05",
+    "hanzi": "倒",
+    "pinyin": "dǎo",
+    "hanViet": "Đảo",
+    "meaning": "đổ, sập",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "倒",
+        "pinyin": "dǎo",
+        "structure": "亻 (bộ Nhân – người) + 到 (Đáo – đến)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.",
+        "mnemonic": "Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã."
+      }
+    ],
+    "summary": "Người (亻) vừa đến (到) nơi thì ngã nhào — 倒: đổ, sập.",
+    "example": {
+      "hanzi": "颱風把很多樹吹倒了。",
+      "pinyin": "Táifēng bǎ hěn duō shù chuīdǎo le.",
+      "meaning": "Cơn bão đã thổi đổ nhiều cây."
+    }
+  },
+  {
+    "id": "b4_6-06",
+    "hanzi": "橋",
+    "pinyin": "qiáo",
+    "hanViet": "Kiều",
+    "meaning": "cây cầu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "橋",
+        "pinyin": "qiáo",
+        "structure": "木 (bộ Mộc – gỗ) + 喬 (Kiều – cao, cong) · giản thể 桥",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Kiều (喬 – cao vút, uốn cong), đọc giống hệt *qiáo* nên vừa gợi âm vừa gợi hình. Nghĩa xưa là cây xà gỗ bắc qua dòng nước. Hãy hình dung những thanh gỗ (木) bắc cao, cong vồng (喬) qua sông: đó là cây cầu.",
+        "mnemonic": "Gỗ (木) bắc cao cong vồng (喬) qua sông = Kiều (橋) — cây cầu."
+      }
+    ],
+    "summary": "Gỗ (木) bắc cao cong vồng (喬) qua sông — 橋: cây cầu.",
+    "example": {
+      "hanzi": "過了這座橋就到了。",
+      "pinyin": "Guòle zhè zuò qiáo jiù dào le.",
+      "meaning": "Qua cây cầu này là đến rồi."
+    }
+  },
+  {
+    "id": "b4_6-07",
+    "hanzi": "斷",
+    "pinyin": "duàn",
+    "hanViet": "Đoạn",
+    "meaning": "đứt, gãy",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "斷",
+        "pinyin": "duàn",
+        "structure": "㡭 (Tuyệt – tơ đứt) + 斤 (bộ Cân – cái rìu) · giản thể 断",
+        "story": "Bên trái là chữ Tuyệt cổ (㡭), hình những sợi tơ bị cắt rời; bên phải là bộ Cân (斤 – cái rìu). Lấy rìu (斤) chặt cho tơ (㡭) đứt lìa → cắt đứt, gãy. Nghĩa dùng cho mọi thứ bị đứt làm đôi: dây đứt, cầu gãy (地震把橋震斷了).",
+        "mnemonic": "Rìu (斤) chặt tơ (㡭) đứt lìa = Đoạn (斷) — đứt, gãy."
+      }
+    ],
+    "summary": "Rìu (斤) chặt tơ (㡭) đứt lìa — 斷: đứt, gãy.",
+    "example": {
+      "hanzi": "地震把橋震斷了。",
+      "pinyin": "Dìzhèn bǎ qiáo zhènduàn le.",
+      "meaning": "Động đất làm gãy cây cầu."
+    }
+  },
+  {
+    "id": "b4_6-08",
+    "hanzi": "多",
+    "pinyin": "duó",
+    "hanViet": "Đa",
+    "meaning": "biết bao, dường nào",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "多",
+        "pinyin": "duó",
+        "structure": "夕 + 夕 (hai miếng thịt chồng lên nhau)",
+        "story": "Chữ trông như hai chữ Tịch (夕, buổi tối) chồng lên nhau, nhưng trong dạng chữ cổ nhất thật ra là hai miếng thịt xếp chồng trên mâm cúng. Thịt chất lên nhau → nhiều (很多, 許多). Trong 多才多藝, 多 nghĩa là có nhiều: nhiều tài, nhiều nghề.",
+        "mnemonic": "Thịt (夕) chồng lên thịt (夕) = Đa (多) — nhiều."
+      }
+    ],
+    "summary": "Hai miếng thịt (夕) chồng lên nhau, nhiều lắm — 多: biết bao, dường nào.",
+    "example": {
+      "hanzi": "你看，今天的天氣多好啊！",
+      "pinyin": "Nǐ kàn, jīntiān de tiānqì duó hǎo a!",
+      "meaning": "Bạn xem, thời tiết hôm nay đẹp biết bao!"
+    }
+  },
+  {
+    "id": "b4_6-09",
+    "hanzi": "地區",
+    "pinyin": "dìqū",
+    "hanViet": "Địa Khu",
+    "meaning": "khu vực",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "區",
+        "pinyin": "qū",
+        "structure": "匸 (bộ Hễ – chỗ che giấu) + 品 (Phẩm – nhiều thứ) · giản thể 区",
+        "story": "Bên ngoài là bộ Hễ (匸 – chỗ khuất để cất giấu), bên trong là chữ Phẩm (品), ba cái miệng tượng trưng cho nhiều thứ. Nhiều đồ (品) được cất vào một chỗ có vách ngăn (匸) → một khoảng được ngăn riêng ra, tức là khu, vùng (地區).",
+        "mnemonic": "Nhiều thứ (品) cất trong một chỗ ngăn riêng (匸) = Khu (區) — khu vực."
+      }
+    ],
+    "summary": "Đất (土) chia ra từng chỗ ngăn riêng (匸) — 地區: khu vực.",
+    "example": {
+      "hanzi": "這個地區常常下雨。",
+      "pinyin": "Zhège dìqū chángcháng xiàyǔ.",
+      "meaning": "Khu vực này thường hay mưa."
+    }
+  },
+  {
+    "id": "b4_6-10",
+    "hanzi": "強烈",
+    "pinyin": "qiángliè",
+    "hanViet": "Cường Liệt",
+    "meaning": "mạnh mẽ, mãnh liệt",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "強",
+        "pinyin": "qiáng",
+        "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
+      },
+      {
+        "char": "烈",
+        "pinyin": "liè",
+        "structure": "列 (Liệt – xếp hàng) + 灬 (bộ Hỏa – lửa)",
+        "story": "Phía dưới là bốn chấm lửa (灬, bộ Hỏa), phía trên là chữ Liệt (列 – hàng lối), đọc giống hệt *liè* nên mượn âm. Nghĩa xưa là lửa cháy mạnh. Từ lửa dữ mà ra nghĩa mạnh, gắt, dữ dội: nắng gắt, cảm xúc mãnh liệt (強烈).",
+        "mnemonic": "Lửa (灬) cháy thành hàng (列) bừng bừng = Liệt (烈) — mạnh, dữ dội."
+      }
+    ],
+    "summary": "Cánh cung căng (弓) và lửa (灬) bừng bừng — 強烈: mạnh mẽ, mãnh liệt.",
+    "example": {
+      "hanzi": "今天的太陽很強烈。",
+      "pinyin": "Jīntiān de tàiyáng hěn qiángliè.",
+      "meaning": "Hôm nay nắng rất gắt."
+    }
+  },
+  {
+    "id": "b4_6-11",
+    "hanzi": "頻率",
+    "pinyin": "pínlǜ",
+    "hanViet": "Tần Suất",
+    "meaning": "tần suất",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "頻",
+        "pinyin": "pín",
+        "structure": "步 (Bộ – bước chân) + 頁 (bộ Hiệt – cái đầu) · giản thể 频",
+        "story": "Bên trái là chữ Bộ (步 – bước chân), bên phải là bộ Hiệt (頁 – cái đầu). Xưa chữ này vẽ cảnh người bước tới mép nước, nhíu mày đứng lại không dám qua. Nghĩa “nhiều lần, liên tục” là nghĩa dùng về sau; để dễ nhớ, hãy hình dung người cứ bước tới rồi lại ngập ngừng hết lần này đến lần khác → tần suất (頻率).",
+        "mnemonic": "Bước (步) tới rồi lại cúi đầu (頁) hết lần này lần khác = Tần (頻) — nhiều lần."
+      },
+      {
+        "char": "率",
+        "pinyin": "lǜ",
+        "structure": "Hình vẽ tấm lưới tơ có cán ở trên và dưới",
+        "story": "Chữ 率 là hình vẽ tấm lưới bắt chim: ở giữa là lưới tơ, hai bên là mắt lưới, trên dưới là cán cầm. Nghĩa “dẫn dắt” (đọc *shuài*) và “tỷ lệ, mức” (đọc *lǜ*, như trong 頻率 – tần suất) là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung kéo lưới thì cả bầy chim bị dẫn theo, rồi đếm xem bắt được mấy phần trong cả bầy → tỷ lệ.",
+        "mnemonic": "Kéo lưới (率) là cả bầy chim bị dẫn theo, đếm phần bắt được = Suất (率) — dẫn dắt; tỷ lệ."
+      }
+    ],
+    "summary": "Bước (步) tới lui nhiều lần và tấm lưới (率) kéo cả bầy rồi đếm phần bắt được — 頻率: tần suất.",
+    "example": {
+      "hanzi": "台灣地震的頻率很高。",
+      "pinyin": "Táiwān dìzhèn de pínlǜ hěn gāo.",
+      "meaning": "Tần suất động đất ở Đài Loan rất cao."
+    }
+  },
+  {
+    "id": "b4_6-12",
+    "hanzi": "預測",
+    "pinyin": "yùcè",
+    "hanViet": "Dự Trắc",
+    "meaning": "dự đoán",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "預",
+        "pinyin": "yù",
+        "structure": "予 (Dư – đưa cho) + 頁 (bộ Hiệt – cái đầu) · giản thể 预",
+        "story": "Bên trái là chữ Dư (予 – đưa cho), đọc gần giống *yù* nên mượn âm; bên phải là bộ Hiệt (頁 – cái đầu). Vì sao chữ mang bộ Hiệt thì sách xưa cũng ghi là chưa rõ. Để dễ nhớ, hãy hình dung cái đầu (頁) tính sẵn mọi việc rồi đưa ra (予) trước → trước, sẵn từ trước (預先, 預測).",
+        "mnemonic": "Đầu (頁) tính sẵn rồi đưa ra (予) trước = Dự (預) — trước, sẵn."
+      },
+      {
+        "char": "測",
+        "pinyin": "cè",
+        "structure": "氵 (bộ Thủy – nước) + 則 (Tắc – phép tắc) · giản thể 测",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Tắc (則 – phép tắc, chuẩn mực), đọc gần giống *cè* nên mượn âm. Nghĩa xưa là đo xem nước sâu đến đâu. Từ “đo” mà ra nghĩa đo lường, rồi đoán định điều chưa thấy được: dự đoán (預測).",
+        "mnemonic": "Lấy chuẩn (則) đo nước (氵) sâu nông = Trắc (測) — đo, đoán."
+      }
+    ],
+    "summary": "Đầu óc (頁) tính trước và lấy chuẩn đo nước (氵) — 預測: dự đoán.",
+    "example": {
+      "hanzi": "現在還不能預測地震。",
+      "pinyin": "Xiànzài hái bù néng yùcè dìzhèn.",
+      "meaning": "Hiện nay vẫn chưa thể dự đoán động đất."
+    }
+  },
+  {
+    "id": "b4_6-13",
+    "hanzi": "徵兆",
+    "pinyin": "zhēngzhào",
+    "hanViet": "Trưng Triệu",
+    "meaning": "dấu hiệu, điềm báo",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "徵",
+        "pinyin": "zhēng",
+        "structure": "微 (Vi – nhỏ, kín) bớt nét + người đứng trên đất · giản thể 征",
+        "story": "Chữ 徵 trông như chữ Vi (微 – nhỏ, kín đáo), nhưng phần giữa phía dưới trông như chữ Vương (王), thật ra là hình người đứng thẳng trên mặt đất. Nghĩa xưa là gọi đến, triệu tập: người sống kín đáo mà tài năng lộ ra thì được vời ra. Từ “điều kín đáo lộ ra ngoài” mà có nghĩa dấu hiệu, chứng cứ (徵兆).",
+        "mnemonic": "Điều nhỏ kín (微) lộ ra ngoài = Trưng (徵) — dấu hiệu."
+      },
+      {
+        "char": "兆",
+        "pinyin": "zhào",
+        "structure": "Hình vẽ vết nứt trên mai rùa",
+        "story": "Người xưa hơ mai rùa trên lửa rồi nhìn các vết nứt để đoán lành dữ; chữ 兆 chính là hình những vết nứt ấy. Vì thế 兆 nghĩa là điềm báo, dấu hiệu cho biết việc sắp xảy ra (徵兆).",
+        "mnemonic": "Vết nứt trên mai rùa báo trước lành dữ = Triệu (兆) — điềm báo."
+      }
+    ],
+    "summary": "Điều kín đáo (微) lộ ra như vết nứt mai rùa (兆) — 徵兆: dấu hiệu, điềm báo.",
+    "example": {
+      "hanzi": "地震前有什麼徵兆嗎？",
+      "pinyin": "Dìzhèn qián yǒu shénme zhēngzhào ma?",
+      "meaning": "Trước khi động đất có dấu hiệu gì không?"
+    }
+  },
+  {
+    "id": "b4_6-14",
+    "hanzi": "鳥類",
+    "pinyin": "niǎolèi",
+    "hanViet": "Điểu Loại",
+    "meaning": "loài chim",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "鳥",
+        "pinyin": "niǎo",
+        "structure": "Hình vẽ con chim đuôi dài · giản thể 鸟",
+        "story": "Chữ 鳥 là hình vẽ con chim: trên là đầu và mắt, giữa là thân và cánh, dưới là chân và đuôi dài. Bốn chấm dưới cùng trông như bộ Hỏa (灬) nhưng thật ra là chân và đuôi chim. 鳥 là tên chung của loài chim (鳥類).",
+        "mnemonic": "Đầu, mắt, cánh, chân và đuôi dài = Điểu (鳥) — con chim."
+      },
+      {
+        "char": "類",
+        "pinyin": "lèi",
+        "structure": "米 (gạo) + 頁 (đầu) + 犬 (chó) · giản thể 类",
+        "story": "Chữ gồm ba phần: hạt gạo (米 – Mễ), cái đầu (頁 – Hiệt) và con chó (犬 – bộ Khuyển). 米 và 頁 ghép lại là chữ Lỗi (頪 – khó phân biệt), đọc đúng là *lèi*. Hạt gạo nào cũng như nhau, chó cùng giống cũng khó phân biệt — gom những thứ giống nhau thành nhóm, đó là loại (人類 – nhân loại).",
+        "mnemonic": "Gạo (米), đầu (頁), chó (犬) giống nhau từng nhóm = Loại (類) — loại."
+      }
+    ],
+    "summary": "Con chim (鳥) và những con giống nhau như hạt gạo (米) — 鳥類: loài chim.",
+    "example": {
+      "hanzi": "這座山上有很多鳥類。",
+      "pinyin": "Zhè zuò shān shàng yǒu hěn duō niǎolèi.",
+      "meaning": "Trên ngọn núi này có nhiều loài chim."
+    }
+  },
+  {
+    "id": "b4_6-15",
+    "hanzi": "雞",
+    "pinyin": "jī",
+    "hanViet": "Kê",
+    "meaning": "con gà",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "雞",
+        "pinyin": "jī",
+        "structure": "奚 (Hề – người hầu) + 隹 (bộ Chuy – chim) · giản thể 鸡",
+        "story": "Bên phải là bộ Chuy (隹 – con chim), bên trái là chữ Hề (奚 – người hầu bị dắt dây), đọc gần giống *jī* nên mượn âm. Người xưa gọi gà là “con vật nuôi biết giờ”, vì sáng nào cũng gáy. Để dễ nhớ: loài chim (隹) bị buộc dây (奚) nuôi trong nhà là con gà.",
+        "mnemonic": "Chim (隹) bị buộc dây (奚) nuôi trong nhà = Kê (雞) — con gà."
+      }
+    ],
+    "summary": "Loài chim (隹) bị buộc dây (奚) nuôi trong nhà — 雞: con gà.",
+    "example": {
+      "hanzi": "奶奶家養了很多雞。",
+      "pinyin": "Nǎinai jiā yǎngle hěn duō jī.",
+      "meaning": "Nhà bà nuôi rất nhiều gà."
+    }
+  },
+  {
+    "id": "b4_6-16",
+    "hanzi": "預先",
+    "pinyin": "yùxiān",
+    "hanViet": "Dự Tiên",
+    "meaning": "trước, sẵn từ trước",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "預",
+        "pinyin": "yù",
+        "structure": "予 (Dư – đưa cho) + 頁 (bộ Hiệt – cái đầu) · giản thể 预",
+        "story": "Bên trái là chữ Dư (予 – đưa cho), đọc gần giống *yù* nên mượn âm; bên phải là bộ Hiệt (頁 – cái đầu). Vì sao chữ mang bộ Hiệt thì sách xưa cũng ghi là chưa rõ. Để dễ nhớ, hãy hình dung cái đầu (頁) tính sẵn mọi việc rồi đưa ra (予) trước → trước, sẵn từ trước (預先, 預測).",
+        "mnemonic": "Đầu (頁) tính sẵn rồi đưa ra (予) trước = Dự (預) — trước, sẵn."
+      },
+      {
+        "char": "先",
+        "pinyin": "xiān",
+        "structure": "之 (Chi – bàn chân đi tới) + 儿 (Nhân – người)",
+        "story": "Phía trên là hình bàn chân đang bước tới (biến dạng của 之 – đi), phía dưới là chữ Nhân (儿 – người). Bàn chân đặt trước người → đi lên trước, đi trước. Từ đó 先 là trước, trước tiên: báo trước (預先), trước hết (首先), được đi trước (優先).",
+        "mnemonic": "Bàn chân (之) bước lên trước người (儿) = Tiên (先) — trước."
+      }
+    ],
+    "summary": "Đầu óc (頁) tính sẵn và bàn chân bước lên trước người (儿) — 預先: trước, sẵn từ trước.",
+    "example": {
+      "hanzi": "請預先告訴我你幾點到。",
+      "pinyin": "Qǐng yùxiān gàosu wǒ nǐ jǐ diǎn dào.",
+      "meaning": "Hãy báo trước cho tôi mấy giờ bạn đến."
+    }
+  },
+  {
+    "id": "b4_6-17",
+    "hanzi": "老鼠",
+    "pinyin": "lǎoshǔ",
+    "hanViet": "Lão Thử",
+    "meaning": "con chuột",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "老",
+        "pinyin": "lǎo",
+        "structure": "耂 (người có râu tóc) + 匕 (Hóa)",
+        "story": "Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).",
+        "mnemonic": "Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già."
+      },
+      {
+        "char": "鼠",
+        "pinyin": "shǔ",
+        "structure": "Hình vẽ con chuột",
+        "story": "Chữ 鼠 là hình vẽ con chuột: phía trên là cái đầu với hàm răng gặm nhấm, phía dưới là thân, các chân nhỏ và cái đuôi dài. Người xưa dùng 鼠 gọi chung các loài sống trong hang. Chữ 老 trong 老鼠 không có nghĩa là già, chỉ là tiếng đệm quen gọi.",
+        "mnemonic": "Răng gặm, chân nhỏ, đuôi dài = Thử (鼠) — con chuột."
+      }
+    ],
+    "summary": "Tiếng gọi thân quen (老) đi với con vật răng gặm, đuôi dài (鼠) — 老鼠: con chuột.",
+    "example": {
+      "hanzi": "廚房裡有一隻老鼠！",
+      "pinyin": "Chúfáng lǐ yǒu yì zhī lǎoshǔ!",
+      "meaning": "Trong bếp có một con chuột!"
+    }
+  },
+  {
+    "id": "b4_6-18",
+    "hanzi": "貓",
+    "pinyin": "māo",
+    "hanViet": "Miêu",
+    "meaning": "con mèo",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "貓",
+        "pinyin": "māo",
+        "structure": "豸 (bộ Trĩ – thú thân dài) + 苗 (Miêu – mạ non) · giản thể 猫",
+        "story": "Bên trái là bộ Trĩ (豸 – loài thú thân dài, rình mồi), bên phải là chữ Miêu (苗 – mạ non), đọc gần giống *māo* nên mượn âm, nghe như tiếng mèo kêu “meo”. Để dễ nhớ: con thú (豸) nấp trong ruộng mạ (苗) rình chuột chính là con mèo.",
+        "mnemonic": "Thú rình mồi (豸) nấp trong ruộng mạ (苗) = Miêu (貓) — con mèo."
+      }
+    ],
+    "summary": "Con thú rình mồi (豸) nấp trong ruộng mạ (苗) — 貓: con mèo.",
+    "example": {
+      "hanzi": "我家養了兩隻貓。",
+      "pinyin": "Wǒ jiā yǎngle liǎng zhī māo.",
+      "meaning": "Nhà tôi nuôi hai con mèo."
+    }
+  },
+  {
+    "id": "b4_6-19",
+    "hanzi": "馬",
+    "pinyin": "mǎ",
+    "hanViet": "Mã",
+    "meaning": "con ngựa",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "馬",
+        "pinyin": "mǎ",
+        "structure": "Hình vẽ con ngựa có bờm, đuôi và bốn chân · giản thể 马",
+        "story": "Chữ 馬 là hình vẽ con ngựa đứng nghiêng: trên là đầu và những nét bờm tung bay, dưới là đuôi và bốn chân. Bốn chấm dưới cùng trông như bộ Hỏa (灬) nhưng thật ra là bốn chân ngựa. Ngoài nghĩa con ngựa, 馬 còn hay dùng để ghi âm “ma” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Bờm tung, đuôi dài, bốn chân phi = Mã (馬) — con ngựa."
+      }
+    ],
+    "summary": "Con vật có bờm, đuôi và bốn chân (灬) phi nhanh — 馬: con ngựa.",
+    "example": {
+      "hanzi": "他小時候學過騎馬。",
+      "pinyin": "Tā xiǎoshíhou xuéguò qí mǎ.",
+      "meaning": "Hồi nhỏ anh ấy từng học cưỡi ngựa."
+    }
+  },
+  {
+    "id": "b4_6-20",
+    "hanzi": "證實",
+    "pinyin": "zhèngshí",
+    "hanViet": "Chứng Thực",
+    "meaning": "chứng thực, xác nhận",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "證",
+        "pinyin": "zhèng",
+        "structure": "言 (bộ Ngôn – lời nói) + 登 (Đăng – bước lên) · giản thể 证",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Đăng (登 – bước lên), đọc gần giống *zhèng* nên mượn âm. Nghĩa xưa là trình báo, nói cho biết sự thật. Từ đó 證 là dùng lời, bằng cớ để chứng minh: làm chứng, chứng thực (證實). Để dễ nhớ: bước lên (登) trước mọi người mà nói (言) ra sự thật.",
+        "mnemonic": "Bước lên (登) nói (言) ra sự thật = Chứng (證) — chứng minh."
+      },
+      {
+        "char": "實",
+        "pinyin": "shí",
+        "structure": "宀 (Miên – mái nhà) + 貫 (Quán – xâu tiền) · giản thể 实",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là chữ Quán (貫 – xâu tiền xỏ dây). Dưới mái nhà đầy những xâu tiền là giàu có, đầy đặn. Đầy ắp, không rỗng thì là thật, thực: 現實 – hiện thực, 確實 – quả thật.",
+        "mnemonic": "Trong nhà (宀) đầy xâu tiền (貫) = Thực (實) — đầy, thật."
+      }
+    ],
+    "summary": "Bước lên (登) nói ra sự thật và nhà (宀) đầy của cải thật — 證實: chứng thực, xác nhận.",
+    "example": {
+      "hanzi": "這個說法還沒有被證實。",
+      "pinyin": "Zhège shuōfǎ hái méiyǒu bèi zhèngshí.",
+      "meaning": "Cách nói này vẫn chưa được chứng thực."
+    }
+  },
+  {
+    "id": "b4_6-21",
+    "hanzi": "應變",
+    "pinyin": "yìngbiàn",
+    "hanViet": "Ứng Biến",
+    "meaning": "ứng biến, xử trí khi có biến",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "應",
+        "pinyin": "yìng",
+        "structure": "广 亻 隹 (Ưng – chim ưng) + 心 (bộ Tâm – lòng) · giản thể 应",
+        "story": "Phía dưới là bộ Tâm (心 – lòng). Phía trên là chữ Ưng cổ (mái hiên 广, người 亻, chim 隹; nay viết 鷹 – chim ưng), đọc gần giống *yìng* nên mượn âm. Nghĩa là đáp lại, đối phó cho tương xứng: ứng biến (應變). Để dễ nhớ: chim ưng nuôi trong nhà nghe chủ gọi là trong lòng (心) đáp lại ngay.",
+        "mnemonic": "Chim ưng (隹) nghe gọi, lòng (心) đáp lại = Ứng (應) — đáp lại, đối phó."
+      },
+      {
+        "char": "變",
+        "pinyin": "biàn",
+        "structure": "䜌 (Loan) + 攵 (bộ Phộc – tay cầm gậy) · giản thể 变",
+        "story": "Phía dưới là bộ Phộc (攵 – tay cầm gậy, chỉ việc tác động), phía trên là chữ Loan (䜌: chữ Ngôn kẹp giữa hai cuộn tơ), sách xưa dùng để ghi âm. Nghĩa là đổi khác. Để dễ nhớ: tay (攵) gỡ mớ tơ rối (䜌) thì mọi thứ biến đổi → thay đổi, biến cố (應變).",
+        "mnemonic": "Tay (攵) gỡ mớ tơ rối (䜌) = Biến (變) — thay đổi."
+      }
+    ],
+    "summary": "Lòng (心) đáp lại khi tay (攵) làm mọi thứ đổi khác — 應變: ứng biến, xử trí khi có biến.",
+    "example": {
+      "hanzi": "遇到地震要懂得應變。",
+      "pinyin": "Yùdào dìzhèn yào dǒngde yìngbiàn.",
+      "meaning": "Gặp động đất phải biết cách ứng biến."
+    }
+  },
+  {
+    "id": "b4_6-22",
+    "hanzi": "隨手",
+    "pinyin": "suíshǒu",
+    "hanViet": "Tùy Thủ",
+    "meaning": "tiện tay",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "隨",
+        "pinyin": "suí",
+        "structure": "辶 (bộ Sước – bước đi) + 隋 (Tùy) · giản thể 随",
+        "story": "Bộ Sước (辶 – bước đi) ôm lấy chữ Tùy (隋: bộ Phụ 阝 ở bên trái và phần còn lại ở giữa), đọc giống hệt *suí* nên mượn âm. Nghĩa xưa là đi theo. Từ “đi theo” mà ra nghĩa thuận theo, tiện theo: 隨手 là thuận tay, tiện tay làm luôn.",
+        "mnemonic": "Bước đi (辶) theo sau = Tùy (隨) — theo, tiện theo."
+      },
+      {
+        "char": "手",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ bàn tay xòe ngón",
+        "story": "Chữ 手 là hình vẽ bàn tay: các nét ngang là những ngón tay xòe ra, nét dọc cong ở dưới là cổ tay. 手 là bàn tay, rồi chỉ việc làm bằng tay: tự tay (親手), tiện tay (隨手), đèn cầm tay (手電筒). Khi đứng bên trái chữ khác, nó viết thành bộ Thủ (扌).",
+        "mnemonic": "Năm ngón xòe ra trên cổ tay = Thủ (手) — bàn tay."
+      }
+    ],
+    "summary": "Bước theo (辶) bàn tay (手) — 隨手: tiện tay.",
+    "example": {
+      "hanzi": "出門的時候，請隨手關燈。",
+      "pinyin": "Chūmén de shíhou, qǐng suíshǒu guān dēng.",
+      "meaning": "Khi ra ngoài, hãy tiện tay tắt đèn."
+    }
+  },
+  {
+    "id": "b4_6-23",
+    "hanzi": "白",
+    "pinyin": "bái",
+    "hanViet": "Bạch",
+    "meaning": "uổng công, không được gì",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "白",
+        "pinyin": "bái",
+        "structure": "Hình vẽ chưa rõ gốc; giống 日 có thêm nét phẩy",
+        "story": "Chữ 白 trông như chữ Nhật (日) có thêm một nét phẩy trên đầu; vẽ gì thì đến nay vẫn chưa rõ. Nghĩa chính là màu trắng; trắng là trơn, chẳng có gì, nên “làm 白” là làm mà không được gì, uổng công (白跑一趟). Trắng cũng là rõ ràng, nên còn có nghĩa nói rõ ra (告白). Để dễ nhớ: tia sáng mặt trời trắng xóa.",
+        "mnemonic": "Tia sáng trên mặt trời (日) trắng xóa = Bạch (白) — trắng, uổng công."
+      }
+    ],
+    "summary": "Trắng trơn như tia sáng trên mặt trời (日) — 白: uổng công, không được gì.",
+    "example": {
+      "hanzi": "他不在家，我白跑了一趟。",
+      "pinyin": "Tā bú zài jiā, wǒ bái pǎole yí tàng.",
+      "meaning": "Anh ấy không có nhà, tôi đi uổng công một chuyến."
+    }
+  },
+  {
+    "id": "b4_6-24",
+    "hanzi": "嫌",
+    "pinyin": "xián",
+    "hanViet": "Hiềm",
+    "meaning": "chê, không ưng",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "嫌",
+        "pinyin": "xián",
+        "structure": "女 (bộ Nữ – phụ nữ) + 兼 (Kiêm – gộp cả hai)",
+        "story": "Bên trái là bộ Nữ (女), bộ hay gặp trong các chữ về tính nết, cảm xúc; bên phải là chữ Kiêm (兼 – gộp cả hai), đọc gần giống *xián* nên mượn âm. Nghĩa xưa là trong lòng không bằng lòng, và cả nghi ngờ. Từ đó 嫌 là chê, không ưng (嫌房間太小). Để dễ nhớ: được cả hai (兼) rồi mà vẫn còn chê.",
+        "mnemonic": "Được cả hai (兼) mà vẫn chê = Hiềm (嫌) — chê, không ưng."
+      }
+    ],
+    "summary": "Được cả hai (兼) mà vẫn chưa bằng lòng — 嫌: chê, không ưng.",
+    "example": {
+      "hanzi": "他嫌這個房間太小。",
+      "pinyin": "Tā xián zhège fángjiān tài xiǎo.",
+      "meaning": "Anh ấy chê căn phòng này quá nhỏ."
+    }
+  },
+  {
+    "id": "b4_6-25",
+    "hanzi": "事前",
+    "pinyin": "shìqián",
+    "hanViet": "Sự Tiền",
+    "meaning": "trước khi việc xảy ra, từ trước",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "事",
+        "pinyin": "shì",
+        "structure": "Hình vẽ bàn tay (⺕) cầm cây cán",
+        "story": "Chữ 事 vẽ một bàn tay (⺕) cầm cây cán có treo đồ vật phía trên, giống chữ Sử (史 – người ghi chép). Tay cầm dụng cụ đi làm phận sự → công việc, rồi mở rộng thành sự việc, chuyện: việc xảy ra (事件), trước khi việc xảy ra (事前).",
+        "mnemonic": "Tay (⺕) cầm cán đi làm phận sự = Sự (事) — việc."
+      },
+      {
+        "char": "前",
+        "pinyin": "qián",
+        "structure": "止 (Chỉ – bàn chân) + 舟 (Chu – thuyền), thêm 刂 về sau",
+        "story": "Dạng cổ là bàn chân (止 – Chỉ) đứng trên con thuyền (舟 – Chu). Trong chữ ngày nay, phần trên là bàn chân viết biến dạng, 月 là thuyền biến dạng, còn bộ Đao (刂) được thêm vào về sau. Chân đứng yên trên thuyền mà thuyền vẫn trôi tới: tiến lên, phía trước, trước. 目前 = trước mắt → hiện tại.",
+        "mnemonic": "Chân (止) đứng trên thuyền (舟) trôi tới = Tiền (前) — phía trước."
+      }
+    ],
+    "summary": "Bàn tay (⺕) cầm cán đi làm việc và bước lên phía trước (前) — 事前: trước khi việc xảy ra, từ trước.",
+    "example": {
+      "hanzi": "事前準備好，就不會緊張了。",
+      "pinyin": "Shìqián zhǔnbèi hǎo, jiù bú huì jǐnzhāng le.",
+      "meaning": "Chuẩn bị trước thì sẽ không căng thẳng nữa."
+    }
+  },
+  {
+    "id": "b4_6-26",
+    "hanzi": "總是",
+    "pinyin": "zǒngshì",
+    "hanViet": "Tổng Thị",
+    "meaning": "luôn luôn",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "總",
+        "pinyin": "zǒng",
+        "structure": "糹 (bộ Mịch – sợi tơ) + 悤 (Thông) · giản thể 总",
+        "story": "Bên trái là bộ Mịch (糹 – sợi tơ), bên phải là chữ Thông (悤, đọc gần giống *zǒng*), chủ yếu để gợi âm. Những sợi tơ rời rạc được gom lại buộc chung một bó → gộp lại, tổng cộng, tóm lại (總而言之 – tóm lại là). Gom hết lại mà tính thì rốt cuộc cũng xong, nên 總算 nghĩa là cuối cùng thì cũng.",
+        "mnemonic": "Sợi tơ (糸) gom buộc một bó = Tổng (總) — gộp lại, tóm lại."
+      },
+      {
+        "char": "是",
+        "pinyin": "shì",
+        "structure": "日 (Nhật – mặt trời) + 正 (Chính – ngay thẳng, viết biến dạng)",
+        "story": "Phía trên là chữ Nhật (日 – mặt trời), phía dưới là chữ Chính (正 – ngay thẳng) viết biến dạng, trông như chữ Sơ (疋) nhưng thật ra là 正. Nghĩa xưa là thẳng, đúng: ngay thẳng như mặt trời giữa trưa. Từ “đúng vậy” mà thành chữ “là”: luôn là thế (總是), thế là (於是).",
+        "mnemonic": "Ngay thẳng (正) dưới mặt trời (日) = Thị (是) — đúng, là."
+      }
+    ],
+    "summary": "Sợi tơ (糹) gom lại một mối và ngay thẳng (正) dưới mặt trời — 總是: luôn luôn.",
+    "example": {
+      "hanzi": "他總是遲到。",
+      "pinyin": "Tā zǒngshì chídào.",
+      "meaning": "Anh ấy luôn luôn đến muộn."
+    }
+  },
+  {
+    "id": "b4_6-27",
+    "hanzi": "西歐",
+    "pinyin": "Xī Ōu",
+    "hanViet": "Tây Âu",
+    "meaning": "Tây Âu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "西",
+        "pinyin": "xī",
+        "structure": "Hình vẽ con chim đậu trên tổ",
+        "story": "Đây là hình vẽ con chim đậu trên tổ (có người xem là hình cái tổ đan). Mặt trời lặn ở phía tây cũng là lúc chim về tổ, nên người xưa mượn chữ này để chỉ phương tây. 西元 là cách tính năm theo phương Tây → Công nguyên.",
+        "mnemonic": "Chim về tổ lúc mặt trời lặn = Tây (西) — phương tây."
+      },
+      {
+        "char": "歐",
+        "pinyin": "ōu",
+        "structure": "區 (Khu – khu vực) + 欠 (bộ Khiếm – há miệng) · giản thể 欧",
+        "story": "Bên phải là bộ Khiếm (欠 – người há miệng), bên trái là chữ Khu (區), đọc gần giống *ōu* nên mượn âm. Nghĩa xưa là nôn ọe. Ngày nay 歐 chủ yếu được chọn vì âm để ghi tên châu Âu (西歐, 北歐, 中歐) và âm “O” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Há miệng (欠) đọc âm “Âu” = Âu (歐) — châu Âu."
+      }
+    ],
+    "summary": "Hướng mặt trời lặn (西) và chữ ghi âm châu Âu (區) — 西歐: Tây Âu.",
+    "example": {
+      "hanzi": "他去西歐旅行了一個月。",
+      "pinyin": "Tā qù Xī Ōu lǚxíngle yí ge yuè.",
+      "meaning": "Anh ấy đi du lịch Tây Âu một tháng."
+    }
+  },
+  {
+    "id": "b4_6-28",
+    "hanzi": "北歐",
+    "pinyin": "Běi Ōu",
+    "hanViet": "Bắc Âu",
+    "meaning": "Bắc Âu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "北",
+        "pinyin": "běi",
+        "structure": "Hình hai người đứng quay lưng vào nhau (nửa phải trông như 匕)",
+        "story": "Chữ 北 là hình hai người đứng quay lưng vào nhau. Nghĩa gốc là quay lưng, trái ngược; nghĩa này nay viết bằng chữ 背. Sau 北 được mượn chỉ hướng bắc. Để dễ nhớ: nhà xưa quay mặt về nam đón nắng, lưng quay về bắc.",
+        "mnemonic": "Hai người quay lưng nhau, lưng quay về phương bắc = Bắc (北) — phía bắc."
+      },
+      {
+        "char": "歐",
+        "pinyin": "ōu",
+        "structure": "區 (Khu – khu vực) + 欠 (bộ Khiếm – há miệng) · giản thể 欧",
+        "story": "Bên phải là bộ Khiếm (欠 – người há miệng), bên trái là chữ Khu (區), đọc gần giống *ōu* nên mượn âm. Nghĩa xưa là nôn ọe. Ngày nay 歐 chủ yếu được chọn vì âm để ghi tên châu Âu (西歐, 北歐, 中歐) và âm “O” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Há miệng (欠) đọc âm “Âu” = Âu (歐) — châu Âu."
+      }
+    ],
+    "summary": "Hai người đứng quay lưng vào nhau (北), lưng hướng về phương bắc, và chữ ghi âm châu Âu (區) — 北歐: Bắc Âu.",
+    "example": {
+      "hanzi": "北歐的冬天很冷。",
+      "pinyin": "Běi Ōu de dōngtiān hěn lěng.",
+      "meaning": "Mùa đông ở Bắc Âu rất lạnh."
+    }
+  },
+  {
+    "id": "b4_6-29",
+    "hanzi": "中歐",
+    "pinyin": "Zhōng Ōu",
+    "hanViet": "Trung Âu",
+    "meaning": "Trung Âu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "中",
+        "pinyin": "zhōng",
+        "structure": "Hình nét dọc xuyên giữa ô vuông (口)",
+        "story": "Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.",
+        "mnemonic": "Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong."
+      },
+      {
+        "char": "歐",
+        "pinyin": "ōu",
+        "structure": "區 (Khu – khu vực) + 欠 (bộ Khiếm – há miệng) · giản thể 欧",
+        "story": "Bên phải là bộ Khiếm (欠 – người há miệng), bên trái là chữ Khu (區), đọc gần giống *ōu* nên mượn âm. Nghĩa xưa là nôn ọe. Ngày nay 歐 chủ yếu được chọn vì âm để ghi tên châu Âu (西歐, 北歐, 中歐) và âm “O” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Há miệng (欠) đọc âm “Âu” = Âu (歐) — châu Âu."
+      }
+    ],
+    "summary": "Nét dọc xuyên chính giữa ô vuông (口) và chữ ghi âm châu Âu (區) — 中歐: Trung Âu.",
+    "example": {
+      "hanzi": "他明年要去中歐念書。",
+      "pinyin": "Tā míngnián yào qù Zhōng Ōu niànshū.",
+      "meaning": "Năm sau anh ấy sẽ đi Trung Âu du học."
+    }
+  },
+  {
+    "id": "b4_6-30",
+    "hanzi": "澳洲",
+    "pinyin": "Àozhōu",
+    "hanViet": "Úc Châu",
+    "meaning": "nước Úc, châu Úc",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "澳",
+        "pinyin": "ào",
+        "structure": "氵 (bộ Thủy – nước) + 奧 (Áo – sâu kín)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Áo (奧 – sâu kín), đọc giống hệt *ào* nên mượn âm. Nghĩa xưa là chỗ bờ nước lõm sâu vào trong, như cái vịnh. Ngày nay 澳 chủ yếu được chọn vì âm để ghi tên nước Úc (澳洲, 澳大利亞).",
+        "mnemonic": "Nước (氵) lõm sâu (奧) vào bờ = Úc (澳) — vịnh; nước Úc."
+      },
+      {
+        "char": "洲",
+        "pinyin": "zhōu",
+        "structure": "氵 (bộ Thủy – nước) + 州 (Châu – cồn đất)",
+        "story": "Bên phải là chữ Châu (州), vốn là hình dòng sông có cồn đất nổi ở giữa, đọc giống hệt *zhōu*; bên trái thêm bộ Thủy (氵 – nước). Nghĩa gốc là bãi đất giữa nước, người ở được. Từ cồn đất giữa sông mà mở rộng thành vùng đất lớn giữa biển: châu lục (澳洲, 南美洲).",
+        "mnemonic": "Cồn đất (州) nổi giữa nước (氵) = Châu (洲) — châu lục."
+      }
+    ],
+    "summary": "Vịnh nước sâu (奧) và vùng đất giữa biển (州) — 澳洲: nước Úc, châu Úc.",
+    "example": {
+      "hanzi": "我哥哥在澳洲工作。",
+      "pinyin": "Wǒ gēge zài Àozhōu gōngzuò.",
+      "meaning": "Anh trai tôi làm việc ở Úc."
+    }
+  },
+  {
+    "id": "b4_6-31",
+    "hanzi": "南美洲",
+    "pinyin": "Nán Měizhōu",
+    "hanViet": "Nam Mỹ Châu",
+    "meaning": "Nam Mỹ",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "南",
+        "pinyin": "nán",
+        "structure": "Hình vẽ chưa rõ gốc; phía trên giống 十",
+        "story": "Chữ 南 vẽ gì thì đến nay vẫn chưa rõ; sách xưa giảng là cây cỏ đến phương nam thì cành lá sum suê. Nghĩa dùng từ rất sớm là hướng nam (南美洲 – Nam Mỹ). Để dễ nhớ, hãy hình dung một mái nhà có cây xanh mọc sum suê nhờ nắng ấm phương nam.",
+        "mnemonic": "Cây cỏ sum suê nhờ nắng ấm = Nam (南) — phía nam."
+      },
+      {
+        "char": "美",
+        "pinyin": "měi",
+        "structure": "羊 (Dương – con cừu) + 大 (Đại – to lớn)",
+        "story": "Trên là chữ Dương (羊 – con cừu), dưới là chữ Đại (大 – to lớn). Người xưa cho rằng con cừu béo tốt, to lớn thì thịt ngon, dùng làm lễ vật rất trang trọng → tốt đẹp, đẹp đẽ. Trong 十全十美, 美 là đẹp, hoàn mỹ, không chê vào đâu được.",
+        "mnemonic": "Con cừu (羊) béo to (大) = Mỹ (美) — đẹp đẽ."
+      },
+      {
+        "char": "洲",
+        "pinyin": "zhōu",
+        "structure": "氵 (bộ Thủy – nước) + 州 (Châu – cồn đất)",
+        "story": "Bên phải là chữ Châu (州), vốn là hình dòng sông có cồn đất nổi ở giữa, đọc giống hệt *zhōu*; bên trái thêm bộ Thủy (氵 – nước). Nghĩa gốc là bãi đất giữa nước, người ở được. Từ cồn đất giữa sông mà mở rộng thành vùng đất lớn giữa biển: châu lục (澳洲, 南美洲).",
+        "mnemonic": "Cồn đất (州) nổi giữa nước (氵) = Châu (洲) — châu lục."
+      }
+    ],
+    "summary": "Phương nam (南), con cừu (羊) béo to và vùng đất giữa biển (州) — 南美洲: Nam Mỹ.",
+    "example": {
+      "hanzi": "南美洲離台灣很遠。",
+      "pinyin": "Nán Měizhōu lí Táiwān hěn yuǎn.",
+      "meaning": "Nam Mỹ cách Đài Loan rất xa."
+    }
+  },
+  {
+    "id": "b4_6-32",
+    "hanzi": "地球科學",
+    "pinyin": "dìqiú kēxué",
+    "hanViet": "Địa Cầu Khoa Học",
+    "meaning": "khoa học trái đất",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "structure": "王 (bộ Ngọc – viên ngọc) + 求 (Cầu – tìm, xin)",
+        "story": "Bên trái trông như chữ Vương (王) nhưng thật ra là bộ Ngọc (viên ngọc), bên phải là chữ Cầu (求), đọc giống *qiú* nên mượn âm. Nghĩa xưa là một thứ ngọc đẹp; về sau chữ dùng cho vật tròn: quả cầu, quả bóng, rồi trái đất tròn (地球 – trái đất, 全球 – toàn cầu). Để dễ nhớ, hãy hình dung viên ngọc được mài tròn như quả cầu.",
+        "mnemonic": "Ngọc (王) mài tròn thành quả cầu = Cầu (球) — quả cầu, quả bóng."
+      },
+      {
+        "char": "科",
+        "pinyin": "kē",
+        "structure": "禾 (bộ Hòa – lúa) + 斗 (Đấu – cái đấu)",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Đấu (斗 – cái đấu để đong). Đong lúa bằng đấu để chia loại, xếp hạng → loại, môn, ngành (科學 – khoa học).",
+        "mnemonic": "Đong lúa (禾) bằng đấu (斗) chia hạng = Khoa (科) — khoa, môn."
+      },
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      }
+    ],
+    "summary": "Đất (土) tròn như viên ngọc (王) mài thành quả cầu, lúa (禾) đong theo hạng và đứa trẻ (子) đi học — 地球科學: khoa học trái đất.",
+    "example": {
+      "hanzi": "他在大學念地球科學。",
+      "pinyin": "Tā zài dàxué niàn dìqiú kēxué.",
+      "meaning": "Anh ấy học khoa học trái đất ở đại học."
+    }
+  },
+  {
+    "id": "b4_6-33",
+    "hanzi": "菲律賓",
+    "pinyin": "Fēilǜbīn",
+    "hanViet": "Phi Luật Tân",
+    "meaning": "Philippines",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "菲",
+        "pinyin": "fēi",
+        "structure": "艹 (bộ Thảo – cỏ) + 非 (Phi – không phải)",
+        "story": "Phía trên là bộ Thảo (艹 – cỏ), phía dưới là chữ Phi (非), đọc giống hệt *fēi* nên mượn âm. Nghĩa xưa là tên một loại rau. Trong 菲律賓, 菲 chỉ được chọn vì âm để ghi chữ “Phi” trong tên Philippines.",
+        "mnemonic": "Cỏ (艹) đọc âm Phi (非) = Phi (菲) — chữ đầu tên Philippines."
+      },
+      {
+        "char": "律",
+        "pinyin": "lǜ",
+        "structure": "彳 (bộ Xích – bước đi) + 聿 (Duật – cây bút)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi), bên phải là chữ Duật (聿 – tay cầm cây bút), đọc gần giống *lǜ* nên mượn âm. Nghĩa là phép tắc chung cho mọi người: luật lệ. Trong 菲律賓, 律 chỉ được chọn vì âm để ghi chữ “li” trong tên Philippines.",
+        "mnemonic": "Bước đi (彳) theo điều bút (聿) đã viết = Luật (律) — luật lệ."
+      },
+      {
+        "char": "賓",
+        "pinyin": "bīn",
+        "structure": "宀 (mái nhà) + 丏 + 貝 (bộ Bối – của quý) · giản thể 宾",
+        "story": "Phía trên là mái nhà (宀), phía dưới là bộ Bối (貝 – vỏ sò, của quý); phần giữa cùng mái nhà gợi âm *bīn*. Nghĩa là người được kính trọng, tức là khách (賓客). Để dễ nhớ: khách mang quà quý (貝) đến nhà (宀). Trong 菲律賓, 賓 được chọn vì âm để ghi chữ “pin”.",
+        "mnemonic": "Khách mang quà quý (貝) đến nhà (宀) = Tân (賓) — khách."
+      }
+    ],
+    "summary": "Cỏ (艹), bước đi (彳) và quà quý (貝) ghép âm lại — 菲律賓: Philippines.",
+    "example": {
+      "hanzi": "菲律賓離台灣很近。",
+      "pinyin": "Fēilǜbīn lí Táiwān hěn jìn.",
+      "meaning": "Philippines rất gần Đài Loan."
+    }
+  },
+  {
+    "id": "b4_6-34",
+    "hanzi": "天搖地動",
+    "pinyin": "tiānyáo dìdòng",
+    "hanViet": "Thiên Dao Địa Động",
+    "meaning": "trời rung đất chuyển",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "structure": "大 (người dang tay) + nét ngang trên đầu",
+        "story": "Phía dưới là chữ Đại (大 – người dang rộng tay), trên đỉnh đầu vẽ thêm một nét ngang. Khoảng không vô tận phía trên đầu người chính là bầu trời. Từ trời mà ra nghĩa “ngày”; còn 聊天 là nói chuyện trên trời dưới đất — tán gẫu đủ thứ (聊天室 – phòng chat).",
+        "mnemonic": "Khoảng không trên đầu người (大) = Thiên (天) — trời."
+      },
+      {
+        "char": "搖",
+        "pinyin": "yáo",
+        "structure": "扌 (bộ Thủ – tay) + 䍃 (Dao) · giản thể 摇",
+        "story": "Bên trái là bộ Thủ (扌, bàn tay) cho nghĩa; bên phải là chữ Dao (䍃, *yáo*) cho âm, đọc y hệt *yáo*. Tay lắc qua lắc lại → lay, lắc (搖頭 - lắc đầu). 搖滾 là cách dịch nghĩa “rock and roll”: 搖 ứng với “rock”, lắc lư.",
+        "mnemonic": "Tay (扌) lắc lư, âm Dao (䍃) = Dao (搖) — lắc, lay động."
+      },
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "動",
+        "pinyin": "dòng",
+        "structure": "重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动",
+        "story": "Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).",
+        "mnemonic": "Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động."
+      }
+    ],
+    "summary": "Bầu trời trên đầu người (大) lắc lư như bị tay (扌) lay và mặt đất (土) dùng sức (力) chuyển động — 天搖地動: trời rung đất chuyển.",
+    "example": {
+      "hanzi": "地震來了，一陣天搖地動。",
+      "pinyin": "Dìzhèn lái le, yí zhèn tiānyáo dìdòng.",
+      "meaning": "Động đất đến, trời rung đất chuyển."
+    }
+  },
+  {
+    "id": "b4_6-35",
+    "hanzi": "壓死",
+    "pinyin": "yāsǐ",
+    "hanViet": "Áp Tử",
+    "meaning": "đè chết",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "壓",
+        "pinyin": "yā",
+        "structure": "厭 (Yếm – đè ép) + 土 (đất) · giản thể 压",
+        "story": "Dưới là bộ Thổ (土 – đất), trên là chữ Yếm (厭 – đè, ép), đọc *yàn*, gợi âm *yā*. Hãy hình dung khối đất nặng đè ép mọi thứ bên dưới cho sụp xuống → đè, ép. 壓力 là sức (力) đè ép (壓), tức áp lực.",
+        "mnemonic": "Đất (土) bị đè ép xuống (厭) = Áp (壓) — đè ép."
+      },
+      {
+        "char": "死",
+        "pinyin": "sǐ",
+        "structure": "歹 (bộ Ngạt – xương tàn) + 匕 (vốn là 人 – người)",
+        "story": "Bên trái là bộ Ngạt (歹 - xương tàn), bên phải trông như chữ Chủy (匕) nhưng thật ra là một người (人). Hình vẽ cổ là người cúi bên đống xương tàn → chết, lìa đời. Trong khẩu ngữ, 死 còn dùng để nhấn mạnh mức độ hoặc sự chắc chắn (死定了 - chết chắc rồi).",
+        "mnemonic": "Người (人) cúi bên xương tàn (歹) = Tử (死) — chết."
+      }
+    ],
+    "summary": "Đất (土) đè xuống và xương tàn (歹) — 壓死: đè chết.",
+    "example": {
+      "hanzi": "地震的時候，很多人被壓死了。",
+      "pinyin": "Dìzhèn de shíhou, hěn duō rén bèi yāsǐ le.",
+      "meaning": "Lúc động đất, nhiều người bị đè chết."
+    }
+  },
+  {
+    "id": "b4_6-36",
+    "hanzi": "災情慘重",
+    "pinyin": "zāiqíng cǎnzhòng",
+    "hanViet": "Tai Tình Thảm Trọng",
+    "meaning": "tình hình thiên tai rất nghiêm trọng",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      },
+      {
+        "char": "情",
+        "pinyin": "qíng",
+        "structure": "忄 (bộ Tâm – lòng) + 青 (Thanh)",
+        "story": "Bên trái là bộ Tâm (忄 – lòng), bên phải là chữ Thanh (青 – màu xanh, đọc gần giống *qíng*). Lòng người tươi xanh như cỏ non mới mọc — đó là tình cảm, cảm xúc. Vì thế có 感情 (tình cảm), 心情 (tâm trạng), 愛情片 (phim tình cảm).",
+        "mnemonic": "Lòng (忄) xanh tươi (青) = Tình (情) — tình cảm."
+      },
+      {
+        "char": "慘",
+        "pinyin": "cǎn",
+        "structure": "忄 (bộ Tâm – lòng) + 參 (Tham) · giản thể 惨",
+        "story": "Bên trái là bộ Tâm đứng (忄 – lòng), bên phải là chữ Tham (參), đọc gần giống *cǎn* nên mượn âm. Nghĩa xưa là độc ác, đau đớn. Từ đó 慘 là thảm, thê thảm, khiến lòng (忄) đau xót: thiệt hại thảm khốc (慘重).",
+        "mnemonic": "Lòng (忄) đau xót = Thảm (慘) — thê thảm."
+      },
+      {
+        "char": "重",
+        "pinyin": "zhòng",
+        "structure": "人 (người) + 東 (Đông – bao hàng) + 土 (đất)",
+        "story": "Xưa chữ này vẽ một người đứng trên đất, lưng đeo một bao hàng buộc hai đầu; bao ấy viết giống chữ Đông (東), đọc gần giống *zhòng* nên gợi âm. Người đeo bao nặng → nặng. Từ đó ra nghĩa nặng nề, nghiêm trọng (慘重 – thiệt hại nặng nề). Đọc *chóng* thì nghĩa là lặp lại.",
+        "mnemonic": "Người đeo bao hàng (東) trên lưng = Trọng (重) — nặng."
+      }
+    ],
+    "summary": "Lũ lụt và lửa (火), lòng (忄) đau xót vì gánh (東) quá nặng — 災情慘重: tình hình thiên tai rất nghiêm trọng.",
+    "example": {
+      "hanzi": "這次颱風災情慘重。",
+      "pinyin": "Zhè cì táifēng zāiqíng cǎnzhòng.",
+      "meaning": "Cơn bão lần này gây thiệt hại nặng nề."
+    }
+  },
+  {
+    "id": "b4_6-37",
+    "hanzi": "東半部",
+    "pinyin": "dōngbànbù",
+    "hanViet": "Đông Bán Bộ",
+    "meaning": "nửa phía đông",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "東",
+        "pinyin": "dōng",
+        "structure": "Hình vẽ cái túi buộc hai đầu · giản thể 东",
+        "story": "Hình cổ của 東 vẽ một cái túi buộc chặt hai đầu, giữa là bụng túi; về sau chữ được mượn âm để chỉ phương đông. Nguồn gốc này còn tranh cãi. Để dễ nhớ, có cách giải xưa: mặt trời (日) mọc lên sau rặng cây (木) ở phía đông. Vì thế 東 là phía đông, như trong tên Đài Đông (台東).",
+        "mnemonic": "Mặt trời (日) mọc sau cây (木) = Đông (東) — phía đông."
+      },
+      {
+        "char": "半",
+        "pinyin": "bàn",
+        "structure": "八 (Bát – chia ra) + 牛 (Ngưu – con bò)",
+        "story": "Phía trên là chữ Bát (八 – hai nét tách ra, chỉ việc chia), phía dưới là chữ Ngưu (牛 – con bò). Con bò là vật lớn, dễ xẻ ra làm đôi: chia (八) con bò (牛) thành hai phần bằng nhau → một nửa (東半部 – nửa phía đông).",
+        "mnemonic": "Chia (八) con bò (牛) làm đôi = Bán (半) — một nửa."
+      },
+      {
+        "char": "部",
+        "pinyin": "bù",
+        "structure": "咅 (Phẫu) + 阝 (bộ Ấp – vùng đất)",
+        "story": "Bên phải là bộ Ấp (阝 – vùng đất, thành ấp), bên trái là chữ Phẫu (咅), phần gợi âm. Gốc xưa là tên một vùng đất; nghĩa “phần được chia ra” thường được giải là mượn từ 剖 (bổ ra), chữ có cùng phần âm. Để dễ nhớ: vùng đất bị bổ ra từng phần — bộ phận, phòng ban (部門), rồi một bộ phim trọn vẹn (一部電影).",
+        "mnemonic": "Vùng đất (阝) được chia ra = Bộ (部) — bộ phận, bộ (phim)."
+      }
+    ],
+    "summary": "Mặt trời mọc sau cây (木), con bò (牛) xẻ làm đôi và vùng đất (阝) được chia ra — 東半部: nửa phía đông.",
+    "example": {
+      "hanzi": "台灣東半部的風景很美。",
+      "pinyin": "Táiwān dōngbànbù de fēngjǐng hěn měi.",
+      "meaning": "Phong cảnh nửa phía đông Đài Loan rất đẹp."
+    }
+  },
+  {
+    "id": "b4_6-38",
+    "hanzi": "地震帶",
+    "pinyin": "dìzhèndài",
+    "hanViet": "Địa Chấn Đới",
+    "meaning": "vành đai động đất",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "地",
+        "pinyin": "dì",
+        "structure": "土 (bộ Thổ – đất) + 也 (Dã)",
+        "story": "Bên trái là bộ Thổ (土 - đất), cho nghĩa; bên phải là chữ Dã (也 - “cũng”, đọc *yě*), chỉ mượn để ghi âm. Người xưa kể khi trời đất mới tách, phần nhẹ trong bay lên thành trời, phần nặng đục lắng xuống thành đất. Đất nằm dưới chân → mặt đất, vùng đất, nơi chốn (地理 - địa lý, 地標 - cột mốc của một nơi).",
+        "mnemonic": "Đất (土) mang âm Dã (也) = Địa (地) — đất, nơi chốn."
+      },
+      {
+        "char": "震",
+        "pinyin": "zhèn",
+        "structure": "雨 (bộ Vũ – mưa) + 辰 (Thần)",
+        "story": "Phía trên là bộ Vũ (雨 – mưa, chỉ chuyện trời đất), phía dưới là chữ Thần (辰), đọc gần giống *zhèn* nên mượn âm. Nghĩa xưa là sấm sét: trong cơn mưa giông, tiếng sét nổ làm mọi thứ rung lên. Từ đó 震 là rung mạnh, chấn động: đất rung là động đất (地震), lòng người rung lên vì tin dữ là sửng sốt (震驚).",
+        "mnemonic": "Mưa giông (雨) sấm nổ rung trời = Chấn (震) — rung chuyển."
+      },
+      {
+        "char": "帶",
+        "pinyin": "dài",
+        "structure": "Hình dây đai có đồ đeo + 巾 (bộ Cân – tấm vải) · giản thể 带",
+        "story": "Phía trên là hình sợi dây thắt lưng có treo đồ đeo, phía dưới là bộ Cân (巾 – tấm vải), vì đai thì phải có vải buông xuống. Nghĩa gốc là thắt lưng; từ dải dài vòng quanh mà ra nghĩa dải, vành đai (地震帶), và vì đồ đeo theo người nên còn có nghĩa mang theo.",
+        "mnemonic": "Dây đai bằng vải (巾) đeo quanh người = Đới (帶) — dải, vành đai."
+      }
+    ],
+    "summary": "Đất rung như sấm giữa mưa (雨) theo một dải vải (巾) dài — 地震帶: vành đai động đất.",
+    "example": {
+      "hanzi": "台灣在地震帶上。",
+      "pinyin": "Táiwān zài dìzhèndài shàng.",
+      "meaning": "Đài Loan nằm trên vành đai động đất."
+    }
+  },
+  {
+    "id": "b4_6-39",
+    "hanzi": "救生包",
+    "pinyin": "jiùshēngbāo",
+    "hanViet": "Cứu Sinh Bao",
+    "meaning": "túi cứu sinh",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "救",
+        "pinyin": "jiù",
+        "structure": "求 (Cầu – xin) + 攵 (bộ Phộc – tay cầm gậy)",
+        "story": "Bên trái là chữ Cầu (求 – xin, cầu khẩn), đọc gần giống *jiù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm gậy, chỉ việc ra tay). Nghĩa xưa là ngăn lại, chặn tai họa. Có người cầu (求) cứu thì ra tay (攵) ngăn họa → cứu giúp (救生包, 救援, 救災).",
+        "mnemonic": "Nghe tiếng cầu (求) xin liền ra tay (攵) = Cứu (救) — cứu giúp."
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ mầm cây (屮) nhú lên mặt đất (一)",
+        "story": "Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.",
+        "mnemonic": "Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống."
+      },
+      {
+        "char": "包",
+        "pinyin": "bāo",
+        "structure": "勹 (Bao – vòng tay ôm) + 巳 (Tị – thai nhi)",
+        "story": "Bên ngoài là bộ Bao (勹 – vòng tay ôm lấy), bên trong là chữ Tị (巳), ở đây là hình thai nhi chưa thành hình. Xưa chữ này vẽ đứa bé được bọc trong bụng mẹ. Từ “bọc lại” mà ra nghĩa gói, bọc, rồi cái túi, cái gói (救生包 – túi cứu sinh).",
+        "mnemonic": "Vòng tay (勹) bọc lấy thai nhi (巳) = Bao (包) — bọc, túi."
+      }
+    ],
+    "summary": "Ra tay (攵) cứu, cây mọc lên (生) và vòng bọc (勹) lại thành túi — 救生包: túi cứu sinh.",
+    "example": {
+      "hanzi": "家裡應該準備一個救生包。",
+      "pinyin": "Jiā lǐ yīnggāi zhǔnbèi yí ge jiùshēngbāo.",
+      "meaning": "Trong nhà nên chuẩn bị một túi cứu sinh."
+    }
+  },
+  {
+    "id": "b4_6-40",
+    "hanzi": "有備無患",
+    "pinyin": "yǒubèi wúhuàn",
+    "hanViet": "Hữu Bị Vô Hoạn",
+    "meaning": "có chuẩn bị thì không lo",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "有",
+        "pinyin": "yǒu",
+        "structure": "又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt)",
+        "story": "Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).",
+        "mnemonic": "Tay (又) cầm miếng thịt (月) = Hữu (有) — có."
+      },
+      {
+        "char": "備",
+        "pinyin": "bèi",
+        "structure": "亻 (Nhân – người) + 𤰈 (ống tên) · giản thể 备",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là hình ống đựng tên cắm đầy mũi tên (𤰈), đọc giống hệt *bèi*. Người đeo sẵn ống tên đầy là đã chuẩn bị, đầy đủ (準備). 責備 vốn là đòi hỏi (責) cho đầy đủ trọn vẹn (備), tức bắt lỗi, trách móc.",
+        "mnemonic": "Người (亻) đeo sẵn ống tên đầy (𤰈) = Bị (備) — đầy đủ, sẵn sàng."
+      },
+      {
+        "char": "無",
+        "pinyin": "wú",
+        "structure": "Hình vẽ người cầm tua múa · giản thể 无",
+        "story": "Chữ cổ vẽ một người dang tay cầm tua để múa — đây là chữ gốc của 舞 (múa). Bốn chấm dưới trông như bộ Hỏa (灬) nhưng thật ra là nét còn lại của hình người múa. Hình này bị mượn âm để ghi nghĩa “không có”, nên người ta thêm chân thành 舞 để giữ nghĩa múa. Để dễ nhớ: múa xong là tan biến, chẳng còn gì → không, vô (無形中).",
+        "mnemonic": "Người múa tua (無) múa xong là tan biến = Vô (無) — không có."
+      },
+      {
+        "char": "患",
+        "pinyin": "huàn",
+        "structure": "串 (Xuyến – xâu lại) + 心 (bộ Tâm – lòng)",
+        "story": "Phía dưới là bộ Tâm (心 – lòng), phía trên là chữ Xuyến (串 – xâu lại), đọc gần giống *huàn* nên mượn âm. Nghĩa xưa là lo âu; từ lo âu mà ra nghĩa điều đáng lo, tai họa (hoạn nạn). Để dễ nhớ: bao nỗi lo xâu (串) thành chuỗi đè lên lòng (心).",
+        "mnemonic": "Nỗi lo xâu (串) thành chuỗi trong lòng (心) = Hoạn (患) — lo, họa."
+      }
+    ],
+    "summary": "Tay cầm thịt (月) có sẵn, người (亻) chuẩn bị đủ, chẳng (無) còn nỗi lo đè lên lòng (心) — 有備無患: có chuẩn bị thì không lo.",
+    "example": {
+      "hanzi": "先準備好救生包，有備無患。",
+      "pinyin": "Xiān zhǔnbèi hǎo jiùshēngbāo, yǒubèi wúhuàn.",
+      "meaning": "Chuẩn bị sẵn túi cứu sinh trước, có chuẩn bị thì khỏi lo."
+    }
+  },
+  {
+    "id": "b4_6-41",
+    "hanzi": "如何",
+    "pinyin": "rúhé",
+    "hanViet": "Như Hà",
+    "meaning": "làm sao, như thế nào",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "如",
+        "pinyin": "rú",
+        "structure": "女 (Nữ – cô gái) + 口 (Khẩu – lời nói)",
+        "story": "Bên trái là bộ Nữ (女 – người con gái), bên phải là bộ Khẩu (口 – miệng, lời nói). Theo cách giải xưa, cô gái làm theo lời dặn, nên 如 là theo, rồi giống như. Từ “giống như” mà có cách nêu ví dụ (例如, 譬如說 – ví dụ như là) và vừa đúng như ý muốn (如意).",
+        "mnemonic": "Cô gái (女) làm theo lời (口) = Như (如) — theo, giống như."
+      },
+      {
+        "char": "何",
+        "pinyin": "hé",
+        "structure": "亻 (bộ Nhân – người) + 可 (Khả – có thể)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Khả (可), đọc gần giống *hé* nên mượn âm. Nghĩa xưa là người gánh vác (nay viết 荷). Về sau 何 được mượn làm từ hỏi “gì, sao, nào” (如何 – làm sao), và cũng là họ Hà (何清源).",
+        "mnemonic": "Người (亻) hỏi có thể (可) làm sao = Hà (何) — gì, sao."
+      }
+    ],
+    "summary": "Người nữ (女) nói theo và người (亻) hỏi có thể (可) không — 如何: làm sao, như thế nào.",
+    "example": {
+      "hanzi": "你知道如何用這台機器嗎？",
+      "pinyin": "Nǐ zhīdào rúhé yòng zhè tái jīqì ma?",
+      "meaning": "Bạn có biết cách dùng cái máy này không?"
+    }
+  },
+  {
+    "id": "b4_6-42",
+    "hanzi": "逃生",
+    "pinyin": "táoshēng",
+    "hanViet": "Đào Sinh",
+    "meaning": "thoát thân, thoát nạn",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "逃",
+        "pinyin": "táo",
+        "structure": "辶 (bộ Sước – bước đi) + 兆 (Triệu – điềm)",
+        "story": "Bộ Sước (辶 – bước đi) ôm bên dưới, chữ Triệu (兆 – điềm báo) ở trên, đọc gần giống *táo* nên gợi âm. Nghĩa là chạy trốn, bỏ đi. Để dễ nhớ, hãy hình dung thấy điềm (兆) chẳng lành thì vội bước (辶) đi → chạy trốn (逃生 – thoát nạn, 逃離 – chạy khỏi), né tránh (逃避).",
+        "mnemonic": "Thấy điềm (兆) xấu là bước (辶) chạy = Đào (逃) — chạy trốn."
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ mầm cây (屮) nhú lên mặt đất (一)",
+        "story": "Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.",
+        "mnemonic": "Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống."
+      }
+    ],
+    "summary": "Bước đi (辶) chạy trốn để mầm sống (生) còn lại — 逃生: thoát thân, thoát nạn.",
+    "example": {
+      "hanzi": "大樓裡要有逃生的路。",
+      "pinyin": "Dàlóu lǐ yào yǒu táoshēng de lù.",
+      "meaning": "Trong tòa nhà phải có lối thoát hiểm."
+    }
+  },
+  {
+    "id": "b4_6-43",
+    "hanzi": "發達",
+    "pinyin": "fādá",
+    "hanViet": "Phát Đạt",
+    "meaning": "phát triển",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "發",
+        "pinyin": "fā",
+        "structure": "弓 (bộ Cung – cây cung) + 癹 (Bát – hai chân giẫm) · giản thể 发",
+        "story": "Phía dưới bên trái là bộ Cung (弓 – cây cung), phần còn lại là chữ Bát (癹 – hai bàn chân giẫm), dùng để gợi âm. Nghĩa gốc là bắn tên ra; từ “bắn ra” mà có phát ra, nảy nở, lớn mạnh lên: 發展 (phát triển), 發達 (phát đạt), 發財 (làm ra của, phát tài).",
+        "mnemonic": "Giương cung (弓) bắn tên vụt ra = Phát (發) — bắn ra, phát ra."
+      },
+      {
+        "char": "達",
+        "pinyin": "dá",
+        "structure": "辶 (bộ Sước – bước đi) + 羍 (Đạt – cừu non) · giản thể 达",
+        "story": "Bộ Sước (辶 – bước đi) ôm lấy chữ Đạt cổ (羍 – con cừu non), đọc giống hệt *dá* nên mượn âm. Phần bên trong trông như chữ Hạnh (幸) nhưng thật ra là 羍. Nghĩa xưa là đường đi thông suốt, không vướng ai. Từ “đi thông tới nơi” mà ra nghĩa đạt tới, thông suốt, phát triển (發達).",
+        "mnemonic": "Bước đi (辶) thông suốt tới nơi = Đạt (達) — tới, thông suốt."
+      }
+    ],
+    "summary": "Bắn tên (弓) ra và bước đi (辶) thông suốt tới nơi — 發達: phát triển.",
+    "example": {
+      "hanzi": "這個城市的交通很發達。",
+      "pinyin": "Zhège chéngshì de jiāotōng hěn fādá.",
+      "meaning": "Giao thông ở thành phố này rất phát triển."
+    }
+  },
+  {
+    "id": "b4_6-44",
+    "hanzi": "天災",
+    "pinyin": "tiānzāi",
+    "hanViet": "Thiên Tai",
+    "meaning": "thiên tai",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "structure": "大 (người dang tay) + nét ngang trên đầu",
+        "story": "Phía dưới là chữ Đại (大 – người dang rộng tay), trên đỉnh đầu vẽ thêm một nét ngang. Khoảng không vô tận phía trên đầu người chính là bầu trời. Từ trời mà ra nghĩa “ngày”; còn 聊天 là nói chuyện trên trời dưới đất — tán gẫu đủ thứ (聊天室 – phòng chat).",
+        "mnemonic": "Khoảng không trên đầu người (大) = Thiên (天) — trời."
+      },
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      }
+    ],
+    "summary": "Khoảng trời trên đầu người (大) giáng xuống lửa (火) cháy — 天災: thiên tai.",
+    "example": {
+      "hanzi": "地震和颱風都是天災。",
+      "pinyin": "Dìzhèn hé táifēng dōu shì tiānzāi.",
+      "meaning": "Động đất và bão đều là thiên tai."
+    }
+  },
+  {
+    "id": "b4_6-45",
+    "hanzi": "災害",
+    "pinyin": "zāihài",
+    "hanViet": "Tai Hại",
+    "meaning": "tai họa, thiệt hại do thiên tai",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      },
+      {
+        "char": "害",
+        "pinyin": "hài",
+        "structure": "宀 (mái nhà) + 丯 (Giới – cỏ rối) + 口 (miệng)",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là bộ Khẩu (口 – miệng, lời nói), xen giữa là chữ Giới (丯 – cỏ mọc rối), phần gợi âm. Lời nói rối như cỏ dưới mái nhà — lời hại người khởi từ trong nhà — nên 害 là gây hại, tổn thương. 厲害 là dữ dội tới mức gây hại, rồi thành ghê gớm, giỏi.",
+        "mnemonic": "Lời (口) rối như cỏ (丯) trong nhà (宀) = Hại (害) — tổn hại."
+      }
+    ],
+    "summary": "Lửa (火) cháy và điều rối rắm (丯) trong nhà (宀) — 災害: tai họa, thiệt hại do thiên tai.",
+    "example": {
+      "hanzi": "這次大雨造成了很大的災害。",
+      "pinyin": "Zhè cì dà yǔ zàochéngle hěn dà de zāihài.",
+      "meaning": "Trận mưa lớn lần này đã gây ra thiệt hại lớn."
+    }
+  },
+  {
+    "id": "b4_6-46",
+    "hanzi": "程度",
+    "pinyin": "chéngdù",
+    "hanViet": "Trình Độ",
+    "meaning": "mức độ, trình độ",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "程",
+        "pinyin": "chéng",
+        "structure": "禾 (bộ Hòa – cây lúa) + 呈 (Trình – trình ra)",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Trình (呈 – trình ra), đọc gần giống *chéng* nên mượn âm. Xưa 程 là tên một đơn vị đo rất nhỏ, rồi thành mức chuẩn, khuôn phép, quy trình. Đo xem đã đến mức nào thì gọi là 程度 (mức độ, trình độ). Để dễ nhớ: đong lúa (禾) xem đã đến mức nào.",
+        "mnemonic": "Lấy hạt lúa (禾) làm mức đo trình (呈) ra = Trình (程) — mức, chuẩn."
+      },
+      {
+        "char": "度",
+        "pinyin": "dù",
+        "structure": "庶 (Thứ, viết gọn) + 又 (Hựu – bàn tay)",
+        "story": "Dưới là chữ Hựu (又 – bàn tay), trên là chữ Thứ (庶) viết gọn, gợi âm *shù* → *dù*. Người xưa đo bằng bàn tay, bằng gang tay → đo lường, mức độ, phép tắc. Vượt quá mức là quá độ (過度); độ của một góc, cách nhìn là góc độ (角度).",
+        "mnemonic": "Bàn tay (又) đo từng gang = Độ (度) — đo, mức độ."
+      }
+    ],
+    "summary": "Hạt lúa (禾) làm mức chuẩn và bàn tay (又) đo từng gang — 程度: mức độ, trình độ.",
+    "example": {
+      "hanzi": "他的中文程度很高。",
+      "pinyin": "Tā de Zhōngwén chéngdù hěn gāo.",
+      "meaning": "Trình độ tiếng Trung của anh ấy rất cao."
+    }
+  },
+  {
+    "id": "b4_6-47",
+    "hanzi": "首先",
+    "pinyin": "shǒuxiān",
+    "hanViet": "Thủ Tiên",
+    "meaning": "trước hết, đầu tiên",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "首",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ cái đầu: tóc (丷) trên, mặt (自) dưới",
+        "story": "Cả chữ là hình vẽ cái đầu: mấy nét trên cùng là tóc, phần dưới trông như chữ Tự (自 – cái mũi) là khuôn mặt. Đầu ở trên cùng cơ thể, nên 首 nghĩa là đầu, rồi đứng đầu, thứ nhất: 首先 (trước hết), 首度 (lần đầu tiên), 首要之務 (việc hàng đầu).",
+        "mnemonic": "Mái tóc (丷) trên khuôn mặt (自) = Thủ (首) — đầu, đứng đầu."
+      },
+      {
+        "char": "先",
+        "pinyin": "xiān",
+        "structure": "之 (Chi – bàn chân đi tới) + 儿 (Nhân – người)",
+        "story": "Phía trên là hình bàn chân đang bước tới (biến dạng của 之 – đi), phía dưới là chữ Nhân (儿 – người). Bàn chân đặt trước người → đi lên trước, đi trước. Từ đó 先 là trước, trước tiên: báo trước (預先), trước hết (首先), được đi trước (優先).",
+        "mnemonic": "Bàn chân (之) bước lên trước người (儿) = Tiên (先) — trước."
+      }
+    ],
+    "summary": "Cái đầu có tóc (首) đứng trên cùng và bàn chân bước trước người (儿) — 首先: trước hết, đầu tiên.",
+    "example": {
+      "hanzi": "首先，我要謝謝大家。",
+      "pinyin": "Shǒuxiān, wǒ yào xièxie dàjiā.",
+      "meaning": "Trước hết, tôi muốn cảm ơn mọi người."
+    }
+  },
+  {
+    "id": "b4_6-48",
+    "hanzi": "其次",
+    "pinyin": "qícì",
+    "hanViet": "Kỳ Thứ",
+    "meaning": "tiếp theo, kế đến",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "其",
+        "pinyin": "qí",
+        "structure": "Hình vẽ cái nia đặt trên giá kê (丌)",
+        "story": "其 vốn là hình vẽ cái nia đan tre (phần trên) đặt trên giá kê (丌 – Cơ). Chữ này sớm bị mượn âm làm từ “nó, của nó, cái đó”, nên người ta thêm bộ Trúc (竹) thành 箕 để viết lại “cái nia”. Trong 與其, 其 là “cái đó, việc đó”.",
+        "mnemonic": "Cái nia đặt trên giá kê (丌) = Kỳ (其) — nó, cái đó."
+      },
+      {
+        "char": "次",
+        "pinyin": "cì",
+        "structure": "二 (Nhị – hai) + 欠 (bộ Khiếm – há miệng)",
+        "story": "Bên phải là bộ Khiếm (欠 – người há miệng), bên trái trông như hai chấm băng (冫) nhưng thật ra là chữ Nhị (二 – hai), dùng để gợi âm. Nghĩa xưa là dừng lại, không tiến lên, kém hơn một bậc; từ đó 次 chỉ hàng thứ hai, kế sau: 其次 (tiếp theo). Để dễ nhớ: số hai (二) thì đứng hàng thứ hai.",
+        "mnemonic": "Số hai (二) đứng sau người há miệng (欠) = Thứ (次) — thứ hai, kế tiếp."
+      }
+    ],
+    "summary": "Cái đó (其) xếp hàng thứ hai (二) — 其次: tiếp theo, kế đến.",
+    "example": {
+      "hanzi": "首先要準備水，其次要準備吃的。",
+      "pinyin": "Shǒuxiān yào zhǔnbèi shuǐ, qícì yào zhǔnbèi chī de.",
+      "meaning": "Trước hết phải chuẩn bị nước, tiếp theo là đồ ăn."
+    }
+  },
+  {
+    "id": "b4_6-49",
+    "hanzi": "災難",
+    "pinyin": "zāinàn",
+    "hanViet": "Tai Nạn",
+    "meaning": "thảm họa",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      },
+      {
+        "char": "難",
+        "pinyin": "nàn",
+        "structure": "堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难",
+        "story": "Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.",
+        "mnemonic": "Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó."
+      }
+    ],
+    "summary": "Lửa (火) cháy lan và chim (隹) dính đất sét không thoát được — 災難: thảm họa.",
+    "example": {
+      "hanzi": "這場災難讓很多人失去了家。",
+      "pinyin": "Zhè chǎng zāinàn ràng hěn duō rén shīqùle jiā.",
+      "meaning": "Thảm họa này khiến nhiều người mất nhà."
+    }
+  },
+  {
+    "id": "b4_6-50",
+    "hanzi": "緊急",
+    "pinyin": "jǐnjí",
+    "hanViet": "Khẩn Cấp",
+    "meaning": "khẩn cấp",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "緊",
+        "pinyin": "jǐn",
+        "structure": "臤 (Khiên – vững chắc) + 糸 (bộ Mịch – sợi tơ) · giản thể 紧",
+        "story": "Phía trên là chữ Khiên (臤 – vững chắc), phía dưới là bộ Mịch (糸 – sợi tơ). Sợi tơ bị quấn thật chắc, siết thật căng → chặt, căng. Việc gì “căng” đến mức không chờ được nữa thì là gấp gáp: 緊急 (khẩn cấp).",
+        "mnemonic": "Sợi tơ (糸) siết thật chắc (臤) = Khẩn (緊) — chặt, căng, gấp."
+      },
+      {
+        "char": "急",
+        "pinyin": "jí",
+        "structure": "及 (Cập – đuổi kịp, viết biến dạng) + 心 (bộ Tâm – lòng)",
+        "story": "Phía dưới là bộ Tâm (心 – trái tim, tấm lòng). Phía trên vốn là chữ Cập (及 – đuổi kịp), nay viết biến dạng, đọc gần giống *jí* nên mượn âm. Lòng như đang đuổi theo cho kịp thì nóng ruột, vội vàng → gấp, cấp bách (緊急).",
+        "mnemonic": "Lòng (心) cuống lên đuổi cho kịp (及) = Cấp (急) — gấp, vội."
+      }
+    ],
+    "summary": "Sợi tơ (糸) siết căng và trái tim (心) cuống lên đuổi cho kịp — 緊急: khẩn cấp.",
+    "example": {
+      "hanzi": "有緊急的事，請打這個電話。",
+      "pinyin": "Yǒu jǐnjí de shì, qǐng dǎ zhège diànhuà.",
+      "meaning": "Có việc khẩn cấp, hãy gọi số điện thoại này."
+    }
+  },
+  {
+    "id": "b4_6-51",
+    "hanzi": "必需品",
+    "pinyin": "bìxūpǐn",
+    "hanViet": "Tất Nhu Phẩm",
+    "meaning": "nhu yếu phẩm, đồ thiết yếu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "必",
+        "pinyin": "bì",
+        "structure": "八 (Bát – chia ra) + 弋 (Dặc – cái cọc)",
+        "story": "Chữ này trông như chữ Tâm (心) có thêm một nét phẩy, nhưng thật ra gồm chữ Bát (八 – chia ra hai bên) và chữ Dặc (弋 – cái cọc), cọc còn gợi âm. Cắm cọc làm mốc ở chỗ chia ranh giới thì rõ ràng, không đổi được → nhất định, tất phải. 必需 là nhất định phải có.",
+        "mnemonic": "Cắm cọc (弋) đúng chỗ chia (八) = Tất (必) — nhất định."
+      },
+      {
+        "char": "需",
+        "pinyin": "xū",
+        "structure": "雨 (bộ Vũ – mưa) + 而 (Nhi)",
+        "story": "Phía trên là bộ Vũ (雨 – mưa), phía dưới là chữ Nhi (而 – mà), dùng để gợi âm thời xưa. Nghĩa xưa là gặp mưa phải dừng lại chờ; từ “chờ cho có” chuyển sang nghĩa cần, cần dùng. 必需品 là những thứ nhất định phải có.",
+        "mnemonic": "Gặp mưa (雨) phải dừng lại chờ = Nhu (需) — cần."
+      },
+      {
+        "char": "品",
+        "pinyin": "pǐn",
+        "structure": "口 + 口 + 口 (ba bộ Khẩu – cái miệng)",
+        "story": "Ba bộ Khẩu (口 – cái miệng) xếp chồng, chỉ nhiều người, nhiều thứ. Nhiều món được bày ra để người ta xem xét, đánh giá → món đồ, vật phẩm, rồi phẩm chất. Trong 必需品, 品 là đồ dùng, hàng hóa.",
+        "mnemonic": "Ba cái miệng (口) cùng xem xét từng món = Phẩm (品) — vật phẩm, đồ dùng."
+      }
+    ],
+    "summary": "Cọc mốc (弋) chắc chắn, gặp mưa (雨) phải chờ, nhiều miệng (口) xem xét từng món — 必需品: nhu yếu phẩm, đồ thiết yếu.",
+    "example": {
+      "hanzi": "水和食物是生活必需品。",
+      "pinyin": "Shuǐ hé shíwù shì shēnghuó bìxūpǐn.",
+      "meaning": "Nước và thức ăn là nhu yếu phẩm trong cuộc sống."
+    }
+  },
+  {
+    "id": "b4_6-52",
+    "hanzi": "譬如",
+    "pinyin": "pìrú",
+    "hanViet": "Thí Như",
+    "meaning": "ví dụ như",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "譬",
+        "pinyin": "pì",
+        "structure": "辟 (Tích) + 言 (bộ Ngôn – lời nói)",
+        "story": "Phía dưới là bộ Ngôn (言 - lời nói), phía trên là chữ Tích (辟, đọc *bì*), ở đây chủ yếu gợi âm *pì*. Nghĩa là lấy một chuyện khác, quen thuộc hơn, để giảng cho người ta hiểu → ví như, so sánh (譬如說 - ví dụ như là). Để dễ nhớ, hãy hình dung lời nói (言) “mở lối” (辟) sang một chuyện quen.",
+        "mnemonic": "Lời (言) mở lối (辟) sang chuyện quen = Thí (譬) — ví như."
+      },
+      {
+        "char": "如",
+        "pinyin": "rú",
+        "structure": "女 (Nữ – cô gái) + 口 (Khẩu – lời nói)",
+        "story": "Bên trái là bộ Nữ (女 – người con gái), bên phải là bộ Khẩu (口 – miệng, lời nói). Theo cách giải xưa, cô gái làm theo lời dặn, nên 如 là theo, rồi giống như. Từ “giống như” mà có cách nêu ví dụ (例如, 譬如說 – ví dụ như là) và vừa đúng như ý muốn (如意).",
+        "mnemonic": "Cô gái (女) làm theo lời (口) = Như (如) — theo, giống như."
+      }
+    ],
+    "summary": "Lời (言) mở lối sang chuyện quen và cô gái (女) làm theo lời — 譬如: ví dụ như.",
+    "example": {
+      "hanzi": "我喜歡吃水果，譬如香蕉和蘋果。",
+      "pinyin": "Wǒ xǐhuan chī shuǐguǒ, pìrú xiāngjiāo hé píngguǒ.",
+      "meaning": "Tôi thích ăn trái cây, ví dụ như chuối và táo."
+    }
+  },
+  {
+    "id": "b4_6-53",
+    "hanzi": "手電筒",
+    "pinyin": "shǒudiàntǒng",
+    "hanViet": "Thủ Điện Đồng",
+    "meaning": "đèn pin",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "手",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ bàn tay xòe ngón",
+        "story": "Chữ 手 là hình vẽ bàn tay: các nét ngang là những ngón tay xòe ra, nét dọc cong ở dưới là cổ tay. 手 là bàn tay, rồi chỉ việc làm bằng tay: tự tay (親手), tiện tay (隨手), đèn cầm tay (手電筒). Khi đứng bên trái chữ khác, nó viết thành bộ Thủ (扌).",
+        "mnemonic": "Năm ngón xòe ra trên cổ tay = Thủ (手) — bàn tay."
+      },
+      {
+        "char": "電",
+        "pinyin": "diàn",
+        "structure": "雨 (bộ Vũ – mưa) + 申 (Thân – tia chớp) · giản thể 电",
+        "story": "Trên là bộ Vũ (雨 – mưa), dưới là chữ Thân (申), vốn là hình tia chớp xé ngang trời. Trong cơn mưa giông, tia chớp giáng xuống mang theo sức mạnh lớn — đó là sấm chớp, rồi thành điện. Ngày nay thứ gì chạy bằng điện cũng có 電: 電腦 (máy tính), 電影院 (rạp chiếu phim).",
+        "mnemonic": "Mưa (雨) có tia chớp (申) giáng xuống = Điện (電) — điện, chớp."
+      },
+      {
+        "char": "筒",
+        "pinyin": "tǒng",
+        "structure": "⺮ (bộ Trúc – tre) + 同 (Đồng – cùng)",
+        "story": "Phía trên là bộ Trúc (⺮ – cây tre), phía dưới là chữ Đồng (同 – cùng), đọc gần giống *tǒng* nên mượn âm. Đốt tre rỗng ruột chính là cái ống, nên 筒 nghĩa là ống. Cái ống cầm tay (手) chứa đèn điện (電) là 手電筒 (đèn pin).",
+        "mnemonic": "Đốt tre (⺮) rỗng ruột = Đồng (筒) — cái ống."
+      }
+    ],
+    "summary": "Bàn tay (手) cầm ống tre (⺮) có tia điện (申) sáng — 手電筒: đèn pin.",
+    "example": {
+      "hanzi": "停電了，快拿手電筒來。",
+      "pinyin": "Tíngdiàn le, kuài ná shǒudiàntǒng lái.",
+      "meaning": "Mất điện rồi, mau lấy đèn pin ra đây."
+    }
+  },
+  {
+    "id": "b4_6-54",
+    "hanzi": "餅乾",
+    "pinyin": "bǐnggān",
+    "hanViet": "Bính Can",
+    "meaning": "bánh quy",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "餅",
+        "pinyin": "bǐng",
+        "structure": "飠 (bộ Thực – ăn) + 并 (Tịnh – gộp lại) · giản thể 饼",
+        "story": "Bên trái là bộ Thực (飠 – đồ ăn), bên phải là chữ Tịnh (并 – gộp lại), đọc gần giống *bǐng* nên mượn âm. Nghĩa xưa là bánh làm từ bột. Để dễ nhớ: bột được nhào gộp (并) lại rồi nặn dẹt, đem nướng hay hấp thành bánh. Bánh nướng khô giòn là 餅乾 (bánh quy).",
+        "mnemonic": "Đồ ăn (飠) từ bột nhào gộp (并) lại = Bính (餅) — cái bánh."
+      },
+      {
+        "char": "乾",
+        "pinyin": "gān",
+        "structure": "倝 (Cán – nắng lên) + 乙 (Ất – mầm cong) · giản thể 干",
+        "story": "Bên trái là chữ Cán (倝 – nắng lên, có chữ Nhật 日 ở giữa), đọc gần giống *gān* nên mượn âm; bên phải trông như chữ Khất (乞) nhưng thật ra là chữ Ất (乙 – mầm cây cong vươn lên). Nghĩa xưa là vươn lên; nghĩa “khô” hay dùng ngày nay thì dễ nhớ qua hình ánh nắng (日) hong khô mọi thứ. Bánh nướng khô giòn là 餅乾.",
+        "mnemonic": "Nắng lên (倝) hong khô mọi thứ = Can (乾) — khô."
+      }
+    ],
+    "summary": "Bột nhào làm đồ ăn (飠) rồi hong nắng (倝) cho khô — 餅乾: bánh quy.",
+    "example": {
+      "hanzi": "我肚子餓了，想吃餅乾。",
+      "pinyin": "Wǒ dùzi è le, xiǎng chī bǐnggān.",
+      "meaning": "Tôi đói bụng rồi, muốn ăn bánh quy."
+    }
+  },
+  {
+    "id": "b4_6-55",
+    "hanzi": "平時",
+    "pinyin": "píngshí",
+    "hanViet": "Bình Thời",
+    "meaning": "bình thường, ngày thường",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "平",
+        "pinyin": "píng",
+        "structure": "Nét ngang phẳng, hai chấm cân đối hai bên",
+        "story": "Nguồn gốc hình chữ chưa thật rõ. Để dễ nhớ, hãy nhìn nét ngang trên cùng như một mặt nước phẳng lặng, hai chấm hai bên cân đối như cán cân thăng bằng. Phẳng, cân bằng thì yên ổn, không có gì khác lạ → bằng phẳng, yên, bình thường: 平時 (ngày thường), 平靜 (bình tĩnh), 和平 (hòa bình).",
+        "mnemonic": "Mặt nước phẳng, hai bên cân đối = Bình (平) — phẳng, yên, thường."
+      },
+      {
+        "char": "時",
+        "pinyin": "shí",
+        "structure": "日 (mặt trời) + 寺 (Tự)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Tự (寺), đọc *sì*, gợi âm *shí*. Nghĩa xưa là bốn mùa: mặt trời đi từng bước qua bầu trời, ngày nối ngày thành mùa. Từ đó 時 là thời gian, giờ, lúc, khi (時, 同時 – cùng lúc).",
+        "mnemonic": "Mặt trời (日) đi từng bước qua bầu trời = Thời (時) — lúc, thời gian."
+      }
+    ],
+    "summary": "Mặt nước phẳng lặng (平) và mặt trời (日) đi qua từng lúc — 平時: bình thường, ngày thường.",
+    "example": {
+      "hanzi": "我平時七點起床。",
+      "pinyin": "Wǒ píngshí qī diǎn qǐchuáng.",
+      "meaning": "Bình thường tôi dậy lúc bảy giờ."
+    }
+  },
+  {
+    "id": "b4_6-56",
+    "hanzi": "狀況",
+    "pinyin": "zhuàngkuàng",
+    "hanViet": "Trạng Huống",
+    "meaning": "tình hình, tình trạng",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "狀",
+        "pinyin": "zhuàng",
+        "structure": "爿 (Tường – tấm ván) + 犬 (bộ Khuyển – con chó) · giản thể 状",
+        "story": "Bên phải là bộ Khuyển (犬 – con chó), bên trái là chữ Tường (爿 – tấm ván dựng đứng), đọc gần giống *zhuàng* nên mượn âm. Nghĩa xưa là hình dáng con chó, rồi rộng ra thành hình dạng của mọi thứ. Hình dạng sự việc lúc này ra sao chính là tình trạng: 狀況 (tình hình).",
+        "mnemonic": "Con chó (犬) đứng cạnh tấm ván (爿) lộ rõ hình dáng = Trạng (狀) — hình dạng, tình trạng."
+      },
+      {
+        "char": "況",
+        "pinyin": "kuàng",
+        "structure": "氵 (Thủy – nước) + 兄 (Huynh – anh) · giản thể 况",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Huynh (兄 – anh), mượn âm của nó (*xiōng*, nay đọc *kuàng*). Nghĩa gốc là nước lạnh; nghĩa “tình hình” (情況) và “huống chi” (何況) là nghĩa mượn về sau, không sinh ra từ hình chữ. Để dễ nhớ, hãy hình dung người anh (兄) đứng nhìn dòng nước (氵) để đoán tình hình → tình hình đường sá (路況).",
+        "mnemonic": "Anh (兄) đứng nhìn dòng nước (氵) đoán tình hình = Huống (況) — tình hình."
+      }
+    ],
+    "summary": "Hình dáng con chó (犬) và người anh (兄) nhìn dòng nước đoán tình hình — 狀況: tình hình, tình trạng.",
+    "example": {
+      "hanzi": "他最近的身體狀況不太好。",
+      "pinyin": "Tā zuìjìn de shēntǐ zhuàngkuàng bú tài hǎo.",
+      "meaning": "Tình hình sức khỏe gần đây của anh ấy không tốt lắm."
+    }
+  },
+  {
+    "id": "b4_6-57",
+    "hanzi": "慌張",
+    "pinyin": "huāngzhāng",
+    "hanViet": "Hoảng Trương",
+    "meaning": "hoảng hốt, cuống quýt",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "慌",
+        "pinyin": "huāng",
+        "structure": "忄 (bộ Tâm – lòng) + 荒 (Hoang – bỏ hoang)",
+        "story": "Bên trái là bộ Tâm đứng (忄 – lòng), bên phải là chữ Hoang (荒 – bỏ hoang, trống trải), đọc giống *huāng* nên mượn âm. Lòng trống trải, hoang mang, không biết bám vào đâu → hoảng, cuống: 慌張 (hoảng hốt).",
+        "mnemonic": "Lòng (忄) hoang mang trống trải (荒) = Hoảng (慌) — hoảng hốt."
+      },
+      {
+        "char": "張",
+        "pinyin": "zhāng",
+        "structure": "弓 (bộ Cung – cây cung) + 長 (Trường – dài) · giản thể 张",
+        "story": "Bên trái là bộ Cung (弓 – cây cung), bên phải là chữ Trường (長 – dài), đọc gần giống *zhāng* nên mượn âm. Nghĩa gốc là kéo dây cung căng ra, rồi mở ra, giương ra. Người đang hoảng thì tay chân, mắt mũi cứ căng ra, cuống quýt: 慌張 (hoảng hốt).",
+        "mnemonic": "Kéo dây cung (弓) căng dài (長) ra = Trương (張) — căng ra, giương ra."
+      }
+    ],
+    "summary": "Lòng (忄) hoang mang và dây cung (弓) căng ra — 慌張: hoảng hốt, cuống quýt.",
+    "example": {
+      "hanzi": "別慌張，慢慢說。",
+      "pinyin": "Bié huāngzhāng, mànmàn shuō.",
+      "meaning": "Đừng hoảng, nói từ từ thôi."
+    }
+  },
+  {
+    "id": "b4_6-58",
+    "hanzi": "停電",
+    "pinyin": "tíngdiàn",
+    "hanViet": "Đình Điện",
+    "meaning": "mất điện, cúp điện",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "停",
+        "pinyin": "tíng",
+        "structure": "亻 (bộ Nhân – người) + 亭 (Đình – nhà nghỉ chân)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đình (亭 – cái đình, nhà nghỉ chân bên đường), đọc giống *tíng* nên mượn âm. Người đi đường ghé vào đình thì dừng lại nghỉ → dừng, ngừng. Dòng điện ngừng chạy là 停電 (mất điện).",
+        "mnemonic": "Người (亻) ghé đình (亭) dừng chân = Đình (停) — dừng, ngừng."
+      },
+      {
+        "char": "電",
+        "pinyin": "diàn",
+        "structure": "雨 (bộ Vũ – mưa) + 申 (Thân – tia chớp) · giản thể 电",
+        "story": "Trên là bộ Vũ (雨 – mưa), dưới là chữ Thân (申), vốn là hình tia chớp xé ngang trời. Trong cơn mưa giông, tia chớp giáng xuống mang theo sức mạnh lớn — đó là sấm chớp, rồi thành điện. Ngày nay thứ gì chạy bằng điện cũng có 電: 電腦 (máy tính), 電影院 (rạp chiếu phim).",
+        "mnemonic": "Mưa (雨) có tia chớp (申) giáng xuống = Điện (電) — điện, chớp."
+      }
+    ],
+    "summary": "Người (亻) dừng chân ở đình và tia chớp (申) ngừng lóe — 停電: mất điện, cúp điện.",
+    "example": {
+      "hanzi": "昨天晚上停電了兩個小時。",
+      "pinyin": "Zuótiān wǎnshang tíngdiànle liǎng ge xiǎoshí.",
+      "meaning": "Tối qua mất điện hai tiếng."
+    }
+  },
+  {
+    "id": "b4_6-59",
+    "hanzi": "黑暗",
+    "pinyin": "hēi'àn",
+    "hanViet": "Hắc Ám",
+    "meaning": "bóng tối; tối tăm",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "黑",
+        "pinyin": "hēi",
+        "structure": "Ô cửa thông khói (phía trên) + 灬 (bộ Hỏa – lửa)",
+        "story": "Phía dưới là bộ Hỏa (灬 – ngọn lửa). Phần trên trông như chữ Lý (里) nhưng thật ra là ô cửa thông khói, chấm chấm là muội bám vào. Lửa đốt lâu, khói hun ô cửa đen sì → màu đen, tối.",
+        "mnemonic": "Lửa (灬) hun khói ô cửa đen sì = Hắc (黑) — đen."
+      },
+      {
+        "char": "暗",
+        "pinyin": "àn",
+        "structure": "日 (bộ Nhật – mặt trời) + 音 (Âm – âm thanh)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Âm (音 – âm thanh), mượn âm (*yīn*, gần với *àn*). Nghĩa gốc là mặt trời không còn ánh sáng → tối. Tối thì người khác không thấy, nên 暗 còn là lén, thầm kín: 暗戀 (yêu thầm).",
+        "mnemonic": "Mặt trời (日) tắt sáng, chỉ còn nghe tiếng (音) = Ám (暗) — tối, thầm."
+      }
+    ],
+    "summary": "Lửa (灬) hun khói đen sì và mặt trời (日) tắt sáng — 黑暗: bóng tối; tối tăm.",
+    "example": {
+      "hanzi": "停電以後，房間裡一片黑暗。",
+      "pinyin": "Tíngdiàn yǐhòu, fángjiān lǐ yí piàn hēi'àn.",
+      "meaning": "Sau khi mất điện, căn phòng tối om."
+    }
+  },
+  {
+    "id": "b4_6-60",
+    "hanzi": "方向",
+    "pinyin": "fāngxiàng",
+    "hanViet": "Phương Hướng",
+    "meaning": "phương hướng",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "方",
+        "pinyin": "fāng",
+        "structure": "Hình vẽ hai chiếc thuyền ghép sát mũi (theo cách giải xưa)",
+        "story": "Theo cách giải xưa, chữ vẽ hai chiếc thuyền ghép song song, đầu buộc lại với nhau; về hình gốc còn có nhiều ý kiến khác. Từ nghĩa “song song, ngay ngắn” mà có nghĩa vuông, rồi chữ được dùng chỉ phía, phương (四方 – bốn phương). Phía mình muốn đi tới là 方向 (phương hướng).",
+        "mnemonic": "Hai thuyền ghép song song cùng chỉ một phía = Phương (方) — phía, phương."
+      },
+      {
+        "char": "向",
+        "pinyin": "xiàng",
+        "structure": "宀 (mái nhà) + 口 (ô cửa)",
+        "story": "Bên ngoài là mái nhà, bên trong là bộ Khẩu (口), ở đây là ô cửa sổ. Nghĩa gốc là ô cửa trổ quay về phía bắc, từ đó có nghĩa quay về, hướng về: 方向 (phương hướng), 向 (về phía; với, cho). 向 xưa còn có nghĩa “trước đây”, nên 向來 là từ trước đến nay.",
+        "mnemonic": "Ô cửa (口) trên vách nhà quay về một phía = Hướng (向) — hướng về."
+      }
+    ],
+    "summary": "Hai thuyền (方) cùng chỉ một phía và ô cửa (口) quay về hướng ấy — 方向: phương hướng.",
+    "example": {
+      "hanzi": "我在山上找不到方向了。",
+      "pinyin": "Wǒ zài shān shàng zhǎo bu dào fāngxiàng le.",
+      "meaning": "Tôi bị lạc phương hướng trên núi."
+    }
+  },
+  {
+    "id": "b4_6-61",
+    "hanzi": "集合",
+    "pinyin": "jíhé",
+    "hanViet": "Tập Hợp",
+    "meaning": "tập hợp, tập trung",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "集",
+        "pinyin": "jí",
+        "structure": "隹 (Chuy – chim) + 木 (Mộc – cây)",
+        "story": "Phía trên là chữ Chuy (隹 – loài chim), phía dưới là bộ Mộc (木 – cây); dạng xưa có tới ba con chim trên cây, nay rút còn một. Bầy chim tụ về một cây, nên 集 là tụ họp, gom lại (收集 – thu gom). Nhiều tập phim gom thành bộ là 影集 – phim bộ.",
+        "mnemonic": "Bầy chim (隹) tụ trên cây (木) = Tập (集) — tụ họp."
+      },
+      {
+        "char": "合",
+        "pinyin": "hé",
+        "structure": "亼 (Tập – cái nắp) + 口 (Khẩu – miệng)",
+        "story": "Trên là chữ Tập (亼), trông như cái nắp; dưới là bộ Khẩu (口 – miệng, miệng đồ đựng). Cái nắp úp khít lên miệng đồ đựng → khép lại, hợp lại, vừa khớp (合適). 合身 là vừa khớp với thân (身) → quần áo vừa vặn.",
+        "mnemonic": "Nắp (亼) úp khít miệng (口) = Hợp (合) — khớp, vừa."
+      }
+    ],
+    "summary": "Bầy chim (隹) tụ trên cây và nắp úp khít miệng (口) — 集合: tập hợp, tập trung.",
+    "example": {
+      "hanzi": "我們八點在學校門口集合。",
+      "pinyin": "Wǒmen bā diǎn zài xuéxiào ménkǒu jíhé.",
+      "meaning": "Tám giờ chúng ta tập hợp ở cổng trường."
+    }
+  },
+  {
+    "id": "b4_6-62",
+    "hanzi": "裂縫",
+    "pinyin": "lièfèng",
+    "hanViet": "Liệt Phùng",
+    "meaning": "vết nứt, khe nứt",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "裂",
+        "pinyin": "liè",
+        "structure": "列 (Liệt – chia hàng) + 衣 (bộ Y – áo, vải)",
+        "story": "Phía dưới là bộ Y (衣 – áo, vải vóc), phía trên là chữ Liệt (列 – chia ra thành hàng), đọc giống *liè* nên mượn âm. Vải bị xé ra thành từng mảnh → rách, toạc, rồi nứt ra: 裂縫 (vết nứt).",
+        "mnemonic": "Vải (衣) bị chia (列) ra từng mảnh = Liệt (裂) — rách, nứt."
+      },
+      {
+        "char": "縫",
+        "pinyin": "fèng",
+        "structure": "糹 (bộ Mịch – sợi chỉ) + 逢 (Phùng – gặp) · giản thể 缝",
+        "story": "Bên trái là bộ Mịch (糹 – sợi chỉ), bên phải là chữ Phùng (逢 – gặp nhau), đọc giống *féng* nên mượn âm. Dùng kim chỉ khâu hai mép vải cho gặp nhau → khâu, may (*féng*). Chỗ hai mép gặp nhau là đường khâu, khe hở (*fèng*): 裂縫 (vết nứt).",
+        "mnemonic": "Chỉ (糹) khâu hai mép gặp (逢) nhau = Phùng (縫) — khâu; khe hở."
+      }
+    ],
+    "summary": "Vải (衣) xé toạc và hai mép chỉ (糹) hở ra — 裂縫: vết nứt, khe nứt.",
+    "example": {
+      "hanzi": "地震以後，牆上有很多裂縫。",
+      "pinyin": "Dìzhèn yǐhòu, qiáng shàng yǒu hěn duō lièfèng.",
+      "meaning": "Sau động đất, trên tường có nhiều vết nứt."
+    }
+  },
+  {
+    "id": "b4_6-63",
+    "hanzi": "瓦斯",
+    "pinyin": "wǎsī",
+    "hanViet": "Ngõa Tư",
+    "meaning": "khí gas",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "瓦",
+        "pinyin": "wǎ",
+        "structure": "Hình vẽ miếng ngói đất nung",
+        "story": "Cả chữ là hình vẽ những miếng ngói bằng đất nung úp khớp vào nhau, nghĩa gốc là ngói, đồ gốm. Trong 瓦斯, 瓦 không mang nghĩa ngói mà chỉ được chọn vì âm *wǎ*, ghép với 斯 để đọc gần giống chữ “gas”.",
+        "mnemonic": "Miếng ngói đất nung = Ngõa (瓦) — ngói; trong 瓦斯 chỉ mượn âm."
+      },
+      {
+        "char": "斯",
+        "pinyin": "sī",
+        "structure": "其 (Kỳ – cái nia) + 斤 (bộ Cân – cái rìu)",
+        "story": "Bên phải là bộ Cân (斤 – cái rìu), bên trái là chữ Kỳ (其 – cái nia), dùng để gợi âm. Nghĩa xưa là lấy rìu chẻ ra; về sau chữ thường dùng làm từ “này, ấy”. Trong 瓦斯, 斯 chỉ được chọn vì âm *sī*.",
+        "mnemonic": "Rìu (斤) chẻ cái nia (其) = Tư (斯) — chẻ; trong 瓦斯 chỉ mượn âm."
+      }
+    ],
+    "summary": "Ngói (瓦) và rìu (斤) chỉ mượn âm ghép thành tiếng “gas” — 瓦斯: khí gas.",
+    "example": {
+      "hanzi": "做完飯記得關瓦斯。",
+      "pinyin": "Zuòwán fàn jìde guān wǎsī.",
+      "meaning": "Nấu cơm xong nhớ khóa gas."
+    }
+  },
+  {
+    "id": "b4_6-64",
+    "hanzi": "開關",
+    "pinyin": "kāiguān",
+    "hanViet": "Khai Quan",
+    "meaning": "công tắc",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "開",
+        "pinyin": "kāi",
+        "structure": "門 (Môn – cửa) + 幵 (then cài và hai tay) · giản thể 开",
+        "story": "Ngoài là bộ Môn (門 – hai cánh cửa), trong là thanh then cài ngang (一) và hai bàn tay (廾) đỡ lấy nó. Hai tay nhấc then ra để đẩy cửa: mở (開門). Từ đó có mở ra, bật (打開) và tránh xa ra (避開 – né tránh).",
+        "mnemonic": "Hai tay (廾) nhấc then (一) mở cửa (門) = Khai (開) — mở."
+      },
+      {
+        "char": "關",
+        "pinyin": "guān",
+        "structure": "門 (Môn – cửa) + 𢇅 (Quan) · giản thể 关",
+        "story": "Bên ngoài là bộ Môn (門 – cánh cửa hai cánh), bên trong là chữ 𢇅 (sợi tơ luồn ngang), đọc giống hệt *guān*. Nghĩa xưa là thanh gỗ cài ngang để giữ cửa, nên 關 là then cửa, đóng. Cửa chặn nơi biên giới là cửa ải (關口); 難關 = cửa ải khó qua, tức khó khăn lớn.",
+        "mnemonic": "Then gỗ cài ngang cửa (門) = Quan (關) — đóng, cửa ải."
+      }
+    ],
+    "summary": "Hai tay nhấc then mở cửa (門) rồi cài then đóng lại — 開關: công tắc.",
+    "example": {
+      "hanzi": "電燈的開關在門旁邊。",
+      "pinyin": "Diàndēng de kāiguān zài mén pángbiān.",
+      "meaning": "Công tắc đèn ở bên cạnh cửa."
+    }
+  },
+  {
+    "id": "b4_6-65",
+    "hanzi": "火災",
+    "pinyin": "huǒzāi",
+    "hanViet": "Hỏa Tai",
+    "meaning": "hỏa hoạn, vụ cháy",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "structure": "Hình vẽ ngọn lửa đang bốc lên",
+        "story": "Cả chữ là hình vẽ ngọn lửa: nét giữa là ngọn chính bốc cao, hai chấm hai bên là tàn lửa bắn ra. Nghĩa là lửa, cháy. Lửa gây họa là 火災 (hỏa hoạn); khói lửa của chiến tranh là 戰火 (chiến hỏa).",
+        "mnemonic": "Ngọn lửa bốc lên = Hỏa (火) — lửa."
+      },
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      }
+    ],
+    "summary": "Ngọn lửa (火) bốc cao thành tai họa — 火災: hỏa hoạn, vụ cháy.",
+    "example": {
+      "hanzi": "這棟大樓昨天發生了火災。",
+      "pinyin": "Zhè dòng dàlóu zuótiān fāshēngle huǒzāi.",
+      "meaning": "Hôm qua tòa nhà này xảy ra hỏa hoạn."
+    }
+  },
+  {
+    "id": "b4_6-66",
+    "hanzi": "門框",
+    "pinyin": "ménkuàng",
+    "hanViet": "Môn Khuông",
+    "meaning": "khung cửa",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "門",
+        "pinyin": "mén",
+        "structure": "Hình vẽ hai cánh cửa (戶 + 戶) đối nhau · giản thể 门",
+        "story": "門 là hình vẽ hai cánh cửa (戶 – Hộ, cánh cửa) đứng đối nhau, khép mở được. Nghĩa là cửa: cửa bên (側門), ngay trước cửa (正對門). Cửa còn dẫn vào một lĩnh vực, nên 門 chỉ ngành, môn học; trong 部門 là một phòng ban.",
+        "mnemonic": "Hai cánh cửa (戶戶) đối nhau = Môn (門) — cửa, môn học."
+      },
+      {
+        "char": "框",
+        "pinyin": "kuàng",
+        "structure": "木 (bộ Mộc – gỗ) + 匡 (Khuông – cái sọt vuông)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Khuông (匡 – vốn là cái sọt vuông đựng đồ), đọc gần giống *kuàng* nên mượn âm. Chữ ra đời muộn, nghĩa là cái khung bằng gỗ bao quanh: 門框 (khung cửa). Để dễ nhớ: gỗ (木) đóng thành hình vuông như miệng sọt (匡).",
+        "mnemonic": "Gỗ (木) đóng vuông như miệng sọt (匡) = Khuông (框) — cái khung."
+      }
+    ],
+    "summary": "Hai cánh cửa (門) có gỗ (木) đóng khung bao quanh — 門框: khung cửa.",
+    "example": {
+      "hanzi": "地震的時候，可以站在門框下。",
+      "pinyin": "Dìzhèn de shíhou, kěyǐ zhàn zài ménkuàng xià.",
+      "meaning": "Khi động đất, có thể đứng dưới khung cửa."
+    }
+  },
+  {
+    "id": "b4_6-67",
+    "hanzi": "歪",
+    "pinyin": "wāi",
+    "hanViet": "Oai",
+    "meaning": "xiêu vẹo, lệch",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "歪",
+        "pinyin": "wāi",
+        "structure": "不 (Bất – không) + 正 (Chính – ngay)",
+        "story": "Phía trên là chữ Bất (不 – không), phía dưới là chữ Chính (正 – ngay thẳng). Chữ này ra đời muộn, ghép thẳng ý: không ngay thẳng → xiêu vẹo, lệch, nghiêng.",
+        "mnemonic": "Không (不) ngay (正) = Oai (歪) — xiêu vẹo, lệch."
+      }
+    ],
+    "summary": "Không (不) ngay thẳng (正) — 歪: xiêu vẹo, lệch.",
+    "example": {
+      "hanzi": "牆上的照片歪了。",
+      "pinyin": "Qiáng shàng de zhàopiàn wāi le.",
+      "meaning": "Bức ảnh trên tường bị lệch rồi."
+    }
+  },
+  {
+    "id": "b4_6-68",
+    "hanzi": "頭部",
+    "pinyin": "tóubù",
+    "hanViet": "Đầu Bộ",
+    "meaning": "phần đầu",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "頭",
+        "pinyin": "tóu",
+        "structure": "豆 (Đậu – cái bát có chân) + 頁 (bộ Hiệt – cái đầu) · giản thể 头",
+        "story": "Bên phải là bộ Hiệt (頁 – hình cái đầu người), cho nghĩa; bên trái là chữ Đậu (豆 – cái bát có chân), đọc gần giống *tóu* nên mượn âm. Vì thế 頭 là cái đầu, phần đầu (頭部). Để dễ nhớ, hãy hình dung cái đầu tròn nằm trên cổ như cái bát trên chân đế.",
+        "mnemonic": "Cái đầu (頁) tròn như bát (豆) trên chân đế = Đầu (頭) — cái đầu."
+      },
+      {
+        "char": "部",
+        "pinyin": "bù",
+        "structure": "咅 (Phẫu) + 阝 (bộ Ấp – vùng đất)",
+        "story": "Bên phải là bộ Ấp (阝 – vùng đất, thành ấp), bên trái là chữ Phẫu (咅), phần gợi âm. Gốc xưa là tên một vùng đất; nghĩa “phần được chia ra” thường được giải là mượn từ 剖 (bổ ra), chữ có cùng phần âm. Để dễ nhớ: vùng đất bị bổ ra từng phần — bộ phận, phòng ban (部門), rồi một bộ phim trọn vẹn (一部電影).",
+        "mnemonic": "Vùng đất (阝) được chia ra = Bộ (部) — bộ phận, bộ (phim)."
+      }
+    ],
+    "summary": "Cái đầu (頁) và vùng đất (阝) được chia ra từng phần — 頭部: phần đầu.",
+    "example": {
+      "hanzi": "地震的時候，要保護頭部。",
+      "pinyin": "Dìzhèn de shíhou, yào bǎohù tóubù.",
+      "meaning": "Khi động đất, phải bảo vệ phần đầu."
+    }
+  },
+  {
+    "id": "b4_6-69",
+    "hanzi": "冷靜",
+    "pinyin": "lěngjìng",
+    "hanViet": "Lãnh Tĩnh",
+    "meaning": "bình tĩnh",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "冷",
+        "pinyin": "lěng",
+        "structure": "冫 (băng) + 令 (Lệnh)",
+        "story": "Bên trái là hai chấm băng (冫 – bộ Băng), bên phải là chữ Lệnh (令 – ra lệnh, đọc gần giống *lěng*). Hãy tưởng tượng băng giá “ra lệnh” — thế là mọi thứ lạnh cóng. Lạnh về nhiệt độ, rồi lạnh về không khí: phố xá vắng người, quạnh quẽ (冷清).",
+        "mnemonic": "Băng (冫) ra lệnh (令) = Lãnh (冷) — lạnh."
+      },
+      {
+        "char": "靜",
+        "pinyin": "jìng",
+        "structure": "青 (Thanh – xanh, trong) + 爭 (Tranh – giành) · giản thể 静",
+        "story": "Bên trái là chữ Thanh (青 – xanh, trong trẻo), bên phải là chữ Tranh (爭 – tranh giành), đọc gần giống *jìng* nên mượn âm. Để dễ nhớ, hãy hình dung khi thôi tranh giành, mọi thứ lại trong trẻo, lặng yên → yên tĩnh, bình tĩnh: 冷靜, 平靜.",
+        "mnemonic": "Thôi tranh giành (爭) cho lòng trong (青) lại = Tĩnh (靜) — yên lặng."
+      }
+    ],
+    "summary": "Băng (冫) mát lạnh và lòng trong (青) không tranh giành — 冷靜: bình tĩnh.",
+    "example": {
+      "hanzi": "遇到問題要冷靜。",
+      "pinyin": "Yùdào wèntí yào lěngjìng.",
+      "meaning": "Gặp vấn đề phải bình tĩnh."
+    }
+  },
+  {
+    "id": "b4_6-70",
+    "hanzi": "穩",
+    "pinyin": "wěn",
+    "hanViet": "Ổn",
+    "meaning": "vững, ổn định",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "穩",
+        "pinyin": "wěn",
+        "structure": "禾 (bộ Hòa – lúa) + 㥯 (Ẩn – giấu, bớt nét) · giản thể 稳",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Ẩn (隱 – cất giấu) viết bớt nét, dùng để gợi âm. Nghĩa xưa là lúa giẫm xong được gom thành đống, cũng có nghĩa là yên. Lúa đã gom gọn, cất kỹ thì yên lòng → yên, vững, không lung lay.",
+        "mnemonic": "Lúa (禾) gom về cất kỹ (隱) = Ổn (穩) — vững, yên."
+      }
+    ],
+    "summary": "Lúa (禾) gom về cất kỹ thì yên lòng — 穩: vững, ổn định.",
+    "example": {
+      "hanzi": "桌子放得不穩。",
+      "pinyin": "Zhuōzi fàng de bù wěn.",
+      "meaning": "Cái bàn đặt không vững."
+    }
+  },
+  {
+    "id": "b4_6-71",
+    "hanzi": "櫃子",
+    "pinyin": "guìzi",
+    "hanViet": "Quỹ Tử",
+    "meaning": "cái tủ",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "櫃",
+        "pinyin": "guì",
+        "structure": "木 (bộ Mộc – gỗ) + 匱 (Quỹ – cái rương) · giản thể 柜",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Quỹ (匱 – cái rương), vừa gợi âm *guì* vừa cho nghĩa. Rương, hòm làm bằng gỗ để cất đồ → cái tủ: 櫃子.",
+        "mnemonic": "Rương (匱) đóng bằng gỗ (木) = Quỹ (櫃) — cái tủ."
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+      }
+    ],
+    "summary": "Rương gỗ (木) cất đồ và đứa trẻ (子) đứng cuối làm đuôi từ — 櫃子: cái tủ.",
+    "example": {
+      "hanzi": "衣服都放在櫃子裡。",
+      "pinyin": "Yīfu dōu fàng zài guìzi lǐ.",
+      "meaning": "Quần áo đều để trong tủ."
+    }
+  },
+  {
+    "id": "b4_6-72",
+    "hanzi": "牆壁",
+    "pinyin": "qiángbì",
+    "hanViet": "Tường Bích",
+    "meaning": "bức tường",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "牆",
+        "pinyin": "qiáng",
+        "structure": "爿 (ván gỗ) + 嗇 (Sắc – cất lúa) · giản thể 墙",
+        "story": "Bên trái là bộ Tường (爿 – tấm ván gỗ), đọc đúng *qiáng*, nên nó gợi âm cho cả chữ; bên phải là chữ Sắc (嗇 – thu cất lúa) cho nghĩa. Hãy tưởng tượng người ta dựng ván (爿) quây quanh kho lúa (嗇) để che chắn — đó là bức tường. Nghĩa: tường, vách (牆面 – bề mặt tường). Chữ còn có cách viết khác là 墻, thay tấm ván bằng bộ Thổ (土 – đất).",
+        "mnemonic": "Dựng ván (爿) quây quanh kho lúa (嗇) = Tường (牆) — bức tường."
+      },
+      {
+        "char": "壁",
+        "pinyin": "bì",
+        "structure": "辟 (Tích) + 土 (bộ Thổ – đất)",
+        "story": "Phía dưới là bộ Thổ (土 – đất), phía trên là chữ Tích (辟), đọc gần giống *bì* nên mượn âm. Xưa tường được đắp bằng đất, nên 壁 là bức tường, vách: 牆壁.",
+        "mnemonic": "Đất (土) đắp thành vách = Bích (壁) — bức tường."
+      }
+    ],
+    "summary": "Ván gỗ (爿) dựng quây và đất (土) đắp thành vách — 牆壁: bức tường.",
+    "example": {
+      "hanzi": "牆壁上有一張地圖。",
+      "pinyin": "Qiángbì shàng yǒu yì zhāng dìtú.",
+      "meaning": "Trên tường có một tấm bản đồ."
+    }
+  },
+  {
+    "id": "b4_6-73",
+    "hanzi": "倒塌",
+    "pinyin": "dǎotā",
+    "hanViet": "Đảo Tháp",
+    "meaning": "đổ sập",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "倒",
+        "pinyin": "dǎo",
+        "structure": "亻 (bộ Nhân – người) + 到 (Đáo – đến)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.",
+        "mnemonic": "Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã."
+      },
+      {
+        "char": "塌",
+        "pinyin": "tā",
+        "structure": "土 (bộ Thổ – đất) + 𦐇 (phần gợi âm)",
+        "story": "Bên trái là bộ Thổ (土 – đất), bên phải là phần chỉ dùng để ghi âm (đọc gần giống *tā*). Chữ ra đời muộn, nghĩa là đất đá, tường vách sụp xuống. Để dễ nhớ, hãy hình dung đất (土) đổ ầm một tiếng “tạp” → sập: 倒塌 (đổ sập).",
+        "mnemonic": "Đất (土) đổ ầm xuống = Tháp (塌) — sập."
+      }
+    ],
+    "summary": "Người (亻) ngã xuống và đất (土) sụp ầm — 倒塌: đổ sập.",
+    "example": {
+      "hanzi": "地震讓很多房子倒塌了。",
+      "pinyin": "Dìzhèn ràng hěn duō fángzi dǎotā le.",
+      "meaning": "Động đất làm nhiều ngôi nhà bị sập."
+    }
+  },
+  {
+    "id": "b4_6-74",
+    "hanzi": "電梯",
+    "pinyin": "diàntī",
+    "hanViet": "Điện Thê",
+    "meaning": "thang máy",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "電",
+        "pinyin": "diàn",
+        "structure": "雨 (bộ Vũ – mưa) + 申 (Thân – tia chớp) · giản thể 电",
+        "story": "Trên là bộ Vũ (雨 – mưa), dưới là chữ Thân (申), vốn là hình tia chớp xé ngang trời. Trong cơn mưa giông, tia chớp giáng xuống mang theo sức mạnh lớn — đó là sấm chớp, rồi thành điện. Ngày nay thứ gì chạy bằng điện cũng có 電: 電腦 (máy tính), 電影院 (rạp chiếu phim).",
+        "mnemonic": "Mưa (雨) có tia chớp (申) giáng xuống = Điện (電) — điện, chớp."
+      },
+      {
+        "char": "梯",
+        "pinyin": "tī",
+        "structure": "木 (bộ Mộc – gỗ) + 弟 (Đệ – thứ bậc)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Đệ (弟 – nghĩa xưa là thứ bậc, trước sau), đọc gần giống *tī* nên mượn âm. Gỗ đóng thành từng bậc nối nhau → cái thang. Thang chạy bằng điện (電) là 電梯 (thang máy).",
+        "mnemonic": "Gỗ (木) đóng thành từng bậc (弟) = Thê (梯) — cái thang."
+      }
+    ],
+    "summary": "Tia điện (申) chạy máy và gỗ (木) đóng từng bậc — 電梯: thang máy.",
+    "example": {
+      "hanzi": "我們坐電梯上去吧。",
+      "pinyin": "Wǒmen zuò diàntī shàngqù ba.",
+      "meaning": "Chúng ta đi thang máy lên nhé."
+    }
+  },
+  {
+    "id": "b4_6-75",
+    "hanzi": "反而",
+    "pinyin": "fǎn'ér",
+    "hanViet": "Phản Nhi",
+    "meaning": "ngược lại, trái lại",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "反",
+        "pinyin": "fǎn",
+        "structure": "厂 (vách đá) + 又 (Hựu – bàn tay)",
+        "story": "Phía dưới là chữ Hựu (又 – bàn tay), phía trên là nét vách đá (厂). Bàn tay lật vật gì đó úp ngược lại → lật, ngược. Kết quả xảy ra ngược với điều mình nghĩ thì nói 反而 (ngược lại).",
+        "mnemonic": "Bàn tay (又) lật úp lại = Phản (反) — ngược."
+      },
+      {
+        "char": "而",
+        "pinyin": "ér",
+        "structure": "Hình vẽ chòm râu dưới cằm",
+        "story": "Chữ 而 vốn vẽ chòm râu: nét ngang trên là cằm, các nét dưới là sợi râu rủ xuống. Nghĩa “mà, và, rồi” là mượn âm, không liên quan đến hình chòm râu; 而 dùng để nối vế trước với vế sau (總而言之 – tóm lại mà nói). Để dễ nhớ, hãy hình dung sợi râu rủ xuống nối liền như 而 nối hai vế câu.",
+        "mnemonic": "Chòm râu rủ nối liền hai vế = Nhi (而) — mà, và."
+      }
+    ],
+    "summary": "Bàn tay (又) lật ngược và chòm râu (而) nối hai vế — 反而: ngược lại, trái lại.",
+    "example": {
+      "hanzi": "吃了藥，病反而更嚴重了。",
+      "pinyin": "Chīle yào, bìng fǎn'ér gèng yánzhòng le.",
+      "meaning": "Uống thuốc rồi, bệnh ngược lại càng nặng hơn."
+    }
+  },
+  {
+    "id": "b4_6-76",
+    "hanzi": "堅固",
+    "pinyin": "jiāngù",
+    "hanViet": "Kiên Cố",
+    "meaning": "kiên cố, vững chắc",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "堅",
+        "pinyin": "jiān",
+        "structure": "臤 (Khiên – vững chắc) + 土 (bộ Thổ – đất) · giản thể 坚",
+        "story": "Phía trên là chữ Khiên (臤 – vững chắc), vừa cho nghĩa vừa gợi âm; phía dưới là bộ Thổ (土 – đất). Đất được nện chắc, cứng lại → cứng, bền, vững: 堅固 (kiên cố).",
+        "mnemonic": "Đất (土) nện thật chắc (臤) = Kiên (堅) — cứng, vững."
+      },
+      {
+        "char": "固",
+        "pinyin": "gù",
+        "structure": "囗 (vòng vây) + 古 (Cổ – xưa)",
+        "story": "Bên ngoài là khung vây bốn phía (囗), bên trong là chữ Cổ (古 – xưa), đọc gần giống *gù* nên mượn âm. Bốn bề được chặn kín, không lọt vào được → chắc chắn, bền vững. Để dễ nhớ: thứ gì giữ được từ xưa (古) đến nay hẳn là rất chắc.",
+        "mnemonic": "Vây kín bốn phía (囗) giữ từ xưa (古) = Cố (固) — chắc chắn."
+      }
+    ],
+    "summary": "Đất (土) nện chắc và bốn phía vây kín (囗) — 堅固: kiên cố, vững chắc.",
+    "example": {
+      "hanzi": "這棟大樓蓋得很堅固。",
+      "pinyin": "Zhè dòng dàlóu gài de hěn jiāngù.",
+      "meaning": "Tòa nhà này được xây rất kiên cố."
+    }
+  },
+  {
+    "id": "b4_6-77",
+    "hanzi": "柱子",
+    "pinyin": "zhùzi",
+    "hanViet": "Trụ Tử",
+    "meaning": "cây cột, cột trụ",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "柱",
+        "pinyin": "zhù",
+        "structure": "木 (bộ Mộc – gỗ) + 主 (Chủ – chính)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Chủ (主 – chính, chủ), đọc gần giống *zhù* nên mượn âm. Cây gỗ dựng đứng chống đỡ cả mái nhà → cây cột. Để dễ nhớ: cây gỗ “chủ chốt” của ngôi nhà.",
+        "mnemonic": "Cây gỗ (木) chủ chốt (主) đỡ mái = Trụ (柱) — cây cột."
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+      }
+    ],
+    "summary": "Cây gỗ (木) chủ chốt đỡ mái và đứa trẻ (子) làm đuôi từ — 柱子: cây cột, cột trụ.",
+    "example": {
+      "hanzi": "這棟大樓的柱子很堅固。",
+      "pinyin": "Zhè dòng dàlóu de zhùzi hěn jiāngù.",
+      "meaning": "Cột trụ của tòa nhà này rất kiên cố."
+    }
+  },
+  {
+    "id": "b4_6-78",
+    "hanzi": "碰",
+    "pinyin": "pèng",
+    "hanViet": "Bính",
+    "meaning": "đụng, va vào",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "碰",
+        "pinyin": "pèng",
+        "structure": "石 (bộ Thạch – đá) + 並 (Tịnh – cùng nhau)",
+        "story": "Bên trái là bộ Thạch (石 – hòn đá), bên phải là chữ Tịnh (並 – đứng sát cạnh nhau), dùng để gợi âm. Chữ ra đời muộn. Để dễ nhớ, hãy hình dung hai hòn đá bị dồn sát vào nhau thì va “cộp” một cái → đụng, va: 碰到 (va phải).",
+        "mnemonic": "Hai hòn đá (石) dồn sát (並) vào nhau = Bính (碰) — đụng, va."
+      }
+    ],
+    "summary": "Đá (石) dồn sát vào nhau va một cái — 碰: đụng, va vào.",
+    "example": {
+      "hanzi": "小心，別碰到頭。",
+      "pinyin": "Xiǎoxīn, bié pèngdào tóu.",
+      "meaning": "Cẩn thận, đừng va đầu."
+    }
+  },
+  {
+    "id": "b4_6-79",
+    "hanzi": "形成",
+    "pinyin": "xíngchéng",
+    "hanViet": "Hình Thành",
+    "meaning": "hình thành",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "形",
+        "pinyin": "xíng",
+        "structure": "开 (gốc là 幵 Kiên) + 彡 (Sam – nét vẽ)",
+        "story": "Bên phải là bộ Sam (彡 – nét lông, nét vẽ), bên trái nay viết như 开, gốc là chữ Kiên (幵 – bằng phẳng). 幵 được coi là phần cho âm dù khá xa *xíng*; có người cho rằng phần âm vốn là chữ Tỉnh (井). Những nét vẽ (彡) phác thành dáng vật → hình, hình dáng (無形中 – vô hình, lúc nào không hay). Để dễ nhớ: nét vẽ trên mặt phẳng.",
+        "mnemonic": "Nét vẽ (彡) trên mặt phẳng (幵) = Hình (形) — hình dáng."
+      },
+      {
+        "char": "成",
+        "pinyin": "chéng",
+        "structure": "戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh)",
+        "story": "Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.",
+        "mnemonic": "Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành."
+      }
+    ],
+    "summary": "Nét vẽ (彡) tạo hình và cây rìu (戊) làm xong việc — 形成: hình thành.",
+    "example": {
+      "hanzi": "好習慣要慢慢形成。",
+      "pinyin": "Hǎo xíguàn yào mànmàn xíngchéng.",
+      "meaning": "Thói quen tốt phải hình thành từ từ."
+    }
+  },
+  {
+    "id": "b4_6-80",
+    "hanzi": "三角形",
+    "pinyin": "sānjiǎoxíng",
+    "hanViet": "Tam Giác Hình",
+    "meaning": "hình tam giác",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "structure": "Ba nét ngang chồng lên nhau",
+        "story": "Ba vạch ngang (一一一) là số ba — cách đếm đơn giản nhất. Sách xưa còn giải ba nét là trời, đất và người. Trong 一命二運三風水, 三 là “thứ ba”: thứ nhất là số mệnh, thứ hai là vận may, thứ ba là phong thủy.",
+        "mnemonic": "Ba vạch ngang = Tam (三) — ba."
+      },
+      {
+        "char": "角",
+        "pinyin": "jiǎo",
+        "structure": "Hình vẽ chiếc sừng thú",
+        "story": "Chữ 角 là hình vẽ chiếc sừng thú: đầu nhọn ở trên, thân sừng có những vằn ngang. Sừng nhọn chĩa ra → góc, mũi nhọn, góc cạnh (牆角 – góc tường). Từ “góc” mà ra 角度 – độ mở của một góc, góc nhìn.",
+        "mnemonic": "Chiếc sừng thú nhọn có vằn ngang = Giác (角) — sừng, góc."
+      },
+      {
+        "char": "形",
+        "pinyin": "xíng",
+        "structure": "开 (gốc là 幵 Kiên) + 彡 (Sam – nét vẽ)",
+        "story": "Bên phải là bộ Sam (彡 – nét lông, nét vẽ), bên trái nay viết như 开, gốc là chữ Kiên (幵 – bằng phẳng). 幵 được coi là phần cho âm dù khá xa *xíng*; có người cho rằng phần âm vốn là chữ Tỉnh (井). Những nét vẽ (彡) phác thành dáng vật → hình, hình dáng (無形中 – vô hình, lúc nào không hay). Để dễ nhớ: nét vẽ trên mặt phẳng.",
+        "mnemonic": "Nét vẽ (彡) trên mặt phẳng (幵) = Hình (形) — hình dáng."
+      }
+    ],
+    "summary": "Ba nét (一) ngang, cái sừng nhọn làm góc và nét vẽ (彡) tạo hình — 三角形: hình tam giác.",
+    "example": {
+      "hanzi": "請畫一個三角形。",
+      "pinyin": "Qǐng huà yí ge sānjiǎoxíng.",
+      "meaning": "Hãy vẽ một hình tam giác."
+    }
+  },
+  {
+    "id": "b4_6-81",
+    "hanzi": "保持",
+    "pinyin": "bǎochí",
+    "hanViet": "Bảo Trì",
+    "meaning": "giữ, duy trì",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "保",
+        "pinyin": "bǎo",
+        "structure": "亻 (bộ Nhân – người) + đứa trẻ quấn tã (phía phải)",
+        "story": "Bên trái là bộ Nhân (亻 – người lớn). Bên phải trông như chữ Ngốc (呆) nhưng thật ra là hình đứa trẻ (子) được quấn tã; hình xưa vẽ người lớn địu con trên lưng. Người lớn che chở đứa trẻ → nuôi, bảo vệ, giữ gìn, giữ nguyên: 保持 (duy trì).",
+        "mnemonic": "Người lớn (亻) địu đứa con (子) = Bảo (保) — che chở, giữ."
+      },
+      {
+        "char": "持",
+        "pinyin": "chí",
+        "structure": "扌 (bộ Thủ – tay) + 寺 (Tự)",
+        "story": "Bên trái là bộ Thủ (扌, bàn tay) cho nghĩa; bên phải là chữ Tự (寺, *sì*) gợi âm, đọc gần giống *chí*. Bàn tay nắm chặt không buông → cầm, nắm giữ, duy trì (維持, 堅持), rồi đỡ lấy, ủng hộ (支持).",
+        "mnemonic": "Tay (扌) nắm chặt, âm Tự (寺) = Trì (持) — cầm giữ."
+      }
+    ],
+    "summary": "Người lớn (亻) địu con và bàn tay (扌) nắm chặt — 保持: giữ, duy trì.",
+    "example": {
+      "hanzi": "我們要保持教室乾淨。",
+      "pinyin": "Wǒmen yào bǎochí jiàoshì gānjìng.",
+      "meaning": "Chúng ta phải giữ lớp học sạch sẽ."
+    }
+  },
+  {
+    "id": "b4_6-82",
+    "hanzi": "平靜",
+    "pinyin": "píngjìng",
+    "hanViet": "Bình Tĩnh",
+    "meaning": "bình tĩnh; yên ổn",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "平",
+        "pinyin": "píng",
+        "structure": "Nét ngang phẳng, hai chấm cân đối hai bên",
+        "story": "Nguồn gốc hình chữ chưa thật rõ. Để dễ nhớ, hãy nhìn nét ngang trên cùng như một mặt nước phẳng lặng, hai chấm hai bên cân đối như cán cân thăng bằng. Phẳng, cân bằng thì yên ổn, không có gì khác lạ → bằng phẳng, yên, bình thường: 平時 (ngày thường), 平靜 (bình tĩnh), 和平 (hòa bình).",
+        "mnemonic": "Mặt nước phẳng, hai bên cân đối = Bình (平) — phẳng, yên, thường."
+      },
+      {
+        "char": "靜",
+        "pinyin": "jìng",
+        "structure": "青 (Thanh – xanh, trong) + 爭 (Tranh – giành) · giản thể 静",
+        "story": "Bên trái là chữ Thanh (青 – xanh, trong trẻo), bên phải là chữ Tranh (爭 – tranh giành), đọc gần giống *jìng* nên mượn âm. Để dễ nhớ, hãy hình dung khi thôi tranh giành, mọi thứ lại trong trẻo, lặng yên → yên tĩnh, bình tĩnh: 冷靜, 平靜.",
+        "mnemonic": "Thôi tranh giành (爭) cho lòng trong (青) lại = Tĩnh (靜) — yên lặng."
+      }
+    ],
+    "summary": "Mặt nước phẳng lặng (平) và lòng trong (青) không tranh giành — 平靜: bình tĩnh; yên ổn.",
+    "example": {
+      "hanzi": "地震的時候，要保持平靜。",
+      "pinyin": "Dìzhèn de shíhou, yào bǎochí píngjìng.",
+      "meaning": "Khi động đất, phải giữ bình tĩnh."
+    }
+  },
+  {
+    "id": "b4_6-83",
+    "hanzi": "指示",
+    "pinyin": "zhǐshì",
+    "hanViet": "Chỉ Thị",
+    "meaning": "chỉ dẫn, chỉ thị",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "指",
+        "pinyin": "zhǐ",
+        "structure": "扌 (bộ Thủ – tay) + 旨 (Chỉ – ý chỉ)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Chỉ (旨), đọc giống *zhǐ* nên mượn âm. Nghĩa gốc là ngón tay; dùng ngón tay trỏ vào → chỉ, chỉ ra (指出), rồi chỉ dẫn, chỉ thị (指示).",
+        "mnemonic": "Tay (扌) giơ ngón trỏ chỉ (旨) ra = Chỉ (指) — ngón tay, chỉ ra."
+      },
+      {
+        "char": "示",
+        "pinyin": "shì",
+        "structure": "Hình vẽ bàn thờ cúng thần",
+        "story": "Cả chữ thường được xem là hình vẽ bàn thờ: nét ngang là mặt bàn, các nét dưới là chân bàn. Người xưa cho rằng trời đất hiện điềm qua đó để báo cho người ta biết → tỏ cho thấy, chỉ ra. Chỉ (指) và tỏ ra (示) cho người khác biết phải làm gì là 指示 (chỉ dẫn).",
+        "mnemonic": "Bàn thờ nơi thần linh báo cho người thấy = Thị (示) — tỏ ra, chỉ cho thấy."
+      }
+    ],
+    "summary": "Bàn tay (扌) chỉ trỏ và bàn thờ (示) báo điềm cho người thấy — 指示: chỉ dẫn, chỉ thị.",
+    "example": {
+      "hanzi": "請按照老師的指示做。",
+      "pinyin": "Qǐng ànzhào lǎoshī de zhǐshì zuò.",
+      "meaning": "Hãy làm theo chỉ dẫn của giáo viên."
+    }
+  },
+  {
+    "id": "b4_6-84",
+    "hanzi": "救援",
+    "pinyin": "jiùyuán",
+    "hanViet": "Cứu Viện",
+    "meaning": "cứu hộ, cứu viện",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "救",
+        "pinyin": "jiù",
+        "structure": "求 (Cầu – xin) + 攵 (bộ Phộc – tay cầm gậy)",
+        "story": "Bên trái là chữ Cầu (求 – xin, cầu khẩn), đọc gần giống *jiù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm gậy, chỉ việc ra tay). Nghĩa xưa là ngăn lại, chặn tai họa. Có người cầu (求) cứu thì ra tay (攵) ngăn họa → cứu giúp (救生包, 救援, 救災).",
+        "mnemonic": "Nghe tiếng cầu (求) xin liền ra tay (攵) = Cứu (救) — cứu giúp."
+      },
+      {
+        "char": "援",
+        "pinyin": "yuán",
+        "structure": "扌 (bộ Thủ – tay) + 爰 (Viên – kéo)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Viên (爰 – kéo, dắt), đọc giống *yuán* nên mượn âm. Nghĩa gốc là đưa tay kéo lên; kéo người đang gặp nạn lên → giúp đỡ, cứu: 救援 (cứu hộ).",
+        "mnemonic": "Đưa tay (扌) kéo (爰) người lên = Viện (援) — kéo, cứu giúp."
+      }
+    ],
+    "summary": "Đánh (攵) đuổi tai họa và đưa tay (扌) kéo người lên — 救援: cứu hộ, cứu viện.",
+    "example": {
+      "hanzi": "很多人去災區救援。",
+      "pinyin": "Hěn duō rén qù zāiqū jiùyuán.",
+      "meaning": "Nhiều người đến vùng thiên tai cứu trợ."
+    }
+  },
+  {
+    "id": "b4_6-85",
+    "hanzi": "行動",
+    "pinyin": "xíngdòng",
+    "hanViet": "Hành Động",
+    "meaning": "hành động",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "structure": "Hình vẽ ngã tư đường, nay là 彳 (Xích) + 亍 (Xúc)",
+        "story": "Dạng chữ cổ nhất là hình một ngã tư đường. Về sau chữ tách thành hai nửa: bộ Xích (彳, bước chân trái) và bộ Xúc (亍, bước chân phải), như từng bước chân đi lại liên tục trên con đường. Nghĩa gốc là đường đi, đi lại, rồi làm, thực hành. 流行 = lan chảy (流) và đi khắp nơi (行) → thịnh hành.",
+        "mnemonic": "Nửa trái (彳) ghép nửa phải (亍) của ngã tư = Hành (行) — đi, đường đi."
+      },
+      {
+        "char": "動",
+        "pinyin": "dòng",
+        "structure": "重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动",
+        "story": "Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).",
+        "mnemonic": "Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động."
+      }
+    ],
+    "summary": "Ngã tư đường (行) để đi và sức lực (力) làm vật chuyển động — 行動: hành động.",
+    "example": {
+      "hanzi": "別光說，快行動吧！",
+      "pinyin": "Bié guāng shuō, kuài xíngdòng ba!",
+      "meaning": "Đừng chỉ nói, mau hành động đi!"
+    }
+  },
+  {
+    "id": "b4_6-86",
+    "hanzi": "掉下來",
+    "pinyin": "diàoxiàlái",
+    "hanViet": "Điệu Hạ Lai",
+    "meaning": "rơi xuống",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "掉",
+        "pinyin": "diào",
+        "structure": "扌 (Thủ – bàn tay) + 卓 (Trác – cao vượt)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Trác (卓 – cao vượt), mượn âm *zhuó* (nay đọc *diào*). Nghĩa gốc là lắc, vẫy; nghĩa “rơi, rớt” có về sau, chưa rõ nối với nghĩa gốc thế nào. Để dễ nhớ, hãy hình dung tay lắc vật treo trên cao cho đến khi nó rơi xuống: rơi, rớt. 掉進 = rơi vào.",
+        "mnemonic": "Tay (扌) lắc vật treo trên cao (卓) cho rơi = Điệu (掉) — rơi, rớt."
+      },
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "structure": "一 (vạch ngang) + nét chỉ xuống dưới",
+        "story": "Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).",
+        "mnemonic": "Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo."
+      },
+      {
+        "char": "來",
+        "pinyin": "lái",
+        "structure": "Hình vẽ cây lúa mì · giản thể 来",
+        "story": "Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).",
+        "mnemonic": "Cây lúa mì từ xa đưa đến = Lai (來) — đến."
+      }
+    ],
+    "summary": "Tay (扌) buông ra, vật rơi xuống dưới (下) về phía mình (來) — 掉下來: rơi xuống.",
+    "example": {
+      "hanzi": "小心，書要掉下來了！",
+      "pinyin": "Xiǎoxīn, shū yào diào xiàlái le!",
+      "meaning": "Cẩn thận, sách sắp rơi xuống rồi!"
+    }
+  },
+  {
+    "id": "b4_6-87",
+    "hanzi": "倒下來",
+    "pinyin": "dǎoxiàlái",
+    "hanViet": "Đảo Hạ Lai",
+    "meaning": "đổ xuống, ngã xuống",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "倒",
+        "pinyin": "dǎo",
+        "structure": "亻 (bộ Nhân – người) + 到 (Đáo – đến)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.",
+        "mnemonic": "Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã."
+      },
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "structure": "一 (vạch ngang) + nét chỉ xuống dưới",
+        "story": "Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).",
+        "mnemonic": "Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo."
+      },
+      {
+        "char": "來",
+        "pinyin": "lái",
+        "structure": "Hình vẽ cây lúa mì · giản thể 来",
+        "story": "Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).",
+        "mnemonic": "Cây lúa mì từ xa đưa đến = Lai (來) — đến."
+      }
+    ],
+    "summary": "Người (亻) ngã xuống dưới (下) về phía mình (來) — 倒下來: đổ xuống, ngã xuống.",
+    "example": {
+      "hanzi": "颱風的時候，樹倒下來了。",
+      "pinyin": "Táifēng de shíhou, shù dǎo xiàlái le.",
+      "meaning": "Lúc bão, cây bị đổ xuống."
+    }
+  },
+  {
+    "id": "b4_6-88",
+    "hanzi": "救災人員",
+    "pinyin": "jiùzāi rényuán",
+    "hanViet": "Cứu Tai Nhân Viên",
+    "meaning": "nhân viên cứu hộ cứu nạn",
+    "lesson": "4_6",
+    "characters": [
+      {
+        "char": "救",
+        "pinyin": "jiù",
+        "structure": "求 (Cầu – xin) + 攵 (bộ Phộc – tay cầm gậy)",
+        "story": "Bên trái là chữ Cầu (求 – xin, cầu khẩn), đọc gần giống *jiù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm gậy, chỉ việc ra tay). Nghĩa xưa là ngăn lại, chặn tai họa. Có người cầu (求) cứu thì ra tay (攵) ngăn họa → cứu giúp (救生包, 救援, 救災).",
+        "mnemonic": "Nghe tiếng cầu (求) xin liền ra tay (攵) = Cứu (救) — cứu giúp."
+      },
+      {
+        "char": "災",
+        "pinyin": "zāi",
+        "structure": "巛 (Xuyên – dòng nước) + 火 (bộ Hỏa – lửa) · giản thể 灾",
+        "story": "Phía trên là chữ Xuyên (巛 – dòng nước, ở đây là nước lũ tràn), phía dưới là bộ Hỏa (火 – lửa). Lũ lụt và hỏa hoạn là hai tai họa lớn nhất của người xưa, ghép lại thành nghĩa tai họa, thiên tai (天災, 災害, 災難, 災情).",
+        "mnemonic": "Nước lũ (巛) trên, lửa cháy (火) dưới = Tai (災) — tai họa."
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "員",
+        "pinyin": "yuán",
+        "structure": "口 (vòng tròn) + 貝 (bộ Bối – tiền) · giản thể 员",
+        "story": "Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là một vòng tròn, cũng gợi âm *yuán*; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là số lượng, đếm từng món của cải. Về sau dùng để đếm người, rồi chỉ từng người trong một tập thể → thành viên, nhân viên (隊員 – đội viên, 救災人員 – nhân viên cứu hộ, 裁員 – cắt giảm nhân sự).",
+        "mnemonic": "Đếm từng người như đếm tiền (貝) = Viên (員) — thành viên."
+      }
+    ],
+    "summary": "Ra tay (攵) cứu tai họa lửa (火), những người (人) trong đội ngũ (員) — 救災人員: nhân viên cứu hộ cứu nạn.",
+    "example": {
+      "hanzi": "救災人員很辛苦。",
+      "pinyin": "Jiùzāi rényuán hěn xīnkǔ.",
+      "meaning": "Nhân viên cứu hộ rất vất vả."
+    }
+  },
+  {
+    "id": "b4_7-01",
+    "hanzi": "學妹",
+    "pinyin": "xuémèi",
+    "hanViet": "Học Muội",
+    "meaning": "đàn em khóa dưới (nữ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "妹",
+        "pinyin": "mèi",
+        "structure": "女 (bộ Nữ – con gái) + 未 (Vị – chưa)",
+        "story": "Bên trái là bộ Nữ (女 – con gái), bên phải là chữ Vị (未 – chưa), đọc gần giống *mèi* nên mượn âm. Nghĩa gốc là em gái; trong 學妹, đó là “em gái” cùng trường, tức bạn nữ khóa dưới. Để dễ nhớ, hãy hình dung cô bé (女) chưa (未) lớn bằng mình.",
+        "mnemonic": "Cô gái (女) chưa (未) lớn bằng mình = Muội (妹) — em gái."
+      }
+    ],
+    "summary": "Trẻ (子) học dưới mái nhà và cô gái (女) chưa (未) lớn bằng mình — 學妹: đàn em khóa dưới (nữ).",
+    "example": {
+      "hanzi": "她是我的學妹，比我小一年級。",
+      "pinyin": "Tā shì wǒ de xuémèi, bǐ wǒ xiǎo yì niánjí.",
+      "meaning": "Cô ấy là đàn em khóa dưới của tôi, nhỏ hơn tôi một lớp."
+    }
+  },
+  {
+    "id": "b4_7-02",
+    "hanzi": "學弟",
+    "pinyin": "xuédì",
+    "hanViet": "Học Đệ",
+    "meaning": "đàn em khóa dưới (nam)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "弟",
+        "pinyin": "dì",
+        "structure": "Hình vẽ cây cọc (弋) có dây quấn từng vòng",
+        "story": "Chữ cổ vẽ một cây cọc (弋 – Dặc) có sợi dây da quấn quanh từng vòng theo thứ tự; phần trông như chữ Cung (弓) thật ra là sợi dây quấn, không phải cây cung. Vòng trước vòng sau → thứ tự (nghĩa này nay viết 第). Từ “thứ tự” mà ra người sinh sau, đứng hàng dưới → em trai (表弟 – em họ).",
+        "mnemonic": "Dây quấn từng vòng quanh cọc (弋) theo thứ tự = Đệ (弟) — em trai."
+      }
+    ],
+    "summary": "Trẻ (子) học dưới mái nhà và dây quấn quanh cọc (弋) theo thứ tự — 學弟: đàn em khóa dưới (nam).",
+    "example": {
+      "hanzi": "這個學弟很會打籃球。",
+      "pinyin": "Zhège xuédì hěn huì dǎ lánqiú.",
+      "meaning": "Cậu đàn em khóa dưới này chơi bóng rổ rất giỏi."
+    }
+  },
+  {
+    "id": "b4_7-03",
+    "hanzi": "彈",
+    "pinyin": "tán",
+    "hanViet": "Đàn",
+    "meaning": "đánh, gảy (nhạc cụ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "彈",
+        "pinyin": "tán",
+        "structure": "弓 (bộ Cung – cây cung) + 單 (Đơn) · giản thể 弹",
+        "story": "Bên trái là bộ Cung (弓, cây cung) cho nghĩa; bên phải là chữ Đơn (單, *dān*) gợi âm, đọc gần giống *tán*. Nghĩa gốc là dùng cung bắn viên đạn tròn. Dây cung bật ra rồi trở lại → bật, nảy; bật dây đàn → gảy đàn (彈琴, *tán*). Đọc *dàn* thì là viên đạn (子彈).",
+        "mnemonic": "Dây cung (弓) bật ra, âm Đơn (單) = Đàn (彈) — bật, gảy đàn."
+      }
+    ],
+    "summary": "Dây cung (弓) bật ra, mượn âm Đơn (單) — 彈: đánh, gảy (nhạc cụ).",
+    "example": {
+      "hanzi": "他會彈鋼琴，也會彈吉他。",
+      "pinyin": "Tā huì tán gāngqín, yě huì tán jítā.",
+      "meaning": "Anh ấy biết chơi piano, cũng biết đánh guitar."
+    }
+  },
+  {
+    "id": "b4_7-04",
+    "hanzi": "吉他",
+    "pinyin": "jítā",
+    "hanViet": "Cát Tha",
+    "meaning": "đàn guitar",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "吉",
+        "pinyin": "jí",
+        "structure": "士 (Sĩ – kẻ sĩ) + 口 (Khẩu – miệng)",
+        "story": "Trên là chữ Sĩ (士 – kẻ sĩ, người có học), dưới là bộ Khẩu (口 – miệng, lời nói). Nghĩa gốc là tốt lành. Ở chữ khắc cổ nhất, phần trên không phải 士 mà là hình một vật đặt trên vật chứa, cách giải chưa thống nhất; để dễ nhớ, hãy hình dung lời nói (口) của kẻ sĩ (士) là lời hay → tốt lành, may mắn (吉祥 – cát tường). Trong 邱吉爾 (Churchill), 吉 chỉ được chọn vì âm.",
+        "mnemonic": "Kẻ sĩ (士) nói lời (口) hay = Cát (吉) — tốt lành."
+      },
+      {
+        "char": "他",
+        "pinyin": "tā",
+        "structure": "亻 (bộ Nhân – người) + 也 (Dã)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
+        "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”."
+      }
+    ],
+    "summary": "Hai chữ Cát (吉) và Tha (他) chọn vì âm, ghép thành tiếng “guitar” — 吉他: đàn guitar.",
+    "example": {
+      "hanzi": "我想學吉他。",
+      "pinyin": "Wǒ xiǎng xué jítā.",
+      "meaning": "Tôi muốn học đàn guitar."
+    }
+  },
+  {
+    "id": "b4_7-05",
+    "hanzi": "交",
+    "pinyin": "jiāo",
+    "hanViet": "Giao",
+    "meaning": "nộp, giao",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "交",
+        "pinyin": "jiāo",
+        "structure": "Hình vẽ người bắt chéo hai chân",
+        "story": "交 vẽ một người đứng dang tay, hai cẳng chân bắt chéo nhau: phần trên (亠) là đầu và tay, phần dưới (乂) là hai chân giao nhau. Hai đường đan chéo thành giao nhau, qua lại, trao đổi (交換). Người với người qua lại thì kết giao: 交友 – kết bạn.",
+        "mnemonic": "Người bắt chéo hai chân (乂) = Giao (交) — giao nhau, kết giao."
+      }
+    ],
+    "summary": "Người bắt chéo hai chân (乂), hai bên chạm nhau, trao qua tay nhau — 交: nộp, giao.",
+    "example": {
+      "hanzi": "功課明天要交。",
+      "pinyin": "Gōngkè míngtiān yào jiāo.",
+      "meaning": "Bài tập ngày mai phải nộp."
+    }
+  },
+  {
+    "id": "b4_7-06",
+    "hanzi": "家教",
+    "pinyin": "jiājiào",
+    "hanViet": "Gia Giáo",
+    "meaning": "gia sư",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "structure": "宀 (bộ Miên – mái nhà) + 豕 (Thỉ – con lợn)",
+        "story": "Trên là bộ Miên (宀, mái nhà), dưới là chữ Thỉ (豕, con lợn): dạng chữ cổ nhất vẽ con lợn dưới mái nhà. Nguồn gốc còn tranh cãi; có thuyết cho là chuồng lợn, có thuyết coi 豕 chỉ để gợi âm. Để dễ nhớ: dưới mái có nuôi lợn là nhà có của ăn, đủ thành gia đình. Nghĩa: nhà, gia đình (家長 - phụ huynh, 家教 - gia sư).",
+        "mnemonic": "Mái nhà (宀) có con lợn (豕) = Gia (家) — nhà."
+      },
+      {
+        "char": "教",
+        "pinyin": "jiào",
+        "structure": "爻 (Hào – nét đan chéo) + 子 (Tử – trẻ) + 攵 (bộ Phộc – cầm roi)",
+        "story": "Bên phải là bộ Phộc (攵, tay cầm roi). Bên trái nay trông như chữ Hiếu (孝) nhưng thật ra là chữ Hào (爻, *yáo*, nét đan chéo, gợi âm) trên chữ Tử (子, đứa trẻ). Thầy cầm roi dạy trẻ học các nét đan chéo – chữ viết, số đếm → dạy (家教 - gia sư, 教學 - dạy học). Cách nhớ theo dạng chữ nay: cầm roi dạy con hiếu thảo.",
+        "mnemonic": "Roi (攵) dạy trẻ (子) học nét đan chéo (爻) = Giáo (教) — dạy."
+      }
+    ],
+    "summary": "Mái nhà (宀) che con lợn và cây roi (攵) dạy trẻ (子) — 家教: gia sư.",
+    "example": {
+      "hanzi": "他週末當數學家教。",
+      "pinyin": "Tā zhōumò dāng shùxué jiājiào.",
+      "meaning": "Cuối tuần anh ấy làm gia sư toán."
+    }
+  },
+  {
+    "id": "b4_7-07",
+    "hanzi": "學長",
+    "pinyin": "xuézhǎng",
+    "hanViet": "Học Trưởng",
+    "meaning": "đàn anh khóa trên",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "長",
+        "pinyin": "zhǎng",
+        "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+      }
+    ],
+    "summary": "Trẻ (子) học dưới mái nhà và cụ già tóc dài (長) lớn tuổi hơn — 學長: đàn anh khóa trên.",
+    "example": {
+      "hanzi": "學長教我怎麼選課。",
+      "pinyin": "Xuézhǎng jiāo wǒ zěnme xuǎn kè.",
+      "meaning": "Đàn anh khóa trên dạy tôi cách chọn môn học."
+    }
+  },
+  {
+    "id": "b4_7-08",
+    "hanzi": "還",
+    "pinyin": "hái",
+    "hanViet": "Hoàn",
+    "meaning": "vẫn còn; lại còn (ngạc nhiên)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "還",
+        "pinyin": "hái",
+        "structure": "辶 (bộ Sước – bước đi) + 睘 (Hoàn) · giản thể 还",
+        "story": "Bộ Sước (辶 – bước đi) bao bên dưới, bên trong là chữ 睘, đọc gần giống *huán* nên mượn âm. Nghĩa gốc là đi trở về, rồi trả lại (*huán*). Đọc *hái*, chữ này thành “vẫn, còn, lại còn”; trong bài nó tỏ ý ngạc nhiên: vậy mà lại (他還真的會).",
+        "mnemonic": "Bước đi (辶) vòng trở lại chỗ cũ = Hoàn (還) — trả lại; vẫn còn."
+      }
+    ],
+    "summary": "Bước chân (辶) vòng trở lại chỗ cũ, vẫn còn đó — 還: vẫn còn; lại còn (ngạc nhiên).",
+    "example": {
+      "hanzi": "這麼難的問題，他還真的會。",
+      "pinyin": "Zhème nán de wèntí, tā hái zhēn de huì.",
+      "meaning": "Câu hỏi khó như vậy mà anh ấy lại biết thật."
+    }
+  },
+  {
+    "id": "b4_7-09",
+    "hanzi": "進度",
+    "pinyin": "jìndù",
+    "hanViet": "Tiến Độ",
+    "meaning": "tiến độ",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "進",
+        "pinyin": "jìn",
+        "structure": "辶 (bộ Sước – bước đi) + 隹 (Chuy – chim) · giản thể 进",
+        "story": "Bộ Sước (辶 – bước đi) ôm lấy chữ Chuy (隹 – chim đuôi ngắn). Vai trò của 隹 ở đây còn bàn cãi: sách xưa coi nó chỉ để ghi âm, còn chữ cổ lại vẽ con chim trên bàn chân. Để dễ nhớ: chim chỉ bay tới trước, không bay lùi, cộng với bước đi (辶) → tiến lên, đi vào (進入, 躲進, 掉進).",
+        "mnemonic": "Chim (隹) chỉ bay tới trước trên đường đi (辶) = Tiến (進) — tiến vào."
+      },
+      {
+        "char": "度",
+        "pinyin": "dù",
+        "structure": "庶 (Thứ, viết gọn) + 又 (Hựu – bàn tay)",
+        "story": "Dưới là chữ Hựu (又 – bàn tay), trên là chữ Thứ (庶) viết gọn, gợi âm *shù* → *dù*. Người xưa đo bằng bàn tay, bằng gang tay → đo lường, mức độ, phép tắc. Vượt quá mức là quá độ (過度); độ của một góc, cách nhìn là góc độ (角度).",
+        "mnemonic": "Bàn tay (又) đo từng gang = Độ (度) — đo, mức độ."
+      }
+    ],
+    "summary": "Chim (隹) chỉ bay tới trước và bàn tay (又) đo từng gang — 進度: tiến độ.",
+    "example": {
+      "hanzi": "我們的工作進度很快。",
+      "pinyin": "Wǒmen de gōngzuò jìndù hěn kuài.",
+      "meaning": "Tiến độ công việc của chúng tôi rất nhanh."
+    }
+  },
+  {
+    "id": "b4_7-10",
+    "hanzi": "落後",
+    "pinyin": "luòhòu",
+    "hanViet": "Lạc Hậu",
+    "meaning": "tụt lại phía sau, tụt hậu",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "落",
+        "pinyin": "luò",
+        "structure": "艹 (cỏ cây) + 洛 (Lạc – tên sông)",
+        "story": "Trên là bộ Thảo (艹 – cỏ cây), dưới là chữ Lạc (洛 – tên sông), đọc *luò* y như cả chữ nên chỉ để ghi âm. Sách xưa nói: cỏ rụng gọi là linh (零), cây rụng lá gọi là lạc (落). Lá cây rơi rụng → rơi xuống, rớt lại phía sau. 落伍 là rớt (落) khỏi hàng ngũ (伍) → tụt hậu, lỗi thời.",
+        "mnemonic": "Lá cây (艹) rơi xuống, âm Lạc (洛) = Lạc (落) — rơi, rớt lại."
+      },
+      {
+        "char": "後",
+        "pinyin": "hòu",
+        "structure": "彳 (bước đi) + 幺 (dây nhỏ) + 夊 (lê chậm) · giản thể 后",
+        "story": "Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là bộ Yêu (幺 – sợi dây nhỏ), dưới là bộ Tuy (夊 – bước chân lê chậm). Đi mà chân như bị sợi dây buộc lại, cứ lê từng bước chậm thì tụt lại phía sau. Vì thế 後 nghĩa là sau, phía sau, sau khi (下課後).",
+        "mnemonic": "Đi (彳) mà chân bị dây (幺) buộc, lê chậm (夊) = Hậu (後) — sau."
+      }
+    ],
+    "summary": "Lá cây (艹) rơi rớt lại và bước chân bị dây (幺) buộc lê chậm phía sau — 落後: tụt lại phía sau, tụt hậu.",
+    "example": {
+      "hanzi": "我生病了一個星期，功課落後了。",
+      "pinyin": "Wǒ shēngbìngle yí ge xīngqí, gōngkè luòhòu le.",
+      "meaning": "Tôi bị bệnh một tuần, bài vở bị tụt lại."
+    }
+  },
+  {
+    "id": "b4_7-11",
+    "hanzi": "完成",
+    "pinyin": "wánchéng",
+    "hanViet": "Hoàn Thành",
+    "meaning": "hoàn thành",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "完",
+        "pinyin": "wán",
+        "structure": "宀 (bộ Miên – mái nhà) + 元 (Nguyên)",
+        "story": "Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Nguyên (元), đọc gần giống *wán* nên mượn âm. Nghĩa gốc là trọn vẹn, đủ cả; từ đó ra nghĩa làm xong, hết (完成 – làm xong trọn vẹn). Để dễ nhớ, hãy hình dung ngôi nhà đã lợp xong mái (宀), nguyên vẹn không thiếu gì.",
+        "mnemonic": "Nhà lợp xong mái (宀), còn nguyên (元) vẹn = Hoàn (完) — xong, trọn vẹn."
+      },
+      {
+        "char": "成",
+        "pinyin": "chéng",
+        "structure": "戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh)",
+        "story": "Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.",
+        "mnemonic": "Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành."
+      }
+    ],
+    "summary": "Ngôi nhà lợp xong mái (宀) nguyên (元) vẹn và việc đã thành (成) — 完成: hoàn thành.",
+    "example": {
+      "hanzi": "我終於完成了報告。",
+      "pinyin": "Wǒ zhōngyú wánchéngle bàogào.",
+      "meaning": "Cuối cùng tôi đã hoàn thành báo cáo."
+    }
+  },
+  {
+    "id": "b4_7-12",
+    "hanzi": "一連",
+    "pinyin": "yìlián",
+    "hanViet": "Nhất Liên",
+    "meaning": "liên tiếp, liền một mạch",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "連",
+        "pinyin": "lián",
+        "structure": "辶 (bộ Sước – bước đi) + 車 (Xa – xe) · giản thể 连",
+        "story": "Bộ Sước (辶 – bước đi) bao bên dưới, bên phải là chữ Xa (車 – cỗ xe). Xưa người ta kéo xe đi trên đường, xe này nối theo xe kia thành một hàng → nối liền, liền nhau. Từ đó ra nghĩa liên tiếp, hết cái này đến cái khác (接二連三).",
+        "mnemonic": "Xe (車) nối đuôi nhau trên đường (辶) = Liên (連) — nối liền, liên tiếp."
+      }
+    ],
+    "summary": "Một (一) nét ngang và xe (車) nối đuôi nhau trên đường — 一連: liên tiếp, liền một mạch.",
+    "example": {
+      "hanzi": "一連下了三天雨。",
+      "pinyin": "Yìlián xiàle sān tiān yǔ.",
+      "meaning": "Mưa liên tiếp ba ngày."
+    }
+  },
+  {
+    "id": "b4_7-13",
+    "hanzi": "約會",
+    "pinyin": "yuēhuì",
+    "hanViet": "Ước Hội",
+    "meaning": "hẹn hò; cuộc hẹn",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "約",
+        "pinyin": "yuē",
+        "structure": "糸 (bộ Mịch – sợi tơ) + 勺 (Chước – cái muôi) · giản thể 约",
+        "story": "Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Chước (勺 – cái muôi), ở đây chỉ để ghi âm. Nghĩa gốc là lấy dây buộc lại; buộc người với lời đã nói → hẹn, ước hẹn (約會). Trong tên 里約 (Rio), chữ này chỉ được chọn vì âm.",
+        "mnemonic": "Sợi dây (糸) buộc chặt lời hẹn = Ước (約) — hẹn ước."
+      },
+      {
+        "char": "會",
+        "pinyin": "huì",
+        "structure": "亼 (Tập – gom lại) + 曾 (Tằng – chồng thêm) viết gọn · giản thể 会",
+        "story": "Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.",
+        "mnemonic": "Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp."
+      }
+    ],
+    "summary": "Sợi dây (糸) buộc chặt lời hẹn rồi gom lại (亼) gặp nhau — 約會: hẹn hò; cuộc hẹn.",
+    "example": {
+      "hanzi": "我今天晚上有約會。",
+      "pinyin": "Wǒ jīntiān wǎnshang yǒu yuēhuì.",
+      "meaning": "Tối nay tôi có hẹn."
+    }
+  },
+  {
+    "id": "b4_7-14",
+    "hanzi": "一生",
+    "pinyin": "yìshēng",
+    "hanViet": "Nhất Sinh",
+    "meaning": "cả đời, suốt đời",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ mầm cây (屮) nhú lên mặt đất (一)",
+        "story": "Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.",
+        "mnemonic": "Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống."
+      }
+    ],
+    "summary": "Một (一) đời từ lúc mầm (屮) nhú lên mặt đất — 一生: cả đời, suốt đời.",
+    "example": {
+      "hanzi": "我一生都不會忘記這一天。",
+      "pinyin": "Wǒ yìshēng dōu bú huì wàngjì zhè yì tiān.",
+      "meaning": "Cả đời tôi sẽ không quên ngày hôm nay."
+    }
+  },
+  {
+    "id": "b4_7-15",
+    "hanzi": "時光",
+    "pinyin": "shíguāng",
+    "hanViet": "Thời Quang",
+    "meaning": "thời gian, quãng thời gian",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "時",
+        "pinyin": "shí",
+        "structure": "日 (mặt trời) + 寺 (Tự)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Tự (寺), đọc *sì*, gợi âm *shí*. Nghĩa xưa là bốn mùa: mặt trời đi từng bước qua bầu trời, ngày nối ngày thành mùa. Từ đó 時 là thời gian, giờ, lúc, khi (時, 同時 – cùng lúc).",
+        "mnemonic": "Mặt trời (日) đi từng bước qua bầu trời = Thời (時) — lúc, thời gian."
+      },
+      {
+        "char": "光",
+        "pinyin": "guāng",
+        "structure": "火 (Hỏa – lửa) viết gọn + 儿 (người)",
+        "story": "Phía trên là lửa (火), nay viết gọn thành mấy nét chấm và một nét ngang; phía dưới là người (儿). Lửa trên đầu người, như người cầm đuốc soi đường → ánh sáng, sáng sủa (眼光 – ánh mắt, tầm nhìn). Sáng trưng thì trống trơn, nên 光 còn nghĩa là hết sạch (吃光); đứng riêng trước động từ, 光 nghĩa là chỉ, chỉ riêng (光說不做 – chỉ nói không làm).",
+        "mnemonic": "Lửa (火) trên đầu người (儿) = Quang (光) — ánh sáng."
+      }
+    ],
+    "summary": "Mặt trời (日) đi qua bầu trời và lửa (火) sáng trên đầu người — 時光: thời gian, quãng thời gian.",
+    "example": {
+      "hanzi": "大學的時光過得很快。",
+      "pinyin": "Dàxué de shíguāng guò de hěn kuài.",
+      "meaning": "Thời gian đại học trôi qua rất nhanh."
+    }
+  },
+  {
+    "id": "b4_7-16",
+    "hanzi": "倒流",
+    "pinyin": "dàoliú",
+    "hanViet": "Đảo Lưu",
+    "meaning": "chảy ngược, quay ngược",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "倒",
+        "pinyin": "dào",
+        "structure": "亻 (bộ Nhân – người) + 到 (Đáo – đến)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.",
+        "mnemonic": "Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã."
+      },
+      {
+        "char": "流",
+        "pinyin": "liú",
+        "structure": "氵 (bộ Thủy – nước) + 㐬 (Lưu – tuôn ra)",
+        "story": "Bên trái là bộ Thủy (氵, nước); bên phải là chữ Lưu (㐬), nghĩa là bất chợt tuôn ra. Nước tuôn trào không ngừng → chảy (流水), rồi lan ra khắp nơi → lưu hành, thịnh hành (流行).",
+        "mnemonic": "Nước (氵) bất chợt tuôn trào (㐬) = Lưu (流) — chảy, lan ra."
+      }
+    ],
+    "summary": "Người (亻) lộn ngược và nước (氵) tuôn chảy — 倒流: chảy ngược, quay ngược.",
+    "example": {
+      "hanzi": "如果時光能倒流，我會好好念書。",
+      "pinyin": "Rúguǒ shíguāng néng dàoliú, wǒ huì hǎohǎo niànshū.",
+      "meaning": "Nếu thời gian có thể quay ngược, tôi sẽ học hành chăm chỉ."
+    }
+  },
+  {
+    "id": "b4_7-17",
+    "hanzi": "加強",
+    "pinyin": "jiāqiáng",
+    "hanViet": "Gia Cường",
+    "meaning": "tăng cường",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "加",
+        "pinyin": "jiā",
+        "structure": "力 (bộ Lực – sức) + 口 (bộ Khẩu – miệng)",
+        "story": "Bên trái là bộ Lực (力 – sức), bên phải là bộ Khẩu (口 – miệng). Ra sức nói thêm vào — nghĩa gốc là thêm thắt lời nói, rồi thành thêm, cộng. Vì thế có 加班 (làm thêm giờ), 更加 (càng thêm), 加起來 (cộng lại), 加油打氣 (cổ vũ).",
+        "mnemonic": "Ra sức (力) nói thêm (口) = Gia (加) — thêm vào."
+      },
+      {
+        "char": "強",
+        "pinyin": "qiáng",
+        "structure": "弓 (Cung – cây cung) + 口 + 虫 (Trùng – sâu) · giản thể 强",
+        "story": "Bên trái là cây cung (弓); bên phải trên là 口, dưới là chữ Trùng (虫 – con sâu). Nghĩa gốc là tên một loài sâu; phần 弓 với 口 vốn là chữ Hoằng (弘) viết biến đi, chỉ để ghi âm; nghĩa “mạnh” là mượn về sau. Để dễ nhớ, hãy hình dung cây cung cứng, con sâu dai sức → mạnh (*qiáng*, Cường: 強烈 – mãnh liệt, 加強 – tăng cường); dùng sức ép buộc thì đọc *qiǎng*, Hán-Việt là Cưỡng (勉強 – miễn cưỡng).",
+        "mnemonic": "Cung (弓) cứng, sâu (虫) dai sức = Cường / Cưỡng (強) — mạnh / gượng ép."
+      }
+    ],
+    "summary": "Ra sức (力) thêm vào và cây cung (弓) mạnh — 加強: tăng cường.",
+    "example": {
+      "hanzi": "我的中文口語需要加強。",
+      "pinyin": "Wǒ de Zhōngwén kǒuyǔ xūyào jiāqiáng.",
+      "meaning": "Khẩu ngữ tiếng Trung của tôi cần tăng cường."
+    }
+  },
+  {
+    "id": "b4_7-18",
+    "hanzi": "至少",
+    "pinyin": "zhìshǎo",
+    "hanViet": "Chí Thiểu",
+    "meaning": "ít nhất",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "至",
+        "pinyin": "zhì",
+        "structure": "Mũi tên chúc xuống + 一 (mặt đất)",
+        "story": "Nét ngang dưới cùng (一) là mặt đất, phần trên là một vật từ trên cao lao xuống. Sách xưa bảo đó là con chim sà xuống đất, chữ cổ lại vẽ mũi tên cắm xuống; cách nào cũng là “chạm tới nơi”. Từ đó 至 nghĩa là đến, tới, tới mức: 不至於 là chưa đến mức, 甚至 là thậm chí.",
+        "mnemonic": "Mũi tên cắm chạm đất (一) = Chí (至) — đến, tới mức."
+      },
+      {
+        "char": "少",
+        "pinyin": "shǎo",
+        "structure": "小 (Tiểu – nhỏ) + 丿 (nét phẩy)",
+        "story": "Phía trên là chữ Tiểu (小 – nhỏ), bên dưới thêm một nét phẩy (丿); hai chữ vốn rất gần nhau, nét phẩy chủ yếu giúp phân biệt và gợi âm. Nghĩa là ít, không nhiều; 至少 là “đến mức ít nhất”, tức ít nhất. Để dễ nhớ, hãy hình dung thứ đã nhỏ (小) lại bị gạt bớt đi một nét (丿).",
+        "mnemonic": "Nhỏ (小) lại bị gạt bớt một nét (丿) = Thiểu (少) — ít."
+      }
+    ],
+    "summary": "Mũi tên cắm chạm đất (至) ở mức nhỏ (小) nhất — 至少: ít nhất.",
+    "example": {
+      "hanzi": "我每天至少睡七個小時。",
+      "pinyin": "Wǒ měitiān zhìshǎo shuì qī ge xiǎoshí.",
+      "meaning": "Mỗi ngày tôi ngủ ít nhất bảy tiếng."
+    }
+  },
+  {
+    "id": "b4_7-19",
+    "hanzi": "訓練",
+    "pinyin": "xùnliàn",
+    "hanViet": "Huấn Luyện",
+    "meaning": "huấn luyện, tập luyện",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "訓",
+        "pinyin": "xùn",
+        "structure": "言 (bộ Ngôn – lời nói) + 川 (Xuyên – dòng sông) · giản thể 训",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Xuyên (川 – dòng sông), đọc gần giống *xùn* nên mượn âm. Nghĩa gốc là lời dạy bảo, răn dạy; từ đó ra dạy dỗ, rèn cho quen (訓練). Để dễ nhớ, hãy hình dung lời dạy (言) chảy đều như dòng sông (川).",
+        "mnemonic": "Lời dạy (言) chảy đều như dòng sông (川) = Huấn (訓) — dạy bảo, rèn."
+      },
+      {
+        "char": "練",
+        "pinyin": "liàn",
+        "structure": "糸 (bộ Mịch – sợi tơ) + 柬 (Giản – chọn lọc) · giản thể 练",
+        "story": "Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Giản (柬 – chọn lọc), đọc gần giống *liàn* nên mượn âm. Nghĩa gốc là luộc lụa: lụa thô phải nấu đi nấu lại cho trắng, mềm. Làm đi làm lại cho thuần thục → luyện tập, rèn luyện (訓練).",
+        "mnemonic": "Lụa (糸) nấu đi nấu lại cho trắng mềm = Luyện (練) — rèn luyện."
+      }
+    ],
+    "summary": "Lời dạy (言) như dòng sông (川) và lụa (糸) nấu đi nấu lại — 訓練: huấn luyện, tập luyện.",
+    "example": {
+      "hanzi": "球隊每天下午都有訓練。",
+      "pinyin": "Qiúduì měitiān xiàwǔ dōu yǒu xùnliàn.",
+      "meaning": "Đội bóng chiều nào cũng tập luyện."
+    }
+  },
+  {
+    "id": "b4_7-20",
+    "hanzi": "外國",
+    "pinyin": "wàiguó",
+    "hanViet": "Ngoại Quốc",
+    "meaning": "nước ngoài",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "外",
+        "pinyin": "wài",
+        "structure": "夕 (Tịch – buổi tối) + 卜 (Bốc – bói)",
+        "story": "Bên trái là chữ Tịch (夕 – buổi tối), bên phải là chữ Bốc (卜 – bói bằng mai rùa). Sách cổ giải: theo lệ phải bói lúc sáng sớm, nay lại bói vào buổi tối thì đã nằm ngoài phép thường → ở ngoài, bên ngoài. Nghĩa này có trong ngoài ra (此外), ngoài trời (戶外), vẻ ngoài (外觀).",
+        "mnemonic": "Bói (卜) vào buổi tối (夕) là chuyện ngoài lệ = Ngoại (外) — bên ngoài."
+      },
+      {
+        "char": "國",
+        "pinyin": "guó",
+        "structure": "囗 (bộ Vi – vòng thành) + 或 (Hoặc) · giản thể 国",
+        "story": "Bên ngoài là bộ Vi (囗 – vòng thành bao quanh), bên trong là chữ Hoặc (或 – ấp có lính canh). Hãy hình dung một vùng đất có người cầm giáo canh giữ (或), lại được vòng thành (囗) bao bọc bên ngoài → đất nước, quốc gia. Ta gặp chữ này trong 英國 (nước Anh), 中國 (Trung Quốc).",
+        "mnemonic": "Ấp có người cầm giáo giữ (或) trong vòng thành (囗) = Quốc (國) — nước."
+      }
+    ],
+    "summary": "Bói (卜) buổi tối (夕) là chuyện bên ngoài và vòng thành (囗) giữ đất nước — 外國: nước ngoài.",
+    "example": {
+      "hanzi": "這家店有很多外國客人。",
+      "pinyin": "Zhè jiā diàn yǒu hěn duō wàiguó kèrén.",
+      "meaning": "Tiệm này có nhiều khách nước ngoài."
+    }
+  },
+  {
+    "id": "b4_7-21",
+    "hanzi": "爭取",
+    "pinyin": "zhēngqǔ",
+    "hanViet": "Tranh Thủ",
+    "meaning": "giành lấy, tranh thủ (cố đạt được)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "爭",
+        "pinyin": "zhēng",
+        "structure": "爫 (bàn tay) + 彐 (bàn tay) + 亅 (vật ở giữa) · giản thể 争",
+        "story": "Phía trên là một bàn tay (爫) chụp xuống, phía dưới là một bàn tay khác (彐), giữa là một vật (亅) bị hai tay cùng nắm. Nghĩa gốc là kéo, giằng lấy; hai bên giằng co một món đồ → tranh, giành (爭取 – cố giành lấy).",
+        "mnemonic": "Hai tay (爫, 彐) giằng co một vật (亅) = Tranh (爭) — giành."
+      },
+      {
+        "char": "取",
+        "pinyin": "qǔ",
+        "structure": "耳 (Nhĩ – tai) + 又 (Hựu – bàn tay)",
+        "story": "Bên trái là chữ Nhĩ (耳 – cái tai), bên phải là bộ Hựu (又 – bàn tay). Xưa bắt được giặc thì cắt lấy tai trái để báo công, nên bàn tay nắm lấy cái tai là lấy, nhận lấy. Vì thế 取得 = lấy được, đạt được; 取代 = lấy chỗ của cái khác, tức thay thế.",
+        "mnemonic": "Tay (又) nắm lấy tai (耳) = Thủ (取) — lấy."
+      }
+    ],
+    "summary": "Hai tay (爫, 彐) giằng co và tay (又) nắm lấy tai — 爭取: giành lấy, tranh thủ (cố đạt được).",
+    "example": {
+      "hanzi": "他努力爭取出國的機會。",
+      "pinyin": "Tā nǔlì zhēngqǔ chūguó de jīhuì.",
+      "meaning": "Anh ấy cố gắng giành lấy cơ hội ra nước ngoài."
+    }
+  },
+  {
+    "id": "b4_7-22",
+    "hanzi": "實習",
+    "pinyin": "shíxí",
+    "hanViet": "Thực Tập",
+    "meaning": "thực tập",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "實",
+        "pinyin": "shí",
+        "structure": "宀 (Miên – mái nhà) + 貫 (Quán – xâu tiền) · giản thể 实",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là chữ Quán (貫 – xâu tiền xỏ dây). Dưới mái nhà đầy những xâu tiền là giàu có, đầy đặn. Đầy ắp, không rỗng thì là thật, thực: 現實 – hiện thực, 確實 – quả thật.",
+        "mnemonic": "Trong nhà (宀) đầy xâu tiền (貫) = Thực (實) — đầy, thật."
+      },
+      {
+        "char": "習",
+        "pinyin": "xí",
+        "structure": "羽 (Vũ – lông cánh) + 白 (Bạch) · giản thể 习",
+        "story": "Phía trên là chữ Vũ (羽 – lông cánh chim), phía dưới trông như chữ Bạch (白); nguồn gốc phần dưới chưa rõ, để dễ nhớ hãy hình dung đó là ánh mặt trời. Nghĩa gốc là chim non vỗ cánh bay đi bay lại nhiều lần → tập, luyện cho quen (實習 – tập làm việc thật).",
+        "mnemonic": "Chim non vỗ cánh (羽) suốt ngày (白) = Tập (習) — tập, luyện."
+      }
+    ],
+    "summary": "Trong nhà (宀) đầy xâu tiền thật và chim non vỗ cánh (羽) tập bay — 實習: thực tập.",
+    "example": {
+      "hanzi": "暑假我要去公司實習。",
+      "pinyin": "Shǔjià wǒ yào qù gōngsī shíxí.",
+      "meaning": "Nghỉ hè tôi sẽ đến công ty thực tập."
+    }
+  },
+  {
+    "id": "b4_7-23",
+    "hanzi": "二分之一",
+    "pinyin": "èrfēn zhīyī",
+    "hanViet": "Nhị Phân Chi Nhất",
+    "meaning": "một phần hai, một nửa",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "structure": "Hai nét ngang song song",
+        "story": "Hai vạch ngang xếp chồng, đếm là ra số hai; người xưa coi một là số của trời, hai là số của đất. Trong bài, 二胡 là đàn nhị kéo hai dây; còn trong câu 一命二運三風水, 二 chỉ thứ tự: “thứ hai là vận may”.",
+        "mnemonic": "Hai vạch ngang = Nhị (二) — hai."
+      },
+      {
+        "char": "分",
+        "pinyin": "fēn",
+        "structure": "八 (Bát – tách ra) + 刀 (Đao – con dao)",
+        "story": "Phía trên là chữ Bát (八 – hai nét tách ra hai bên), phía dưới là chữ Đao (刀 – con dao). Dao cắt một vật, hai nửa tách ra → chia, phân (分擔 – chia nhau gánh). Phần được chia ra gọi là “phần” (二分之一 – một trong hai phần); đọc *fèn* trong 身分 là phần, vị trí của mỗi người.",
+        "mnemonic": "Dao (刀) cắt, hai nửa tách ra (八) = Phân (分) — chia, phần."
+      },
+      {
+        "char": "之",
+        "pinyin": "zhī",
+        "structure": "止 (bàn chân) + 一 (vạch xuất phát)",
+        "story": "Chữ khắc cổ vẽ bàn chân (止) đặt trên một vạch (一) là chỗ xuất phát: chân bước ra → đi tới; sách xưa lại giải là cỏ mọc vươn khỏi đất, nên nguồn gốc còn tranh cãi. Về sau 之 được mượn làm trợ từ “của” (giống 的) hoặc thay cho “điều đó”. Trong 總而言之: tóm (總) lại mà nói (言) điều đó (之).",
+        "mnemonic": "Bàn chân (止) bước ra khỏi vạch (一) = Chi (之) — đi tới; của."
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      }
+    ],
+    "summary": "Hai (二) vạch, dao (刀) chia vật, chân (止) bước tới và một (一) nét — 二分之一: một phần hai, một nửa.",
+    "example": {
+      "hanzi": "我們班二分之一的同學是外國人。",
+      "pinyin": "Wǒmen bān èrfēn zhīyī de tóngxué shì wàiguó rén.",
+      "meaning": "Một nửa số bạn trong lớp tôi là người nước ngoài."
+    }
+  },
+  {
+    "id": "b4_7-24",
+    "hanzi": "一下子...一下子...",
+    "pinyin": "yíxiàzi...yíxiàzi...",
+    "hanViet": "Nhất Hạ Tử...Nhất Hạ Tử...",
+    "meaning": "lúc thì..., lúc thì... (thay đổi liên tục)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yí",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "structure": "一 (vạch ngang) + nét chỉ xuống dưới",
+        "story": "Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).",
+        "mnemonic": "Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo."
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+      }
+    ],
+    "summary": "Một (一) cái, một nét chỉ xuống (下) và đuôi từ (子) — 一下子...一下子...: lúc thì..., lúc thì... (thay đổi liên tục).",
+    "example": {
+      "hanzi": "今天的天氣一下子冷，一下子熱。",
+      "pinyin": "Jīntiān de tiānqì yíxiàzi lěng, yíxiàzi rè.",
+      "meaning": "Thời tiết hôm nay lúc thì lạnh, lúc thì nóng."
+    }
+  },
+  {
+    "id": "b4_7-25",
+    "hanzi": "到時候",
+    "pinyin": "dào shíhòu",
+    "hanViet": "Đáo Thời Hậu",
+    "meaning": "đến lúc đó",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "到",
+        "pinyin": "dào",
+        "structure": "至 (Chí – đến) + 刂 (bộ Đao – con dao)",
+        "story": "Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.",
+        "mnemonic": "Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới."
+      },
+      {
+        "char": "時",
+        "pinyin": "shí",
+        "structure": "日 (mặt trời) + 寺 (Tự)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Tự (寺), đọc *sì*, gợi âm *shí*. Nghĩa xưa là bốn mùa: mặt trời đi từng bước qua bầu trời, ngày nối ngày thành mùa. Từ đó 時 là thời gian, giờ, lúc, khi (時, 同時 – cùng lúc).",
+        "mnemonic": "Mặt trời (日) đi từng bước qua bầu trời = Thời (時) — lúc, thời gian."
+      },
+      {
+        "char": "候",
+        "pinyin": "hòu",
+        "structure": "亻 (bộ Nhân – người) + 侯 (Hầu)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Hầu (侯) có thêm một nét sổ nhỏ, đọc gần giống *hòu* nên mượn âm. Nghĩa gốc là người đứng chờ, trông ngóng (候車 – chờ xe); chờ đến một lúc nào đó → thời điểm, lúc (時候).",
+        "mnemonic": "Người (亻) đứng chờ đến lúc = Hậu (候) — chờ; lúc."
+      }
+    ],
+    "summary": "Đến nơi (至), mặt trời (日) đi qua trời và người (亻) đứng chờ — 到時候: đến lúc đó.",
+    "example": {
+      "hanzi": "我們下個月見面，到時候再說吧。",
+      "pinyin": "Wǒmen xià ge yuè jiànmiàn, dào shíhòu zài shuō ba.",
+      "meaning": "Tháng sau chúng ta gặp nhau, đến lúc đó rồi tính nhé."
+    }
+  },
+  {
+    "id": "b4_7-26",
+    "hanzi": "談戀愛",
+    "pinyin": "tán liàn'ài",
+    "hanViet": "Đàm Luyến Ái",
+    "meaning": "yêu đương, hẹn hò yêu nhau",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "談",
+        "pinyin": "tán",
+        "structure": "言 (bộ Ngôn – lời nói) + 炎 (Viêm – lửa bốc) · giản thể 谈",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Viêm (炎 – hai ngọn lửa), đọc gần giống *tán* nên mượn âm. Nghĩa là nói chuyện, bàn bạc; 談戀愛 là “nói chuyện yêu đương”, tức yêu nhau. Để dễ nhớ, hãy hình dung câu chuyện (言) sôi nổi như lửa (炎).",
+        "mnemonic": "Lời nói (言) sôi nổi như lửa (炎) = Đàm (談) — nói chuyện."
+      },
+      {
+        "char": "戀",
+        "pinyin": "liàn",
+        "structure": "䜌 (Loan – rối, không dứt) + 心 (bộ Tâm – lòng) · giản thể 恋",
+        "story": "Phía dưới là bộ Tâm (心 – trái tim, lòng), phía trên là chữ Loan (䜌, giữa là 言, hai bên là hai sợi tơ), đọc gần giống *liàn* nên mượn âm; chữ này còn có nghĩa rối, không dứt. Lòng (心) vương vấn như tơ rối không gỡ ra được → quyến luyến, yêu (談戀愛, 暗戀).",
+        "mnemonic": "Lòng (心) vương vấn như tơ rối (䜌) = Luyến (戀) — yêu, quyến luyến."
+      },
+      {
+        "char": "愛",
+        "pinyin": "ài",
+        "structure": "爫 (tay) + 冖 (che) + 心 (tim) + 夂 (chân) · giản thể 爱",
+        "story": "Nhìn chữ hôm nay sẽ thấy: bàn tay (爫) che (冖) lấy trái tim (心), bên dưới là bàn chân (夂) bước chậm. Chữ xưa vẽ trái tim nghẹn ngào cùng bước chân chần chừ, không nỡ rời đi — đó là thương yêu. Nghĩa là yêu, thương (愛情片 – phim tình cảm, 可愛 – đáng yêu).",
+        "mnemonic": "Tay (爫) che (冖) trái tim (心), chân (夂) chẳng nỡ đi = Ái (愛) — yêu."
+      }
+    ],
+    "summary": "Lời nói (言) sôi nổi, lòng (心) vương vấn như tơ rối và tay che trái tim (心) — 談戀愛: yêu đương, hẹn hò yêu nhau.",
+    "example": {
+      "hanzi": "他們在大學的時候開始談戀愛。",
+      "pinyin": "Tāmen zài dàxué de shíhou kāishǐ tán liàn'ài.",
+      "meaning": "Họ bắt đầu yêu nhau hồi đại học."
+    }
+  },
+  {
+    "id": "b4_7-27",
+    "hanzi": "低空飛過",
+    "pinyin": "dīkōng fēiguò",
+    "hanViet": "Đê Không Phi Quá",
+    "meaning": "vừa đủ điểm đậu (đậu sát nút)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "低",
+        "pinyin": "dī",
+        "structure": "亻 (bộ Nhân – người) + 氐 (Đê – đáy, gốc)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đê (氐 – đáy, gốc), vừa gợi âm *dī* vừa gợi ý chỗ thấp dưới đáy. Nghĩa là thấp, ở phía dưới: 低空 là tầng trời thấp, 低估 là đánh giá thấp. Để dễ nhớ, hãy hình dung người (亻) cúi xuống sát tận đáy.",
+        "mnemonic": "Người (亻) cúi xuống sát đáy (氐) = Đê (低) — thấp."
+      },
+      {
+        "char": "空",
+        "pinyin": "kōng",
+        "structure": "穴 (bộ Huyệt – hang) + 工 (Công)",
+        "story": "Phía trên là bộ Huyệt (穴 – cái hang), phía dưới là chữ Công (工, đọc gần giống *kōng*), chủ yếu để gợi âm. Hang là chỗ rỗng → trống rỗng, khoảng trống; từ đó ra bầu trời (天空) và khoảng không (空間). Để dễ nhớ, hãy hình dung người thợ (工) khoét hang thành chỗ rỗng.",
+        "mnemonic": "Thợ (工) khoét hang (穴) thành chỗ rỗng = Không (空) — trống rỗng."
+      },
+      {
+        "char": "飛",
+        "pinyin": "fēi",
+        "structure": "Hình vẽ con chim dang cánh bay · giản thể 飞",
+        "story": "Cả chữ là hình vẽ con chim đang bay: hai bên là đôi cánh xòe ra, giữa là thân và đầu chim. Nghĩa là bay. 低空飛過 là “bay sát qua ở tầm thấp” — vừa đủ điểm để đậu.",
+        "mnemonic": "Chim dang đôi cánh bay lên = Phi (飛) — bay."
+      },
+      {
+        "char": "過",
+        "pinyin": "guò",
+        "structure": "辶 (Sước – bước đi) + 咼 (Qua) · giản thể 过",
+        "story": "Bộ Sước (辶 – bước đi) cho nghĩa, chữ Qua (咼 – khớp xương xoay) gợi âm *guō*, gần giống *guò*. Bước chân xoay từ bên này sang bên kia là đi qua, vượt qua. Từ đó có trải qua, và vượt quá mức (過度). 喘不過氣 = hơi thở không qua nổi, tức không thở được.",
+        "mnemonic": "Bước chân (辶) xoay khớp (咼) bước qua bên kia = Quá (過) — đi qua, trải qua."
+      }
+    ],
+    "summary": "Người (亻) cúi sát đáy, hang (穴) trống không, chim dang cánh (飛) bay và bước chân (辶) đi qua — 低空飛過: vừa đủ điểm đậu (đậu sát nút).",
+    "example": {
+      "hanzi": "這次考試我低空飛過，只考了六十分。",
+      "pinyin": "Zhè cì kǎoshì wǒ dīkōng fēiguò, zhǐ kǎole liùshí fēn.",
+      "meaning": "Kỳ thi lần này tôi vừa đủ điểm đậu, chỉ được sáu mươi điểm."
+    }
+  },
+  {
+    "id": "b4_7-28",
+    "hanzi": "有助於",
+    "pinyin": "yǒuzhùyú",
+    "hanViet": "Hữu Trợ Ư",
+    "meaning": "có ích cho, giúp ích cho",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "有",
+        "pinyin": "yǒu",
+        "structure": "又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt)",
+        "story": "Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).",
+        "mnemonic": "Tay (又) cầm miếng thịt (月) = Hữu (有) — có."
+      },
+      {
+        "char": "助",
+        "pinyin": "zhù",
+        "structure": "且 (Thả) + 力 (bộ Lực – sức)",
+        "story": "Bên phải là bộ Lực (力 – sức), cho nghĩa; bên trái là chữ Thả (且), ở đây dùng để gợi âm. Góp thêm sức (力) cho người khác → giúp, trợ giúp (有助於 – có ích cho). Giúp quá đà thành tiếp tay cho điều xấu (助長).",
+        "mnemonic": "Góp thêm sức (力) cho người = Trợ (助) — giúp."
+      },
+      {
+        "char": "於",
+        "pinyin": "yú",
+        "structure": "Hình con quạ (cách viết khác của 烏)",
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+      }
+    ],
+    "summary": "Tay (又) cầm thịt là có, góp thêm sức (力) và con quạ (烏) đậu ở đâu — 有助於: có ích cho, giúp ích cho.",
+    "example": {
+      "hanzi": "多運動有助於身體健康。",
+      "pinyin": "Duō yùndòng yǒuzhùyú shēntǐ jiànkāng.",
+      "meaning": "Vận động nhiều có lợi cho sức khỏe."
+    }
+  },
+  {
+    "id": "b4_7-29",
+    "hanzi": "寒暑假",
+    "pinyin": "hánshǔ jià",
+    "hanViet": "Hàn Thử Giả",
+    "meaning": "nghỉ đông và nghỉ hè",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "寒",
+        "pinyin": "hán",
+        "structure": "Hình người trong nhà (宀) phủ cỏ, dưới có băng",
+        "story": "Phía trên là mái nhà (宀), bên trong là người phải phủ cỏ lên mình cho ấm, dưới chân là hai chấm băng (⺀). Trời rét đến mức ở trong nhà còn phải đắp cỏ → lạnh, rét. 寒假 là kỳ nghỉ mùa lạnh, tức nghỉ đông.",
+        "mnemonic": "Người trong nhà (宀) đắp cỏ, dưới chân có băng = Hàn (寒) — lạnh."
+      },
+      {
+        "char": "暑",
+        "pinyin": "shǔ",
+        "structure": "日 (bộ Nhật – mặt trời) + 者 (Giả)",
+        "story": "Phía trên là bộ Nhật (日 – mặt trời), cho nghĩa; phía dưới là chữ Giả (者), ở đây dùng để gợi âm *shǔ*. Mặt trời chiếu gắt → nóng, nắng nóng mùa hè. 暑假 là kỳ nghỉ mùa nóng, tức nghỉ hè.",
+        "mnemonic": "Mặt trời (日) chiếu gắt = Thử (暑) — nóng, mùa hè."
+      },
+      {
+        "char": "假",
+        "pinyin": "jià",
+        "structure": "亻 (bộ Nhân – người) + 叚 (Giả – mượn)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Giả (叚 – mượn), vừa gợi âm vừa cho nghĩa “mượn”. Đọc *jiǎ* là không thật, giả (như đồ mượn của người khác); đọc *jià* là ngày nghỉ (寒暑假). Để dễ nhớ, hãy hình dung người (亻) mượn (叚) tạm vài ngày để nghỉ.",
+        "mnemonic": "Người (亻) mượn (叚) tạm vài ngày để nghỉ = Giả (假) — kỳ nghỉ; giả."
+      }
+    ],
+    "summary": "Người trong nhà (宀) đắp cỏ vì rét, mặt trời (日) chiếu gắt và người (亻) mượn (叚) ngày nghỉ — 寒暑假: nghỉ đông và nghỉ hè.",
+    "example": {
+      "hanzi": "寒暑假的時候，我都回家。",
+      "pinyin": "Hánshǔ jià de shíhou, wǒ dōu huí jiā.",
+      "meaning": "Vào kỳ nghỉ đông và nghỉ hè, tôi đều về nhà."
+    }
+  },
+  {
+    "id": "b4_7-30",
+    "hanzi": "暗戀",
+    "pinyin": "ànliàn",
+    "hanViet": "Ám Luyến",
+    "meaning": "yêu thầm",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "暗",
+        "pinyin": "àn",
+        "structure": "日 (bộ Nhật – mặt trời) + 音 (Âm – âm thanh)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Âm (音 – âm thanh), mượn âm (*yīn*, gần với *àn*). Nghĩa gốc là mặt trời không còn ánh sáng → tối. Tối thì người khác không thấy, nên 暗 còn là lén, thầm kín: 暗戀 (yêu thầm).",
+        "mnemonic": "Mặt trời (日) tắt sáng, chỉ còn nghe tiếng (音) = Ám (暗) — tối, thầm."
+      },
+      {
+        "char": "戀",
+        "pinyin": "liàn",
+        "structure": "䜌 (Loan – rối, không dứt) + 心 (bộ Tâm – lòng) · giản thể 恋",
+        "story": "Phía dưới là bộ Tâm (心 – trái tim, lòng), phía trên là chữ Loan (䜌, giữa là 言, hai bên là hai sợi tơ), đọc gần giống *liàn* nên mượn âm; chữ này còn có nghĩa rối, không dứt. Lòng (心) vương vấn như tơ rối không gỡ ra được → quyến luyến, yêu (談戀愛, 暗戀).",
+        "mnemonic": "Lòng (心) vương vấn như tơ rối (䜌) = Luyến (戀) — yêu, quyến luyến."
+      }
+    ],
+    "summary": "Mặt trời (日) khuất tối và lòng (心) vương vấn như tơ rối — 暗戀: yêu thầm.",
+    "example": {
+      "hanzi": "她暗戀那個學長很久了。",
+      "pinyin": "Tā ànliàn nàge xuézhǎng hěn jiǔ le.",
+      "meaning": "Cô ấy yêu thầm đàn anh đó lâu rồi."
+    }
+  },
+  {
+    "id": "b4_7-31",
+    "hanzi": "目光",
+    "pinyin": "mùguāng",
+    "hanViet": "Mục Quang",
+    "meaning": "ánh mắt",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "目",
+        "pinyin": "mù",
+        "structure": "Hình vẽ con mắt dựng đứng",
+        "story": "Chữ vẽ con mắt: chữ cổ vẽ mắt nằm ngang có con ngươi ở giữa, về sau dựng đứng thành 目. Mắt thấy những gì ngay trước mặt, nên 目 còn là điều trông thấy, đề mục, danh mục. 目前 = ngay trước mắt → hiện tại; 曲目 là danh mục bài nhạc.",
+        "mnemonic": "Con mắt dựng đứng = Mục (目) — mắt, trước mắt."
+      },
+      {
+        "char": "光",
+        "pinyin": "guāng",
+        "structure": "火 (Hỏa – lửa) viết gọn + 儿 (người)",
+        "story": "Phía trên là lửa (火), nay viết gọn thành mấy nét chấm và một nét ngang; phía dưới là người (儿). Lửa trên đầu người, như người cầm đuốc soi đường → ánh sáng, sáng sủa (眼光 – ánh mắt, tầm nhìn). Sáng trưng thì trống trơn, nên 光 còn nghĩa là hết sạch (吃光); đứng riêng trước động từ, 光 nghĩa là chỉ, chỉ riêng (光說不做 – chỉ nói không làm).",
+        "mnemonic": "Lửa (火) trên đầu người (儿) = Quang (光) — ánh sáng."
+      }
+    ],
+    "summary": "Con mắt (目) dựng đứng và lửa (火) sáng trên đầu người — 目光: ánh mắt.",
+    "example": {
+      "hanzi": "大家的目光都在她身上。",
+      "pinyin": "Dàjiā de mùguāng dōu zài tā shēn shàng.",
+      "meaning": "Ánh mắt mọi người đều hướng về cô ấy."
+    }
+  },
+  {
+    "id": "b4_7-32",
+    "hanzi": "移動",
+    "pinyin": "yídòng",
+    "hanViet": "Di Động",
+    "meaning": "di chuyển, dời đi",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "移",
+        "pinyin": "yí",
+        "structure": "禾 (bộ Hòa – cây lúa) + 多 (Đa – nhiều)",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Đa (多 – nhiều), đọc gần giống *yí* nên mượn âm. Nghĩa gốc là cây lúa nghiêng ngả theo gió, đổi chỗ qua lại; từ đó ra nghĩa dời, chuyển chỗ (移動).",
+        "mnemonic": "Lúa (禾) nghiêng ngả theo gió, đổi chỗ = Di (移) — dời, chuyển."
+      },
+      {
+        "char": "動",
+        "pinyin": "dòng",
+        "structure": "重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动",
+        "story": "Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).",
+        "mnemonic": "Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động."
+      }
+    ],
+    "summary": "Lúa (禾) nghiêng ngả đổi chỗ và dùng sức (力) đẩy vật nặng — 移動: di chuyển, dời đi.",
+    "example": {
+      "hanzi": "請大家往後面移動。",
+      "pinyin": "Qǐng dàjiā wǎng hòumiàn yídòng.",
+      "meaning": "Mời mọi người di chuyển ra phía sau."
+    }
+  },
+  {
+    "id": "b4_7-33",
+    "hanzi": "於是",
+    "pinyin": "yúshì",
+    "hanViet": "Ư Thị",
+    "meaning": "thế là, do đó",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "於",
+        "pinyin": "yú",
+        "structure": "Hình con quạ (cách viết khác của 烏)",
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+      },
+      {
+        "char": "是",
+        "pinyin": "shì",
+        "structure": "日 (Nhật – mặt trời) + 正 (Chính – ngay thẳng, viết biến dạng)",
+        "story": "Phía trên là chữ Nhật (日 – mặt trời), phía dưới là chữ Chính (正 – ngay thẳng) viết biến dạng, trông như chữ Sơ (疋) nhưng thật ra là 正. Nghĩa xưa là thẳng, đúng: ngay thẳng như mặt trời giữa trưa. Từ “đúng vậy” mà thành chữ “là”: luôn là thế (總是), thế là (於是).",
+        "mnemonic": "Ngay thẳng (正) dưới mặt trời (日) = Thị (是) — đúng, là."
+      }
+    ],
+    "summary": "Con quạ (烏) đậu ở đó và mặt trời (日) ngay chính giữa — 於是: thế là, do đó.",
+    "example": {
+      "hanzi": "下雨了，於是我們就回家了。",
+      "pinyin": "Xiàyǔ le, yúshì wǒmen jiù huí jiā le.",
+      "meaning": "Trời mưa, thế là chúng tôi về nhà."
+    }
+  },
+  {
+    "id": "b4_7-34",
+    "hanzi": "原來",
+    "pinyin": "yuánlái",
+    "hanViet": "Nguyên Lai",
+    "meaning": "hóa ra; vốn dĩ",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "原",
+        "pinyin": "yuán",
+        "structure": "厂 (Hán – vách đá) + 泉 (Tuyền – suối)",
+        "story": "Ngoài là bộ Hán (厂 – vách núi đá), trong là chữ Tuyền (泉 – dòng suối), nay viết hơi khác đi. Dòng suối chảy ra từ vách đá → nguồn nước, cội nguồn (nghĩa này nay viết 源). Từ “nguồn” sinh ra nghĩa ban đầu, vốn dĩ (原本).",
+        "mnemonic": "Suối (泉) chảy ra từ vách đá (厂) = Nguyên (原) — nguồn gốc, ban đầu."
+      },
+      {
+        "char": "來",
+        "pinyin": "lái",
+        "structure": "Hình vẽ cây lúa mì · giản thể 来",
+        "story": "Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).",
+        "mnemonic": "Cây lúa mì từ xa đưa đến = Lai (來) — đến."
+      }
+    ],
+    "summary": "Suối (泉) chảy ra từ vách đá (厂) và cây lúa mì từ xa đưa đến (來) — 原來: hóa ra; vốn dĩ.",
+    "example": {
+      "hanzi": "原來你們是兄弟！",
+      "pinyin": "Yuánlái nǐmen shì xiōngdì!",
+      "meaning": "Hóa ra các bạn là anh em!"
+    }
+  },
+  {
+    "id": "b4_7-35",
+    "hanzi": "煩惱",
+    "pinyin": "fánnǎo",
+    "hanViet": "Phiền Não",
+    "meaning": "phiền não, buồn phiền lo lắng",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "煩",
+        "pinyin": "fán",
+        "structure": "火 (bộ Hỏa – lửa) + 頁 (Hiệt – cái đầu) · giản thể 烦",
+        "story": "Bên trái là bộ Hỏa (火 – lửa), bên phải là chữ Hiệt (頁 – cái đầu). Nghĩa gốc là đầu nóng như lửa đốt, nhức đầu; từ đó ra nghĩa bực bội, rối lòng, phiền (煩惱).",
+        "mnemonic": "Lửa (火) đốt trong đầu (頁) = Phiền (煩) — bực bội, phiền."
+      },
+      {
+        "char": "惱",
+        "pinyin": "nǎo",
+        "structure": "忄 (bộ Tâm – lòng) + 𡿺 (tóc trên đầu) · giản thể 恼",
+        "story": "Bên trái là bộ Tâm (忄 – lòng), bên phải giống phần bên phải của chữ Não (腦 – bộ óc): mấy sợi tóc trên đỉnh đầu, đọc gần giống *nǎo* nên mượn âm. Lòng (忄) bực bội, đầu óc rối bời → giận, bực, phiền (煩惱).",
+        "mnemonic": "Lòng (忄) rối, đầu óc (𡿺) căng = Não (惱) — bực bội, phiền."
+      }
+    ],
+    "summary": "Lửa (火) đốt trong đầu và lòng (忄) rối bời — 煩惱: phiền não, buồn phiền lo lắng.",
+    "example": {
+      "hanzi": "他最近很煩惱找工作的事。",
+      "pinyin": "Tā zuìjìn hěn fánnǎo zhǎo gōngzuò de shì.",
+      "meaning": "Gần đây anh ấy rất phiền lòng chuyện tìm việc."
+    }
+  },
+  {
+    "id": "b4_7-36",
+    "hanzi": "擔任",
+    "pinyin": "dānrèn",
+    "hanViet": "Đảm Nhiệm",
+    "meaning": "đảm nhiệm, giữ chức",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "擔",
+        "pinyin": "dān",
+        "structure": "扌 (bộ Thủ – tay) + 詹 (Chiêm) · giản thể 担",
+        "story": "Bên trái là bộ Thủ (扌 – tay), bên phải là chữ Chiêm (詹), ở đây chỉ để ghi âm (đọc gần giống *dān*). Nghĩa là gánh, vác lên vai; từ đó ra nhận lấy trách nhiệm (擔任 – đảm nhiệm, 分擔 – chia nhau gánh). Để dễ nhớ, hãy hình dung tay (扌) đỡ chiếc đòn gánh trên vai.",
+        "mnemonic": "Tay (扌) đỡ gánh nặng lên vai = Đảm (擔) — gánh vác."
+      },
+      {
+        "char": "任",
+        "pinyin": "rèn",
+        "structure": "亻 (bộ Nhân – người) + 壬 (Nhâm)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Nhâm (壬), đọc gần giống *rèn* nên mượn âm. Nghĩa là gánh lấy, nhận việc; từ đó ra chức vụ, nhiệm vụ (擔任 – giữ chức). Để dễ nhớ, hãy hình dung 壬 như chiếc đòn gánh người (亻) mang trên vai.",
+        "mnemonic": "Người (亻) mang đòn gánh (壬) = Nhiệm (任) — gánh việc, chức vụ."
+      }
+    ],
+    "summary": "Tay (扌) đỡ gánh nặng và người (亻) mang đòn gánh (壬) — 擔任: đảm nhiệm, giữ chức.",
+    "example": {
+      "hanzi": "他擔任我們班的班長。",
+      "pinyin": "Tā dānrèn wǒmen bān de bānzhǎng.",
+      "meaning": "Anh ấy đảm nhiệm chức lớp trưởng lớp chúng tôi."
+    }
+  },
+  {
+    "id": "b4_7-37",
+    "hanzi": "學生會",
+    "pinyin": "xuéshēnghuì",
+    "hanViet": "Học Sinh Hội",
+    "meaning": "hội học sinh, hội sinh viên",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "學",
+        "pinyin": "xué",
+        "structure": "臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ)",
+        "story": "Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.",
+        "mnemonic": "Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học."
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ mầm cây (屮) nhú lên mặt đất (一)",
+        "story": "Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.",
+        "mnemonic": "Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống."
+      },
+      {
+        "char": "會",
+        "pinyin": "huì",
+        "structure": "亼 (Tập – gom lại) + 曾 (Tằng – chồng thêm) viết gọn · giản thể 会",
+        "story": "Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.",
+        "mnemonic": "Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp."
+      }
+    ],
+    "summary": "Trẻ (子) học dưới mái nhà, mầm (屮) nhú lên và gom lại (亼) tụ họp — 學生會: hội học sinh, hội sinh viên.",
+    "example": {
+      "hanzi": "他是學生會的人。",
+      "pinyin": "Tā shì xuéshēnghuì de rén.",
+      "meaning": "Anh ấy là người của hội sinh viên."
+    }
+  },
+  {
+    "id": "b4_7-38",
+    "hanzi": "會長",
+    "pinyin": "huìzhǎng",
+    "hanViet": "Hội Trưởng",
+    "meaning": "hội trưởng, chủ tịch hội",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "會",
+        "pinyin": "huì",
+        "structure": "亼 (Tập – gom lại) + 曾 (Tằng – chồng thêm) viết gọn · giản thể 会",
+        "story": "Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.",
+        "mnemonic": "Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp."
+      },
+      {
+        "char": "長",
+        "pinyin": "zhǎng",
+        "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+      }
+    ],
+    "summary": "Gom lại (亼) tụ họp và cụ già tóc dài (長) đứng đầu — 會長: hội trưởng, chủ tịch hội.",
+    "example": {
+      "hanzi": "他是學生會的會長。",
+      "pinyin": "Tā shì xuéshēnghuì de huìzhǎng.",
+      "meaning": "Anh ấy là hội trưởng hội sinh viên."
+    }
+  },
+  {
+    "id": "b4_7-39",
+    "hanzi": "校隊",
+    "pinyin": "xiàoduì",
+    "hanViet": "Hiệu Đội",
+    "meaning": "đội tuyển của trường",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "校",
+        "pinyin": "xiào",
+        "structure": "木 (bộ Mộc – gỗ) + 交 (Giao – đan chéo)",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Giao (交 – đan chéo), đọc gần giống *xiào* nên gợi âm. Nghĩa xưa là cái gông, cái cùm bằng gỗ; nghĩa “trường học” là nghĩa mượn, không do gông gỗ mà ra (校刊 – báo trường, 校友 – cựu học sinh, 校隊 – đội tuyển trường). Để dễ nhớ, hãy hình dung hàng rào gỗ đan chéo bao quanh sân trường.",
+        "mnemonic": "Gỗ (木) ghép chéo (交) rào thành sân trường = Hiệu (校) — trường học."
+      },
+      {
+        "char": "隊",
+        "pinyin": "duì",
+        "structure": "阝 (bộ Phụ – gò đất) + 㒸 (Toại) · giản thể 队",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, sườn đồi), bên phải là chữ Toại (㒸), đọc gần giống *duì* nên mượn âm. Nghĩa xưa là rơi từ trên cao xuống (sau viết thành 墜); nghĩa “hàng, đội” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung một đoàn người nối nhau đi xuống sườn đồi thành hàng → hàng, đội nhóm (排隊, 校隊 – đội tuyển trường, 隊員 – đội viên).",
+        "mnemonic": "Đoàn người nối nhau xuống sườn đồi (阝) = Đội (隊) — hàng, đội."
+      }
+    ],
+    "summary": "Gỗ (木) dựng trường học và gò đất (阝) nơi quân xếp hàng — 校隊: đội tuyển của trường.",
+    "example": {
+      "hanzi": "他是籃球校隊的。",
+      "pinyin": "Tā shì lánqiú xiàoduì de.",
+      "meaning": "Anh ấy ở đội bóng rổ của trường."
+    }
+  },
+  {
+    "id": "b4_7-40",
+    "hanzi": "隊員",
+    "pinyin": "duìyuán",
+    "hanViet": "Đội Viên",
+    "meaning": "đội viên, thành viên trong đội",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "隊",
+        "pinyin": "duì",
+        "structure": "阝 (bộ Phụ – gò đất) + 㒸 (Toại) · giản thể 队",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, sườn đồi), bên phải là chữ Toại (㒸), đọc gần giống *duì* nên mượn âm. Nghĩa xưa là rơi từ trên cao xuống (sau viết thành 墜); nghĩa “hàng, đội” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung một đoàn người nối nhau đi xuống sườn đồi thành hàng → hàng, đội nhóm (排隊, 校隊 – đội tuyển trường, 隊員 – đội viên).",
+        "mnemonic": "Đoàn người nối nhau xuống sườn đồi (阝) = Đội (隊) — hàng, đội."
+      },
+      {
+        "char": "員",
+        "pinyin": "yuán",
+        "structure": "口 (vòng tròn) + 貝 (bộ Bối – tiền) · giản thể 员",
+        "story": "Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là một vòng tròn, cũng gợi âm *yuán*; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là số lượng, đếm từng món của cải. Về sau dùng để đếm người, rồi chỉ từng người trong một tập thể → thành viên, nhân viên (隊員 – đội viên, 救災人員 – nhân viên cứu hộ, 裁員 – cắt giảm nhân sự).",
+        "mnemonic": "Đếm từng người như đếm tiền (貝) = Viên (員) — thành viên."
+      }
+    ],
+    "summary": "Gò đất (阝) nơi quân xếp hàng và từng người được đếm như tiền (貝) — 隊員: đội viên, thành viên trong đội.",
+    "example": {
+      "hanzi": "每個隊員都很努力。",
+      "pinyin": "Měi ge duìyuán dōu hěn nǔlì.",
+      "meaning": "Mỗi thành viên trong đội đều rất cố gắng."
+    }
+  },
+  {
+    "id": "b4_7-41",
+    "hanzi": "高大",
+    "pinyin": "gāodà",
+    "hanViet": "Cao Đại",
+    "meaning": "cao lớn",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "高",
+        "pinyin": "gāo",
+        "structure": "Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa",
+        "story": "高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.",
+        "mnemonic": "Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao."
+      },
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "structure": "Hình vẽ người dang rộng tay chân",
+        "story": "Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.",
+        "mnemonic": "Người dang hai tay hai chân = Đại (大) — to lớn."
+      }
+    ],
+    "summary": "Mái (亠) trên tầng lầu cao và người dang rộng tay chân (大) — 高大: cao lớn.",
+    "example": {
+      "hanzi": "他長得很高大。",
+      "pinyin": "Tā zhǎng de hěn gāodà.",
+      "meaning": "Anh ấy trông rất cao lớn."
+    }
+  },
+  {
+    "id": "b4_7-42",
+    "hanzi": "帥氣",
+    "pinyin": "shuàiqì",
+    "hanViet": "Soái Khí",
+    "meaning": "đẹp trai, phong độ",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "帥",
+        "pinyin": "shuài",
+        "structure": "𠂤 (gò đất, như trong 師) + 巾 (bộ Cân – khăn) · giản thể 帅",
+        "story": "Bên phải là bộ Cân (巾 – tấm khăn, tấm vải), bên trái là 𠂤, giống phần trái của chữ Sư (師 – đạo quân). Nghĩa gốc là chiếc khăn đeo bên mình; về sau chữ này chỉ vị tướng cầm quân (nguyên soái). Tướng soái oai phong, nên ngày nay 帥 còn nghĩa là đẹp trai, phong độ (帥氣).",
+        "mnemonic": "Khăn (巾) đeo bên mình vị tướng = Soái (帥) — tướng; đẹp trai."
+      },
+      {
+        "char": "氣",
+        "pinyin": "qì",
+        "structure": "气 (Khí – hơi) + 米 (Mễ – gạo)",
+        "story": "Bên ngoài là chữ Khí (气 – hơi, mây), cũng là phần gợi âm *qì*; bên trong là chữ Mễ (米 – gạo). Nghĩa xưa của 氣 là gạo biếu khách, về sau nó nhận luôn nghĩa “hơi, khí” của 气. Để dễ nhớ: hơi bốc lên (气) từ nồi gạo (米) đang nấu → hơi, khí, hơi thở (喘氣), rồi khí thế (加油打氣) và khí độ của người: 小氣 là “khí nhỏ” → hẹp hòi, keo kiệt.",
+        "mnemonic": "Hơi bốc lên (气) từ gạo (米) nấu = Khí (氣) — hơi, khí."
+      }
+    ],
+    "summary": "Khăn (巾) của vị tướng cầm quân và hơi (气) bốc lên — 帥氣: đẹp trai, phong độ.",
+    "example": {
+      "hanzi": "他穿西裝很帥氣。",
+      "pinyin": "Tā chuān xīzhuāng hěn shuàiqì.",
+      "meaning": "Anh ấy mặc vest trông rất đẹp trai."
+    }
+  },
+  {
+    "id": "b4_7-43",
+    "hanzi": "雙",
+    "pinyin": "shuāng",
+    "hanViet": "Song",
+    "meaning": "đôi, cặp (lượng từ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "雙",
+        "pinyin": "shuāng",
+        "structure": "雔 (hai con chim 隹) + 又 (Hựu – bàn tay) · giản thể 双",
+        "story": "Phía trên là hai con chim (隹 – chim đuôi ngắn) đứng cạnh nhau, phía dưới là bàn tay (又) cầm lấy cả hai. Một tay cầm hai con chim → một đôi, một cặp. Ngày nay 雙 là lượng từ cho vật đi thành đôi: một đôi giày (一雙鞋), một đôi đũa.",
+        "mnemonic": "Một tay (又) cầm hai con chim (隹) = Song (雙) — đôi, cặp."
+      }
+    ],
+    "summary": "Một tay (又) cầm hai con chim (隹) — 雙: đôi, cặp (lượng từ).",
+    "example": {
+      "hanzi": "我買了一雙新鞋。",
+      "pinyin": "Wǒ mǎile yì shuāng xīn xié.",
+      "meaning": "Tôi đã mua một đôi giày mới."
+    }
+  },
+  {
+    "id": "b4_7-44",
+    "hanzi": "開朗",
+    "pinyin": "kāilǎng",
+    "hanViet": "Khai Lãng",
+    "meaning": "cởi mở, vui tươi",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "開",
+        "pinyin": "kāi",
+        "structure": "門 (Môn – cửa) + 幵 (then cài và hai tay) · giản thể 开",
+        "story": "Ngoài là bộ Môn (門 – hai cánh cửa), trong là thanh then cài ngang (一) và hai bàn tay (廾) đỡ lấy nó. Hai tay nhấc then ra để đẩy cửa: mở (開門). Từ đó có mở ra, bật (打開) và tránh xa ra (避開 – né tránh).",
+        "mnemonic": "Hai tay (廾) nhấc then (一) mở cửa (門) = Khai (開) — mở."
+      },
+      {
+        "char": "朗",
+        "pinyin": "lǎng",
+        "structure": "良 (Lương – tốt lành) + 月 (Nguyệt – trăng)",
+        "story": "Bên phải là bộ Nguyệt (月 – mặt trăng), bên trái là chữ Lương (良 – tốt lành) viết gọn, đọc gần giống *lǎng*. Nghĩa gốc là sáng. Để dễ nhớ: trăng đẹp, trong vắt, nên 朗 là sáng sủa, trong trẻo (晴朗), đọc to rõ (朗讀). Trong 伯朗大道, 朗 chỉ được chọn vì âm, để phiên âm tên “Brown”.",
+        "mnemonic": "Trăng (月) đẹp (良) sáng tỏ = Lãng (朗) — sáng sủa."
+      }
+    ],
+    "summary": "Hai tay mở then cửa (門) và trăng (月) sáng trong — 開朗: cởi mở, vui tươi.",
+    "example": {
+      "hanzi": "她的個性很開朗。",
+      "pinyin": "Tā de gèxìng hěn kāilǎng.",
+      "meaning": "Tính cách cô ấy rất cởi mở."
+    }
+  },
+  {
+    "id": "b4_7-45",
+    "hanzi": "微笑",
+    "pinyin": "wéixiào",
+    "hanViet": "Vi Tiếu",
+    "meaning": "mỉm cười",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "微",
+        "pinyin": "wéi",
+        "structure": "彳 (bộ Xích – bước chân) + phần gợi âm Vi",
+        "story": "Bên trái là bộ Xích (彳 – bước chân), phần còn lại là một chữ Vi cổ, đọc gần giống *wéi* nên dùng để gợi âm. Nghĩa xưa là lặng lẽ đi, đi giấu mình; từ “lặng lẽ, kín đáo” mà ra “nhỏ, khẽ, nhẹ”. 微笑 là cười khẽ, tức là mỉm cười.",
+        "mnemonic": "Bước chân (彳) đi khẽ khàng = Vi (微) — nhỏ, khẽ."
+      },
+      {
+        "char": "笑",
+        "pinyin": "xiào",
+        "structure": "⺮ (bộ Trúc – tre) + 夭 (Yêu – người nghiêng mình)",
+        "story": "Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Yêu (夭 – hình người nghiêng đầu, uốn mình). Nguồn gốc chữ này không rõ, sách xưa cũng để trống. Để dễ nhớ, hãy hình dung cành tre nghiêng ngả trong gió như người cười nghiêng cả người → cười.",
+        "mnemonic": "Tre (⺮) nghiêng ngả như người uốn mình (夭) = Tiếu (笑) — cười."
+      }
+    ],
+    "summary": "Bước chân (彳) khẽ khàng và tre (⺮) nghiêng như người uốn mình (夭) — 微笑: mỉm cười.",
+    "example": {
+      "hanzi": "她對我微笑。",
+      "pinyin": "Tā duì wǒ wéixiào.",
+      "meaning": "Cô ấy mỉm cười với tôi."
+    }
+  },
+  {
+    "id": "b4_7-46",
+    "hanzi": "情人節",
+    "pinyin": "qíngrénjié",
+    "hanViet": "Tình Nhân Tiết",
+    "meaning": "Lễ Tình nhân",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "情",
+        "pinyin": "qíng",
+        "structure": "忄 (bộ Tâm – lòng) + 青 (Thanh)",
+        "story": "Bên trái là bộ Tâm (忄 – lòng), bên phải là chữ Thanh (青 – màu xanh, đọc gần giống *qíng*). Lòng người tươi xanh như cỏ non mới mọc — đó là tình cảm, cảm xúc. Vì thế có 感情 (tình cảm), 心情 (tâm trạng), 愛情片 (phim tình cảm).",
+        "mnemonic": "Lòng (忄) xanh tươi (青) = Tình (情) — tình cảm."
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "節",
+        "pinyin": "jié",
+        "structure": "⺮ (bộ Trúc – tre) + 即 (Tức) · giản thể 节",
+        "story": "Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Tức (即), đọc gần giống *jié* nên mượn âm. Nghĩa gốc là đốt tre: thân tre được các đốt chia thành từng đoạn. Năm tháng cũng được “chia đốt” bằng những mốc đặc biệt, nên 節 còn là ngày lễ, ngày tết (情人節 – Lễ Tình nhân).",
+        "mnemonic": "Đốt tre (⺮) chia năm thành từng mốc = Tiết (節) — ngày lễ."
+      }
+    ],
+    "summary": "Tình cảm từ trái tim (忄), con người (人) và đốt tre (⺮) chia mốc trong năm — 情人節: Lễ Tình nhân.",
+    "example": {
+      "hanzi": "情人節你要跟誰過？",
+      "pinyin": "Qíngrénjié nǐ yào gēn shéi guò?",
+      "meaning": "Lễ tình nhân bạn định đón với ai?"
+    }
+  },
+  {
+    "id": "b4_7-47",
+    "hanzi": "親手",
+    "pinyin": "qīnshǒu",
+    "hanViet": "Thân Thủ",
+    "meaning": "tự tay",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "親",
+        "pinyin": "qīn",
+        "structure": "亲 (Thân) + 見 (bộ Kiến – nhìn) · giản thể 亲",
+        "story": "Bên trái là chữ Thân (亲), đọc gần giống *qīn* nên mượn âm; bên phải là bộ Kiến (見 – nhìn thấy). Nghĩa xưa là đến tận nơi, sát bên mà tận mắt thấy → gần gũi, người thân, và “tự mình, chính mình”. 親手 là chính tay mình làm, tức tự tay.",
+        "mnemonic": "Đến sát bên tận mắt nhìn (見) = Thân (親) — gần, tự mình."
+      },
+      {
+        "char": "手",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ bàn tay xòe ngón",
+        "story": "Chữ 手 là hình vẽ bàn tay: các nét ngang là những ngón tay xòe ra, nét dọc cong ở dưới là cổ tay. 手 là bàn tay, rồi chỉ việc làm bằng tay: tự tay (親手), tiện tay (隨手), đèn cầm tay (手電筒). Khi đứng bên trái chữ khác, nó viết thành bộ Thủ (扌).",
+        "mnemonic": "Năm ngón xòe ra trên cổ tay = Thủ (手) — bàn tay."
+      }
+    ],
+    "summary": "Tự mình đến sát bên tận mắt nhìn (見) và dùng bàn tay (手) — 親手: tự tay.",
+    "example": {
+      "hanzi": "這張卡片是我親手做的。",
+      "pinyin": "Zhè zhāng kǎpiàn shì wǒ qīnshǒu zuò de.",
+      "meaning": "Tấm thiệp này là tôi tự tay làm."
+    }
+  },
+  {
+    "id": "b4_7-48",
+    "hanzi": "巧克力",
+    "pinyin": "qiǎokèlì",
+    "hanViet": "Xảo Khắc Lực",
+    "meaning": "sô-cô-la",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "巧",
+        "pinyin": "qiǎo",
+        "structure": "工 (Công – thước thợ) + 丂 (Khảo)",
+        "story": "Bên trái là chữ Công (工 – cây thước của người thợ), bên phải là 丂 (Khảo), đọc gần giống *qiǎo* nên mượn âm. Người thợ cầm thước làm việc thì cần tay nghề → khéo léo, tinh xảo. Trong 巧克力, chữ này chỉ được chọn vì âm *qiǎo* để phiên tiếng “chocolate”.",
+        "mnemonic": "Thợ (工) có tay nghề = Xảo (巧) — khéo léo."
+      },
+      {
+        "char": "克",
+        "pinyin": "kè",
+        "structure": "Hình vẽ người gánh vật nặng (nay viết 古 trên 儿)",
+        "story": "Chữ này nay viết như chữ Cổ (古) đặt trên bộ Nhân đi (儿 – đôi chân người), nhưng cách tách này chỉ theo dáng chữ ngày nay. Hình cổ vẽ một người khom mình đội vật nặng hoặc đội mũ giáp; giới nghiên cứu còn tranh luận. Nghĩa xưa là gánh vác nổi, rồi thành thắng được, kìm được (克制 – kiềm chế). 克服 = thắng được cho khuất phục, tức vượt qua.",
+        "mnemonic": "Người (儿) gánh nổi vật nặng (古) trên vai = Khắc (克) — thắng được."
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "structure": "Hình vẽ bó gân hoặc cái cày",
+        "story": "力 là một hình vẽ cổ. Có người cho là bó gân trên cánh tay, có người cho là cái cày gỗ có cán và lưỡi; nguồn gốc còn tranh cãi, nhưng cả hai đều gợi việc dùng sức. Vì thế 力 nghĩa là sức, lực: sức ép đè lên người (壓力), sức mạnh dùng để đánh (暴力), sức nhìn của mắt (視力).",
+        "mnemonic": "Cán cày cắm xuống đất, gồng gân mà kéo = Lực (力) — sức."
+      }
+    ],
+    "summary": "Ba chữ mượn âm: thước thợ (工), 克 và sức (力) ghép lại đọc như “chocolate” — 巧克力: sô-cô-la.",
+    "example": {
+      "hanzi": "她很喜歡吃巧克力。",
+      "pinyin": "Tā hěn xǐhuan chī qiǎokèlì.",
+      "meaning": "Cô ấy rất thích ăn sô-cô-la."
+    }
+  },
+  {
+    "id": "b4_7-49",
+    "hanzi": "當天",
+    "pinyin": "dāngtiān",
+    "hanViet": "Đương Thiên",
+    "meaning": "ngay hôm đó, đúng ngày đó",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "當",
+        "pinyin": "dāng",
+        "structure": "尚 (Thượng) + 田 (bộ Điền – ruộng) · giản thể 当",
+        "story": "Phía dưới là bộ Điền (田 – ruộng), phía trên là chữ Thượng (尚), đọc gần giống *dāng* nên mượn âm. Nghĩa xưa là hai thửa ruộng ngang giá nhau → tương xứng, khớp nhau, rồi “đúng vào, ngay lúc”. 當天 là đúng ngày đó.",
+        "mnemonic": "Hai thửa ruộng (田) ngang nhau, khớp đúng = Đương (當) — đúng vào, ngay lúc."
+      },
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "structure": "大 (người dang tay) + nét ngang trên đầu",
+        "story": "Phía dưới là chữ Đại (大 – người dang rộng tay), trên đỉnh đầu vẽ thêm một nét ngang. Khoảng không vô tận phía trên đầu người chính là bầu trời. Từ trời mà ra nghĩa “ngày”; còn 聊天 là nói chuyện trên trời dưới đất — tán gẫu đủ thứ (聊天室 – phòng chat).",
+        "mnemonic": "Khoảng không trên đầu người (大) = Thiên (天) — trời."
+      }
+    ],
+    "summary": "Ruộng (田) khớp đúng nhau và trời (天) một ngày — 當天: ngay hôm đó.",
+    "example": {
+      "hanzi": "我生日當天，朋友都來了。",
+      "pinyin": "Wǒ shēngrì dāngtiān, péngyǒu dōu lái le.",
+      "meaning": "Đúng ngày sinh nhật tôi, bạn bè đều đến."
+    }
+  },
+  {
+    "id": "b4_7-50",
+    "hanzi": "堆",
+    "pinyin": "duī",
+    "hanViet": "Đôi",
+    "meaning": "đống, chồng (lượng từ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "堆",
+        "pinyin": "duī",
+        "structure": "土 (bộ Thổ – đất) + 隹 (Chuy – chim đuôi ngắn)",
+        "story": "Bên trái là bộ Thổ (土 – đất), bên phải là chữ Chuy (隹 – chim đuôi ngắn), đọc gần giống *duī* nên mượn âm, không mang nghĩa chim. Đất vun cao lên thành gò, thành đống → đống, chồng; dùng làm lượng từ cho thứ chất đống (一堆衣服 – một đống quần áo). Để dễ nhớ, hãy hình dung đống đất cao đến mức chim đậu lên được.",
+        "mnemonic": "Đất (土) vun cao cho chim (隹) đậu = Đôi (堆) — đống."
+      }
+    ],
+    "summary": "Đất (土) vun thành gò cho chim (隹) đậu — 堆: đống, chồng.",
+    "example": {
+      "hanzi": "房間裡有一堆衣服。",
+      "pinyin": "Fángjiān lǐ yǒu yì duī yīfu.",
+      "meaning": "Trong phòng có một đống quần áo."
+    }
+  },
+  {
+    "id": "b4_7-51",
+    "hanzi": "向",
+    "pinyin": "xiàng",
+    "hanViet": "Hướng",
+    "meaning": "hướng về; với (giới từ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "向",
+        "pinyin": "xiàng",
+        "structure": "宀 (mái nhà) + 口 (ô cửa)",
+        "story": "Bên ngoài là mái nhà, bên trong là bộ Khẩu (口), ở đây là ô cửa sổ. Nghĩa gốc là ô cửa trổ quay về phía bắc, từ đó có nghĩa quay về, hướng về: 方向 (phương hướng), 向 (về phía; với, cho). 向 xưa còn có nghĩa “trước đây”, nên 向來 là từ trước đến nay.",
+        "mnemonic": "Ô cửa (口) trên vách nhà quay về một phía = Hướng (向) — hướng về."
+      }
+    ],
+    "summary": "Ô cửa (口) dưới mái nhà (宀) nhìn ra một phía — 向: hướng về; với.",
+    "example": {
+      "hanzi": "他向老師問了一個問題。",
+      "pinyin": "Tā xiàng lǎoshī wènle yí ge wèntí.",
+      "meaning": "Anh ấy hỏi giáo viên một câu hỏi."
+    }
+  },
+  {
+    "id": "b4_7-52",
+    "hanzi": "告白",
+    "pinyin": "gàobái",
+    "hanViet": "Cáo Bạch",
+    "meaning": "tỏ tình; bày tỏ lòng mình",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "告",
+        "pinyin": "gào",
+        "structure": "牛 (Ngưu – con bò) + 口 (bộ Khẩu – miệng)",
+        "story": "Phía trên là chữ Ngưu (牛 – con bò), phía dưới là bộ Khẩu (口 – miệng). Sách xưa giải: bò hay húc người nên buộc thanh gỗ ngang lên sừng để báo cho người khác biết mà tránh. Từ đó 告 là báo cho biết, nói ra. 告白 là nói rõ lòng mình, tức tỏ tình.",
+        "mnemonic": "Sừng bò (牛) buộc gỗ, miệng (口) báo cho biết = Cáo (告) — báo, nói ra."
+      },
+      {
+        "char": "白",
+        "pinyin": "bái",
+        "structure": "Hình vẽ chưa rõ gốc; giống 日 có thêm nét phẩy",
+        "story": "Chữ 白 trông như chữ Nhật (日) có thêm một nét phẩy trên đầu; vẽ gì thì đến nay vẫn chưa rõ. Nghĩa chính là màu trắng; trắng là trơn, chẳng có gì, nên “làm 白” là làm mà không được gì, uổng công (白跑一趟). Trắng cũng là rõ ràng, nên còn có nghĩa nói rõ ra (告白). Để dễ nhớ: tia sáng mặt trời trắng xóa.",
+        "mnemonic": "Tia sáng trên mặt trời (日) trắng xóa = Bạch (白) — trắng, uổng công."
+      }
+    ],
+    "summary": "Miệng (口) báo cho biết và nói trắng (白) ra — 告白: tỏ tình.",
+    "example": {
+      "hanzi": "他在情人節向她告白。",
+      "pinyin": "Tā zài Qíngrénjié xiàng tā gàobái.",
+      "meaning": "Anh ấy tỏ tình với cô ấy vào lễ tình nhân."
+    }
+  },
+  {
+    "id": "b4_7-53",
+    "hanzi": "萬人迷",
+    "pinyin": "wànrénmí",
+    "hanViet": "Vạn Nhân Mê",
+    "meaning": "người ai gặp cũng mê, người được rất nhiều người say mê",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "萬",
+        "pinyin": "wàn",
+        "structure": "Hình vẽ con bọ cạp · giản thể 万",
+        "story": "Chữ này vốn là hình vẽ con bọ cạp: phía trên là hai càng (nay viết trông như bộ Thảo 艹 nhưng thật ra không phải cỏ), phía dưới là thân và đuôi. Về sau chữ được mượn để ghi số mười nghìn, rồi “rất nhiều”. 萬人迷 là người mà cả vạn người đều mê.",
+        "mnemonic": "Con bọ cạp giơ hai càng = Vạn (萬) — mười nghìn."
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "迷",
+        "pinyin": "mí",
+        "structure": "辶 (Sước – bước đi) + 米 (Mễ – gạo)",
+        "story": "Bên trái là bộ Sước (辶 – lúc đi lúc dừng), bên phải là chữ Mễ (米 – hạt gạo), gợi âm *mǐ* → *mí*. Nghĩa gốc là rối trí, không rõ đường: bước chân đi rồi dừng, không biết về đâu → lạc lối, mê muội, say mê quên mình (沉迷). Để dễ nhớ: các nét của 米 tỏa ra tám ngả, đứng giữa đó dễ lạc đường.",
+        "mnemonic": "Bước chân (辶) lạc giữa tám ngả (米) = Mê (迷) — lạc lối, say mê."
+      }
+    ],
+    "summary": "Con bọ cạp giơ càng (萬) mượn chỉ mười nghìn, người (人) và đi lạc (辶) mê mẩn — 萬人迷: người ai gặp cũng mê.",
+    "example": {
+      "hanzi": "他又高又帥，是學校的萬人迷。",
+      "pinyin": "Tā yòu gāo yòu shuài, shì xuéxiào de wànrénmí.",
+      "meaning": "Anh ấy vừa cao vừa đẹp trai, cả trường ai cũng mê."
+    }
+  },
+  {
+    "id": "b4_7-54",
+    "hanzi": "交往",
+    "pinyin": "jiāowǎng",
+    "hanViet": "Giao Vãng",
+    "meaning": "qua lại; quen nhau, hẹn hò",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "交",
+        "pinyin": "jiāo",
+        "structure": "Hình vẽ người bắt chéo hai chân",
+        "story": "交 vẽ một người đứng dang tay, hai cẳng chân bắt chéo nhau: phần trên (亠) là đầu và tay, phần dưới (乂) là hai chân giao nhau. Hai đường đan chéo thành giao nhau, qua lại, trao đổi (交換). Người với người qua lại thì kết giao: 交友 – kết bạn.",
+        "mnemonic": "Người bắt chéo hai chân (乂) = Giao (交) — giao nhau, kết giao."
+      },
+      {
+        "char": "往",
+        "pinyin": "wǎng",
+        "structure": "彳 (bước đi) + 主 (vốn là 㞷 Hoàng)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi). Bên phải trông như chữ Chủ (主) nhưng vốn là chữ Hoàng (㞷 – chân bước tới), đọc *huáng*, gợi âm *wǎng*. Bước chân cất lên đi tới nơi khác → đi, qua (往來). Lặp lại thành 往往: một con đường đi đi lại lại nhiều lần, hễ gặp cảnh ấy là lại xảy ra → thường thường.",
+        "mnemonic": "Bước chân (彳) cứ đi tới (㞷, nay giống 主) = Vãng (往) — đi; 往往: thường thường."
+      }
+    ],
+    "summary": "Hai chân bắt chéo (交) và bước chân (彳) đi tới — 交往: qua lại, hẹn hò.",
+    "example": {
+      "hanzi": "他們交往兩年了。",
+      "pinyin": "Tāmen jiāowǎng liǎng nián le.",
+      "meaning": "Họ đã yêu nhau hai năm rồi."
+    }
+  },
+  {
+    "id": "b4_7-55",
+    "hanzi": "系花",
+    "pinyin": "xìhuā",
+    "hanViet": "Hệ Hoa",
+    "meaning": "hoa khôi của khoa",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "系",
+        "pinyin": "xì",
+        "structure": "丿 (nét phẩy) + 糸 (bộ Mịch – sợi tơ)",
+        "story": "Phía dưới là bộ Mịch (糸 – sợi tơ), phía trên là một nét phẩy (丿), được ghi là phần gợi âm. Sợi tơ dùng để buộc, nối các thứ lại với nhau → nối liền, rồi “hệ thống” gồm nhiều phần gắn với nhau. Ở trường đại học, 系 là khoa, một nhóm ngành gắn với nhau (系花 – hoa khôi của khoa).",
+        "mnemonic": "Sợi tơ (糸) buộc nối thành một mối = Hệ (系) — hệ, khoa."
+      },
+      {
+        "char": "花",
+        "pinyin": "huā",
+        "structure": "艹 (bộ Thảo – cỏ cây) + 化 (Hóa – biến đổi)",
+        "story": "Phía trên là bộ Thảo (艹 – cỏ cây), phía dưới là chữ Hóa (化 – biến đổi), đọc gần giống *huā* nên mượn âm. Cây cỏ biến đổi mà nở ra bông → hoa. Người đẹp cũng được ví như hoa, nên cô gái đẹp nhất khoa gọi là 系花 (hoa khôi của khoa).",
+        "mnemonic": "Cỏ cây (艹) biến đổi (化) nở bông = Hoa (花) — hoa."
+      }
+    ],
+    "summary": "Sợi tơ (糸) nối thành một khoa và cỏ cây (艹) nở hoa — 系花: hoa khôi của khoa.",
+    "example": {
+      "hanzi": "她是我們系的系花。",
+      "pinyin": "Tā shì wǒmen xì de xìhuā.",
+      "meaning": "Cô ấy là hoa khôi của khoa chúng tôi."
+    }
+  },
+  {
+    "id": "b4_7-56",
+    "hanzi": "追",
+    "pinyin": "zhuī",
+    "hanViet": "Truy",
+    "meaning": "đuổi theo; theo đuổi (tán tỉnh)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "追",
+        "pinyin": "zhuī",
+        "structure": "辶 (bộ Sước – bước đi) + 𠂤 (Đôi – gò đất)",
+        "story": "Bên ngoài là bộ Sước (辶 – bước đi), bên trong là 𠂤 (Đôi – gò đất nhỏ), đọc gần giống *zhuī* nên mượn âm. Bước nhanh theo sau → đuổi theo. Đuổi theo một người để chiếm được cảm tình là theo đuổi, tán tỉnh.",
+        "mnemonic": "Bước (辶) nhanh qua gò đất (𠂤) mà đuổi = Truy (追) — đuổi theo."
+      }
+    ],
+    "summary": "Bước chân (辶) vượt gò đất (𠂤) đuổi theo — 追: theo đuổi.",
+    "example": {
+      "hanzi": "他追了她一年。",
+      "pinyin": "Tā zhuīle tā yì nián.",
+      "meaning": "Anh ấy theo đuổi cô ấy một năm."
+    }
+  },
+  {
+    "id": "b4_7-57",
+    "hanzi": "情書",
+    "pinyin": "qíngshū",
+    "hanViet": "Tình Thư",
+    "meaning": "thư tình",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "情",
+        "pinyin": "qíng",
+        "structure": "忄 (bộ Tâm – lòng) + 青 (Thanh)",
+        "story": "Bên trái là bộ Tâm (忄 – lòng), bên phải là chữ Thanh (青 – màu xanh, đọc gần giống *qíng*). Lòng người tươi xanh như cỏ non mới mọc — đó là tình cảm, cảm xúc. Vì thế có 感情 (tình cảm), 心情 (tâm trạng), 愛情片 (phim tình cảm).",
+        "mnemonic": "Lòng (忄) xanh tươi (青) = Tình (情) — tình cảm."
+      },
+      {
+        "char": "書",
+        "pinyin": "shū",
+        "structure": "聿 (Duật – tay cầm bút) + 者 (Giả) · giản thể 书",
+        "story": "Phía trên là chữ Duật (聿 – bàn tay cầm bút), phía dưới trông như chữ Viết (曰) nhưng thật ra là phần còn lại của chữ Giả (者), dùng để gợi âm *shū*. Tay cầm bút viết ra chữ → viết, rồi thứ được viết ra: sách, thư từ (情書 – thư tình).",
+        "mnemonic": "Tay cầm bút (聿) viết ra chữ = Thư (書) — sách, thư."
+      }
+    ],
+    "summary": "Tình cảm từ trái tim (忄) được tay cầm bút (聿) viết ra — 情書: thư tình.",
+    "example": {
+      "hanzi": "他寫了一封情書給她。",
+      "pinyin": "Tā xiěle yì fēng qíngshū gěi tā.",
+      "meaning": "Anh ấy viết cho cô ấy một bức thư tình."
+    }
+  },
+  {
+    "id": "b4_7-58",
+    "hanzi": "態度",
+    "pinyin": "tàidù",
+    "hanViet": "Thái Độ",
+    "meaning": "thái độ",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "態",
+        "pinyin": "tài",
+        "structure": "能 (Năng – có tài) + 心 (bộ Tâm – lòng) · giản thể 态",
+        "story": "Phía trên là chữ Năng (能 – có khả năng, có tài), phía dưới là bộ Tâm (心 – lòng). Nghĩa xưa là ý trong lòng; điều trong lòng hiện ra ngoài thành dáng vẻ, cách cư xử → dáng, thái độ. Để dễ nhớ: lòng (心) nghĩ gì thì có thể (能) thấy ngay qua thái độ.",
+        "mnemonic": "Lòng (心) nghĩ gì đều có thể (能) lộ ra ngoài = Thái (態) — dáng vẻ, thái độ."
+      },
+      {
+        "char": "度",
+        "pinyin": "dù",
+        "structure": "庶 (Thứ, viết gọn) + 又 (Hựu – bàn tay)",
+        "story": "Dưới là chữ Hựu (又 – bàn tay), trên là chữ Thứ (庶) viết gọn, gợi âm *shù* → *dù*. Người xưa đo bằng bàn tay, bằng gang tay → đo lường, mức độ, phép tắc. Vượt quá mức là quá độ (過度); độ của một góc, cách nhìn là góc độ (角度).",
+        "mnemonic": "Bàn tay (又) đo từng gang = Độ (度) — đo, mức độ."
+      }
+    ],
+    "summary": "Lòng (心) lộ ra thành dáng vẻ và tay (又) đo mức độ — 態度: thái độ.",
+    "example": {
+      "hanzi": "他的工作態度很好。",
+      "pinyin": "Tā de gōngzuò tàidù hěn hǎo.",
+      "meaning": "Thái độ làm việc của anh ấy rất tốt."
+    }
+  },
+  {
+    "id": "b4_7-59",
+    "hanzi": "曖昧",
+    "pinyin": "àimèi",
+    "hanViet": "Ái Muội",
+    "meaning": "mập mờ (trong quan hệ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "曖",
+        "pinyin": "ài",
+        "structure": "日 (bộ Nhật – mặt trời) + 愛 (Ái) · giản thể 暧",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Ái (愛 – yêu), đọc *ài* nên mượn âm. Ánh mặt trời bị che khuất, không rõ ràng → mờ tối, mập mờ. Để dễ nhớ: chuyện yêu (愛) mà chưa ra ánh sáng (日) thì mập mờ (曖昧).",
+        "mnemonic": "Mặt trời (日) bị che, chuyện yêu (愛) chưa rõ = Ái (曖) — mờ tối."
+      },
+      {
+        "char": "昧",
+        "pinyin": "mèi",
+        "structure": "日 (bộ Nhật – mặt trời) + 未 (Vị – chưa)",
+        "story": "Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Vị (未 – chưa), đọc gần giống *mèi* nên mượn âm. Nghĩa xưa là lúc trời tờ mờ, mặt trời chưa lên hẳn; cũng có nghĩa là tối. Từ đó có nghĩa không rõ ràng, mập mờ (曖昧).",
+        "mnemonic": "Mặt trời (日) chưa (未) lên hẳn = Muội (昧) — tờ mờ, tối."
+      }
+    ],
+    "summary": "Mặt trời (日) bị che và chưa (未) lên hẳn — 曖昧: mập mờ.",
+    "example": {
+      "hanzi": "他們的關係很曖昧。",
+      "pinyin": "Tāmen de guānxi hěn àimèi.",
+      "meaning": "Mối quan hệ của họ rất mập mờ."
+    }
+  },
+  {
+    "id": "b4_7-60",
+    "hanzi": "甜蜜",
+    "pinyin": "tiánmì",
+    "hanViet": "Điềm Mật",
+    "meaning": "ngọt ngào",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "甜",
+        "pinyin": "tián",
+        "structure": "舌 (Thiệt – cái lưỡi) + 甘 (Cam – ngọt)",
+        "story": "Bên trái là chữ Thiệt (舌 – cái lưỡi), bên phải là chữ Cam (甘 – vị ngọt). Lưỡi nếm thấy vị ngọt → ngọt. Từ vị ngọt trong miệng mà ra cảm giác ngọt ngào trong tình cảm (甜蜜).",
+        "mnemonic": "Lưỡi (舌) nếm vị ngọt (甘) = Điềm (甜) — ngọt."
+      },
+      {
+        "char": "蜜",
+        "pinyin": "mì",
+        "structure": "宓 (Mật) + 虫 (bộ Trùng – sâu bọ)",
+        "story": "Phía dưới là bộ Trùng (虫 – sâu bọ, côn trùng), ở đây là con ong; phía trên là chữ Mật (宓), đọc gần giống *mì* nên mượn âm. Thứ ngọt do loài ong làm ra → mật ong. Ngọt như mật nên 甜蜜 là ngọt ngào.",
+        "mnemonic": "Con ong (虫) làm ra thứ ngọt = Mật (蜜) — mật ong."
+      }
+    ],
+    "summary": "Lưỡi (舌) nếm vị ngọt (甘) của mật do ong (虫) làm ra — 甜蜜: ngọt ngào.",
+    "example": {
+      "hanzi": "他們結婚以後很甜蜜。",
+      "pinyin": "Tāmen jiéhūn yǐhòu hěn tiánmì.",
+      "meaning": "Sau khi cưới, họ rất ngọt ngào."
+    }
+  },
+  {
+    "id": "b4_7-61",
+    "hanzi": "溫柔",
+    "pinyin": "wēnróu",
+    "hanViet": "Ôn Nhu",
+    "meaning": "dịu dàng",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "溫",
+        "pinyin": "wēn",
+        "structure": "氵 (bộ Thủy – nước) + 昷 (Ôn) · giản thể 温",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Ôn (昷 – lòng nhân), đọc *wēn* và cho luôn âm của chữ. Chữ Ôn này gợi cảnh mang bát cơm cho người tù, một tấm lòng ấm áp, và nghĩa “ấm” đến từ phần này. Nước cộng tấm lòng ấm áp thành ấm, ôn hòa: 溫暖 – ấm áp.",
+        "mnemonic": "Nước (氵) ấm như bát cơm (昷) đưa cho người tù = Ôn (溫) — ấm."
+      },
+      {
+        "char": "柔",
+        "pinyin": "róu",
+        "structure": "矛 (Mâu – cây giáo) + 木 (bộ Mộc – cây)",
+        "story": "Phía dưới là bộ Mộc (木 – cây), phía trên là chữ Mâu (矛 – cây giáo), đọc gần giống *róu* nên mượn âm. Nghĩa xưa là cành cây uốn cong rồi lại thẳng được → mềm dẻo. Từ mềm dẻo mà ra mềm mỏng, dịu dàng (溫柔).",
+        "mnemonic": "Cành cây (木) uốn cong lại thẳng = Nhu (柔) — mềm, dịu."
+      }
+    ],
+    "summary": "Nước (氵) ấm và cành cây (木) mềm dẻo — 溫柔: dịu dàng.",
+    "example": {
+      "hanzi": "她說話很溫柔。",
+      "pinyin": "Tā shuōhuà hěn wēnróu.",
+      "meaning": "Cô ấy nói chuyện rất dịu dàng."
+    }
+  },
+  {
+    "id": "b4_7-62",
+    "hanzi": "訊息",
+    "pinyin": "xùnxí",
+    "hanViet": "Tấn Tức",
+    "meaning": "tin nhắn; thông tin",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "訊",
+        "pinyin": "xùn",
+        "structure": "言 (bộ Ngôn – lời nói) + 卂 (Tấn) · giản thể 讯",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Tấn (卂), đọc gần giống *xùn* nên mượn âm. Nghĩa xưa là hỏi han; lời hỏi qua đáp lại thành tin tức, thông tin. 訊息 là tin, tin nhắn.",
+        "mnemonic": "Lời (言) hỏi qua đáp lại = Tấn (訊) — hỏi, tin tức."
+      },
+      {
+        "char": "息",
+        "pinyin": "xí",
+        "structure": "自 (Tự – cái mũi) + 心 (bộ Tâm – tim)",
+        "story": "Phía trên là chữ Tự (自 – hình cái mũi), phía dưới là bộ Tâm (心 – trái tim); 自 cũng góp phần gợi âm. Hơi đi từ lồng ngực ra qua mũi → hơi thở, rồi nghỉ ngơi. Nghĩa “tin tức” bắt nguồn từ cụm 消息 (vơi đi rồi lớn lên → mọi đổi thay → tin tức); 訊息 là tin, tin nhắn.",
+        "mnemonic": "Hơi từ tim (心) ra qua mũi (自) = Tức (息) — hơi thở; tin tức."
+      }
+    ],
+    "summary": "Lời nói (言) hỏi đáp và hơi từ tim (心) ra qua mũi (自) — 訊息: tin nhắn.",
+    "example": {
+      "hanzi": "我傳了一個訊息給你。",
+      "pinyin": "Wǒ chuánle yí ge xùnxí gěi nǐ.",
+      "meaning": "Tôi đã gửi cho bạn một tin nhắn."
+    }
+  },
+  {
+    "id": "b4_7-63",
+    "hanzi": "忌妒",
+    "pinyin": "jìdù",
+    "hanViet": "Kỵ Đố",
+    "meaning": "ghen tị, đố kỵ",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "忌",
+        "pinyin": "jì",
+        "structure": "己 (Kỷ – bản thân) + 心 (bộ Tâm – lòng)",
+        "story": "Phía dưới là bộ Tâm (心 – lòng), phía trên là chữ Kỷ (己 – bản thân), đọc gần giống *jì* nên mượn âm. Nghĩa xưa là ghét bỏ trong lòng; từ đó có nghĩa kiêng, tránh, và ghen ghét (忌妒). Để dễ nhớ: lòng (心) chỉ nghĩ cho mình (己) thì sinh ghen ghét.",
+        "mnemonic": "Lòng (心) chỉ nghĩ cho mình (己) = Kỵ (忌) — ghét, kiêng."
+      },
+      {
+        "char": "妒",
+        "pinyin": "dù",
+        "structure": "女 (bộ Nữ – phụ nữ) + 戶 (Hộ – cửa)",
+        "story": "Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hộ (戶 – cánh cửa), đọc gần giống *dù* nên mượn âm. Nghĩa xưa là vợ ghen với chồng, rồi chỉ chung lòng ghen tị với người khác, không riêng phụ nữ (忌妒).",
+        "mnemonic": "Người vợ (女) ghen giữ cửa nhà (戶) = Đố (妒) — ghen."
+      }
+    ],
+    "summary": "Lòng (心) chỉ nghĩ cho mình (己) và người vợ (女) ghen — 忌妒: ghen tị, đố kỵ.",
+    "example": {
+      "hanzi": "她很忌妒別人比她漂亮。",
+      "pinyin": "Tā hěn jìdù biérén bǐ tā piàoliang.",
+      "meaning": "Cô ấy rất ghen tị khi người khác đẹp hơn mình."
+    }
+  },
+  {
+    "id": "b4_7-64",
+    "hanzi": "安全感",
+    "pinyin": "ānquángǎn",
+    "hanViet": "An Toàn Cảm",
+    "meaning": "cảm giác an toàn",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "安",
+        "pinyin": "ān",
+        "structure": "宀 (mái nhà) + 女 (phụ nữ)",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là chữ Nữ (女 – người phụ nữ). Người phụ nữ ngồi yên dưới mái nhà thì cả nhà yên ổn, bình an. Từ đó 安 là yên, làm cho yên: 安慰 (an ủi), 不安 (không yên, bất an).",
+        "mnemonic": "Phụ nữ (女) ở yên dưới mái nhà (宀) = An (安) — yên ổn."
+      },
+      {
+        "char": "全",
+        "pinyin": "quán",
+        "structure": "入 (Nhập – vào) + 王 (ngọc)",
+        "story": "Trên là chữ Nhập (入 – đi vào), dưới là Ngọc (王, tức 玉). Nghĩa gốc là ngọc thuần, không tì vết. Ngọc được cất vào (入) nơi giữ gìn nên còn nguyên vẹn → toàn vẹn, cả, tất cả (完全 – hoàn toàn, 全家 – cả nhà, 十全十美 – trọn vẹn, hoàn hảo).",
+        "mnemonic": "Ngọc (王) cất vào (入) còn nguyên = Toàn (全) — trọn vẹn, cả."
+      },
+      {
+        "char": "感",
+        "pinyin": "gǎn",
+        "structure": "咸 (Hàm – tất cả) + 心 (tim)",
+        "story": "Dưới là bộ Tâm (心 – trái tim), trên là chữ Hàm (咸 – tất cả, đều), đọc *xián*, gợi âm *gǎn*. Một điều chạm tới tất cả (咸) trái tim (心) thì làm lòng người lay động → cảm động (感動), cảm nhận. 感情 là những gì lòng cảm nhận dành cho nhau, tức tình cảm.",
+        "mnemonic": "Chạm tới tất cả (咸) trái tim (心) = Cảm (感) — cảm động, cảm nhận."
+      }
+    ],
+    "summary": "Người phụ nữ (女) yên dưới mái nhà (宀), mọi thứ trọn vẹn (全) và lòng (心) cảm nhận — 安全感: cảm giác an toàn.",
+    "example": {
+      "hanzi": "他讓我很有安全感。",
+      "pinyin": "Tā ràng wǒ hěn yǒu ānquángǎn.",
+      "meaning": "Anh ấy cho tôi cảm giác rất an toàn."
+    }
+  },
+  {
+    "id": "b4_7-65",
+    "hanzi": "吃醋",
+    "pinyin": "chīcù",
+    "hanViet": "Ngật Thố",
+    "meaning": "ghen (nghĩa đen: ăn giấm)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "吃",
+        "pinyin": "chī",
+        "structure": "口 (bộ Khẩu – miệng) + 乞 (Khất)",
+        "story": "Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Khất (乞 – xin), dùng để gợi âm. Nghĩa xưa là nói lắp, nói khó khăn; về sau chữ này được dùng cho nghĩa ăn, uống, và là nghĩa chính ngày nay. Trong 吃醋, “ăn giấm” là nói ví von về ghen tuông.",
+        "mnemonic": "Miệng (口) há ra xin (乞) đồ ăn = Ngật (吃) — ăn."
+      },
+      {
+        "char": "醋",
+        "pinyin": "cù",
+        "structure": "酉 (bộ Dậu – vò rượu) + 昔 (Tích)",
+        "story": "Bên trái là bộ Dậu (酉 – vò rượu), bên phải là chữ Tích (昔), dùng để gợi âm. Giấm được ủ lên men giống như rượu nên mang bộ vò rượu; nghĩa xưa của chữ là khách rót rượu đáp lễ chủ, về sau dùng chỉ giấm. Giấm chua, nên “ăn giấm” (吃醋) là ghen tuông.",
+        "mnemonic": "Vò rượu (酉) ủ lâu thành chua = Thố (醋) — giấm."
+      }
+    ],
+    "summary": "Miệng (口) ăn thứ chua ủ trong vò (酉) — 吃醋: ghen (ăn giấm).",
+    "example": {
+      "hanzi": "他看到女朋友跟別的男生說話就吃醋。",
+      "pinyin": "Tā kàndào nǚpéngyǒu gēn biéde nánshēng shuōhuà jiù chīcù.",
+      "meaning": "Thấy bạn gái nói chuyện với bạn nam khác là anh ấy ghen."
+    }
+  },
+  {
+    "id": "b4_7-66",
+    "hanzi": "吵架",
+    "pinyin": "chǎojià",
+    "hanViet": "Sảo Giá",
+    "meaning": "cãi nhau",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "吵",
+        "pinyin": "chǎo",
+        "structure": "口 (bộ Khẩu – miệng) + 少 (Thiếu – ít)",
+        "story": "Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Thiếu (少 – ít), chủ yếu để gợi âm (*shǎo* gần giống *chǎo*). Đây là chữ ra đời muộn. Để dễ nhớ, hãy hình dung cái miệng to tiếng chỉ vì một chuyện chút xíu → ồn ào, cãi nhau (大吵大鬧).",
+        "mnemonic": "Miệng (口) cãi vì chuyện chút xíu (少) = Sảo (吵) — ồn ào, cãi nhau."
+      },
+      {
+        "char": "架",
+        "pinyin": "jià",
+        "structure": "加 (Gia – thêm) + 木 (bộ Mộc – gỗ)",
+        "story": "Phía dưới là bộ Mộc (木 – gỗ), phía trên là chữ Gia (加 – thêm vào), đọc gần giống *jià* nên mượn âm. Gỗ gác thêm lên nhau thành giá đỡ, khung → giá, kệ. Trong 吵架 và 打架 (đánh nhau), 架 chỉ một trận xô xát; để dễ nhớ, hãy hình dung hai người gác lời qua lại như gác gỗ.",
+        "mnemonic": "Gỗ (木) gác thêm (加) lên nhau = Giá (架) — giá, khung."
+      }
+    ],
+    "summary": "Miệng (口) ồn ào và gỗ (木) gác chồng lên nhau — 吵架: cãi nhau.",
+    "example": {
+      "hanzi": "他們昨天吵架了。",
+      "pinyin": "Tāmen zuótiān chǎojià le.",
+      "meaning": "Hôm qua họ cãi nhau."
+    }
+  },
+  {
+    "id": "b4_7-67",
+    "hanzi": "牽",
+    "pinyin": "qiān",
+    "hanViet": "Khiên",
+    "meaning": "nắm, dắt (tay)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "牽",
+        "pinyin": "qiān",
+        "structure": "玄 (Huyền) + 冖 (sợi dây) + 牛 (Ngưu – bò) · giản thể 牵",
+        "story": "Phía dưới là chữ Ngưu (牛 – con bò), nét móc ở giữa là hình sợi dây buộc bò, phía trên là chữ Huyền (玄), dùng để gợi âm. Kéo dây dắt bò đi về phía trước → dắt, kéo. Dắt tay người khác cũng là 牽 (牽手 – nắm tay).",
+        "mnemonic": "Kéo dây dắt con bò (牛) đi = Khiên (牽) — dắt, nắm."
+      }
+    ],
+    "summary": "Kéo dây dắt con bò (牛) đi — 牽: nắm, dắt (tay).",
+    "example": {
+      "hanzi": "他牽著女朋友的手去散步。",
+      "pinyin": "Tā qiānzhe nǚpéngyǒu de shǒu qù sànbù.",
+      "meaning": "Anh ấy nắm tay bạn gái đi dạo."
+    }
+  },
+  {
+    "id": "b4_7-68",
+    "hanzi": "吻",
+    "pinyin": "wěn",
+    "hanViet": "Vẫn",
+    "meaning": "hôn",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "吻",
+        "pinyin": "wěn",
+        "structure": "口 (bộ Khẩu – miệng) + 勿 (Vật – chớ)",
+        "story": "Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Vật (勿 – chớ), đọc gần giống *wěn* nên mượn âm. Nghĩa xưa là mép miệng, đôi môi; từ môi mà ra động tác chạm môi → hôn.",
+        "mnemonic": "Đôi môi bên mép miệng (口) = Vẫn (吻) — môi, hôn."
+      }
+    ],
+    "summary": "Đôi môi bên mép miệng (口) chạm nhau — 吻: hôn.",
+    "example": {
+      "hanzi": "他吻了她一下。",
+      "pinyin": "Tā wěnle tā yíxià.",
+      "meaning": "Anh ấy hôn cô ấy một cái."
+    }
+  },
+  {
+    "id": "b4_7-69",
+    "hanzi": "劈腿",
+    "pinyin": "pītuǐ",
+    "hanViet": "Phách Thối",
+    "meaning": "bắt cá hai tay",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "劈",
+        "pinyin": "pī",
+        "structure": "辟 (Tích) + 刀 (bộ Đao – con dao)",
+        "story": "Phía dưới là bộ Đao (刀 – con dao), phía trên là chữ Tích (辟), đọc gần giống *pī* nên mượn âm. Dùng dao bổ mạnh → bổ, chẻ đôi. 劈腿 vốn là xoạc chân sang hai bên; ví von người một lúc “dạng chân” sang hai mối tình → bắt cá hai tay.",
+        "mnemonic": "Dao (刀) bổ làm đôi = Phách (劈) — bổ, chẻ."
+      },
+      {
+        "char": "腿",
+        "pinyin": "tuǐ",
+        "structure": "月 (bộ Nhục – thịt) + 退 (Thoái – lùi)",
+        "story": "Bên trái là bộ Nhục (月 – thịt, phần cơ thể; trông như chữ Nguyệt nhưng thật ra là thịt), bên phải là chữ Thoái (退 – lùi lại), đọc gần giống *tuǐ* nên mượn âm. Nghĩa là cái chân, cái đùi; để dễ nhớ, hãy hình dung phần thịt (月) giúp ta bước tới bước lui (退). Xoạc chân (劈腿) là mỗi chân một ngả, nên nói người đứng hai thuyền, bắt cá hai tay.",
+        "mnemonic": "Phần thịt (月) giúp bước tới lùi (退) = Thối (腿) — chân."
+      }
+    ],
+    "summary": "Dao (刀) bổ đôi và cái chân (月) xoạc ra hai bên — 劈腿: bắt cá hai tay.",
+    "example": {
+      "hanzi": "他劈腿了，所以他們分手了。",
+      "pinyin": "Tā pītuǐ le, suǒyǐ tāmen fēnshǒu le.",
+      "meaning": "Anh ta bắt cá hai tay nên họ chia tay."
+    }
+  },
+  {
+    "id": "b4_7-70",
+    "hanzi": "糟糕",
+    "pinyin": "zāogāo",
+    "hanViet": "Tao Cao",
+    "meaning": "hỏng bét, tệ rồi; chết rồi (thán từ)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "糟",
+        "pinyin": "zāo",
+        "structure": "米 (bộ Mễ – gạo) + 曹 (Tào)",
+        "story": "Bên trái là bộ Mễ (米 – gạo), bên phải là chữ Tào (曹), đọc gần giống *zāo* nên mượn âm. Nghĩa xưa là bã rượu, phần gạo bỏ đi sau khi ủ rượu. Bã là thứ bỏ đi nên 糟 có nghĩa hỏng, tệ (糟糕 – hỏng bét).",
+        "mnemonic": "Gạo (米) ủ rượu còn lại bã = Tao (糟) — bã, hỏng."
+      },
+      {
+        "char": "糕",
+        "pinyin": "gāo",
+        "structure": "米 (bộ Mễ – gạo) + 羔 (Cao – cừu non)",
+        "story": "Bên trái là bộ Mễ (米 – gạo), bên phải là chữ Cao (羔 – cừu non), đọc *gāo* nên mượn âm. Bột gạo hấp lên thành bánh → bánh (蛋糕 – bánh ngọt). Trong 糟糕, chữ này chủ yếu ghép cho đủ từ; để dễ nhớ, hãy hình dung mẻ bánh làm từ bã gạo thì hỏng bét.",
+        "mnemonic": "Bột gạo (米) hấp thành bánh = Cao (糕) — bánh."
+      }
+    ],
+    "summary": "Bã gạo (米) sau khi ủ rượu đem hấp thành bánh (糕) — 糟糕: hỏng bét, chết rồi.",
+    "example": {
+      "hanzi": "糟糕，我忘了帶手機！",
+      "pinyin": "Zāogāo, wǒ wàngle dài shǒujī!",
+      "meaning": "Chết rồi, tôi quên mang điện thoại!"
+    }
+  },
+  {
+    "id": "b4_7-71",
+    "hanzi": "何清源",
+    "pinyin": "Hé Qīngyuán",
+    "hanViet": "Hà Thanh Nguyên",
+    "meaning": "Hà Thanh Nguyên (tên nam)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "何",
+        "pinyin": "hé",
+        "structure": "亻 (bộ Nhân – người) + 可 (Khả – có thể)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Khả (可), đọc gần giống *hé* nên mượn âm. Nghĩa xưa là người gánh vác (nay viết 荷). Về sau 何 được mượn làm từ hỏi “gì, sao, nào” (如何 – làm sao), và cũng là họ Hà (何清源).",
+        "mnemonic": "Người (亻) hỏi có thể (可) làm sao = Hà (何) — gì, sao."
+      },
+      {
+        "char": "清",
+        "pinyin": "qīng",
+        "structure": "氵 (nước) + 青 (Thanh)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Thanh (青 – màu xanh, cũng đọc là *qīng*). Nước đã lắng xuống, trong xanh như màu cỏ non — đó là trong, sạch, không tạp. Rộng ra là thanh vắng, lặng lẽ (冷清 – vắng vẻ, quạnh quẽ).",
+        "mnemonic": "Nước (氵) trong xanh (青) = Thanh (清) — trong, thanh vắng."
+      },
+      {
+        "char": "源",
+        "pinyin": "yuán",
+        "structure": "氵 (bộ Thủy – nước) + 原 (Nguyên – nguồn)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Nguyên (原 – nguồn), vừa gợi âm *yuán* vừa cho nghĩa. Chỗ nước bắt đầu chảy ra → nguồn, cội nguồn. Trong tên 何清源, chữ này được chọn vì ý đẹp “nguồn nước trong”.",
+        "mnemonic": "Nước (氵) bắt đầu từ nguồn (原) = Nguyên (源) — nguồn."
+      }
+    ],
+    "summary": "Họ Hà (亻), nước (氵) trong và nguồn (原) nước — 何清源: Hà Thanh Nguyên.",
+    "example": {
+      "hanzi": "何清源是我的大學同學。",
+      "pinyin": "Hé Qīngyuán shì wǒ de dàxué tóngxué.",
+      "meaning": "Hà Thanh Nguyên là bạn học đại học của tôi."
+    }
+  },
+  {
+    "id": "b4_7-72",
+    "hanzi": "林榮華",
+    "pinyin": "Lín Rónghuá",
+    "hanViet": "Lâm Vinh Hoa",
+    "meaning": "Lâm Vinh Hoa (tên nam)",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "林",
+        "pinyin": "lín",
+        "structure": "木 (bộ Mộc – cây) + 木 (bộ Mộc – cây)",
+        "story": "Hai chữ Mộc (木 – cây) đứng cạnh nhau. Nhiều cây mọc thành khóm trên đất bằng → rừng. 林 cũng là một họ rất phổ biến ở Đài Loan, như họ Lâm trong tên 林榮華.",
+        "mnemonic": "Hai cây (木) đứng cạnh nhau = Lâm (林) — rừng, họ Lâm."
+      },
+      {
+        "char": "榮",
+        "pinyin": "róng",
+        "structure": "Phần trên của 熒 (Huỳnh – sáng) + 木 (bộ Mộc – cây) · giản thể 荣",
+        "story": "Phía dưới là bộ Mộc (木 – cây), phía trên là phần đầu của chữ Huỳnh (熒 – ánh lửa sáng), dùng để gợi âm. Nghĩa xưa là một loài cây; từ cây cối tươi tốt mà ra tươi tốt, rực rỡ, vẻ vang (光榮 – vinh quang). Trong tên 林榮華, chữ này được chọn vì ý vẻ vang.",
+        "mnemonic": "Cây (木) tươi tốt rực sáng = Vinh (榮) — tươi tốt, vẻ vang."
+      },
+      {
+        "char": "華",
+        "pinyin": "huá",
+        "structure": "艹 (bộ Thảo – cỏ cây) + hình cây trổ hoa · giản thể 华",
+        "story": "Phía trên là bộ Thảo (艹 – cỏ cây), phần dưới là hình một cây trổ đầy hoa lá. Nghĩa gốc là hoa, rồi rực rỡ, tốt đẹp; người Trung Hoa cũng dùng chữ này để tự gọi mình (中華). Trong tên 林榮華, chữ này được chọn vì ý rực rỡ, tốt đẹp.",
+        "mnemonic": "Cây cỏ (艹) trổ đầy hoa = Hoa (華) — hoa, rực rỡ."
+      }
+    ],
+    "summary": "Hai cây (木) thành rừng, cây (木) tươi tốt và cỏ cây (艹) trổ hoa — 林榮華: Lâm Vinh Hoa.",
+    "example": {
+      "hanzi": "林榮華在情人節收到了巧克力。",
+      "pinyin": "Lín Rónghuá zài Qíngrénjié shōudàole qiǎokèlì.",
+      "meaning": "Lâm Vinh Hoa nhận được sô-cô-la vào lễ tình nhân."
+    }
+  },
+  {
+    "id": "b4_7-73",
+    "hanzi": "一見鍾情",
+    "pinyin": "yíjiàn zhōngqíng",
+    "hanViet": "Nhất Kiến Chung Tình",
+    "meaning": "yêu từ cái nhìn đầu tiên",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yí",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "見",
+        "pinyin": "jiàn",
+        "structure": "目 (bộ Mục – mắt) + 儿 (người) · giản thể 见",
+        "story": "Phía trên là bộ Mục (目 – con mắt), phía dưới là hình người (儿). Hình người mang con mắt to → nhìn thấy, gặp. 一見鍾情 là vừa nhìn thấy một lần đã đem lòng yêu.",
+        "mnemonic": "Người (儿) mở to mắt (目) = Kiến (見) — thấy, gặp."
+      },
+      {
+        "char": "鍾",
+        "pinyin": "zhōng",
+        "structure": "金 (bộ Kim – kim loại) + 重 (Trọng) · giản thể 钟",
+        "story": "Bên trái là bộ Kim (金 – kim loại), bên phải là chữ Trọng (重), đọc gần giống *zhōng* nên mượn âm. Nghĩa xưa là cái bình bằng đồng đựng rượu; đồ đựng thì gom chứa vào → dồn vào, tụ lại. 鍾情 là dồn trọn tình cảm cho một người.",
+        "mnemonic": "Bình đồng (金) gom chứa vào = Chung (鍾) — dồn, tụ lại."
+      },
+      {
+        "char": "情",
+        "pinyin": "qíng",
+        "structure": "忄 (bộ Tâm – lòng) + 青 (Thanh)",
+        "story": "Bên trái là bộ Tâm (忄 – lòng), bên phải là chữ Thanh (青 – màu xanh, đọc gần giống *qíng*). Lòng người tươi xanh như cỏ non mới mọc — đó là tình cảm, cảm xúc. Vì thế có 感情 (tình cảm), 心情 (tâm trạng), 愛情片 (phim tình cảm).",
+        "mnemonic": "Lòng (忄) xanh tươi (青) = Tình (情) — tình cảm."
+      }
+    ],
+    "summary": "Một (一) lần mắt (目) nhìn thấy mà dồn trọn như bình đồng (金) chứa tình từ trái tim (忄) — 一見鍾情: yêu từ cái nhìn đầu tiên.",
+    "example": {
+      "hanzi": "他對她一見鍾情。",
+      "pinyin": "Tā duì tā yíjiàn zhōngqíng.",
+      "meaning": "Anh ấy yêu cô ấy từ cái nhìn đầu tiên."
+    }
+  },
+  {
+    "id": "b4_7-74",
+    "hanzi": "一舉一動",
+    "pinyin": "yìjǔ yídòng",
+    "hanViet": "Nhất Cử Nhất Động",
+    "meaning": "nhất cử nhất động, mọi cử chỉ hành động",
+    "lesson": "4_7",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yì",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      },
+      {
+        "char": "舉",
+        "pinyin": "jǔ",
+        "structure": "與 (Dữ – cùng nâng) + 手 (bộ Thủ – tay) · giản thể 举",
+        "story": "Phía dưới là bộ Thủ (手 – bàn tay), phía trên là chữ Dữ (與 – nhiều tay cùng nâng), đọc gần giống *jǔ* nên mượn âm. Bàn tay nâng vật lên cao → nâng, giơ lên (舉手 – giơ tay), rồi mỗi lần giơ tay nhấc chân là một cử chỉ. 一舉一動 là mọi cử chỉ, hành động.",
+        "mnemonic": "Nhiều tay (與 + 手) cùng nâng lên = Cử (舉) — nâng, cử chỉ."
+      },
+      {
+        "char": "動",
+        "pinyin": "dòng",
+        "structure": "重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动",
+        "story": "Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).",
+        "mnemonic": "Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động."
+      }
+    ],
+    "summary": "Bàn tay (手) giơ lên và sức (力) làm chuyển động — 一舉一動: nhất cử nhất động.",
+    "example": {
+      "hanzi": "他的一舉一動都讓人注意。",
+      "pinyin": "Tā de yìjǔ yídòng dōu ràng rén zhùyì.",
+      "meaning": "Nhất cử nhất động của anh ấy đều khiến người ta chú ý."
+    }
+  },
+  {
+    "id": "b4_8-01",
+    "hanzi": "左右為難",
+    "pinyin": "zuǒyòu wéinán",
+    "hanViet": "Tả Hữu Vi Nan",
+    "meaning": "tiến thoái lưỡng nan; khó xử",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "左",
+        "pinyin": "zuǒ",
+        "structure": "𠂇 (hình bàn tay trái) + 工 (Công – thước thợ)",
+        "story": "Phía trên là nét vẽ một bàn tay trái, phía dưới là chữ Công (工 – cây thước của thợ). Tay trái cầm thước đỡ cho tay phải làm việc, nên nghĩa xưa là phụ giúp; về sau chữ dùng hẳn cho nghĩa bên trái. Trong 左右為難, trái cũng khó mà phải cũng khó.",
+        "mnemonic": "Tay trái (𠂇) đỡ thước (工) phụ giúp = Tả (左) — bên trái."
+      },
+      {
+        "char": "右",
+        "pinyin": "yòu",
+        "structure": "Bàn tay phải + 口 (Khẩu – miệng)",
+        "story": "Phía trên trông như chữ Nhất kèm nét phẩy, nhưng thật ra là bàn tay phải; phía dưới là chữ Khẩu (口 – miệng). Tay giúp sức, miệng góp lời, nên nghĩa xưa là giúp đỡ; về sau chữ dùng cho nghĩa bên phải, cặp với 左 thành 左右 (trái phải, hai bên).",
+        "mnemonic": "Tay phải góp sức, miệng (口) góp lời = Hữu (右) — bên phải."
+      },
+      {
+        "char": "為",
+        "pinyin": "wéi",
+        "structure": "爫 (bàn tay) + hình con voi · giản thể 为",
+        "story": "Phía trên là một bàn tay (爫), phần còn lại là hình con voi đã viết gọn thành nhiều nét. Tay người dắt voi đi làm việc nặng, nên nghĩa là làm, làm thành. Trong 為難, 為 đọc *wéi*: thấy việc thành khó, khó xử.",
+        "mnemonic": "Tay (爫) dắt voi đi làm việc = Vi (為) — làm."
+      },
+      {
+        "char": "難",
+        "pinyin": "nán",
+        "structure": "堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难",
+        "story": "Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.",
+        "mnemonic": "Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó."
+      }
+    ],
+    "summary": "Tay trái (左) hay tay phải (右), làm (為) bên nào cũng khó (難) — 左右為難: tiến thoái lưỡng nan, khó xử.",
+    "example": {
+      "hanzi": "兩個朋友都請我幫忙，我左右為難。",
+      "pinyin": "Liǎng ge péngyǒu dōu qǐng wǒ bāngmáng, wǒ zuǒyòu wéinán.",
+      "meaning": "Hai người bạn đều nhờ tôi giúp, tôi thật khó xử."
+    }
+  },
+  {
+    "id": "b4_8-02",
+    "hanzi": "難民",
+    "pinyin": "nànmín",
+    "hanViet": "Nạn Dân",
+    "meaning": "người tị nạn",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "難",
+        "pinyin": "nàn",
+        "structure": "堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难",
+        "story": "Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.",
+        "mnemonic": "Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó."
+      },
+      {
+        "char": "民",
+        "pinyin": "mín",
+        "structure": "Hình vẽ con mắt bị vật nhọn đâm (nguồn gốc còn tranh cãi)",
+        "story": "Dạng chữ cổ vẽ một con mắt bị vật nhọn đâm vào. Một số học giả cho rằng 民 vốn chỉ người nô lệ bị làm mù một mắt, về sau thành người dân thường; thuyết này chưa thống nhất. Để dễ nhớ, hãy hình dung người cúi đầu làm lụng, mắt chẳng ngẩng lên — đó là thường dân. Nghĩa: dân, người dân (民眾 - dân chúng, 民謠 - dân ca).",
+        "mnemonic": "Con mắt bị mũi nhọn che, cúi đầu làm lụng = Dân (民) — người dân."
+      }
+    ],
+    "summary": "Người dân (民) gặp tai nạn (難) phải bỏ xứ — 難民: người tị nạn.",
+    "example": {
+      "hanzi": "很多難民離開了自己的國家。",
+      "pinyin": "Hěn duō nànmín líkāile zìjǐ de guójiā.",
+      "meaning": "Nhiều người tị nạn đã rời bỏ đất nước mình."
+    }
+  },
+  {
+    "id": "b4_8-03",
+    "hanzi": "男童",
+    "pinyin": "nántóng",
+    "hanViet": "Nam Đồng",
+    "meaning": "bé trai",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "男",
+        "pinyin": "nán",
+        "structure": "田 (Điền – ruộng) + 力 (Lực – sức)",
+        "story": "Phía trên là chữ Điền (田 – thửa ruộng), phía dưới là chữ Lực (力 – sức lực, gốc là hình cái cày). Người dùng sức cày ruộng là đàn ông, nên chữ có nghĩa là nam, con trai (男童 – bé trai).",
+        "mnemonic": "Dùng sức (力) ngoài ruộng (田) = Nam (男) — đàn ông, con trai."
+      },
+      {
+        "char": "童",
+        "pinyin": "tóng",
+        "structure": "Phần trên trông như 立 + 里 (rút từ 重 – Trọng)",
+        "story": "Phần trên trông như chữ Lập (立) nhưng thật ra là con dao hình phạt viết gọn; phần dưới trông như chữ Lý (里) nhưng thật ra là chữ Trọng (重) rút nét, gợi âm. Nghĩa xưa là đứa hầu nhỏ phạm tội; về sau chỉ trẻ con nói chung (男童 – bé trai).",
+        "mnemonic": "Để dễ nhớ: đứa nhỏ đứng (立) trong làng (里) = Đồng (童) — trẻ con."
+      }
+    ],
+    "summary": "Người cày ruộng (田) bằng sức (力) và đứa nhỏ (童) — 男童: bé trai.",
+    "example": {
+      "hanzi": "一個男童在公園裡找不到媽媽。",
+      "pinyin": "Yí ge nántóng zài gōngyuán lǐ zhǎo bu dào māma.",
+      "meaning": "Một bé trai không tìm thấy mẹ trong công viên."
+    }
+  },
+  {
+    "id": "b4_8-04",
+    "hanzi": "溺死",
+    "pinyin": "nìsǐ",
+    "hanViet": "Nịch Tử",
+    "meaning": "chết đuối",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "溺",
+        "pinyin": "nì",
+        "structure": "氵 (bộ Thủy – nước) + 弱 (Nhược – yếu)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Nhược (弱 – yếu) dùng để gợi âm. Xưa 溺 là tên một con sông, nghĩa chìm trong nước là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung người yếu (弱) rơi xuống nước (氵) thì chìm, chết đuối (溺死).",
+        "mnemonic": "Người yếu (弱) rơi xuống nước (氵) = Nịch (溺) — chìm, chết đuối."
+      },
+      {
+        "char": "死",
+        "pinyin": "sǐ",
+        "structure": "歹 (bộ Ngạt – xương tàn) + 匕 (vốn là 人 – người)",
+        "story": "Bên trái là bộ Ngạt (歹 - xương tàn), bên phải trông như chữ Chủy (匕) nhưng thật ra là một người (人). Hình vẽ cổ là người cúi bên đống xương tàn → chết, lìa đời. Trong khẩu ngữ, 死 còn dùng để nhấn mạnh mức độ hoặc sự chắc chắn (死定了 - chết chắc rồi).",
+        "mnemonic": "Người (人) cúi bên xương tàn (歹) = Tử (死) — chết."
+      }
+    ],
+    "summary": "Người yếu (弱) rơi xuống nước (氵) rồi chết (死) — 溺死: chết đuối.",
+    "example": {
+      "hanzi": "每年夏天都有人在河裡溺死。",
+      "pinyin": "Měi nián xiàtiān dōu yǒu rén zài hé lǐ nìsǐ.",
+      "meaning": "Mùa hè năm nào cũng có người chết đuối dưới sông."
+    }
+  },
+  {
+    "id": "b4_8-05",
+    "hanzi": "震驚",
+    "pinyin": "zhènjīng",
+    "hanViet": "Chấn Kinh",
+    "meaning": "gây chấn động; gây sốc",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "震",
+        "pinyin": "zhèn",
+        "structure": "雨 (bộ Vũ – mưa) + 辰 (Thần)",
+        "story": "Phía trên là bộ Vũ (雨 – mưa, chỉ chuyện trời đất), phía dưới là chữ Thần (辰), đọc gần giống *zhèn* nên mượn âm. Nghĩa xưa là sấm sét: trong cơn mưa giông, tiếng sét nổ làm mọi thứ rung lên. Từ đó 震 là rung mạnh, chấn động: đất rung là động đất (地震), lòng người rung lên vì tin dữ là sửng sốt (震驚).",
+        "mnemonic": "Mưa giông (雨) sấm nổ rung trời = Chấn (震) — rung chuyển."
+      },
+      {
+        "char": "驚",
+        "pinyin": "jīng",
+        "structure": "敬 (Kính – kính cẩn) + 馬 (Mã – ngựa) · giản thể 惊",
+        "story": "Phía trên là chữ Kính (敬 – kính cẩn), đọc gần giống *jīng* nên mượn âm; phía dưới là chữ Mã (馬 – con ngựa). Nghĩa gốc là ngựa giật mình hoảng sợ, rồi chỉ người bị sốc, kinh hãi (震驚, 怵目驚心).",
+        "mnemonic": "Ngựa (馬) giật mình hoảng hốt = Kinh (驚) — sợ hãi, sốc."
+      }
+    ],
+    "summary": "Rung chuyển (震) khiến ngựa (馬) hoảng sợ — 震驚: gây chấn động, gây sốc.",
+    "example": {
+      "hanzi": "這個消息讓大家很震驚。",
+      "pinyin": "Zhège xiāoxi ràng dàjiā hěn zhènjīng.",
+      "meaning": "Tin này khiến mọi người rất sốc."
+    }
+  },
+  {
+    "id": "b4_8-06",
+    "hanzi": "接連",
+    "pinyin": "jiēlián",
+    "hanViet": "Tiếp Liên",
+    "meaning": "liên tiếp; hết lần này đến lần khác",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "接",
+        "pinyin": "jiē",
+        "structure": "扌 (bộ Thủ – tay) + 妾 (Thiếp – người hầu gái)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thiếp (妾 – người hầu gái), dùng để gợi âm. Tay đưa ra đón lấy, chạm vào nhau, nên nghĩa là đón, nối liền; từ đó ra nghĩa cái này nối tiếp cái kia (接連, 接二連三).",
+        "mnemonic": "Tay (扌) người hầu (妾) đón lấy, nối tiếp = Tiếp (接) — đón, nối liền."
+      },
+      {
+        "char": "連",
+        "pinyin": "lián",
+        "structure": "辶 (bộ Sước – bước đi) + 車 (Xa – xe) · giản thể 连",
+        "story": "Bộ Sước (辶 – bước đi) bao bên dưới, bên phải là chữ Xa (車 – cỗ xe). Xưa người ta kéo xe đi trên đường, xe này nối theo xe kia thành một hàng → nối liền, liền nhau. Từ đó ra nghĩa liên tiếp, hết cái này đến cái khác (接二連三).",
+        "mnemonic": "Xe (車) nối đuôi nhau trên đường (辶) = Liên (連) — nối liền, liên tiếp."
+      }
+    ],
+    "summary": "Tay (扌) đón lấy rồi nối liền (連) — 接連: liên tiếp.",
+    "example": {
+      "hanzi": "最近接連下了好幾天雨。",
+      "pinyin": "Zuìjìn jiēlián xiàle hǎo jǐ tiān yǔ.",
+      "meaning": "Gần đây mưa liên tiếp mấy ngày."
+    }
+  },
+  {
+    "id": "b4_8-07",
+    "hanzi": "事件",
+    "pinyin": "shìjiàn",
+    "hanViet": "Sự Kiện",
+    "meaning": "sự kiện; vụ việc",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "事",
+        "pinyin": "shì",
+        "structure": "Hình vẽ bàn tay (⺕) cầm cây cán",
+        "story": "Chữ 事 vẽ một bàn tay (⺕) cầm cây cán có treo đồ vật phía trên, giống chữ Sử (史 – người ghi chép). Tay cầm dụng cụ đi làm phận sự → công việc, rồi mở rộng thành sự việc, chuyện: việc xảy ra (事件), trước khi việc xảy ra (事前).",
+        "mnemonic": "Tay (⺕) cầm cán đi làm phận sự = Sự (事) — việc."
+      },
+      {
+        "char": "件",
+        "pinyin": "jiàn",
+        "structure": "亻 (người) + 牛 (Ngưu – con bò)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Ngưu (牛 – con bò). Con bò là vật to nên có thể chia ra; người xẻ nó thành từng phần, mỗi phần là một “kiện”. Từ đó 件 thành từ đếm đồ vật, quần áo, sự việc (一件衣服, 一件事) và chỉ từng món, từng khoản (配件 – phụ kiện, 條件 – điều kiện).",
+        "mnemonic": "Người (亻) chia con bò (牛) thành từng phần = Kiện (件) — chiếc, món."
+      }
+    ],
+    "summary": "Một việc (事) tính thành một vụ (件) — 事件: sự kiện, vụ việc.",
+    "example": {
+      "hanzi": "這個事件讓很多人很難過。",
+      "pinyin": "Zhège shìjiàn ràng hěn duō rén hěn nánguò.",
+      "meaning": "Sự việc này khiến nhiều người rất buồn."
+    }
+  },
+  {
+    "id": "b4_8-08",
+    "hanzi": "不滿",
+    "pinyin": "bùmǎn",
+    "hanViet": "Bất Mãn",
+    "meaning": "bất mãn; không hài lòng",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "不",
+        "pinyin": "bù",
+        "structure": "Hình vẽ rễ cây (hoặc đài hoa) rủ xuống",
+        "story": "Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).",
+        "mnemonic": "Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không."
+      },
+      {
+        "char": "滿",
+        "pinyin": "mǎn",
+        "structure": "氵 (bộ Thủy – nước) + 㒼 (phần gợi âm) · giản thể 满",
+        "story": "Bên trái là bộ Thủy (氵 – nước); phần bên phải đọc gần giống *mǎn*, chỉ để ghi âm. Nước dâng đầy, tràn ra, nên nghĩa là đầy; lòng đầy là vừa ý, còn 不滿 là lòng chưa đầy — không hài lòng. Để dễ nhớ, hãy hình dung phần bên phải như cái bình nước rót đến tràn.",
+        "mnemonic": "Nước (氵) rót tràn bình = Mãn (滿) — đầy, vừa lòng."
+      }
+    ],
+    "summary": "Lòng không (不) đầy như nước (氵) tràn — 不滿: bất mãn, không hài lòng.",
+    "example": {
+      "hanzi": "他對公司的薪水很不滿。",
+      "pinyin": "Tā duì gōngsī de xīnshuǐ hěn bùmǎn.",
+      "meaning": "Anh ấy rất bất mãn với mức lương của công ty."
+    }
+  },
+  {
+    "id": "b4_8-09",
+    "hanzi": "分擔",
+    "pinyin": "fēndān",
+    "hanViet": "Phân Đảm",
+    "meaning": "chia nhau gánh vác",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "分",
+        "pinyin": "fēn",
+        "structure": "八 (Bát – tách ra) + 刀 (Đao – con dao)",
+        "story": "Phía trên là chữ Bát (八 – hai nét tách ra hai bên), phía dưới là chữ Đao (刀 – con dao). Dao cắt một vật, hai nửa tách ra → chia, phân (分擔 – chia nhau gánh). Phần được chia ra gọi là “phần” (二分之一 – một trong hai phần); đọc *fèn* trong 身分 là phần, vị trí của mỗi người.",
+        "mnemonic": "Dao (刀) cắt, hai nửa tách ra (八) = Phân (分) — chia, phần."
+      },
+      {
+        "char": "擔",
+        "pinyin": "dān",
+        "structure": "扌 (bộ Thủ – tay) + 詹 (Chiêm) · giản thể 担",
+        "story": "Bên trái là bộ Thủ (扌 – tay), bên phải là chữ Chiêm (詹), ở đây chỉ để ghi âm (đọc gần giống *dān*). Nghĩa là gánh, vác lên vai; từ đó ra nhận lấy trách nhiệm (擔任 – đảm nhiệm, 分擔 – chia nhau gánh). Để dễ nhớ, hãy hình dung tay (扌) đỡ chiếc đòn gánh trên vai.",
+        "mnemonic": "Tay (扌) đỡ gánh nặng lên vai = Đảm (擔) — gánh vác."
+      }
+    ],
+    "summary": "Chia (分) phần gánh (擔) cho nhau — 分擔: chia nhau gánh vác.",
+    "example": {
+      "hanzi": "我們一起分擔家事吧。",
+      "pinyin": "Wǒmen yìqǐ fēndān jiāshì ba.",
+      "meaning": "Chúng ta cùng chia nhau làm việc nhà nhé."
+    }
+  },
+  {
+    "id": "b4_8-10",
+    "hanzi": "化",
+    "pinyin": "huà",
+    "hanViet": "Hóa",
+    "meaning": "hóa thành; biến thành",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "化",
+        "pinyin": "huà",
+        "structure": "亻 (người đứng) + 𠤎 (Hóa – người lộn ngược)",
+        "story": "Bên trái là một người đứng (亻). Bên phải trông như chữ Chủy (匕 – cái thìa) nhưng thật ra là hình người lộn ngược (𠤎), cũng đọc *huà*. Người đứng rồi lộn ngược → đổi hẳn trạng thái, biến đổi (變化). 化妝 là biến đổi dung mạo bằng son phấn (妝) → trang điểm.",
+        "mnemonic": "Người đứng (亻) hóa người lộn ngược (𠤎) = Hóa (化) — biến đổi."
+      }
+    ],
+    "summary": "Người (亻) đổi dạng (化) — 化: hóa thành, biến thành.",
+    "example": {
+      "hanzi": "我們要把壓力化為動力。",
+      "pinyin": "Wǒmen yào bǎ yālì huà wéi dònglì.",
+      "meaning": "Chúng ta phải biến áp lực thành động lực."
+    }
+  },
+  {
+    "id": "b4_8-11",
+    "hanzi": "轉機",
+    "pinyin": "zhuǎnjī",
+    "hanViet": "Chuyển Cơ",
+    "meaning": "bước ngoặt; cơ hội xoay chuyển",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "轉",
+        "pinyin": "zhuǎn",
+        "structure": "車 (Xa – cỗ xe) + 專 (Chuyên) · giản thể 转",
+        "story": "Bên trái là bộ Xa (車 – cỗ xe), bên phải là chữ Chuyên (專, đọc gần giống *zhuǎn*), vốn gợi con suốt quay sợi. Bánh xe quay tròn như con suốt, nên 轉 nghĩa là quay, xoay, chuyển (轉彎 – rẽ). Chuyển từ cái này sang cái kia là 轉換 – chuyển đổi.",
+        "mnemonic": "Xe (車) quay như con suốt (專) = Chuyển (轉) — xoay, chuyển."
+      },
+      {
+        "char": "機",
+        "pinyin": "jī",
+        "structure": "木 (bộ Mộc – gỗ) + 幾 (Cơ) · giản thể 机",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Cơ (幾), đọc gần giống *jī* nên mượn âm. Nghĩa xưa là cái lẫy bằng gỗ của nỏ — bộ phận bấm vào thì mũi tên bật đi. Từ đó 機 chỉ máy móc (司機 – người lo việc lái máy, tài xế), và cả khoảnh khắc then chốt, thời cơ (轉機 – bước ngoặt, 有機可乘 – có cơ hội để lợi dụng).",
+        "mnemonic": "Lẫy nỏ bằng gỗ (木) bấm đúng lúc = Cơ (機) — máy, thời cơ."
+      }
+    ],
+    "summary": "Xoay chuyển (轉) gặp thời cơ (機) — 轉機: bước ngoặt, cơ hội xoay chuyển.",
+    "example": {
+      "hanzi": "換一個新工作，也許是一個轉機。",
+      "pinyin": "Huàn yí ge xīn gōngzuò, yěxǔ shì yí ge zhuǎnjī.",
+      "meaning": "Đổi một công việc mới có lẽ là một bước ngoặt."
+    }
+  },
+  {
+    "id": "b4_8-12",
+    "hanzi": "海面",
+    "pinyin": "hǎimiàn",
+    "hanViet": "Hải Diện",
+    "meaning": "mặt biển",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "海",
+        "pinyin": "hǎi",
+        "structure": "氵 (bộ Thủy – nước) + 每 (Mỗi – mỗi)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Mỗi (每), ngày xưa đọc gần với 海 nên mượn âm. Biển là vùng nước lớn đón mọi dòng sông đổ về. Để dễ nhớ, hãy hình dung mỗi (每) dòng nước (氵) đều chảy ra biển (海面 – mặt biển).",
+        "mnemonic": "Mỗi (每) dòng nước (氵) đều đổ về = Hải (海) — biển."
+      },
+      {
+        "char": "面",
+        "pinyin": "miàn",
+        "structure": "Hình vẽ khuôn mặt: đường viền ôm con mắt (目)",
+        "story": "Chữ vẽ một khuôn mặt nhìn thẳng: đường viền bao quanh, ở giữa là con mắt (目) — chỗ dễ nhận ra nhất trên mặt. Từ khuôn mặt → bề mặt, phía, mặt của sự việc: mặt chính (正面), mặt trái (負面), bề mặt tường (牆面).",
+        "mnemonic": "Viền mặt ôm đôi mắt (目) = Diện (面) — mặt, bề mặt."
+      }
+    ],
+    "summary": "Mỗi (每) dòng nước (氵) đổ về biển và mặt (面) — 海面: mặt biển.",
+    "example": {
+      "hanzi": "海面上有很多船。",
+      "pinyin": "Hǎimiàn shàng yǒu hěn duō chuán.",
+      "meaning": "Trên mặt biển có nhiều tàu thuyền."
+    }
+  },
+  {
+    "id": "b4_8-13",
+    "hanzi": "難以數計",
+    "pinyin": "nányǐ shùjì",
+    "hanViet": "Nan Dĩ Số Kế",
+    "meaning": "không đếm xuể",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "難",
+        "pinyin": "nán",
+        "structure": "堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难",
+        "story": "Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.",
+        "mnemonic": "Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó."
+      },
+      {
+        "char": "以",
+        "pinyin": "yǐ",
+        "structure": "Hình cổ đã biến dạng, nay trông như nét móc + 人",
+        "story": "Hình gốc của chữ này đã biến dạng nhiều, người xưa giải thích không thống nhất; bên phải trông như chữ Nhân (人). Nghĩa thường gặp là dùng, lấy, rồi làm từ nối \"để, mà\". Trong 難以 nghĩa là khó mà, khó lòng (難以數計 – khó mà đếm hết). Để dễ nhớ, hãy hình dung một người (人) mang theo dụng cụ để dùng.",
+        "mnemonic": "Người (人) mang dụng cụ theo để dùng = Dĩ (以) — dùng, để mà."
+      },
+      {
+        "char": "數",
+        "pinyin": "shù",
+        "structure": "婁 (Lâu) + 攵 (bộ Phộc – tay cầm gậy) · giản thể 数",
+        "story": "Bên trái là chữ Lâu (婁), đọc gần giống *shù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm que gõ). Nghĩa gốc là đếm, tính: tay cầm que gõ từng cái mà đếm. Đọc *shǔ* là đếm (難以數計 – không đếm xuể); đọc *shù* là con số, số lượng (人數 – số người, 大多數 – đại đa số).",
+        "mnemonic": "Tay cầm que (攵) gõ từng cái mà đếm = Số (數) — đếm, con số."
+      },
+      {
+        "char": "計",
+        "pinyin": "jì",
+        "structure": "言 (bộ Ngôn – lời nói) + 十 (Thập – mười) · giản thể 计",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Thập (十 – số mười, con số tròn đủ). Miệng đếm từng số cho tới mười: đó là tính toán, rồi mưu tính, kế hoạch. 設計 là sắp đặt và tính toán, tức thiết kế; 生計 là kế sinh nhai.",
+        "mnemonic": "Miệng (言) đếm đến mười (十) = Kế (計) — tính toán."
+      }
+    ],
+    "summary": "Khó (難) mà (以) đếm (數) và tính (計) cho hết — 難以數計: không đếm xuể.",
+    "example": {
+      "hanzi": "來參加活動的人難以數計。",
+      "pinyin": "Lái cānjiā huódòng de rén nányǐ shùjì.",
+      "meaning": "Người đến tham gia hoạt động nhiều không đếm xuể."
+    }
+  },
+  {
+    "id": "b4_8-14",
+    "hanzi": "屍體",
+    "pinyin": "shītǐ",
+    "hanViet": "Thi Thể",
+    "meaning": "thi thể; xác chết",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "屍",
+        "pinyin": "shī",
+        "structure": "尸 (Thi – thân người nằm) + 死 (Tử – chết) · giản thể 尸",
+        "story": "Phía trên là chữ Thi (尸 – hình thân người nằm duỗi), bên trong là chữ Tử (死 – chết). Thân người đã chết là xác, thi thể (屍體). Chữ giản thể chỉ giữ lại 尸.",
+        "mnemonic": "Thân người (尸) đã chết (死) = Thi (屍) — xác chết."
+      },
+      {
+        "char": "體",
+        "pinyin": "tǐ",
+        "structure": "骨 (Cốt – xương) + 豊 (Lễ) · giản thể 体",
+        "story": "Bên trái là chữ Cốt (骨 – xương), bên phải là chữ Lễ (豊 – đồ tế lễ), đọc gần giống *tǐ* nên mượn âm. Xương là khung của cả người, nên chữ nghĩa là thân thể, toàn bộ cơ thể (屍體 – thi thể). Chú ý 豊 khác 豐 (Phong – dồi dào).",
+        "mnemonic": "Khung xương (骨) dựng nên cả người = Thể (體) — thân thể."
+      }
+    ],
+    "summary": "Thân người (尸) đã chết (死) và khung xương (骨) — 屍體: thi thể, xác chết.",
+    "example": {
+      "hanzi": "警察在海邊找到了一個屍體。",
+      "pinyin": "Jǐngchá zài hǎibiān zhǎodàole yí ge shītǐ.",
+      "meaning": "Cảnh sát tìm thấy một thi thể ở bờ biển."
+    }
+  },
+  {
+    "id": "b4_8-15",
+    "hanzi": "怵目驚心",
+    "pinyin": "chùmù jīngxīn",
+    "hanViet": "Truật Mục Kinh Tâm",
+    "meaning": "ghê rợn; nhìn thấy mà giật mình",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "怵",
+        "pinyin": "chù",
+        "structure": "忄 (bộ Tâm – lòng) + 朮 (Truật)",
+        "story": "Bên trái là bộ Tâm đứng (忄 – lòng, tâm trạng), bên phải là chữ Truật (朮), chỉ để gợi âm. Nghĩa là trong lòng sợ hãi; 怵目驚心 là nhìn thấy mà sợ, giật mình. Để dễ nhớ, hãy hình dung lòng (忄) thắt lại khi thấy cảnh ghê rợn.",
+        "mnemonic": "Lòng (忄) thắt lại vì sợ = Truật (怵) — sợ hãi."
+      },
+      {
+        "char": "目",
+        "pinyin": "mù",
+        "structure": "Hình vẽ con mắt dựng đứng",
+        "story": "Chữ vẽ con mắt: chữ cổ vẽ mắt nằm ngang có con ngươi ở giữa, về sau dựng đứng thành 目. Mắt thấy những gì ngay trước mặt, nên 目 còn là điều trông thấy, đề mục, danh mục. 目前 = ngay trước mắt → hiện tại; 曲目 là danh mục bài nhạc.",
+        "mnemonic": "Con mắt dựng đứng = Mục (目) — mắt, trước mắt."
+      },
+      {
+        "char": "驚",
+        "pinyin": "jīng",
+        "structure": "敬 (Kính – kính cẩn) + 馬 (Mã – ngựa) · giản thể 惊",
+        "story": "Phía trên là chữ Kính (敬 – kính cẩn), đọc gần giống *jīng* nên mượn âm; phía dưới là chữ Mã (馬 – con ngựa). Nghĩa gốc là ngựa giật mình hoảng sợ, rồi chỉ người bị sốc, kinh hãi (震驚, 怵目驚心).",
+        "mnemonic": "Ngựa (馬) giật mình hoảng hốt = Kinh (驚) — sợ hãi, sốc."
+      },
+      {
+        "char": "心",
+        "pinyin": "xīn",
+        "structure": "Hình vẽ quả tim",
+        "story": "Chữ vẽ quả tim của người, với các mạch máu bao quanh. Người xưa tin rằng tim, chứ không phải bộ não, là nơi suy nghĩ và cảm xúc. Vì thế 心 chỉ lòng, tâm trí: 心裡, 心中 (trong lòng), 心情 (tâm trạng), 心理 (tâm lý).",
+        "mnemonic": "Hình quả tim với ba giọt máu = Tâm (心) — tim, lòng."
+      }
+    ],
+    "summary": "Lòng (忄) sợ, mắt (目) thấy, ngựa (馬) hoảng, tim (心) giật — 怵目驚心: ghê rợn, nhìn thấy mà giật mình.",
+    "example": {
+      "hanzi": "車禍的照片讓人怵目驚心。",
+      "pinyin": "Chēhuò de zhàopiàn ràng rén chùmù jīngxīn.",
+      "meaning": "Hình ảnh vụ tai nạn xe khiến người ta ghê sợ."
+    }
+  },
+  {
+    "id": "b4_8-16",
+    "hanzi": "冒",
+    "pinyin": "mào",
+    "hanViet": "Mạo",
+    "meaning": "liều; bất chấp (nguy hiểm, khó khăn)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "冒",
+        "pinyin": "mào",
+        "structure": "冃 (mũ trùm đầu) + 目 (Mục – mắt)",
+        "story": "Phía trên trông như chữ Viết (曰) nhưng thật ra là cái mũ trùm đầu (冃); phía dưới là chữ Mục (目 – mắt). Mũ trùm xuống che mắt mà vẫn xông lên phía trước, nên nghĩa là bất chấp, liều (冒著大雨 – đội mưa to mà đi).",
+        "mnemonic": "Mũ trùm (冃) che mắt (目) mà vẫn xông tới = Mạo (冒) — liều, bất chấp."
+      }
+    ],
+    "summary": "Mũ trùm (冃) che mắt (目) mà vẫn xông tới — 冒: liều, bất chấp.",
+    "example": {
+      "hanzi": "他冒著大雨去上班。",
+      "pinyin": "Tā màozhe dà yǔ qù shàngbān.",
+      "meaning": "Anh ấy đội mưa to đi làm."
+    }
+  },
+  {
+    "id": "b4_8-17",
+    "hanzi": "聯合國",
+    "pinyin": "Liánhéguó",
+    "hanViet": "Liên Hợp Quốc",
+    "meaning": "Liên Hợp Quốc",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "聯",
+        "pinyin": "lián",
+        "structure": "耳 (Nhĩ – tai) + hình những sợi tơ nối nhau · giản thể 联",
+        "story": "Bên trái là chữ Nhĩ (耳 – tai), bên phải là hình những sợi tơ nối liền nhau. Người xưa giải thích: tai liền với má, tơ nối không đứt, nên nghĩa là nối liền, liên kết. Nhiều nước liên kết với nhau thành 聯合國 (Liên Hợp Quốc).",
+        "mnemonic": "Tai (耳) liền má, tơ nối không đứt = Liên (聯) — nối liền, liên kết."
+      },
+      {
+        "char": "合",
+        "pinyin": "hé",
+        "structure": "亼 (Tập – cái nắp) + 口 (Khẩu – miệng)",
+        "story": "Trên là chữ Tập (亼), trông như cái nắp; dưới là bộ Khẩu (口 – miệng, miệng đồ đựng). Cái nắp úp khít lên miệng đồ đựng → khép lại, hợp lại, vừa khớp (合適). 合身 là vừa khớp với thân (身) → quần áo vừa vặn.",
+        "mnemonic": "Nắp (亼) úp khít miệng (口) = Hợp (合) — khớp, vừa."
+      },
+      {
+        "char": "國",
+        "pinyin": "guó",
+        "structure": "囗 (bộ Vi – vòng thành) + 或 (Hoặc) · giản thể 国",
+        "story": "Bên ngoài là bộ Vi (囗 – vòng thành bao quanh), bên trong là chữ Hoặc (或 – ấp có lính canh). Hãy hình dung một vùng đất có người cầm giáo canh giữ (或), lại được vòng thành (囗) bao bọc bên ngoài → đất nước, quốc gia. Ta gặp chữ này trong 英國 (nước Anh), 中國 (Trung Quốc).",
+        "mnemonic": "Ấp có người cầm giáo giữ (或) trong vòng thành (囗) = Quốc (國) — nước."
+      }
+    ],
+    "summary": "Tơ nối liền tai (耳), hợp (合) các nước (國) lại — 聯合國: Liên Hợp Quốc.",
+    "example": {
+      "hanzi": "聯合國有很多國家參加。",
+      "pinyin": "Liánhéguó yǒu hěn duō guójiā cānjiā.",
+      "meaning": "Liên Hợp Quốc có nhiều quốc gia tham gia."
+    }
+  },
+  {
+    "id": "b4_8-18",
+    "hanzi": "止",
+    "pinyin": "zhǐ",
+    "hanViet": "Chỉ",
+    "meaning": "đến (mốc đó) là hết; cho tới (văn viết)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "止",
+        "pinyin": "zhǐ",
+        "structure": "Hình vẽ bàn chân",
+        "story": "Chữ này là hình vẽ một bàn chân với các ngón. Chân đứng lại một chỗ, nên nghĩa là dừng; dừng ở đâu thì đó là giới hạn, nên trong văn viết 到…止 nghĩa là đến … thì hết (到五月底止 – đến cuối tháng năm).",
+        "mnemonic": "Bàn chân đứng lại = Chỉ (止) — dừng, đến (mốc) là hết."
+      }
+    ],
+    "summary": "Bàn chân dừng lại (止) — 止: đến mốc đó là hết.",
+    "example": {
+      "hanzi": "報名到五月底止。",
+      "pinyin": "Bàomíng dào wǔ yuè dǐ zhǐ.",
+      "meaning": "Đăng ký đến cuối tháng năm là hết hạn."
+    }
+  },
+  {
+    "id": "b4_8-19",
+    "hanzi": "庇護",
+    "pinyin": "bìhù",
+    "hanViet": "Tí Hộ",
+    "meaning": "che chở; cho tị nạn",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "庇",
+        "pinyin": "bì",
+        "structure": "广 (bộ Nghiễm – mái nhà) + 比 (Tỉ)",
+        "story": "Phía trên là bộ Nghiễm (广 – mái nhà dựa vách), bên trong là chữ Tỉ (比), đọc gần giống *bì* nên mượn âm. Mái nhà che cho người ở dưới, nên nghĩa là che chở, che mát; 庇護 là che chở, cho tị nạn.",
+        "mnemonic": "Mái nhà (广) che người bên dưới = Tí (庇) — che chở."
+      },
+      {
+        "char": "護",
+        "pinyin": "hù",
+        "structure": "言 (bộ Ngôn – lời nói) + 蒦 (Hoạch) · giản thể 护",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Hoạch (蒦), đọc gần giống *hù* nên mượn âm. Nghĩa xưa là cứu giúp và trông nom; dùng lời lẽ, sức mình đứng ra che cho người khác, nên nghĩa là bảo vệ, che chở (庇護).",
+        "mnemonic": "Lên tiếng (言) đứng ra che cho người = Hộ (護) — bảo vệ."
+      }
+    ],
+    "summary": "Mái nhà (广) che và lời (言) bênh vực — 庇護: che chở, cho tị nạn.",
+    "example": {
+      "hanzi": "他向這個國家申請庇護。",
+      "pinyin": "Tā xiàng zhège guójiā shēnqǐng bìhù.",
+      "meaning": "Anh ấy xin tị nạn ở quốc gia này."
+    }
+  },
+  {
+    "id": "b4_8-20",
+    "hanzi": "人數",
+    "pinyin": "rénshù",
+    "hanViet": "Nhân Số",
+    "meaning": "số người",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "數",
+        "pinyin": "shù",
+        "structure": "婁 (Lâu) + 攵 (bộ Phộc – tay cầm gậy) · giản thể 数",
+        "story": "Bên trái là chữ Lâu (婁), đọc gần giống *shù* nên mượn âm; bên phải là bộ Phộc (攵 – tay cầm que gõ). Nghĩa gốc là đếm, tính: tay cầm que gõ từng cái mà đếm. Đọc *shǔ* là đếm (難以數計 – không đếm xuể); đọc *shù* là con số, số lượng (人數 – số người, 大多數 – đại đa số).",
+        "mnemonic": "Tay cầm que (攵) gõ từng cái mà đếm = Số (數) — đếm, con số."
+      }
+    ],
+    "summary": "Đếm (數) từng người (人) — 人數: số người.",
+    "example": {
+      "hanzi": "今年學中文的人數增加了。",
+      "pinyin": "Jīnnián xué Zhōngwén de rénshù zēngjiā le.",
+      "meaning": "Năm nay số người học tiếng Trung đã tăng lên."
+    }
+  },
+  {
+    "id": "b4_8-21",
+    "hanzi": "面臨",
+    "pinyin": "miànlín",
+    "hanViet": "Diện Lâm",
+    "meaning": "đối mặt; đứng trước",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "面",
+        "pinyin": "miàn",
+        "structure": "Hình vẽ khuôn mặt: đường viền ôm con mắt (目)",
+        "story": "Chữ vẽ một khuôn mặt nhìn thẳng: đường viền bao quanh, ở giữa là con mắt (目) — chỗ dễ nhận ra nhất trên mặt. Từ khuôn mặt → bề mặt, phía, mặt của sự việc: mặt chính (正面), mặt trái (負面), bề mặt tường (牆面).",
+        "mnemonic": "Viền mặt ôm đôi mắt (目) = Diện (面) — mặt, bề mặt."
+      },
+      {
+        "char": "臨",
+        "pinyin": "lín",
+        "structure": "臥 (Ngọa – người cúi nhìn) + 品 (Phẩm) · giản thể 临",
+        "story": "Bên trên trái là chữ Ngọa (臥 – người cúi xuống), phía dưới là chữ Phẩm (品), dùng để gợi âm. Người từ trên cao cúi nhìn xuống, nên nghĩa là nhìn xuống, đến gần, đứng trước; 面臨 là đứng trước mặt, đối mặt.",
+        "mnemonic": "Người cúi (臥) nhìn xuống đồ vật (品) = Lâm (臨) — đến gần, đối mặt."
+      }
+    ],
+    "summary": "Mặt (面) đối mặt, người cúi (臥) nhìn xuống — 面臨: đối mặt, đứng trước.",
+    "example": {
+      "hanzi": "他面臨一個很難的選擇。",
+      "pinyin": "Tā miànlín yí ge hěn nán de xuǎnzé.",
+      "meaning": "Anh ấy đang đối mặt với một lựa chọn rất khó."
+    }
+  },
+  {
+    "id": "b4_8-22",
+    "hanzi": "團結",
+    "pinyin": "tuánjié",
+    "hanViet": "Đoàn Kết",
+    "meaning": "đoàn kết",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "團",
+        "pinyin": "tuán",
+        "structure": "囗 (vòng bao) + 專 (Chuyên) · giản thể 团",
+        "story": "Bên ngoài là khung vây (囗 – vòng bao quanh), bên trong là chữ Chuyên (專), đọc gần giống *tuán* nên mượn âm. Vòng tròn khép kín nên nghĩa là tròn, tụ lại thành khối; người tụ lại thành một khối là đoàn kết (團結).",
+        "mnemonic": "Vòng tròn (囗) gom người lại = Đoàn (團) — tụ lại, khối."
+      },
+      {
+        "char": "結",
+        "pinyin": "jié",
+        "structure": "糸 (bộ Mịch – sợi tơ) + 吉 (Cát) · giản thể 结",
+        "story": "Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Cát (吉 – tốt lành), đọc gần giống *jié* nên mượn âm. Buộc các sợi tơ lại thành nút, nên nghĩa là thắt, kết lại; người gắn bó với nhau như nút buộc là đoàn kết (團結).",
+        "mnemonic": "Sợi tơ (糸) thắt nút lành (吉) = Kết (結) — buộc, kết lại."
+      }
+    ],
+    "summary": "Vòng tròn (囗) gom người, sợi tơ (糸) thắt nút — 團結: đoàn kết.",
+    "example": {
+      "hanzi": "大家團結起來，一定能成功。",
+      "pinyin": "Dàjiā tuánjié qǐlái, yídìng néng chénggōng.",
+      "meaning": "Mọi người đoàn kết lại, nhất định sẽ thành công."
+    }
+  },
+  {
+    "id": "b4_8-23",
+    "hanzi": "召開",
+    "pinyin": "zhàokāi",
+    "hanViet": "Triệu Khai",
+    "meaning": "triệu tập; mở (cuộc họp)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "召",
+        "pinyin": "zhào",
+        "structure": "刀 (Đao – dao) + 口 (Khẩu – miệng)",
+        "story": "Phía trên là chữ Đao (刀 – con dao), đọc gần giống *zhào* nên mượn âm; phía dưới là chữ Khẩu (口 – miệng). Dùng miệng gọi người đến, nên nghĩa là gọi, triệu tập (召開 – triệu tập, mở cuộc họp).",
+        "mnemonic": "Miệng (口) cất tiếng gọi đến = Triệu (召) — gọi, triệu tập."
+      },
+      {
+        "char": "開",
+        "pinyin": "kāi",
+        "structure": "門 (Môn – cửa) + 幵 (then cài và hai tay) · giản thể 开",
+        "story": "Ngoài là bộ Môn (門 – hai cánh cửa), trong là thanh then cài ngang (一) và hai bàn tay (廾) đỡ lấy nó. Hai tay nhấc then ra để đẩy cửa: mở (開門). Từ đó có mở ra, bật (打開) và tránh xa ra (避開 – né tránh).",
+        "mnemonic": "Hai tay (廾) nhấc then (一) mở cửa (門) = Khai (開) — mở."
+      }
+    ],
+    "summary": "Miệng (口) gọi người đến rồi mở (開) cửa họp — 召開: triệu tập, mở cuộc họp.",
+    "example": {
+      "hanzi": "公司下午要召開會議。",
+      "pinyin": "Gōngsī xiàwǔ yào zhàokāi huìyì.",
+      "meaning": "Chiều nay công ty sẽ triệu tập cuộc họp."
+    }
+  },
+  {
+    "id": "b4_8-24",
+    "hanzi": "高峰會",
+    "pinyin": "gāofēng huì",
+    "hanViet": "Cao Phong Hội",
+    "meaning": "hội nghị thượng đỉnh",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "高",
+        "pinyin": "gāo",
+        "structure": "Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa",
+        "story": "高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.",
+        "mnemonic": "Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao."
+      },
+      {
+        "char": "峰",
+        "pinyin": "fēng",
+        "structure": "山 (Sơn – núi) + 夆 (Phùng)",
+        "story": "Bên trái là chữ Sơn (山 – núi), bên phải là chữ Phùng (夆), đọc gần giống *fēng* nên mượn âm. Phần nhọn cao nhất của núi là đỉnh; 高峰 là đỉnh cao, nên 高峰會 là cuộc họp ở tầm cao nhất — hội nghị thượng đỉnh.",
+        "mnemonic": "Chỗ cao nhọn nhất của núi (山) = Phong (峰) — đỉnh núi."
+      },
+      {
+        "char": "會",
+        "pinyin": "huì",
+        "structure": "亼 (Tập – gom lại) + 曾 (Tằng – chồng thêm) viết gọn · giản thể 会",
+        "story": "Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.",
+        "mnemonic": "Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp."
+      }
+    ],
+    "summary": "Cuộc họp (會) trên đỉnh (山) núi cao (高) — 高峰會: hội nghị thượng đỉnh.",
+    "example": {
+      "hanzi": "各國領袖參加了這次高峰會。",
+      "pinyin": "Gè guó lǐngxiù cānjiāle zhè cì gāofēng huì.",
+      "meaning": "Lãnh đạo các nước đã tham dự hội nghị thượng đỉnh lần này."
+    }
+  },
+  {
+    "id": "b4_8-25",
+    "hanzi": "領袖",
+    "pinyin": "lǐngxiù",
+    "hanViet": "Lãnh Tụ",
+    "meaning": "lãnh tụ; người đứng đầu",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "領",
+        "pinyin": "lǐng",
+        "structure": "令 (Lệnh – ra lệnh) + 頁 (Hiệt – đầu) · giản thể 领",
+        "story": "Bên trái là chữ Lệnh (令), đọc gần giống *lǐng* nên mượn âm; bên phải là chữ Hiệt (頁 – cái đầu). Nghĩa gốc là cái cổ, nơi nối đầu với thân, rồi thành cổ áo; nắm cổ áo là nắm cả chiếc áo, nên ra nghĩa dẫn dắt, đứng đầu (領袖 – lãnh tụ).",
+        "mnemonic": "Cổ nối đầu (頁), người ra lệnh (令) = Lãnh (領) — cổ áo, dẫn dắt."
+      },
+      {
+        "char": "袖",
+        "pinyin": "xiù",
+        "structure": "衤 (bộ Y – áo) + 由 (Do)",
+        "story": "Bên trái là bộ Y (衤 – áo), bên phải là chữ Do (由), đọc gần giống *xiù* nên mượn âm. Nghĩa là tay áo. Cổ áo và tay áo là hai chỗ dễ thấy nhất của chiếc áo, nên 領袖 được dùng để chỉ người đứng đầu, lãnh tụ.",
+        "mnemonic": "Phần áo (衤) bọc cánh tay = Tụ (袖) — tay áo."
+      }
+    ],
+    "summary": "Cổ áo nối đầu (頁) và tay áo (衤) — 領袖: lãnh tụ, người đứng đầu.",
+    "example": {
+      "hanzi": "他是一位很受歡迎的領袖。",
+      "pinyin": "Tā shì yí wèi hěn shòu huānyíng de lǐngxiù.",
+      "meaning": "Ông ấy là một nhà lãnh đạo rất được yêu mến."
+    }
+  },
+  {
+    "id": "b4_8-26",
+    "hanzi": "消除",
+    "pinyin": "xiāochú",
+    "hanViet": "Tiêu Trừ",
+    "meaning": "loại bỏ; xóa bỏ",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "消",
+        "pinyin": "xiāo",
+        "structure": "氵 (bộ Thủy – nước) + 肖 (Tiếu)",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Tiếu (肖), đọc gần giống *xiāo* nên mượn âm. Nghĩa xưa là hết, cạn; như nước khô dần rồi mất hẳn, nên nghĩa là tan đi, làm mất đi (消除 – loại bỏ).",
+        "mnemonic": "Nước (氵) cạn dần rồi biến mất = Tiêu (消) — tan, mất đi."
+      },
+      {
+        "char": "除",
+        "pinyin": "chú",
+        "structure": "阝 (bộ Phụ – gò đất, bậc) + 余 (Dư)",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, bậc đá), bên phải là chữ Dư (余), dùng để gợi âm. Nghĩa xưa là bậc thềm trước cung điện; nghĩa bỏ đi, trừ đi là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung quét sạch bậc thềm (阝), dọn hết đồ thừa (余) (消除).",
+        "mnemonic": "Quét bậc thềm (阝), dọn đồ thừa (余) = Trừ (除) — bỏ đi."
+      }
+    ],
+    "summary": "Nước (氵) cạn mất và đồ thừa (余) bị dọn đi — 消除: loại bỏ, xóa bỏ.",
+    "example": {
+      "hanzi": "運動可以消除壓力。",
+      "pinyin": "Yùndòng kěyǐ xiāochú yālì.",
+      "meaning": "Tập thể dục có thể loại bỏ áp lực."
+    }
+  },
+  {
+    "id": "b4_8-27",
+    "hanzi": "仇外",
+    "pinyin": "chóuwài",
+    "hanViet": "Cừu Ngoại",
+    "meaning": "bài ngoại; thù ghét người nước ngoài",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "仇",
+        "pinyin": "chóu",
+        "structure": "亻 (bộ Nhân – người) + 九 (Cửu – số chín)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cửu (九), dùng để gợi âm. Nghĩa là kẻ đối đầu, mối thù, thù ghét; 仇外 là thù ghét người nước ngoài, bài ngoại.",
+        "mnemonic": "Người (亻) đối đầu với mình = Cừu (仇) — thù."
+      },
+      {
+        "char": "外",
+        "pinyin": "wài",
+        "structure": "夕 (Tịch – buổi tối) + 卜 (Bốc – bói)",
+        "story": "Bên trái là chữ Tịch (夕 – buổi tối), bên phải là chữ Bốc (卜 – bói bằng mai rùa). Sách cổ giải: theo lệ phải bói lúc sáng sớm, nay lại bói vào buổi tối thì đã nằm ngoài phép thường → ở ngoài, bên ngoài. Nghĩa này có trong ngoài ra (此外), ngoài trời (戶外), vẻ ngoài (外觀).",
+        "mnemonic": "Bói (卜) vào buổi tối (夕) là chuyện ngoài lệ = Ngoại (外) — bên ngoài."
+      }
+    ],
+    "summary": "Người (亻) thù ghét kẻ ở bên ngoài (外) — 仇外: bài ngoại.",
+    "example": {
+      "hanzi": "有些人有仇外的想法。",
+      "pinyin": "Yǒuxiē rén yǒu chóuwài de xiǎngfǎ.",
+      "meaning": "Một số người có suy nghĩ bài ngoại."
+    }
+  },
+  {
+    "id": "b4_8-28",
+    "hanzi": "前-",
+    "pinyin": "qián-",
+    "hanViet": "Tiền-",
+    "meaning": "cựu-, nguyên- (trước đây từng là)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "前",
+        "pinyin": "qián",
+        "structure": "止 (Chỉ – bàn chân) + 舟 (Chu – thuyền), thêm 刂 về sau",
+        "story": "Dạng cổ là bàn chân (止 – Chỉ) đứng trên con thuyền (舟 – Chu). Trong chữ ngày nay, phần trên là bàn chân viết biến dạng, 月 là thuyền biến dạng, còn bộ Đao (刂) được thêm vào về sau. Chân đứng yên trên thuyền mà thuyền vẫn trôi tới: tiến lên, phía trước, trước. 目前 = trước mắt → hiện tại.",
+        "mnemonic": "Chân (止) đứng trên thuyền (舟) trôi tới = Tiền (前) — phía trước."
+      }
+    ],
+    "summary": "Cái ở phía trước (前), tức đã qua — 前-: cựu, nguyên.",
+    "example": {
+      "hanzi": "他是我的前男友。",
+      "pinyin": "Tā shì wǒ de qián nányǒu.",
+      "meaning": "Anh ấy là bạn trai cũ của tôi."
+    }
+  },
+  {
+    "id": "b4_8-29",
+    "hanzi": "歐巴馬",
+    "pinyin": "Ōubāmǎ",
+    "hanViet": "Âu Ba Mã",
+    "meaning": "Obama",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "歐",
+        "pinyin": "ōu",
+        "structure": "區 (Khu – khu vực) + 欠 (bộ Khiếm – há miệng) · giản thể 欧",
+        "story": "Bên phải là bộ Khiếm (欠 – người há miệng), bên trái là chữ Khu (區), đọc gần giống *ōu* nên mượn âm. Nghĩa xưa là nôn ọe. Ngày nay 歐 chủ yếu được chọn vì âm để ghi tên châu Âu (西歐, 北歐, 中歐) và âm “O” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Há miệng (欠) đọc âm “Âu” = Âu (歐) — châu Âu."
+      },
+      {
+        "char": "巴",
+        "pinyin": "bā",
+        "structure": "Hình vẽ con rắn lớn",
+        "story": "Người xưa giải thích chữ này là hình một loài rắn lớn. Ngày nay nó hay được dùng vì âm *bā* để ghi tên riêng nước ngoài; trong 歐巴馬 (Obama), 巴 ghi âm \"ba\".",
+        "mnemonic": "Mượn âm \"ba\" ghi tên = Ba (巴) — chữ ghi âm."
+      },
+      {
+        "char": "馬",
+        "pinyin": "mǎ",
+        "structure": "Hình vẽ con ngựa có bờm, đuôi và bốn chân · giản thể 马",
+        "story": "Chữ 馬 là hình vẽ con ngựa đứng nghiêng: trên là đầu và những nét bờm tung bay, dưới là đuôi và bốn chân. Bốn chấm dưới cùng trông như bộ Hỏa (灬) nhưng thật ra là bốn chân ngựa. Ngoài nghĩa con ngựa, 馬 còn hay dùng để ghi âm “ma” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Bờm tung, đuôi dài, bốn chân phi = Mã (馬) — con ngựa."
+      }
+    ],
+    "summary": "Ba chữ Âu (歐), Ba (巴), Mã (馬) ghép âm — 歐巴馬: Obama.",
+    "example": {
+      "hanzi": "歐巴馬是美國的前總統。",
+      "pinyin": "Ōubāmǎ shì Měiguó de qián zǒngtǒng.",
+      "meaning": "Obama là cựu tổng thống Mỹ."
+    }
+  },
+  {
+    "id": "b4_8-30",
+    "hanzi": "會議",
+    "pinyin": "huìyì",
+    "hanViet": "Hội Nghị",
+    "meaning": "hội nghị; cuộc họp",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "會",
+        "pinyin": "huì",
+        "structure": "亼 (Tập – gom lại) + 曾 (Tằng – chồng thêm) viết gọn · giản thể 会",
+        "story": "Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.",
+        "mnemonic": "Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp."
+      },
+      {
+        "char": "議",
+        "pinyin": "yì",
+        "structure": "言 (bộ Ngôn – lời nói) + 義 (Nghĩa – lẽ phải) · giản thể 议",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Nghĩa (義 – lẽ phải), đọc *yì* nên cho âm. Dùng lời nói (言) bàn xem đâu là lẽ phải (義) → bàn bạc, bàn luận, ý kiến (會議 – hội nghị, 抗議 – nêu ý kiến phản đối).",
+        "mnemonic": "Lời nói (言) bàn về lẽ phải (義) = Nghị (議) — bàn bạc."
+      }
+    ],
+    "summary": "Gặp nhau (會) để bàn bạc (議) — 會議: hội nghị, cuộc họp.",
+    "example": {
+      "hanzi": "我明天早上有一個會議。",
+      "pinyin": "Wǒ míngtiān zǎoshang yǒu yí ge huìyì.",
+      "meaning": "Sáng mai tôi có một cuộc họp."
+    }
+  },
+  {
+    "id": "b4_8-31",
+    "hanzi": "主義",
+    "pinyin": "zhǔyì",
+    "hanViet": "Chủ Nghĩa",
+    "meaning": "chủ nghĩa",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "主",
+        "pinyin": "zhǔ",
+        "structure": "丶 (ngọn lửa) + đế đèn",
+        "story": "Chấm trên cùng (丶) là ngọn lửa; phần dưới trông như chữ Vương (王) nhưng thật ra là cây đèn có đế. Ngọn đèn là cái chính, chỗ sáng nhất trong phòng, nên nghĩa là chính, người làm chủ; 主義 là tư tưởng chính mình theo — chủ nghĩa.",
+        "mnemonic": "Ngọn lửa (丶) trên cây đèn là cái chính = Chủ (主) — chính, chủ."
+      },
+      {
+        "char": "義",
+        "pinyin": "yì",
+        "structure": "羊 (Dương – con dê) + 我 (Ngã – binh khí) · giản thể 义",
+        "story": "Trên là chữ Dương (羊 – con dê, vật tế tốt lành), dưới là chữ Ngã (我) — vốn là hình một loại binh khí lưỡi răng cưa; nhiều người cho rằng 我 (*wǒ*) còn gợi âm. Nghĩa gốc là dáng vẻ uy nghi: người cầm binh khí nghi lễ đứng bên vật tế. Từ dáng vẻ đúng phép sinh ra nghĩa lẽ phải, đạo nghĩa (正義 – chính nghĩa). Trong 信義路 (đường Tín Nghĩa), 義 là lẽ nghĩa.",
+        "mnemonic": "Cầm binh khí (我) đứng bên vật tế tốt lành (羊) = Nghĩa (義) — uy nghi, lẽ phải."
+      }
+    ],
+    "summary": "Ngọn lửa (丶) chính và lẽ phải (義) mình theo — 主義: chủ nghĩa.",
+    "example": {
+      "hanzi": "他是一個完美主義者。",
+      "pinyin": "Tā shì yí ge wánměi zhǔyì zhě.",
+      "meaning": "Anh ấy là người theo chủ nghĩa hoàn hảo."
+    }
+  },
+  {
+    "id": "b4_8-32",
+    "hanzi": "受害者",
+    "pinyin": "shòuhàizhě",
+    "hanViet": "Thụ Hại Giả",
+    "meaning": "nạn nhân; người bị hại",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "受",
+        "pinyin": "shòu",
+        "structure": "爫 (tay trên) + 冖 (rút từ 舟 – Chu) + 又 (tay dưới)",
+        "story": "Phía trên là một bàn tay (爫), phía dưới là một bàn tay khác (又); ở giữa là chữ Chu (舟 – thuyền) viết gọn, gợi âm. Tay trên trao, tay dưới nhận, nên nghĩa là nhận lấy, rồi chịu (受害 – bị hại).",
+        "mnemonic": "Tay trên (爫) trao, tay dưới (又) nhận = Thụ (受) — nhận, chịu."
+      },
+      {
+        "char": "害",
+        "pinyin": "hài",
+        "structure": "宀 (mái nhà) + 丯 (Giới – cỏ rối) + 口 (miệng)",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là bộ Khẩu (口 – miệng, lời nói), xen giữa là chữ Giới (丯 – cỏ mọc rối), phần gợi âm. Lời nói rối như cỏ dưới mái nhà — lời hại người khởi từ trong nhà — nên 害 là gây hại, tổn thương. 厲害 là dữ dội tới mức gây hại, rồi thành ghê gớm, giỏi.",
+        "mnemonic": "Lời (口) rối như cỏ (丯) trong nhà (宀) = Hại (害) — tổn hại."
+      },
+      {
+        "char": "者",
+        "pinyin": "zhě",
+        "structure": "Phần trên trông như 耂 + phần dưới trông như 日",
+        "story": "Hình gốc của chữ này chưa rõ; nay phần trên trông như bộ Lão (耂), phần dưới trông như chữ Nhật (日). Nó đứng sau từ khác để chỉ người làm hoặc chịu việc đó: 受害者 là người bị hại. Để dễ nhớ, hãy hình dung một ông lão (耂) kể chuyện về người này người kia.",
+        "mnemonic": "Ông lão (耂) kể về người ấy = Giả (者) — người (làm, chịu việc)."
+      }
+    ],
+    "summary": "Tay dưới (又) nhận lấy điều hại (害), người được nói tới (者) — 受害者: nạn nhân, người bị hại.",
+    "example": {
+      "hanzi": "他是這次事件的受害者。",
+      "pinyin": "Tā shì zhè cì shìjiàn de shòuhàizhě.",
+      "meaning": "Anh ấy là nạn nhân của vụ việc này."
+    }
+  },
+  {
+    "id": "b4_8-33",
+    "hanzi": "向來",
+    "pinyin": "xiànglái",
+    "hanViet": "Hướng Lai",
+    "meaning": "từ trước đến nay (vẫn luôn)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "向",
+        "pinyin": "xiàng",
+        "structure": "宀 (mái nhà) + 口 (ô cửa)",
+        "story": "Bên ngoài là mái nhà, bên trong là bộ Khẩu (口), ở đây là ô cửa sổ. Nghĩa gốc là ô cửa trổ quay về phía bắc, từ đó có nghĩa quay về, hướng về: 方向 (phương hướng), 向 (về phía; với, cho). 向 xưa còn có nghĩa “trước đây”, nên 向來 là từ trước đến nay.",
+        "mnemonic": "Ô cửa (口) trên vách nhà quay về một phía = Hướng (向) — hướng về."
+      },
+      {
+        "char": "來",
+        "pinyin": "lái",
+        "structure": "Hình vẽ cây lúa mì · giản thể 来",
+        "story": "Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).",
+        "mnemonic": "Cây lúa mì từ xa đưa đến = Lai (來) — đến."
+      }
+    ],
+    "summary": "Hướng (向) theo từ xưa đến (來) nay — 向來: từ trước đến nay.",
+    "example": {
+      "hanzi": "他向來很早起床。",
+      "pinyin": "Tā xiànglái hěn zǎo qǐchuáng.",
+      "meaning": "Anh ấy từ trước đến nay luôn dậy sớm."
+    }
+  },
+  {
+    "id": "b4_8-34",
+    "hanzi": "單一",
+    "pinyin": "dānyī",
+    "hanViet": "Đơn Nhất",
+    "meaning": "đơn nhất; chỉ một",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "單",
+        "pinyin": "dān",
+        "structure": "吅 (hai cái miệng) + hình cái chạc · giản thể 单",
+        "story": "Phía trên là hai chữ Khẩu (吅), phần dưới là hình một cái chạc có cán; nguồn gốc chữ này người xưa cũng nói là chưa rõ. Nghĩa thường gặp là một mình, đơn lẻ, chỉ một (單一). Để dễ nhớ, hãy hình dung một người đi săn một mình với cây chạc.",
+        "mnemonic": "Một người cầm cây chạc đi săn = Đơn (單) — một, đơn lẻ."
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      }
+    ],
+    "summary": "Một mình (單) chỉ một (一) — 單一: đơn nhất, chỉ một.",
+    "example": {
+      "hanzi": "這家店只賣單一的產品。",
+      "pinyin": "Zhè jiā diàn zhǐ mài dānyī de chǎnpǐn.",
+      "meaning": "Tiệm này chỉ bán một loại sản phẩm duy nhất."
+    }
+  },
+  {
+    "id": "b4_8-35",
+    "hanzi": "共同",
+    "pinyin": "gòngtóng",
+    "hanViet": "Cộng Đồng",
+    "meaning": "chung; cùng nhau",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "共",
+        "pinyin": "gòng",
+        "structure": "廿 (vật được nâng) + 廾 (hai tay)",
+        "story": "Phía trên là vật được nâng lên, phía dưới là hai bàn tay (廾) cùng đỡ. Nhiều tay cùng nâng một vật, nên nghĩa là cùng, chung (共同 – cùng nhau, chung).",
+        "mnemonic": "Hai tay (廾) cùng nâng một vật = Cộng (共) — cùng, chung."
+      },
+      {
+        "char": "同",
+        "pinyin": "tóng",
+        "structure": "𠔼 (mái che chung) + 口 (Khẩu – miệng)",
+        "story": "Trên là một khung che có nét ngang bên trong (𠔼 – mái che chung), dưới là chữ Khẩu (口 – miệng). Mọi người dưới cùng một mái che, cùng một miệng nói chung lời → họp lại, cùng, giống nhau. 同時 = cùng (同) lúc (時) → đồng thời.",
+        "mnemonic": "Dưới một mái che (𠔼), một tiếng nói (口) = Đồng (同) — cùng."
+      }
+    ],
+    "summary": "Hai tay (廾) cùng nâng và giống nhau (同) — 共同: chung, cùng nhau.",
+    "example": {
+      "hanzi": "這是我們共同的問題。",
+      "pinyin": "Zhè shì wǒmen gòngtóng de wèntí.",
+      "meaning": "Đây là vấn đề chung của chúng ta."
+    }
+  },
+  {
+    "id": "b4_8-36",
+    "hanzi": "排外",
+    "pinyin": "páiwài",
+    "hanViet": "Bài Ngoại",
+    "meaning": "bài ngoại",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "排",
+        "pinyin": "pái",
+        "structure": "扌 (bộ Thủ – tay) + 非 (Phi – không phải)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Phi (非), đọc gần giống *pái* nên mượn âm; để dễ nhớ, hãy xem 非 như hai hàng nét quay lưng về hai phía. Nghĩa xưa là lấy tay đẩy, chen ra. Đẩy người ra hai bên cho đứng ngay ngắn thì thành hàng → xếp hàng (排隊); đẩy hẳn ra ngoài thì là bài trừ, gạt bỏ (排外 – bài ngoại).",
+        "mnemonic": "Tay (扌) đẩy người ra hai hàng (非) = Bài (排) — xếp hàng, đẩy ra."
+      },
+      {
+        "char": "外",
+        "pinyin": "wài",
+        "structure": "夕 (Tịch – buổi tối) + 卜 (Bốc – bói)",
+        "story": "Bên trái là chữ Tịch (夕 – buổi tối), bên phải là chữ Bốc (卜 – bói bằng mai rùa). Sách cổ giải: theo lệ phải bói lúc sáng sớm, nay lại bói vào buổi tối thì đã nằm ngoài phép thường → ở ngoài, bên ngoài. Nghĩa này có trong ngoài ra (此外), ngoài trời (戶外), vẻ ngoài (外觀).",
+        "mnemonic": "Bói (卜) vào buổi tối (夕) là chuyện ngoài lệ = Ngoại (外) — bên ngoài."
+      }
+    ],
+    "summary": "Đẩy (排) người ngoài (外) ra — 排外: bài ngoại.",
+    "example": {
+      "hanzi": "這個地方的人有點排外。",
+      "pinyin": "Zhège dìfāng de rén yǒudiǎn páiwài.",
+      "meaning": "Người ở nơi này hơi bài ngoại."
+    }
+  },
+  {
+    "id": "b4_8-37",
+    "hanzi": "融入",
+    "pinyin": "róngrù",
+    "hanViet": "Dung Nhập",
+    "meaning": "hòa nhập",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "融",
+        "pinyin": "róng",
+        "structure": "鬲 (Cách – cái nồi) + 虫 (rút từ 蟲 – Trùng)",
+        "story": "Bên trái là chữ Cách (鬲 – cái nồi nấu có chân), bên phải là chữ Trùng (蟲) viết gọn thành 虫, gợi âm. Nghĩa xưa là hơi nóng bốc lên từ nồi; từ đó ra nghĩa tan ra, hòa lẫn vào nhau (融入 – hòa nhập).",
+        "mnemonic": "Nồi (鬲) nóng làm mọi thứ tan ra = Dung (融) — tan, hòa vào."
+      },
+      {
+        "char": "入",
+        "pinyin": "rù",
+        "structure": "Hình mũi nhọn, hai nét chụm ở đỉnh",
+        "story": "Chữ vẽ một mũi nhọn như đầu mũi tên, hai nét chụm lại ở đỉnh. Vật có mũi nhọn thì dễ đâm, chui vào bên trong, nên 入 là vào: 進入 (đi vào), 收入 (thu nhập – tiền đi vào túi). Đừng nhầm với 人 (người): ở 入, nét trái ngắn, nét phải dài.",
+        "mnemonic": "Mũi nhọn (入) chui vào bên trong = Nhập (入) — vào."
+      }
+    ],
+    "summary": "Nồi (鬲) nóng làm tan ra rồi đi vào (入) — 融入: hòa nhập.",
+    "example": {
+      "hanzi": "他很快就融入了新的環境。",
+      "pinyin": "Tā hěn kuài jiù róngrùle xīn de huánjìng.",
+      "meaning": "Anh ấy nhanh chóng hòa nhập với môi trường mới."
+    }
+  },
+  {
+    "id": "b4_8-38",
+    "hanzi": "收容",
+    "pinyin": "shōuróng",
+    "hanViet": "Thu Dung",
+    "meaning": "tiếp nhận và cho ở; thu nhận",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "收",
+        "pinyin": "shōu",
+        "structure": "丩 (Củ – dây quấn) + 攵 (bộ Phộc – tay cầm gậy)",
+        "story": "Bên trái là chữ Củ (丩, *jiū*, hai sợi dây quấn vào nhau) gợi âm cho *shōu*; bên phải là bộ Phộc (攵, tay cầm gậy). Nghĩa xưa là bắt giữ: tay cầm gậy dồn lại rồi lấy dây buộc về. Từ đó có nghĩa thu gom, thu hoạch (收成), nhận (收到), thu nhập (收入).",
+        "mnemonic": "Tay cầm gậy (攵) dồn lại, dây (丩) buộc về = Thu (收) — gom về, nhận."
+      },
+      {
+        "char": "容",
+        "pinyin": "róng",
+        "structure": "宀 (bộ Miên – mái nhà) + 谷 (Cốc – thung lũng)",
+        "story": "Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Cốc (谷 – thung lũng). Nhà và thung lũng đều là chỗ rộng chứa được nhiều thứ, nên nghĩa là chứa, dung nạp; 收容 là nhận về và cho ở.",
+        "mnemonic": "Mái nhà (宀) rộng như thung lũng (谷) = Dung (容) — chứa, dung nạp."
+      }
+    ],
+    "summary": "Nhận về (收) dưới mái nhà (宀) rộng — 收容: tiếp nhận, cho ở.",
+    "example": {
+      "hanzi": "這個國家收容了很多難民。",
+      "pinyin": "Zhège guójiā shōuróngle hěn duō nànmín.",
+      "meaning": "Quốc gia này đã tiếp nhận nhiều người tị nạn."
+    }
+  },
+  {
+    "id": "b4_8-39",
+    "hanzi": "或許",
+    "pinyin": "huòxǔ",
+    "hanViet": "Hoặc Hứa",
+    "meaning": "có lẽ",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "或",
+        "pinyin": "huò",
+        "structure": "囗 (vùng đất) + 戈 (Qua – cây giáo) + 一 (mặt đất)",
+        "story": "Gồm khung nhỏ (囗 – vùng đất), nét ngang (一 – mặt đất) và chữ Qua (戈 – cây giáo): cầm giáo giữ đất, nghĩa xưa là nước, vùng đất. Về sau chữ được mượn làm từ \"hoặc, có lẽ\", còn nghĩa cũ chuyển sang 國 và 域. 或許 là có lẽ.",
+        "mnemonic": "Cầm giáo (戈) giữ đất, chưa chắc còn mất = Hoặc (或) — hoặc, có lẽ."
+      },
+      {
+        "char": "許",
+        "pinyin": "xǔ",
+        "structure": "言 (bộ Ngôn – lời nói) + 午 (Ngọ) · giản thể 许",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Ngọ (午), dùng để gợi âm. Nghĩa xưa là nghe theo, bằng lời mà ưng thuận, nên ra nghĩa cho phép; dùng cả để ước đoán, như 或許 (có lẽ).",
+        "mnemonic": "Lời (言) đáp ưng thuận = Hứa (許) — cho phép, có lẽ."
+      }
+    ],
+    "summary": "Cầm giáo (戈) chưa chắc, lời (言) ước đoán — 或許: có lẽ.",
+    "example": {
+      "hanzi": "或許他已經回家了。",
+      "pinyin": "Huòxǔ tā yǐjīng huí jiā le.",
+      "meaning": "Có lẽ anh ấy đã về nhà rồi."
+    }
+  },
+  {
+    "id": "b4_8-40",
+    "hanzi": "勞動力",
+    "pinyin": "láodònglì",
+    "hanViet": "Lao Động Lực",
+    "meaning": "sức lao động; nhân lực",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "勞",
+        "pinyin": "láo",
+        "structure": "Hai 火 (lửa) + 冖 (mái nhà) + 力 (Lực – sức) · giản thể 劳",
+        "story": "Trên cùng là hai chữ Hỏa (火 – lửa), giữa là nét mái che (冖), dưới là chữ Lực (力 – sức). Người xưa giải thích: lửa cháy nhà, người dốc sức dập lửa thì mệt nhọc. Nên nghĩa là làm lụng vất vả, lao động (勞動力 – sức lao động).",
+        "mnemonic": "Lửa (火) cháy nhà, dốc sức (力) dập = Lao (勞) — làm lụng vất vả."
+      },
+      {
+        "char": "動",
+        "pinyin": "dòng",
+        "structure": "重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动",
+        "story": "Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).",
+        "mnemonic": "Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động."
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "structure": "Hình vẽ bó gân hoặc cái cày",
+        "story": "力 là một hình vẽ cổ. Có người cho là bó gân trên cánh tay, có người cho là cái cày gỗ có cán và lưỡi; nguồn gốc còn tranh cãi, nhưng cả hai đều gợi việc dùng sức. Vì thế 力 nghĩa là sức, lực: sức ép đè lên người (壓力), sức mạnh dùng để đánh (暴力), sức nhìn của mắt (視力).",
+        "mnemonic": "Cán cày cắm xuống đất, gồng gân mà kéo = Lực (力) — sức."
+      }
+    ],
+    "summary": "Dốc sức (力) dập lửa (火), cử động (動) bằng sức (力) — 勞動力: sức lao động, nhân lực.",
+    "example": {
+      "hanzi": "這個國家的勞動力不夠。",
+      "pinyin": "Zhège guójiā de láodònglì bú gòu.",
+      "meaning": "Quốc gia này thiếu sức lao động."
+    }
+  },
+  {
+    "id": "b4_8-41",
+    "hanzi": "轉化",
+    "pinyin": "zhuǎnhuà",
+    "hanViet": "Chuyển Hóa",
+    "meaning": "chuyển hóa; biến thành",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "轉",
+        "pinyin": "zhuǎn",
+        "structure": "車 (Xa – cỗ xe) + 專 (Chuyên) · giản thể 转",
+        "story": "Bên trái là bộ Xa (車 – cỗ xe), bên phải là chữ Chuyên (專, đọc gần giống *zhuǎn*), vốn gợi con suốt quay sợi. Bánh xe quay tròn như con suốt, nên 轉 nghĩa là quay, xoay, chuyển (轉彎 – rẽ). Chuyển từ cái này sang cái kia là 轉換 – chuyển đổi.",
+        "mnemonic": "Xe (車) quay như con suốt (專) = Chuyển (轉) — xoay, chuyển."
+      },
+      {
+        "char": "化",
+        "pinyin": "huà",
+        "structure": "亻 (người đứng) + 𠤎 (Hóa – người lộn ngược)",
+        "story": "Bên trái là một người đứng (亻). Bên phải trông như chữ Chủy (匕 – cái thìa) nhưng thật ra là hình người lộn ngược (𠤎), cũng đọc *huà*. Người đứng rồi lộn ngược → đổi hẳn trạng thái, biến đổi (變化). 化妝 là biến đổi dung mạo bằng son phấn (妝) → trang điểm.",
+        "mnemonic": "Người đứng (亻) hóa người lộn ngược (𠤎) = Hóa (化) — biến đổi."
+      }
+    ],
+    "summary": "Xoay (轉) rồi đổi dạng (化) — 轉化: chuyển hóa, biến thành.",
+    "example": {
+      "hanzi": "我們要把壓力轉化成動力。",
+      "pinyin": "Wǒmen yào bǎ yālì zhuǎnhuà chéng dònglì.",
+      "meaning": "Chúng ta cần chuyển hóa áp lực thành động lực."
+    }
+  },
+  {
+    "id": "b4_8-42",
+    "hanzi": "里約",
+    "pinyin": "Lǐyuē",
+    "hanViet": "Lý Ước",
+    "meaning": "Rio (Rio de Janeiro)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "里",
+        "pinyin": "lǐ",
+        "structure": "田 (Điền – ruộng) + 土 (Thổ – đất)",
+        "story": "Phía trên là chữ Điền (田 – ruộng), phía dưới là chữ Thổ (土 – đất). Có ruộng có đất là chỗ người ở, nên nghĩa là làng xóm, rồi là đơn vị đo đường. Trong 里約 (Rio), 里 chỉ dùng vì âm *lǐ*.",
+        "mnemonic": "Có ruộng (田) có đất (土) là làng = Lý (里) — làng, dặm."
+      },
+      {
+        "char": "約",
+        "pinyin": "yuē",
+        "structure": "糸 (bộ Mịch – sợi tơ) + 勺 (Chước – cái muôi) · giản thể 约",
+        "story": "Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Chước (勺 – cái muôi), ở đây chỉ để ghi âm. Nghĩa gốc là lấy dây buộc lại; buộc người với lời đã nói → hẹn, ước hẹn (約會). Trong tên 里約 (Rio), chữ này chỉ được chọn vì âm.",
+        "mnemonic": "Sợi dây (糸) buộc chặt lời hẹn = Ước (約) — hẹn ước."
+      }
+    ],
+    "summary": "Mượn âm Lý (里) và Ước (約) — 里約: Rio.",
+    "example": {
+      "hanzi": "里約是巴西有名的城市。",
+      "pinyin": "Lǐyuē shì Bāxī yǒumíng de chéngshì.",
+      "meaning": "Rio là một thành phố nổi tiếng của Brazil."
+    }
+  },
+  {
+    "id": "b4_8-43",
+    "hanzi": "奧運",
+    "pinyin": "Àoyùn",
+    "hanViet": "Áo Vận",
+    "meaning": "Thế vận hội (Olympic)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "奧",
+        "pinyin": "ào",
+        "structure": "Mái che bên trên + phần dưới gợi âm · giản thể 奥",
+        "story": "Phần trên là nét mái che của căn nhà, phần dưới dùng để gợi âm. Nghĩa xưa là góc sâu kín nhất trong nhà, nên ra nghĩa sâu xa, khó hiểu (奧秘). Trong 奧運, 奧 lấy âm \"O\" từ 奧林匹克 (Olympic).",
+        "mnemonic": "Góc sâu kín trong nhà = Áo (奧) — sâu xa; âm \"O\" của Olympic."
+      },
+      {
+        "char": "運",
+        "pinyin": "yùn",
+        "structure": "辶 (Sước – bước đi) + 軍 (Quân – đoàn xe) · giản thể 运",
+        "story": "Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Quân (軍 – đoàn xe quân), gợi âm *jūn* → *yùn*. Đoàn xe (軍) lăn bánh đi (辶) → dời chuyển, đưa ra dùng (運用). Vòng xoay của đời người cũng gọi là vận: vận mệnh (命運), vận may (一命二運三風水).",
+        "mnemonic": "Đoàn xe (軍) lăn bánh đi (辶) = Vận (運) — chuyển, vận may."
+      }
+    ],
+    "summary": "Mái nhà sâu kín (奧) mượn âm \"O\", cộng vận động (運) — 奧運: Thế vận hội.",
+    "example": {
+      "hanzi": "他很喜歡看奧運比賽。",
+      "pinyin": "Tā hěn xǐhuan kàn Àoyùn bǐsài.",
+      "meaning": "Anh ấy rất thích xem thi đấu Thế vận hội."
+    }
+  },
+  {
+    "id": "b4_8-44",
+    "hanzi": "首度",
+    "pinyin": "shǒudù",
+    "hanViet": "Thủ Độ",
+    "meaning": "lần đầu tiên",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "首",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ cái đầu: tóc (丷) trên, mặt (自) dưới",
+        "story": "Cả chữ là hình vẽ cái đầu: mấy nét trên cùng là tóc, phần dưới trông như chữ Tự (自 – cái mũi) là khuôn mặt. Đầu ở trên cùng cơ thể, nên 首 nghĩa là đầu, rồi đứng đầu, thứ nhất: 首先 (trước hết), 首度 (lần đầu tiên), 首要之務 (việc hàng đầu).",
+        "mnemonic": "Mái tóc (丷) trên khuôn mặt (自) = Thủ (首) — đầu, đứng đầu."
+      },
+      {
+        "char": "度",
+        "pinyin": "dù",
+        "structure": "庶 (Thứ, viết gọn) + 又 (Hựu – bàn tay)",
+        "story": "Dưới là chữ Hựu (又 – bàn tay), trên là chữ Thứ (庶) viết gọn, gợi âm *shù* → *dù*. Người xưa đo bằng bàn tay, bằng gang tay → đo lường, mức độ, phép tắc. Vượt quá mức là quá độ (過度); độ của một góc, cách nhìn là góc độ (角度).",
+        "mnemonic": "Bàn tay (又) đo từng gang = Độ (度) — đo, mức độ."
+      }
+    ],
+    "summary": "Đứng đầu (首) trong các lần (度) — 首度: lần đầu tiên.",
+    "example": {
+      "hanzi": "這是他首度來台灣。",
+      "pinyin": "Zhè shì tā shǒudù lái Táiwān.",
+      "meaning": "Đây là lần đầu tiên anh ấy đến Đài Loan."
+    }
+  },
+  {
+    "id": "b4_8-45",
+    "hanzi": "代表隊",
+    "pinyin": "dàibiǎoduì",
+    "hanViet": "Đại Biểu Đội",
+    "meaning": "đội tuyển; đội đại diện",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "代",
+        "pinyin": "dài",
+        "structure": "亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây)",
+        "story": "Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).",
+        "mnemonic": "Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời."
+      },
+      {
+        "char": "表",
+        "pinyin": "biǎo",
+        "structure": "Gốc là 衣 (Y – áo) + 毛 (Mao – lông)",
+        "story": "Chữ gốc ghép Y (衣 – cái áo) với Mao (毛 – lông). Xưa người ta mặc áo lông thú với lớp lông quay ra ngoài, nên 表 là lớp ngoài, bề mặt, biểu hiện ra ngoài; về sau còn là bảng biểu. Trong 表弟 (em họ), 表 chỉ họ hàng “bên ngoài” dòng họ cha: bên ngoại hoặc con cô.",
+        "mnemonic": "Áo (衣) khoác lông thú (毛) ở ngoài = Biểu (表) — bề ngoài, bảng biểu."
+      },
+      {
+        "char": "隊",
+        "pinyin": "duì",
+        "structure": "阝 (bộ Phụ – gò đất) + 㒸 (Toại) · giản thể 队",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, sườn đồi), bên phải là chữ Toại (㒸), đọc gần giống *duì* nên mượn âm. Nghĩa xưa là rơi từ trên cao xuống (sau viết thành 墜); nghĩa “hàng, đội” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung một đoàn người nối nhau đi xuống sườn đồi thành hàng → hàng, đội nhóm (排隊, 校隊 – đội tuyển trường, 隊員 – đội viên).",
+        "mnemonic": "Đoàn người nối nhau xuống sườn đồi (阝) = Đội (隊) — hàng, đội."
+      }
+    ],
+    "summary": "Thay mặt (代) bày ra (表) cả đội (隊) — 代表隊: đội tuyển, đội đại diện.",
+    "example": {
+      "hanzi": "他是台灣代表隊的隊員。",
+      "pinyin": "Tā shì Táiwān dàibiǎoduì de duìyuán.",
+      "meaning": "Anh ấy là thành viên đội tuyển Đài Loan."
+    }
+  },
+  {
+    "id": "b4_8-46",
+    "hanzi": "逃離",
+    "pinyin": "táolí",
+    "hanViet": "Đào Ly",
+    "meaning": "chạy trốn khỏi",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "逃",
+        "pinyin": "táo",
+        "structure": "辶 (bộ Sước – bước đi) + 兆 (Triệu – điềm)",
+        "story": "Bộ Sước (辶 – bước đi) ôm bên dưới, chữ Triệu (兆 – điềm báo) ở trên, đọc gần giống *táo* nên gợi âm. Nghĩa là chạy trốn, bỏ đi. Để dễ nhớ, hãy hình dung thấy điềm (兆) chẳng lành thì vội bước (辶) đi → chạy trốn (逃生 – thoát nạn, 逃離 – chạy khỏi), né tránh (逃避).",
+        "mnemonic": "Thấy điềm (兆) xấu là bước (辶) chạy = Đào (逃) — chạy trốn."
+      },
+      {
+        "char": "離",
+        "pinyin": "lí",
+        "structure": "离 (Ly – thú núi) + 隹 (Chuy – chim) · giản thể 离",
+        "story": "Bên phải là bộ Chuy (隹 – loài chim), bên trái là chữ Ly (离 – một loài thú núi), đọc giống hệt *lí*. Nghĩa xưa là chim vàng anh; nghĩa rời xa chỉ là mượn âm, không đến từ tên con chim. Để dễ nhớ: con chim bay rời khỏi con thú núi, nên 離 là rời đi, xa cách (離開 – rời khỏi). 距離 = khoảng cách.",
+        "mnemonic": "Chim (隹) bay rời con thú núi (离) = Ly (離) — rời xa."
+      }
+    ],
+    "summary": "Bỏ chạy (逃) rời xa (離) — 逃離: chạy trốn khỏi.",
+    "example": {
+      "hanzi": "很多人逃離了自己的國家。",
+      "pinyin": "Hěn duō rén táolíle zìjǐ de guójiā.",
+      "meaning": "Nhiều người đã chạy trốn khỏi đất nước mình."
+    }
+  },
+  {
+    "id": "b4_8-47",
+    "hanzi": "戰火",
+    "pinyin": "zhànhuǒ",
+    "hanViet": "Chiến Hỏa",
+    "meaning": "khói lửa chiến tranh",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "戰",
+        "pinyin": "zhàn",
+        "structure": "單 (Đơn) + 戈 (Qua – cây kích) · giản thể 战",
+        "story": "Bên phải là bộ Qua (戈 – cây kích, binh khí), cho nghĩa đánh nhau; bên trái là chữ Đơn (單), chủ yếu để gợi âm (*dān*, nay đọc *zhàn*). Để dễ nhớ: có thuyết cho rằng 單 vốn vẽ cây gậy săn chạc đôi, vậy cầm kích và gậy săn xông ra đánh, nên 戰 là chiến đấu, chiến tranh (戰爭). 挑戰 = khêu ra trận, tức thách thức.",
+        "mnemonic": "Kích (戈) cùng gậy săn (單) ra trận = Chiến (戰) — đánh nhau."
+      },
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "structure": "Hình vẽ ngọn lửa đang bốc lên",
+        "story": "Cả chữ là hình vẽ ngọn lửa: nét giữa là ngọn chính bốc cao, hai chấm hai bên là tàn lửa bắn ra. Nghĩa là lửa, cháy. Lửa gây họa là 火災 (hỏa hoạn); khói lửa của chiến tranh là 戰火 (chiến hỏa).",
+        "mnemonic": "Ngọn lửa bốc lên = Hỏa (火) — lửa."
+      }
+    ],
+    "summary": "Đơn (單) cầm kích (戈) ra trận và ngọn lửa (火) bốc cao — 戰火: khói lửa chiến tranh.",
+    "example": {
+      "hanzi": "很多人因為戰火失去了家。",
+      "pinyin": "Hěn duō rén yīnwèi zhànhuǒ shīqùle jiā.",
+      "meaning": "Nhiều người mất nhà vì khói lửa chiến tranh."
+    }
+  },
+  {
+    "id": "b4_8-48",
+    "hanzi": "殘障",
+    "pinyin": "cánzhàng",
+    "hanViet": "Tàn Chướng",
+    "meaning": "tàn tật, khuyết tật",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "殘",
+        "pinyin": "cán",
+        "structure": "歹 (bộ Ngạt – xương tàn) + 戔 (Tiên) · giản thể 残",
+        "story": "Bên trái là bộ Ngạt (歹 – mảnh xương tàn), bên phải là chữ Tiên (戔, trông như hai cây giáo chồng lên nhau), đọc gần giống *cán* nên mượn âm. Nghĩa xưa là làm hại, hủy hoại; cái bị hại thì sứt mẻ, không còn nguyên vẹn → tàn, hư hỏng. Cơ thể bị tổn hại, không lành lặn là 殘障 (khuyết tật).",
+        "mnemonic": "Giáo (戔) chém còn trơ xương (歹) = Tàn (殘) — hư hại, không lành lặn."
+      },
+      {
+        "char": "障",
+        "pinyin": "zhàng",
+        "structure": "阝 (bộ Phụ – gò đất) + 章 (Chương)",
+        "story": "Bên trái là bộ Phụ (阝 – gò đất, bờ đất), bên phải là chữ Chương (章), đọc gần giống *zhàng* nên mượn âm. Gò đất đắp lên để ngăn cách hai bên → che chắn, ngăn trở, trở ngại. Trong 殘障, đó là trở ngại của cơ thể: khuyết tật.",
+        "mnemonic": "Gò đất (阝) chắn ngang = Chướng (障) — ngăn trở, trở ngại."
+      }
+    ],
+    "summary": "Xương tàn (歹) và gò đất (阝) chắn lối — 殘障: tàn tật, khuyết tật.",
+    "example": {
+      "hanzi": "這家公司也給殘障人士工作機會。",
+      "pinyin": "Zhè jiā gōngsī yě gěi cánzhàng rénshì gōngzuò jīhuì.",
+      "meaning": "Công ty này cũng tạo cơ hội việc làm cho người khuyết tật."
+    }
+  },
+  {
+    "id": "b4_8-49",
+    "hanzi": "忘掉",
+    "pinyin": "wàngdiào",
+    "hanViet": "Vong Điệu",
+    "meaning": "quên đi, quên mất",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "忘",
+        "pinyin": "wàng",
+        "structure": "亡 (Vong – mất) + 心 (bộ Tâm – lòng)",
+        "story": "Phía trên là chữ Vong (亡 – mất), phía dưới là bộ Tâm (心 – trái tim, tâm trí). Chữ Vong vừa cho nghĩa vừa gợi âm (*wáng* gần *wàng*). Điều gì đã mất (亡) khỏi tâm trí (心) thì không còn nhớ → quên (忘掉 – quên đi).",
+        "mnemonic": "Mất (亡) khỏi lòng (心) = Vong (忘) — quên."
+      },
+      {
+        "char": "掉",
+        "pinyin": "diào",
+        "structure": "扌 (Thủ – bàn tay) + 卓 (Trác – cao vượt)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Trác (卓 – cao vượt), mượn âm *zhuó* (nay đọc *diào*). Nghĩa gốc là lắc, vẫy; nghĩa “rơi, rớt” có về sau, chưa rõ nối với nghĩa gốc thế nào. Để dễ nhớ, hãy hình dung tay lắc vật treo trên cao cho đến khi nó rơi xuống: rơi, rớt. 掉進 = rơi vào.",
+        "mnemonic": "Tay (扌) lắc vật treo trên cao (卓) cho rơi = Điệu (掉) — rơi, rớt."
+      }
+    ],
+    "summary": "Mất (亡) khỏi lòng (心), tay (扌) làm rơi mất — 忘掉: quên đi.",
+    "example": {
+      "hanzi": "我已經忘掉他的名字了。",
+      "pinyin": "Wǒ yǐjīng wàngdiào tā de míngzi le.",
+      "meaning": "Tôi đã quên mất tên anh ấy rồi."
+    }
+  },
+  {
+    "id": "b4_8-50",
+    "hanzi": "英雄",
+    "pinyin": "yīngxióng",
+    "hanViet": "Anh Hùng",
+    "meaning": "anh hùng",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "英",
+        "pinyin": "yīng",
+        "structure": "艹 (bộ Thảo – cỏ) + 央 (Ương)",
+        "story": "Trên là bộ Thảo (艹 – cỏ cây) cho nghĩa, dưới là chữ Ương (央 – chính giữa, *yāng*) gợi âm, đọc gần giống *yīng*. Nghĩa gốc là hoa của cỏ cây; hoa là phần đẹp nhất của cây → tinh hoa, người tài giỏi (英雄 – anh hùng). Để dễ nhớ: bông hoa nổi lên ở chính giữa (央) cây. Người Hoa còn dùng 英 để ghi âm “England” (英吉利), nên 英國 là nước Anh.",
+        "mnemonic": "Cỏ cây (艹) nở hoa ở chính giữa (央) = Anh (英) — hoa, tinh hoa, nước Anh."
+      },
+      {
+        "char": "雄",
+        "pinyin": "xióng",
+        "structure": "厷 (Quăng – cánh tay) + 隹 (bộ Chuy – chim)",
+        "story": "Bên phải là bộ Chuy (隹 – con chim), bên trái là chữ Quăng (厷 – cánh tay), ở đây chủ yếu để gợi âm. Nghĩa gốc là chim trống, rồi rộng ra là giống đực, mạnh mẽ, oai hùng. Người mạnh mẽ, tài giỏi hơn người là 英雄 (anh hùng). Để dễ nhớ, hãy hình dung con chim trống có đôi cánh khỏe như cánh tay lực sĩ.",
+        "mnemonic": "Chim (隹) trống cánh khỏe như tay (厷) = Hùng (雄) — mạnh mẽ, giống đực."
+      }
+    ],
+    "summary": "Bông hoa (艹) đẹp nhất và con chim (隹) trống mạnh mẽ — 英雄: anh hùng.",
+    "example": {
+      "hanzi": "他救了很多人，是大家的英雄。",
+      "pinyin": "Tā jiùle hěn duō rén, shì dàjiā de yīngxióng.",
+      "meaning": "Anh ấy đã cứu nhiều người, là người hùng của mọi người."
+    }
+  },
+  {
+    "id": "b4_8-51",
+    "hanzi": "身分",
+    "pinyin": "shēnfèn",
+    "hanViet": "Thân Phận",
+    "meaning": "thân phận, danh tính",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "身",
+        "pinyin": "shēn",
+        "structure": "Hình vẽ người đứng nghiêng, bụng nhô to ra phía trước",
+        "story": "Chữ xưa vẽ một người đứng nghiêng, bụng nhô to ra phía trước như người mang thai, bên dưới có chân. Cái bụng ấy là hình ảnh rõ nhất của “thân mình” → thân thể (身體). 合身 là vừa với thân → vừa vặn; 本身 là chính bản thân, tự nó.",
+        "mnemonic": "Người bụng to đứng nghiêng = Thân (身) — thân mình."
+      },
+      {
+        "char": "分",
+        "pinyin": "fèn",
+        "structure": "八 (Bát – tách ra) + 刀 (Đao – con dao)",
+        "story": "Phía trên là chữ Bát (八 – hai nét tách ra hai bên), phía dưới là chữ Đao (刀 – con dao). Dao cắt một vật, hai nửa tách ra → chia, phân (分擔 – chia nhau gánh). Phần được chia ra gọi là “phần” (二分之一 – một trong hai phần); đọc *fèn* trong 身分 là phần, vị trí của mỗi người.",
+        "mnemonic": "Dao (刀) cắt, hai nửa tách ra (八) = Phân (分) — chia, phần."
+      }
+    ],
+    "summary": "Thân người (身) và con dao (刀) chia phần — 身分: thân phận, danh tính.",
+    "example": {
+      "hanzi": "請給我看一下你的身分證。",
+      "pinyin": "Qǐng gěi wǒ kàn yíxià nǐ de shēnfènzhèng.",
+      "meaning": "Cho tôi xem chứng minh thư của bạn."
+    }
+  },
+  {
+    "id": "b4_8-52",
+    "hanzi": "索馬利亞",
+    "pinyin": "Suǒmǎlìyǎ",
+    "hanViet": "Tác Mã Lợi Á",
+    "meaning": "Somalia",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "索",
+        "pinyin": "suǒ",
+        "structure": "Cỏ cây (phần trên) + 糸 (bộ Mịch – sợi tơ)",
+        "story": "Phía trên là hình cây cỏ có thân lá, phía dưới là bộ Mịch (糸 – sợi tơ). Lấy thân lá cây cỏ bện thành sợi → dây thừng; từ việc lần theo sợi dây mà có thêm nghĩa tìm kiếm. Trong 索馬利亞 (Somalia), chữ này được chọn chỉ vì âm *suǒ*.",
+        "mnemonic": "Cỏ bện thành sợi (糸) = Tác (索) — dây thừng; tìm."
+      },
+      {
+        "char": "馬",
+        "pinyin": "mǎ",
+        "structure": "Hình vẽ con ngựa có bờm, đuôi và bốn chân · giản thể 马",
+        "story": "Chữ 馬 là hình vẽ con ngựa đứng nghiêng: trên là đầu và những nét bờm tung bay, dưới là đuôi và bốn chân. Bốn chấm dưới cùng trông như bộ Hỏa (灬) nhưng thật ra là bốn chân ngựa. Ngoài nghĩa con ngựa, 馬 còn hay dùng để ghi âm “ma” trong tên nước ngoài (歐巴馬 – Obama).",
+        "mnemonic": "Bờm tung, đuôi dài, bốn chân phi = Mã (馬) — con ngựa."
+      },
+      {
+        "char": "利",
+        "pinyin": "lì",
+        "structure": "禾 (bộ Hòa – lúa) + 刂 (bộ Đao – dao)",
+        "story": "Bên trái là bộ Hòa (禾 - cây lúa chín), bên phải là bộ Đao (刂 - con dao). Dao sắc cắt lúa nhanh gọn, mùa gặt được nhiều → sắc bén, thuận lợi, có lợi (便利性 - tính tiện lợi).",
+        "mnemonic": "Dao sắc (刂) cắt lúa chín (禾) = Lợi (利) — sắc, có lợi."
+      },
+      {
+        "char": "亞",
+        "pinyin": "yǎ",
+        "structure": "Hình vẽ người khom lưng · giản thể 亚",
+        "story": "Cách giải thích xưa cho rằng chữ này vẽ một người gù, khom lưng; nguồn gốc thật còn bàn cãi. Nghĩa quen thuộc là đứng thứ hai, kém một bậc (亞軍 – á quân), và dùng để ghi âm *yà/yǎ* trong tên nước, như châu Á. Trong 索馬利亞, nó chỉ để ghi âm.",
+        "mnemonic": "Người khom lưng đứng sau = Á (亞) — thứ hai; ghi âm tên."
+      }
+    ],
+    "summary": "Sợi dây (糸), con ngựa (馬), con dao (刂) cắt lúa và người khom lưng — 索馬利亞: Somalia.",
+    "example": {
+      "hanzi": "索馬利亞在非洲。",
+      "pinyin": "Suǒmǎlìyǎ zài Fēizhōu.",
+      "meaning": "Somalia nằm ở châu Phi."
+    }
+  },
+  {
+    "id": "b4_8-53",
+    "hanzi": "之後",
+    "pinyin": "zhīhòu",
+    "hanViet": "Chi Hậu",
+    "meaning": "sau đó, về sau",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "之",
+        "pinyin": "zhī",
+        "structure": "止 (bàn chân) + 一 (vạch xuất phát)",
+        "story": "Chữ khắc cổ vẽ bàn chân (止) đặt trên một vạch (一) là chỗ xuất phát: chân bước ra → đi tới; sách xưa lại giải là cỏ mọc vươn khỏi đất, nên nguồn gốc còn tranh cãi. Về sau 之 được mượn làm trợ từ “của” (giống 的) hoặc thay cho “điều đó”. Trong 總而言之: tóm (總) lại mà nói (言) điều đó (之).",
+        "mnemonic": "Bàn chân (止) bước ra khỏi vạch (一) = Chi (之) — đi tới; của."
+      },
+      {
+        "char": "後",
+        "pinyin": "hòu",
+        "structure": "彳 (bước đi) + 幺 (dây nhỏ) + 夊 (lê chậm) · giản thể 后",
+        "story": "Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là bộ Yêu (幺 – sợi dây nhỏ), dưới là bộ Tuy (夊 – bước chân lê chậm). Đi mà chân như bị sợi dây buộc lại, cứ lê từng bước chậm thì tụt lại phía sau. Vì thế 後 nghĩa là sau, phía sau, sau khi (下課後).",
+        "mnemonic": "Đi (彳) mà chân bị dây (幺) buộc, lê chậm (夊) = Hậu (後) — sau."
+      }
+    ],
+    "summary": "Bàn chân (止) bước đi rồi lê chậm (夊) phía sau — 之後: sau đó.",
+    "example": {
+      "hanzi": "畢業之後，你想做什麼？",
+      "pinyin": "Bìyè zhīhòu, nǐ xiǎng zuò shénme?",
+      "meaning": "Sau khi tốt nghiệp, bạn muốn làm gì?"
+    }
+  },
+  {
+    "id": "b4_8-54",
+    "hanzi": "參選",
+    "pinyin": "cānxuǎn",
+    "hanViet": "Tham Tuyển",
+    "meaning": "ra ứng cử",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "參",
+        "pinyin": "cān",
+        "structure": "厶厶厶 (các vì sao) + 㐱 (Chẩn) · giản thể 参",
+        "story": "Phía trên là ba chữ 厶, vốn là hình các vì sao; phía dưới là chữ Chẩn (㐱 - tóc dày), gợi âm. Nghĩa gốc là tên chòm sao Sâm (đọc *shēn*); nghĩa “dự vào cùng” và “đối chiếu” (đọc *cān*) là mượn âm. Để dễ nhớ: người ngẩng nhìn các vì sao đứng xen nhau → cùng góp mặt, đặt cái này cạnh cái kia mà xem → tham gia, tham khảo (參考).",
+        "mnemonic": "Người tóc dày (㐱) ngắm các vì sao đứng xen nhau = Tham (參) — dự vào, tham khảo."
+      },
+      {
+        "char": "選",
+        "pinyin": "xuǎn",
+        "structure": "辶 (bộ Sước – bước đi) + 巽 (Tốn) · giản thể 选",
+        "story": "Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Tốn (巽), đọc gần giống *xuǎn* nên mượn âm. Nghĩa xưa là cử người đi, rồi thành chọn lựa: chọn ai trong số nhiều người để cử đi. Từ đó có bầu cử, ứng cử (參選 – ra ứng cử).",
+        "mnemonic": "Chọn người cử đi (辶) = Tuyển (選) — chọn, bầu."
+      }
+    ],
+    "summary": "Các vì sao (厶) tham dự và người được chọn cử đi (辶) — 參選: ra ứng cử.",
+    "example": {
+      "hanzi": "他決定參選會長。",
+      "pinyin": "Tā juédìng cānxuǎn huìzhǎng.",
+      "meaning": "Anh ấy quyết định ứng cử hội trưởng."
+    }
+  },
+  {
+    "id": "b4_8-55",
+    "hanzi": "膚色",
+    "pinyin": "fūsè",
+    "hanViet": "Phu Sắc",
+    "meaning": "màu da",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "膚",
+        "pinyin": "fū",
+        "structure": "虍 + 田 (rút từ 盧 – Lư) + 月 (thịt) · giản thể 肤",
+        "story": "Phía trên là phần đầu chữ Hổ (虍), giữa là 田; hai phần này rút từ chữ Lư (盧) để gợi âm. Phần 田 với 月 bên dưới trông như chữ Vị (胃) nhưng thật ra 月 ở đây là thịt. Lớp bọc ngoài thịt là da (皮膚 – da). Để dễ nhớ, hãy hình dung lớp da vằn vện của con hổ bọc ngoài thân thịt; màu của lớp da ấy là 膚色.",
+        "mnemonic": "Da hổ (虍) bọc ngoài thịt (月) = Phu (膚) — da."
+      },
+      {
+        "char": "色",
+        "pinyin": "sè",
+        "structure": "人 (Nhân – người) + 卩 (Tiết – người quỳ)",
+        "story": "Phía trên là hình người (人, nay viết thành ⺈), phía dưới trông như chữ Ba (巴) nhưng thật ra là hình người quỳ (卩). Nghĩa gốc là vẻ mặt, khí sắc hiện lên trên mặt (臉色 – sắc mặt); từ đó mở rộng thành màu sắc nói chung (膚色 – màu da). Để dễ nhớ, hãy hình dung một người nhìn sắc mặt người đang quỳ trước mình.",
+        "mnemonic": "Người (人) nhìn mặt người quỳ (卩) = Sắc (色) — sắc mặt, màu."
+      }
+    ],
+    "summary": "Da hổ (虍) bọc thịt (月) và người (人) đổi sắc mặt — 膚色: màu da.",
+    "example": {
+      "hanzi": "我們不應該因為膚色看不起別人。",
+      "pinyin": "Wǒmen bù yīnggāi yīnwèi fūsè kànbuqǐ biérén.",
+      "meaning": "Chúng ta không nên coi thường người khác vì màu da."
+    }
+  },
+  {
+    "id": "b4_8-56",
+    "hanzi": "早日",
+    "pinyin": "zǎorì",
+    "hanViet": "Tảo Nhật",
+    "meaning": "sớm ngày, sớm",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "早",
+        "pinyin": "zǎo",
+        "structure": "日 (Nhật – mặt trời) + 十",
+        "story": "Trên là bộ Nhật (日 – mặt trời), dưới là nét 十. Sách xưa giải nét 十 là chữ Giáp (甲 – đầu, thứ nhất), nhưng điều này còn tranh luận. Để dễ nhớ, hãy hình dung mặt trời vừa nhô lên trên ngọn cây (十): buổi sáng, sớm. 早出晚歸 = đi sớm về muộn.",
+        "mnemonic": "Mặt trời (日) vừa nhô trên ngọn (十) = Tảo (早) — sớm."
+      },
+      {
+        "char": "日",
+        "pinyin": "rì",
+        "structure": "Hình vẽ mặt trời: vòng tròn có nét giữa",
+        "story": "Chữ 日 là hình vẽ mặt trời: một vòng tròn (nay viết vuông) với một nét ở giữa. Nghĩa là mặt trời, rồi ngày (日常 – thường ngày). 日 còn là tên gọi tắt của Nhật Bản (日本).",
+        "mnemonic": "Vòng tròn (囗) có nét giữa (一) = Nhật (日) — mặt trời, ngày."
+      }
+    ],
+    "summary": "Mặt trời (日) vừa ló lên — 早日: sớm ngày, sớm.",
+    "example": {
+      "hanzi": "祝你的病早日好起來。",
+      "pinyin": "Zhù nǐ de bìng zǎorì hǎo qǐlái.",
+      "meaning": "Chúc bạn sớm khỏi bệnh."
+    }
+  },
+  {
+    "id": "b4_8-57",
+    "hanzi": "扶持",
+    "pinyin": "fúchí",
+    "hanViet": "Phù Trì",
+    "meaning": "nâng đỡ, giúp đỡ",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "扶",
+        "pinyin": "fú",
+        "structure": "扌 (bộ Thủ – tay) + 夫 (Phu – người đàn ông)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Phu (夫 – người đàn ông), đọc gần giống *fú* nên mượn âm. Đưa tay ra đỡ, dìu người khác → nâng đỡ, giúp đỡ. 扶持 là nâng đỡ, hỗ trợ ai đó đứng vững.",
+        "mnemonic": "Tay (扌) đỡ người (夫) = Phù (扶) — dìu, nâng đỡ."
+      },
+      {
+        "char": "持",
+        "pinyin": "chí",
+        "structure": "扌 (bộ Thủ – tay) + 寺 (Tự)",
+        "story": "Bên trái là bộ Thủ (扌, bàn tay) cho nghĩa; bên phải là chữ Tự (寺, *sì*) gợi âm, đọc gần giống *chí*. Bàn tay nắm chặt không buông → cầm, nắm giữ, duy trì (維持, 堅持), rồi đỡ lấy, ủng hộ (支持).",
+        "mnemonic": "Tay (扌) nắm chặt, âm Tự (寺) = Trì (持) — cầm giữ."
+      }
+    ],
+    "summary": "Tay (扌) đỡ người (夫) và tay (扌) giữ chặt — 扶持: nâng đỡ, giúp đỡ.",
+    "example": {
+      "hanzi": "謝謝大家這些年的扶持。",
+      "pinyin": "Xièxie dàjiā zhèxiē nián de fúchí.",
+      "meaning": "Cảm ơn mọi người đã nâng đỡ suốt những năm qua."
+    }
+  },
+  {
+    "id": "b4_8-58",
+    "hanzi": "優先",
+    "pinyin": "yōuxiān",
+    "hanViet": "Ưu Tiên",
+    "meaning": "ưu tiên",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "優",
+        "pinyin": "yōu",
+        "structure": "亻 (bộ Nhân – người) + 憂 (Ưu – lo âu) · giản thể 优",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Ưu (憂 – lo âu), cùng đọc *yōu* nên mượn âm. Nghĩa xưa là dư dả, đầy đủ; có dư thì hơn người → tốt, giỏi (優秀). Được xếp hơn, đặt lên trước là 優先 (ưu tiên).",
+        "mnemonic": "Người (亻) dư dả hơn người = Ưu (優) — hơn, tốt."
+      },
+      {
+        "char": "先",
+        "pinyin": "xiān",
+        "structure": "之 (Chi – bàn chân đi tới) + 儿 (Nhân – người)",
+        "story": "Phía trên là hình bàn chân đang bước tới (biến dạng của 之 – đi), phía dưới là chữ Nhân (儿 – người). Bàn chân đặt trước người → đi lên trước, đi trước. Từ đó 先 là trước, trước tiên: báo trước (預先), trước hết (首先), được đi trước (優先).",
+        "mnemonic": "Bàn chân (之) bước lên trước người (儿) = Tiên (先) — trước."
+      }
+    ],
+    "summary": "Người (亻) hơn người và bàn chân bước trước người (儿) — 優先: ưu tiên.",
+    "example": {
+      "hanzi": "老人和孩子可以優先上車。",
+      "pinyin": "Lǎorén hé háizi kěyǐ yōuxiān shàng chē.",
+      "meaning": "Người già và trẻ em được ưu tiên lên xe."
+    }
+  },
+  {
+    "id": "b4_8-59",
+    "hanzi": "無力",
+    "pinyin": "wúlì",
+    "hanViet": "Vô Lực",
+    "meaning": "không có sức, bất lực",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "無",
+        "pinyin": "wú",
+        "structure": "Hình vẽ người cầm tua múa · giản thể 无",
+        "story": "Chữ cổ vẽ một người dang tay cầm tua để múa — đây là chữ gốc của 舞 (múa). Bốn chấm dưới trông như bộ Hỏa (灬) nhưng thật ra là nét còn lại của hình người múa. Hình này bị mượn âm để ghi nghĩa “không có”, nên người ta thêm chân thành 舞 để giữ nghĩa múa. Để dễ nhớ: múa xong là tan biến, chẳng còn gì → không, vô (無形中).",
+        "mnemonic": "Người múa tua (無) múa xong là tan biến = Vô (無) — không có."
+      },
+      {
+        "char": "力",
+        "pinyin": "lì",
+        "structure": "Hình vẽ bó gân hoặc cái cày",
+        "story": "力 là một hình vẽ cổ. Có người cho là bó gân trên cánh tay, có người cho là cái cày gỗ có cán và lưỡi; nguồn gốc còn tranh cãi, nhưng cả hai đều gợi việc dùng sức. Vì thế 力 nghĩa là sức, lực: sức ép đè lên người (壓力), sức mạnh dùng để đánh (暴力), sức nhìn của mắt (視力).",
+        "mnemonic": "Cán cày cắm xuống đất, gồng gân mà kéo = Lực (力) — sức."
+      }
+    ],
+    "summary": "Người cầm tua múa (無) mà chẳng có cánh tay khỏe (力) — 無力: không có sức.",
+    "example": {
+      "hanzi": "我生病了，全身無力。",
+      "pinyin": "Wǒ shēngbìng le, quánshēn wúlì.",
+      "meaning": "Tôi bị bệnh, toàn thân không có sức."
+    }
+  },
+  {
+    "id": "b4_8-60",
+    "hanzi": "安置",
+    "pinyin": "ānzhì",
+    "hanViet": "An Trí",
+    "meaning": "sắp xếp chỗ ở, bố trí ổn thỏa",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "安",
+        "pinyin": "ān",
+        "structure": "宀 (mái nhà) + 女 (phụ nữ)",
+        "story": "Trên là bộ Miên (宀 – mái nhà), dưới là chữ Nữ (女 – người phụ nữ). Người phụ nữ ngồi yên dưới mái nhà thì cả nhà yên ổn, bình an. Từ đó 安 là yên, làm cho yên: 安慰 (an ủi), 不安 (không yên, bất an).",
+        "mnemonic": "Phụ nữ (女) ở yên dưới mái nhà (宀) = An (安) — yên ổn."
+      },
+      {
+        "char": "置",
+        "pinyin": "zhì",
+        "structure": "罒 (bộ Võng – lưới) + 直 (Trực – thẳng)",
+        "story": "Phía trên là bộ Võng (罒 – cái lưới), phía dưới là chữ Trực (直 – thẳng), cũng được cho là gợi âm (*zhí* gần giống *zhì*). Nghĩa xưa là tha, thả ra: gỡ lưới thả người ngay thẳng đi. Từ “thả ra, để yên” mới có nghĩa đặt để, bố trí (位置 – vị trí, 布置 – bố trí). Để dễ nhớ, hãy hình dung gỡ lưới rồi đặt đồ ngay ngắn vào chỗ.",
+        "mnemonic": "Gỡ lưới (罒) đặt đồ ngay ngắn (直) = Trí (置) — đặt, bố trí."
+      }
+    ],
+    "summary": "Người phụ nữ (女) dưới mái nhà (宀) và tấm lưới (罒) đặt ngay ngắn — 安置: sắp xếp chỗ ở.",
+    "example": {
+      "hanzi": "政府要安置這些難民。",
+      "pinyin": "Zhèngfǔ yào ānzhì zhèxiē nànmín.",
+      "meaning": "Chính phủ cần sắp xếp chỗ ở cho những người tị nạn này."
+    }
+  },
+  {
+    "id": "b4_8-61",
+    "hanzi": "支出",
+    "pinyin": "zhīchū",
+    "hanViet": "Chi Xuất",
+    "meaning": "khoản chi, chi tiêu",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "支",
+        "pinyin": "zhī",
+        "structure": "十 (cành tre) + 又 (Hựu – bàn tay)",
+        "story": "Phía trên trông như chữ Thập (十) nhưng thật ra là nửa chữ Trúc (竹) – một cành tre có lá; phía dưới là bộ Hựu (又 – bàn tay). Tay cầm một cành bẻ từ cây tre, nên 支 vốn là cành, nhánh. Cành cây dùng để chống, đỡ, nên 支持 là ủng hộ; 支 còn là chi nhánh và từ đếm vật dài (一支筆 – một cây bút).",
+        "mnemonic": "Tay (又) cầm cành tre (十) để chống = Chi (支) — chống đỡ, cành."
+      },
+      {
+        "char": "出",
+        "pinyin": "chū",
+        "structure": "Hình vẽ bàn chân (止) bước ra khỏi hố (凵)",
+        "story": "Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.",
+        "mnemonic": "Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra."
+      }
+    ],
+    "summary": "Bàn tay (又) cầm cành tre và bàn chân (止) bước ra — 支出: khoản chi.",
+    "example": {
+      "hanzi": "這個月的支出太多了。",
+      "pinyin": "Zhège yuè de zhīchū tài duō le.",
+      "meaning": "Khoản chi tháng này nhiều quá."
+    }
+  },
+  {
+    "id": "b4_8-62",
+    "hanzi": "導致",
+    "pinyin": "dǎozhì",
+    "hanViet": "Đạo Trí",
+    "meaning": "dẫn đến, gây ra",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "導",
+        "pinyin": "dǎo",
+        "structure": "道 (Đạo – con đường) + 寸 (bộ Thốn – bàn tay) · giản thể 导",
+        "story": "Phía trên là chữ Đạo (道 – con đường), đọc gần giống *dǎo* nên vừa gợi âm vừa gợi nghĩa; phía dưới là bộ Thốn (寸 – bàn tay). Bàn tay dắt người đi theo con đường → dẫn, dắt, hướng dẫn; từ đó có dẫn tới kết quả (導致 – dẫn đến) và dẫn tin tới người đọc (報導 – đưa tin).",
+        "mnemonic": "Tay (寸) dắt người theo đường (道) = Đạo (導) — dẫn dắt."
+      },
+      {
+        "char": "致",
+        "pinyin": "zhì",
+        "structure": "至 (Chí – đến) + 攵 (vốn là 夊 – bước chân)",
+        "story": "Bên trái là chữ Chí (至 – đến nơi), bên phải trông như bộ Phộc (攵) nhưng thật ra vốn là hình bàn chân bước đi (夊). Bước chân đưa tới nơi → đưa đến, dẫn tới kết quả (導致 – dẫn đến), đạt tới (致富 – làm giàu).",
+        "mnemonic": "Bước chân (夊) đi đến nơi (至) = Trí (致) — đưa đến, đạt tới."
+      }
+    ],
+    "summary": "Bàn tay (寸) dẫn đường và bước chân đi tới (至) — 導致: dẫn đến, gây ra.",
+    "example": {
+      "hanzi": "睡不好會導致身體不健康。",
+      "pinyin": "Shuì bù hǎo huì dǎozhì shēntǐ bú jiànkāng.",
+      "meaning": "Ngủ không ngon sẽ dẫn đến sức khỏe kém."
+    }
+  },
+  {
+    "id": "b4_8-63",
+    "hanzi": "賦稅",
+    "pinyin": "fùshuì",
+    "hanViet": "Phú Thuế",
+    "meaning": "thuế má",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "賦",
+        "pinyin": "fù",
+        "structure": "貝 (bộ Bối – tiền của) + 武 (Vũ) · giản thể 赋",
+        "story": "Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Vũ (武), ở đây chỉ để ghi âm. Nghĩa xưa là thu gom tiền của từ dân → thuế. Để dễ nhớ, hãy hình dung quan quân (武) đi thu tiền (貝) thuế của dân (賦稅).",
+        "mnemonic": "Quân (武) đi thu tiền (貝) = Phú (賦) — thuế."
+      },
+      {
+        "char": "稅",
+        "pinyin": "shuì",
+        "structure": "禾 (bộ Hòa – lúa) + 兌 (Đoài) · giản thể 税",
+        "story": "Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Đoài (兌), ở đây để gợi âm. Thời xưa người làm ruộng phải nộp một phần lúa thóc cho nhà nước → thuế. 賦稅 là thuế má nói chung.",
+        "mnemonic": "Lúa (禾) đem nộp = Thuế (稅) — thuế."
+      }
+    ],
+    "summary": "Tiền của (貝) và lúa thóc (禾) phải nộp — 賦稅: thuế má.",
+    "example": {
+      "hanzi": "人民的賦稅越來越重。",
+      "pinyin": "Rénmín de fùshuì yuè lái yuè zhòng.",
+      "meaning": "Thuế má của người dân ngày càng nặng."
+    }
+  },
+  {
+    "id": "b4_8-64",
+    "hanzi": "居民",
+    "pinyin": "jūmín",
+    "hanViet": "Cư Dân",
+    "meaning": "cư dân",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "居",
+        "pinyin": "jū",
+        "structure": "尸 (bộ Thi – người ngồi) + 古 (Cổ – xưa)",
+        "story": "Phía trên là bộ Thi (尸 – hình người ngồi), phía dưới là chữ Cổ (古 – xưa), dùng để gợi âm. Người ngồi yên một chỗ từ xưa đến nay → ở, cư trú (居住).",
+        "mnemonic": "Người (尸) ngồi yên ở đó từ xưa (古) = Cư (居) — ở."
+      },
+      {
+        "char": "民",
+        "pinyin": "mín",
+        "structure": "Hình vẽ con mắt bị vật nhọn đâm (nguồn gốc còn tranh cãi)",
+        "story": "Dạng chữ cổ vẽ một con mắt bị vật nhọn đâm vào. Một số học giả cho rằng 民 vốn chỉ người nô lệ bị làm mù một mắt, về sau thành người dân thường; thuyết này chưa thống nhất. Để dễ nhớ, hãy hình dung người cúi đầu làm lụng, mắt chẳng ngẩng lên — đó là thường dân. Nghĩa: dân, người dân (民眾 - dân chúng, 民謠 - dân ca).",
+        "mnemonic": "Con mắt bị mũi nhọn che, cúi đầu làm lụng = Dân (民) — người dân."
+      }
+    ],
+    "summary": "Người ngồi (尸) ở yên một chỗ và dân chúng (民) — 居民: cư dân.",
+    "example": {
+      "hanzi": "這裡的居民都很友善。",
+      "pinyin": "Zhèlǐ de jūmín dōu hěn yǒushàn.",
+      "meaning": "Cư dân ở đây đều rất thân thiện."
+    }
+  },
+  {
+    "id": "b4_8-65",
+    "hanzi": "對立",
+    "pinyin": "duìlì",
+    "hanViet": "Đối Lập",
+    "meaning": "đối lập",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "對",
+        "pinyin": "duì",
+        "structure": "丵 (giá đèn) + 土 (đất) + 寸 (bộ Thốn – bàn tay)",
+        "story": "Bên trái là hình cây giá đèn nhiều răng (丵) đặt trên đất (土), bên phải là bộ Thốn (寸 - bàn tay). Tay đặt cây giá đèn xuống cho thẳng, quay đúng mặt về phía người đối diện → đối diện, hướng thẳng vào (正對門 - đối diện ngay cửa). Từ đó còn có nghĩa đối với (對待 - đối đãi), đúng (對了) và một đôi (一對).",
+        "mnemonic": "Tay (寸) đặt cây đèn (丵) đúng hướng đối diện = Đối (對) — đối, đúng."
+      },
+      {
+        "char": "立",
+        "pinyin": "lì",
+        "structure": "Hình vẽ người đứng trên mặt đất",
+        "story": "Phía trên là hình người dang tay đứng thẳng (大), phía dưới là một nét ngang chỉ mặt đất. Người đứng vững trên đất → đứng, dựng lên. Hai bên đứng (立) đối mặt (對) nhau thì thành thế đối lập (對立).",
+        "mnemonic": "Người (大) đứng trên đất (一) = Lập (立) — đứng."
+      }
+    ],
+    "summary": "Bàn tay (寸) đối đáp và người (大) đứng trên đất — 對立: đối lập.",
+    "example": {
+      "hanzi": "他們兩個人的想法很對立。",
+      "pinyin": "Tāmen liǎng ge rén de xiǎngfǎ hěn duìlì.",
+      "meaning": "Suy nghĩ của hai người họ rất đối lập."
+    }
+  },
+  {
+    "id": "b4_8-66",
+    "hanzi": "罷了",
+    "pinyin": "bàle",
+    "hanViet": "Bãi Liễu",
+    "meaning": "mà thôi, chỉ vậy thôi",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "罷",
+        "pinyin": "bà",
+        "structure": "罒 (bộ Võng – lưới) + 能 (Năng – tài giỏi) · giản thể 罢",
+        "story": "Phía trên là bộ Võng (罒 – cái lưới), phía dưới là chữ Năng (能 – tài giỏi). Cách giải thích xưa: người tài giỏi lỡ sa lưới pháp luật thì được tha cho đi → thả ra, thôi, dừng. Đặt cuối câu, 罷了 nghĩa là “chỉ vậy thôi, mà thôi”.",
+        "mnemonic": "Người tài (能) sa lưới (罒) được tha = Bãi (罷) — thôi, dừng."
+      },
+      {
+        "char": "了",
+        "pinyin": "le",
+        "structure": "Hình đứa trẻ (子) không có hai tay",
+        "story": "Hình vẽ đứa trẻ (子) không có hai cánh tay; nghĩa “xong, hết” và cách đọc *le* là mượn âm, không sinh ra từ hình này. Khi đọc *le*, 了 đứng sau động từ hoặc cuối câu để báo việc đã xảy ra hay tình hình đã đổi (死定了 - chết chắc rồi). Để dễ nhớ: đứa bé buông thõng hai tay — việc đã xong.",
+        "mnemonic": "Đứa trẻ (子) buông mất hai tay, việc đã xong = Liễu (了) — rồi, xong."
+      }
+    ],
+    "summary": "Người tài (能) sa lưới (罒) được tha và đứa trẻ (子) không tay — 罷了: mà thôi.",
+    "example": {
+      "hanzi": "我只是開玩笑罷了。",
+      "pinyin": "Wǒ zhǐ shì kāi wánxiào bàle.",
+      "meaning": "Tôi chỉ đùa thôi mà."
+    }
+  },
+  {
+    "id": "b4_8-67",
+    "hanzi": "德國",
+    "pinyin": "Déguó",
+    "hanViet": "Đức Quốc",
+    "meaning": "nước Đức",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "德",
+        "pinyin": "dé",
+        "structure": "彳 (bước đi) + 悳 (Đức – lòng ngay thẳng)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi), bên phải là chữ Đức (悳 – lòng ngay thẳng), vừa cho nghĩa vừa gợi âm *dé*. Bước đi đúng đường với tấm lòng ngay thẳng → đạo đức. Trong 德國, chữ này được chọn vì âm *dé* gần với “Deutsch”.",
+        "mnemonic": "Bước đi (彳) với lòng ngay thẳng (悳) = Đức (德) — đạo đức; nước Đức."
+      },
+      {
+        "char": "國",
+        "pinyin": "guó",
+        "structure": "囗 (bộ Vi – vòng thành) + 或 (Hoặc) · giản thể 国",
+        "story": "Bên ngoài là bộ Vi (囗 – vòng thành bao quanh), bên trong là chữ Hoặc (或 – ấp có lính canh). Hãy hình dung một vùng đất có người cầm giáo canh giữ (或), lại được vòng thành (囗) bao bọc bên ngoài → đất nước, quốc gia. Ta gặp chữ này trong 英國 (nước Anh), 中國 (Trung Quốc).",
+        "mnemonic": "Ấp có người cầm giáo giữ (或) trong vòng thành (囗) = Quốc (國) — nước."
+      }
+    ],
+    "summary": "Bước đi (彳) với lòng ngay thẳng và vòng thành (囗) bảo vệ — 德國: nước Đức.",
+    "example": {
+      "hanzi": "他在德國念博士。",
+      "pinyin": "Tā zài Déguó niàn bóshì.",
+      "meaning": "Anh ấy học tiến sĩ ở Đức."
+    }
+  },
+  {
+    "id": "b4_8-68",
+    "hanzi": "每況愈下",
+    "pinyin": "měikuàng yùxià",
+    "hanViet": "Mỗi Huống Dũ Hạ",
+    "meaning": "ngày càng tệ đi",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "每",
+        "pinyin": "měi",
+        "structure": "Hình cỏ non + 母 (Mẫu – mẹ)",
+        "story": "Phía trên là hình ngọn cỏ non, phía dưới là chữ Mẫu (母 – mẹ), đọc gần giống *měi* nên mượn âm. Nghĩa xưa là cỏ mọc tốt, mọc lên khắp nơi; nay chữ này được mượn để nói “mỗi, mỗi khi”. Trong 每況愈下, nó có nghĩa mỗi lúc, mỗi lần.",
+        "mnemonic": "Cỏ mọc khắp, mẹ (母) đếm từng cây = Mỗi (每) — mỗi."
+      },
+      {
+        "char": "況",
+        "pinyin": "kuàng",
+        "structure": "氵 (Thủy – nước) + 兄 (Huynh – anh) · giản thể 况",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Huynh (兄 – anh), mượn âm của nó (*xiōng*, nay đọc *kuàng*). Nghĩa gốc là nước lạnh; nghĩa “tình hình” (情況) và “huống chi” (何況) là nghĩa mượn về sau, không sinh ra từ hình chữ. Để dễ nhớ, hãy hình dung người anh (兄) đứng nhìn dòng nước (氵) để đoán tình hình → tình hình đường sá (路況).",
+        "mnemonic": "Anh (兄) đứng nhìn dòng nước (氵) đoán tình hình = Huống (況) — tình hình."
+      },
+      {
+        "char": "愈",
+        "pinyin": "yù",
+        "structure": "俞 (Du) + 心 (bộ Tâm – lòng)",
+        "story": "Phía trên là chữ Du (俞), đọc gần giống *yù* nên mượn âm; phía dưới là bộ Tâm (心 – lòng). Bệnh khỏi thì trong lòng nhẹ nhõm, dễ chịu hơn → khỏi bệnh, hơn lên. Từ “hơn” mà ra “càng”: 每況愈下 là tình hình càng ngày càng xuống dốc.",
+        "mnemonic": "Lòng (心) nhẹ hơn khi khỏi bệnh = Dũ (愈) — hơn; càng."
+      },
+      {
+        "char": "下",
+        "pinyin": "xià",
+        "structure": "一 (vạch ngang) + nét chỉ xuống dưới",
+        "story": "Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).",
+        "mnemonic": "Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo."
+      }
+    ],
+    "summary": "Cỏ non mọc trên mẹ (母), nước (氵) chảy, lòng (心) càng nặng và một nét xuống dưới — 每況愈下: ngày càng tệ đi.",
+    "example": {
+      "hanzi": "他的身體每況愈下。",
+      "pinyin": "Tā de shēntǐ měikuàng yùxià.",
+      "meaning": "Sức khỏe của ông ấy ngày càng sa sút."
+    }
+  },
+  {
+    "id": "b4_8-69",
+    "hanzi": "拖垮",
+    "pinyin": "tuōkuǎ",
+    "hanViet": "Tha Khoa",
+    "meaning": "kéo đổ, làm sụp đổ",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "拖",
+        "pinyin": "tuō",
+        "structure": "扌 (bộ Thủ – tay) + 㐌 (một dạng của 它 Tha)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là một dạng viết của chữ Tha (它), đọc gần giống *tuō* nên mượn âm. Dùng tay lôi một vật đi theo mình → kéo, lôi; kéo dài ra (拖延 – trì hoãn). Trong 拖垮, đó là kéo cho đổ sập.",
+        "mnemonic": "Tay (扌) lôi theo = Tha (拖) — kéo."
+      },
+      {
+        "char": "垮",
+        "pinyin": "kuǎ",
+        "structure": "土 (bộ Thổ – đất) + 夸 (Khoa – khoe)",
+        "story": "Bên trái là bộ Thổ (土 – đất), bên phải là chữ Khoa (夸 – khoe khoang), đọc gần giống *kuǎ* nên mượn âm. Đây là chữ ra đời muộn: tường đất đổ sập xuống → sụp, đổ. 拖垮 là kéo cho sụp đổ. Để dễ nhớ, hãy hình dung bức tường đất xây khoe cao quá nên đổ.",
+        "mnemonic": "Đất (土) khoe cao (夸) rồi đổ = Khoa (垮) — sụp đổ."
+      }
+    ],
+    "summary": "Tay (扌) kéo và tường đất (土) đổ sập — 拖垮: kéo đổ, làm sụp đổ.",
+    "example": {
+      "hanzi": "太多的支出會拖垮公司。",
+      "pinyin": "Tài duō de zhīchū huì tuōkuǎ gōngsī.",
+      "meaning": "Chi tiêu quá nhiều sẽ kéo sụp công ty."
+    }
+  },
+  {
+    "id": "b4_8-70",
+    "hanzi": "忽略",
+    "pinyin": "hūlüè",
+    "hanViet": "Hốt Lược",
+    "meaning": "phớt lờ, xem nhẹ",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "忽",
+        "pinyin": "hū",
+        "structure": "勿 (Vật) + 心 (bộ Tâm – lòng)",
+        "story": "Phía trên là chữ Vật (勿), ở đây chủ yếu để ghi âm; phía dưới là bộ Tâm (心 – lòng, tâm trí). Nghĩa xưa là quên, lòng không để ý tới → lơ là, xem nhẹ (忽略); về sau còn có nghĩa bỗng nhiên (忽然). Để dễ nhớ: lòng (心) bảo “đừng (勿) để tâm”.",
+        "mnemonic": "Lòng (心) bảo đừng (勿) để tâm = Hốt (忽) — lơ là."
+      },
+      {
+        "char": "略",
+        "pinyin": "lüè",
+        "structure": "田 (bộ Điền – ruộng) + 各 (Các)",
+        "story": "Bên trái là bộ Điền (田 – ruộng đất), bên phải là chữ Các (各), ở đây để ghi âm. Nghĩa xưa là vạch ranh giới, quản lý đất đai; vạch ra những nét chính → sơ lược, đại khái, rồi bỏ bớt, lược đi. 忽略 là bỏ qua, không để ý tới.",
+        "mnemonic": "Vạch sơ qua ruộng (田) = Lược (略) — sơ lược, bỏ qua."
+      }
+    ],
+    "summary": "Lòng (心) lơ là và ruộng (田) chỉ vạch sơ — 忽略: phớt lờ, xem nhẹ.",
+    "example": {
+      "hanzi": "別忽略了自己的健康。",
+      "pinyin": "Bié hūlüèle zìjǐ de jiànkāng.",
+      "meaning": "Đừng xem nhẹ sức khỏe của bản thân."
+    }
+  },
+  {
+    "id": "b4_8-71",
+    "hanzi": "一一",
+    "pinyin": "yīyī",
+    "hanViet": "Nhất Nhất",
+    "meaning": "từng cái một",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "structure": "Một nét ngang",
+        "story": "Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.",
+        "mnemonic": "Một nét ngang dứt khoát = Nhất (一) — một."
+      }
+    ],
+    "summary": "Một nét ngang (一) rồi lại một nét — 一一: từng cái một.",
+    "example": {
+      "hanzi": "老師一一回答了學生的問題。",
+      "pinyin": "Lǎoshī yīyī huídále xuéshēng de wèntí.",
+      "meaning": "Giáo viên trả lời từng câu hỏi của học sinh."
+    }
+  },
+  {
+    "id": "b4_8-72",
+    "hanzi": "過濾",
+    "pinyin": "guòlǜ",
+    "hanViet": "Quá Lự",
+    "meaning": "lọc",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "過",
+        "pinyin": "guò",
+        "structure": "辶 (Sước – bước đi) + 咼 (Qua) · giản thể 过",
+        "story": "Bộ Sước (辶 – bước đi) cho nghĩa, chữ Qua (咼 – khớp xương xoay) gợi âm *guō*, gần giống *guò*. Bước chân xoay từ bên này sang bên kia là đi qua, vượt qua. Từ đó có trải qua, và vượt quá mức (過度). 喘不過氣 = hơi thở không qua nổi, tức không thở được.",
+        "mnemonic": "Bước chân (辶) xoay khớp (咼) bước qua bên kia = Quá (過) — đi qua, trải qua."
+      },
+      {
+        "char": "濾",
+        "pinyin": "lǜ",
+        "structure": "氵 (bộ Thủy – nước) + 慮 (Lự – lo nghĩ) · giản thể 滤",
+        "story": "Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Lự (慮 – lo nghĩ), cùng đọc *lǜ* nên mượn âm. Cho nước chảy qua để giữ lại cặn bẩn → lọc. 過濾 là cho đi qua mà lọc bớt. Để dễ nhớ: nước (氵) được “cân nhắc” (慮) kỹ trước khi cho qua.",
+        "mnemonic": "Nước (氵) cân nhắc (慮) trước khi cho qua = Lự (濾) — lọc."
+      }
+    ],
+    "summary": "Bước đi (辶) qua và nước (氵) được lọc — 過濾: lọc.",
+    "example": {
+      "hanzi": "喝的水要先過濾。",
+      "pinyin": "Hē de shuǐ yào xiān guòlǜ.",
+      "meaning": "Nước uống phải lọc trước."
+    }
+  },
+  {
+    "id": "b4_8-73",
+    "hanzi": "有機可乘",
+    "pinyin": "yǒujī kěchéng",
+    "hanViet": "Hữu Cơ Khả Thừa",
+    "meaning": "có kẽ hở để lợi dụng",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "有",
+        "pinyin": "yǒu",
+        "structure": "又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt)",
+        "story": "Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).",
+        "mnemonic": "Tay (又) cầm miếng thịt (月) = Hữu (有) — có."
+      },
+      {
+        "char": "機",
+        "pinyin": "jī",
+        "structure": "木 (bộ Mộc – gỗ) + 幾 (Cơ) · giản thể 机",
+        "story": "Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Cơ (幾), đọc gần giống *jī* nên mượn âm. Nghĩa xưa là cái lẫy bằng gỗ của nỏ — bộ phận bấm vào thì mũi tên bật đi. Từ đó 機 chỉ máy móc (司機 – người lo việc lái máy, tài xế), và cả khoảnh khắc then chốt, thời cơ (轉機 – bước ngoặt, 有機可乘 – có cơ hội để lợi dụng).",
+        "mnemonic": "Lẫy nỏ bằng gỗ (木) bấm đúng lúc = Cơ (機) — máy, thời cơ."
+      },
+      {
+        "char": "可",
+        "pinyin": "kě",
+        "structure": "口 (bộ Khẩu – miệng) + 丂 (Khảo)",
+        "story": "Bên ngoài là nét 丂 (Khảo, gợi hơi thở bật ra), bên trong là bộ Khẩu (口 – miệng); 丂 cũng gợi âm. Miệng nói lời ưng thuận → được, có thể. 有機可乘 nghĩa là có cơ hội có thể lợi dụng.",
+        "mnemonic": "Miệng (口) nói “được” = Khả (可) — có thể."
+      },
+      {
+        "char": "乘",
+        "pinyin": "chéng",
+        "structure": "Hình vẽ người đứng trên cây",
+        "story": "Chữ này vẽ một người trèo lên đứng trên ngọn cây (木). Leo lên trên → cưỡi, đi (xe, tàu: 乘客 – hành khách). Leo lên đúng lúc thì là nhân dịp, lợi dụng: 有機可乘 là có cơ hội để thừa cơ.",
+        "mnemonic": "Người leo lên cây (木) = Thừa (乘) — cưỡi; thừa cơ."
+      }
+    ],
+    "summary": "Bàn tay (又) cầm thịt, cây (木) máy móc, miệng (口) nói được, người leo lên cây — 有機可乘: có kẽ hở để lợi dụng.",
+    "example": {
+      "hanzi": "門沒關好，小偷就有機可乘。",
+      "pinyin": "Mén méi guān hǎo, xiǎotōu jiù yǒujī kěchéng.",
+      "meaning": "Cửa không đóng kỹ thì kẻ trộm có cơ hội ra tay."
+    }
+  },
+  {
+    "id": "b4_8-74",
+    "hanzi": "接二連三",
+    "pinyin": "jiē'èr liánsān",
+    "hanViet": "Tiếp Nhị Liên Tam",
+    "meaning": "liên tiếp, hết cái này đến cái khác",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "接",
+        "pinyin": "jiē",
+        "structure": "扌 (bộ Thủ – tay) + 妾 (Thiếp – người hầu gái)",
+        "story": "Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thiếp (妾 – người hầu gái), dùng để gợi âm. Tay đưa ra đón lấy, chạm vào nhau, nên nghĩa là đón, nối liền; từ đó ra nghĩa cái này nối tiếp cái kia (接連, 接二連三).",
+        "mnemonic": "Tay (扌) người hầu (妾) đón lấy, nối tiếp = Tiếp (接) — đón, nối liền."
+      },
+      {
+        "char": "二",
+        "pinyin": "èr",
+        "structure": "Hai nét ngang song song",
+        "story": "Hai vạch ngang xếp chồng, đếm là ra số hai; người xưa coi một là số của trời, hai là số của đất. Trong bài, 二胡 là đàn nhị kéo hai dây; còn trong câu 一命二運三風水, 二 chỉ thứ tự: “thứ hai là vận may”.",
+        "mnemonic": "Hai vạch ngang = Nhị (二) — hai."
+      },
+      {
+        "char": "連",
+        "pinyin": "lián",
+        "structure": "辶 (bộ Sước – bước đi) + 車 (Xa – xe) · giản thể 连",
+        "story": "Bộ Sước (辶 – bước đi) bao bên dưới, bên phải là chữ Xa (車 – cỗ xe). Xưa người ta kéo xe đi trên đường, xe này nối theo xe kia thành một hàng → nối liền, liền nhau. Từ đó ra nghĩa liên tiếp, hết cái này đến cái khác (接二連三).",
+        "mnemonic": "Xe (車) nối đuôi nhau trên đường (辶) = Liên (連) — nối liền, liên tiếp."
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "structure": "Ba nét ngang chồng lên nhau",
+        "story": "Ba vạch ngang (一一一) là số ba — cách đếm đơn giản nhất. Sách xưa còn giải ba nét là trời, đất và người. Trong 一命二運三風水, 三 là “thứ ba”: thứ nhất là số mệnh, thứ hai là vận may, thứ ba là phong thủy.",
+        "mnemonic": "Ba vạch ngang = Tam (三) — ba."
+      }
+    ],
+    "summary": "Tay (扌) đón lấy, hai nét (二), xe đi (辶) nối nhau, ba nét (三) — 接二連三: liên tiếp.",
+    "example": {
+      "hanzi": "最近接二連三地發生地震。",
+      "pinyin": "Zuìjìn jiē'èr liánsān de fāshēng dìzhèn.",
+      "meaning": "Gần đây động đất xảy ra liên tiếp."
+    }
+  },
+  {
+    "id": "b4_8-75",
+    "hanzi": "衝突",
+    "pinyin": "chōngtú",
+    "hanViet": "Xung Đột",
+    "meaning": "xung đột",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "衝",
+        "pinyin": "chōng",
+        "structure": "行 (bộ Hành – ngã tư) + 重 (Trọng) · giản thể 冲",
+        "story": "Bộ Hành (行 - ngã tư đường) tách ra hai bên, ở giữa là chữ Trọng (重 - nặng, đọc *zhòng*), gợi âm *chōng*. Nghĩa đầu tiên là con đường lớn thông suốt; về sau mới có nghĩa xông thẳng tới, va chạm, bốc lên đột ngột. Để dễ nhớ, hãy hình dung vật nặng lao thẳng qua ngã tư không kìm lại được — như cơn bốc đồng (衝動).",
+        "mnemonic": "Vật nặng (重) lao qua ngã tư (行) = Xung (衝) — xông tới."
+      },
+      {
+        "char": "突",
+        "pinyin": "tú",
+        "structure": "穴 (bộ Huyệt – hang) + 犬 (Khuyển – chó)",
+        "story": "Phía trên là bộ Huyệt (穴 – hang), phía dưới là chữ Khuyển (犬 – con chó). Con chó từ trong hang vụt lao ra → đột ngột, xông ra, đâm thẳng tới. 衝突 là hai bên lao vào nhau: xung đột.",
+        "mnemonic": "Chó (犬) vụt lao ra khỏi hang (穴) = Đột (突) — đột ngột, xông ra."
+      }
+    ],
+    "summary": "Ngã tư (行) xô đẩy và chó (犬) lao ra khỏi hang (穴) — 衝突: xung đột.",
+    "example": {
+      "hanzi": "兩個國家發生了衝突。",
+      "pinyin": "Liǎng ge guójiā fāshēngle chōngtú.",
+      "meaning": "Hai nước đã xảy ra xung đột."
+    }
+  },
+  {
+    "id": "b4_8-76",
+    "hanzi": "升高",
+    "pinyin": "shēnggāo",
+    "hanViet": "Thăng Cao",
+    "meaning": "dâng cao, tăng lên",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "升",
+        "pinyin": "shēng",
+        "structure": "Hình vẽ cái đấu đong có cán",
+        "story": "Cả chữ là hình cái đấu đong có cán cầm, giống chữ Đấu (斗). Nghĩa xưa là cái thăng, một đơn vị đong lúa gạo. Về sau 升 được dùng với nghĩa đi lên, tăng lên; để dễ nhớ, hãy hình dung tay múc đầy đấu rồi nhấc lên → lên cao (升高 – dâng cao), lên cấp học trên (升學).",
+        "mnemonic": "Múc đầy đấu rồi nhấc lên = Thăng (升) — lên cao."
+      },
+      {
+        "char": "高",
+        "pinyin": "gāo",
+        "structure": "Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa",
+        "story": "高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.",
+        "mnemonic": "Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao."
+      }
+    ],
+    "summary": "Cái đấu đong (升) nâng lên và tòa lầu cao (高) — 升高: dâng cao, tăng lên.",
+    "example": {
+      "hanzi": "今天的溫度升高了。",
+      "pinyin": "Jīntiān de wēndù shēnggāo le.",
+      "meaning": "Hôm nay nhiệt độ đã tăng lên."
+    }
+  },
+  {
+    "id": "b4_8-77",
+    "hanzi": "在在",
+    "pinyin": "zàizài",
+    "hanViet": "Tại Tại",
+    "meaning": "ở mọi nơi, mọi mặt (văn viết)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "在",
+        "pinyin": "zài",
+        "structure": "才 (Tài – mầm cây) + 土 (Thổ – đất)",
+        "story": "Phía dưới là bộ Thổ (土 – đất), phía trên bên trái là chữ Tài (才 – mầm cây vừa nhú), viết dẹt lại và gợi âm (*cái*, gần giống *zài*). Mầm cây bám chặt vào đất là đang có mặt, ở tại đó (在家 – ở nhà). 自在 = thoải mái, tự tại; 在意 = để ý, bận tâm.",
+        "mnemonic": "Mầm cây (才) bám trên đất (土) = Tại (在) — ở, tồn tại."
+      }
+    ],
+    "summary": "Mầm cây (才) trên đất (土) có ở khắp nơi — 在在: ở mọi nơi, mọi mặt.",
+    "example": {
+      "hanzi": "這些問題在在說明了教育的重要。",
+      "pinyin": "Zhèxiē wèntí zàizài shuōmíngle jiàoyù de zhòngyào.",
+      "meaning": "Những vấn đề này đều cho thấy tầm quan trọng của giáo dục."
+    }
+  },
+  {
+    "id": "b4_8-78",
+    "hanzi": "設置",
+    "pinyin": "shèzhì",
+    "hanViet": "Thiết Trí",
+    "meaning": "thiết lập, lập ra",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "設",
+        "pinyin": "shè",
+        "structure": "言 (bộ Ngôn – lời nói) + 殳 (bộ Thù – tay cầm gậy) · giản thể 设",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là bộ Thù (殳 – tay cầm gậy), ở đây hiểu là sai người làm việc. Lời ra lệnh, tay cầm gậy sai người bày biện: nghĩa là sắp đặt, dựng lên, thiết lập. 建設 là dựng nên, xây dựng; 設計 là sắp đặt và tính toán, tức thiết kế.",
+        "mnemonic": "Lời (言) ra lệnh, gậy (殳) sai người bày ra = Thiết (設) — sắp đặt, dựng lên."
+      },
+      {
+        "char": "置",
+        "pinyin": "zhì",
+        "structure": "罒 (bộ Võng – lưới) + 直 (Trực – thẳng)",
+        "story": "Phía trên là bộ Võng (罒 – cái lưới), phía dưới là chữ Trực (直 – thẳng), cũng được cho là gợi âm (*zhí* gần giống *zhì*). Nghĩa xưa là tha, thả ra: gỡ lưới thả người ngay thẳng đi. Từ “thả ra, để yên” mới có nghĩa đặt để, bố trí (位置 – vị trí, 布置 – bố trí). Để dễ nhớ, hãy hình dung gỡ lưới rồi đặt đồ ngay ngắn vào chỗ.",
+        "mnemonic": "Gỡ lưới (罒) đặt đồ ngay ngắn (直) = Trí (置) — đặt, bố trí."
+      }
+    ],
+    "summary": "Lời nói (言) và tay cầm gậy (殳) sắp đặt, lưới (罒) đặt ngay — 設置: thiết lập.",
+    "example": {
+      "hanzi": "學校在門口設置了一個新招牌。",
+      "pinyin": "Xuéxiào zài ménkǒu shèzhìle yí ge xīn zhāopái.",
+      "meaning": "Trường đã đặt một biển hiệu mới ở cổng."
+    }
+  },
+  {
+    "id": "b4_8-79",
+    "hanzi": "難民營",
+    "pinyin": "nànmínyíng",
+    "hanViet": "Nạn Dân Doanh",
+    "meaning": "trại tị nạn",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "難",
+        "pinyin": "nàn",
+        "structure": "堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难",
+        "story": "Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.",
+        "mnemonic": "Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó."
+      },
+      {
+        "char": "民",
+        "pinyin": "mín",
+        "structure": "Hình vẽ con mắt bị vật nhọn đâm (nguồn gốc còn tranh cãi)",
+        "story": "Dạng chữ cổ vẽ một con mắt bị vật nhọn đâm vào. Một số học giả cho rằng 民 vốn chỉ người nô lệ bị làm mù một mắt, về sau thành người dân thường; thuyết này chưa thống nhất. Để dễ nhớ, hãy hình dung người cúi đầu làm lụng, mắt chẳng ngẩng lên — đó là thường dân. Nghĩa: dân, người dân (民眾 - dân chúng, 民謠 - dân ca).",
+        "mnemonic": "Con mắt bị mũi nhọn che, cúi đầu làm lụng = Dân (民) — người dân."
+      },
+      {
+        "char": "營",
+        "pinyin": "yíng",
+        "structure": "火火 (lửa) + 冖 (mái) + 呂 (dãy nhà) · giản thể 营",
+        "story": "Phần trên là hai chữ Hỏa (火) trên mái che, lấy từ chữ Huỳnh (熒 – ánh lửa) để gợi âm *yíng*; phần dưới là 呂, lấy từ chữ Cung (宮 – nhà cửa) để cho nghĩa. Nghĩa xưa là nơi người ở quây quần → doanh trại, khu trại (難民營 – trại tị nạn); còn có nghĩa lo liệu, kinh doanh.",
+        "mnemonic": "Dãy nhà (呂) có lửa (火) sáng = Doanh (營) — trại."
+      }
+    ],
+    "summary": "Chim (隹) gặp nạn, dân (民) và dãy nhà (呂) có lửa (火) — 難民營: trại tị nạn.",
+    "example": {
+      "hanzi": "難民營裡住了很多人。",
+      "pinyin": "Nànmínyíng lǐ zhùle hěn duō rén.",
+      "meaning": "Trong trại tị nạn có rất nhiều người sống."
+    }
+  },
+  {
+    "id": "b4_8-80",
+    "hanzi": "關閉",
+    "pinyin": "guānbì",
+    "hanViet": "Quan Bế",
+    "meaning": "đóng cửa",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "關",
+        "pinyin": "guān",
+        "structure": "門 (Môn – cửa) + 𢇅 (Quan) · giản thể 关",
+        "story": "Bên ngoài là bộ Môn (門 – cánh cửa hai cánh), bên trong là chữ 𢇅 (sợi tơ luồn ngang), đọc giống hệt *guān*. Nghĩa xưa là thanh gỗ cài ngang để giữ cửa, nên 關 là then cửa, đóng. Cửa chặn nơi biên giới là cửa ải (關口); 難關 = cửa ải khó qua, tức khó khăn lớn.",
+        "mnemonic": "Then gỗ cài ngang cửa (門) = Quan (關) — đóng, cửa ải."
+      },
+      {
+        "char": "閉",
+        "pinyin": "bì",
+        "structure": "門 (bộ Môn – cửa) + 才 (then cài) · giản thể 闭",
+        "story": "Bên ngoài là bộ Môn (門 – cánh cửa), bên trong là nét 才, trông như chữ Tài nhưng thật ra là thanh then chặn cửa. Cửa cài then lại → đóng, đóng kín. 關閉 là đóng cửa, ngừng hoạt động.",
+        "mnemonic": "Cửa (門) cài then (才) = Bế (閉) — đóng."
+      }
+    ],
+    "summary": "Cửa (門) cài then lại — 關閉: đóng cửa.",
+    "example": {
+      "hanzi": "這家店下個月要關閉了。",
+      "pinyin": "Zhè jiā diàn xià ge yuè yào guānbì le.",
+      "meaning": "Tiệm này tháng sau sẽ đóng cửa."
+    }
+  },
+  {
+    "id": "b4_8-81",
+    "hanzi": "邊界",
+    "pinyin": "biānjiè",
+    "hanViet": "Biên Giới",
+    "meaning": "biên giới",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "邊",
+        "pinyin": "biān",
+        "structure": "辶 (bộ Sước – bước đi) + 臱 (Miên)",
+        "story": "Bên ngoài là bộ Sước (辶 - bước đi), bên trong là chữ Miên (臱, đọc *mián*), gợi âm *biān*. Nghĩa xưa là đi men theo mép vực → mép, rìa, bên cạnh (旁邊, 身邊 - bên mình). 周邊 là các phía xung quanh, vùng lân cận.",
+        "mnemonic": "Bước đi (辶) men theo mép vực = Biên (邊) — mép, bên cạnh."
+      },
+      {
+        "char": "界",
+        "pinyin": "jiè",
+        "structure": "田 (bộ Điền – ruộng) + 介 (Giới – ở giữa)",
+        "story": "Phía trên là bộ Điền (田 – ruộng), phía dưới là chữ Giới (介 – ở giữa), vừa gợi âm *jiè* vừa cho nghĩa. Đường ở giữa hai thửa ruộng là bờ ranh → ranh giới, giới hạn. 邊界 là đường ranh ở mép: biên giới.",
+        "mnemonic": "Đường ở giữa (介) hai thửa ruộng (田) = Giới (界) — ranh giới."
+      }
+    ],
+    "summary": "Bước đi (辶) tới mép và đường ranh giữa ruộng (田) — 邊界: biên giới.",
+    "example": {
+      "hanzi": "很多難民在邊界等著。",
+      "pinyin": "Hěn duō nànmín zài biānjiè děngzhe.",
+      "meaning": "Nhiều người tị nạn đang đợi ở biên giới."
+    }
+  },
+  {
+    "id": "b4_8-82",
+    "hanzi": "通往",
+    "pinyin": "tōngwǎng",
+    "hanViet": "Thông Vãng",
+    "meaning": "thông tới, dẫn đến",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "通",
+        "pinyin": "tōng",
+        "structure": "辶 (bộ Sước – bước đi) + 甬 (Dũng)",
+        "story": "Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Dũng (甬), đọc gần giống *tōng* nên mượn âm. Đi một mạch tới nơi, không bị cản → thông suốt, đi qua được. 通往 là con đường thông tới, dẫn đến nơi nào đó.",
+        "mnemonic": "Đi (辶) một mạch tới nơi = Thông (通) — thông suốt."
+      },
+      {
+        "char": "往",
+        "pinyin": "wǎng",
+        "structure": "彳 (bước đi) + 主 (vốn là 㞷 Hoàng)",
+        "story": "Bên trái là bộ Xích (彳 – bước đi). Bên phải trông như chữ Chủ (主) nhưng vốn là chữ Hoàng (㞷 – chân bước tới), đọc *huáng*, gợi âm *wǎng*. Bước chân cất lên đi tới nơi khác → đi, qua (往來). Lặp lại thành 往往: một con đường đi đi lại lại nhiều lần, hễ gặp cảnh ấy là lại xảy ra → thường thường.",
+        "mnemonic": "Bước chân (彳) cứ đi tới (㞷, nay giống 主) = Vãng (往) — đi; 往往: thường thường."
+      }
+    ],
+    "summary": "Đi (辶) một mạch và bước đi (彳) tới — 通往: thông tới, dẫn đến.",
+    "example": {
+      "hanzi": "這條路通往火車站。",
+      "pinyin": "Zhè tiáo lù tōngwǎng huǒchēzhàn.",
+      "meaning": "Con đường này dẫn đến ga tàu."
+    }
+  },
+  {
+    "id": "b4_8-83",
+    "hanzi": "交託",
+    "pinyin": "jiāotuō",
+    "hanViet": "Giao Thác",
+    "meaning": "giao phó, phó thác",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "交",
+        "pinyin": "jiāo",
+        "structure": "Hình vẽ người bắt chéo hai chân",
+        "story": "交 vẽ một người đứng dang tay, hai cẳng chân bắt chéo nhau: phần trên (亠) là đầu và tay, phần dưới (乂) là hai chân giao nhau. Hai đường đan chéo thành giao nhau, qua lại, trao đổi (交換). Người với người qua lại thì kết giao: 交友 – kết bạn.",
+        "mnemonic": "Người bắt chéo hai chân (乂) = Giao (交) — giao nhau, kết giao."
+      },
+      {
+        "char": "託",
+        "pinyin": "tuō",
+        "structure": "言 (bộ Ngôn – lời nói) + 乇 (Thác) · giản thể 托",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Thác (乇), ở đây để gợi âm *tuō*. Dùng lời nói gửi gắm việc gì cho người khác → gửi gắm, nhờ cậy, phó thác. 交託 là trao cho ai mà gửi gắm: giao phó.",
+        "mnemonic": "Lời (言) gửi gắm = Thác (託) — gửi, nhờ."
+      }
+    ],
+    "summary": "Người bắt chéo chân (交) trao tay và lời (言) gửi gắm — 交託: giao phó.",
+    "example": {
+      "hanzi": "父母把孩子交託給奶奶照顧。",
+      "pinyin": "Fùmǔ bǎ háizi jiāotuō gěi nǎinai zhàogù.",
+      "meaning": "Bố mẹ giao phó con cho bà chăm sóc."
+    }
+  },
+  {
+    "id": "b4_8-84",
+    "hanzi": "人口",
+    "pinyin": "rénkǒu",
+    "hanViet": "Nhân Khẩu",
+    "meaning": "dân số, nhân khẩu; con người",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "structure": "Hình vẽ người đứng nghiêng, cất bước",
+        "story": "人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.",
+        "mnemonic": "Hình người cất bước đi = Nhân (人) — người."
+      },
+      {
+        "char": "口",
+        "pinyin": "kǒu",
+        "structure": "Hình vẽ cái miệng đang mở",
+        "story": "Đây là hình vẽ một cái miệng đang mở — miệng để nói và ăn. Từ “miệng” mở rộng ra cửa, lối ra vào (門口 - cửa ra vào). 口 còn dùng để đếm từng ngụm, từng hơi: 一口氣 là một hơi, tức làm liền một mạch không nghỉ.",
+        "mnemonic": "Cái miệng mở ra = Khẩu (口) — miệng, cửa."
+      }
+    ],
+    "summary": "Người (人) và miệng (口) ăn — 人口: nhân khẩu.",
+    "example": {
+      "hanzi": "台北的人口很多。",
+      "pinyin": "Táiběi de rénkǒu hěn duō.",
+      "meaning": "Dân số Đài Bắc rất đông."
+    }
+  },
+  {
+    "id": "b4_8-85",
+    "hanzi": "販子",
+    "pinyin": "fànzi",
+    "hanViet": "Phiến Tử",
+    "meaning": "kẻ buôn (người, hàng lậu); con buôn",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "販",
+        "pinyin": "fàn",
+        "structure": "貝 (bộ Bối – tiền của) + 反 (Phản – lật lại) · giản thể 贩",
+        "story": "Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Phản (反 – lật lại), đọc gần giống *fàn* nên mượn âm. Mua rẻ rồi lật tay bán đắt → buôn bán, buôn đi bán lại. Từ đó có kẻ buôn (販子) và vận chuyển hàng buôn lậu (販運).",
+        "mnemonic": "Tiền (貝) lật qua lật lại (反) = Phiến (販) — buôn."
+      },
+      {
+        "char": "子",
+        "pinyin": "zi",
+        "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+      }
+    ],
+    "summary": "Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn (người, hàng lậu); con buôn.",
+    "example": {
+      "hanzi": "人口販子騙了很多難民。",
+      "pinyin": "Rénkǒu fànzi piànle hěn duō nànmín.",
+      "meaning": "Kẻ buôn người đã lừa gạt nhiều người tị nạn."
+    }
+  },
+  {
+    "id": "b4_8-86",
+    "hanzi": "助長",
+    "pinyin": "zhùzhǎng",
+    "hanViet": "Trợ Trưởng",
+    "meaning": "tiếp tay, cổ xúy (điều xấu)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "助",
+        "pinyin": "zhù",
+        "structure": "且 (Thả) + 力 (bộ Lực – sức)",
+        "story": "Bên phải là bộ Lực (力 – sức), cho nghĩa; bên trái là chữ Thả (且), ở đây dùng để gợi âm. Góp thêm sức (力) cho người khác → giúp, trợ giúp (有助於 – có ích cho). Giúp quá đà thành tiếp tay cho điều xấu (助長).",
+        "mnemonic": "Góp thêm sức (力) cho người = Trợ (助) — giúp."
+      },
+      {
+        "char": "長",
+        "pinyin": "zhǎng",
+        "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+      }
+    ],
+    "summary": "Sức (力) giúp thêm và cụ già tóc dài (長) lớn lên — 助長: tiếp tay, cổ xúy.",
+    "example": {
+      "hanzi": "這樣做會助長壞習慣。",
+      "pinyin": "Zhèyàng zuò huì zhùzhǎng huài xíguàn.",
+      "meaning": "Làm vậy sẽ tiếp tay cho thói quen xấu."
+    }
+  },
+  {
+    "id": "b4_8-87",
+    "hanzi": "支付",
+    "pinyin": "zhīfù",
+    "hanViet": "Chi Phó",
+    "meaning": "chi trả, thanh toán",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "支",
+        "pinyin": "zhī",
+        "structure": "十 (cành tre) + 又 (Hựu – bàn tay)",
+        "story": "Phía trên trông như chữ Thập (十) nhưng thật ra là nửa chữ Trúc (竹) – một cành tre có lá; phía dưới là bộ Hựu (又 – bàn tay). Tay cầm một cành bẻ từ cây tre, nên 支 vốn là cành, nhánh. Cành cây dùng để chống, đỡ, nên 支持 là ủng hộ; 支 còn là chi nhánh và từ đếm vật dài (一支筆 – một cây bút).",
+        "mnemonic": "Tay (又) cầm cành tre (十) để chống = Chi (支) — chống đỡ, cành."
+      },
+      {
+        "char": "付",
+        "pinyin": "fù",
+        "structure": "亻 (bộ Nhân – người) + 寸 (bộ Thốn – bàn tay)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là bộ Thốn (寸 – bàn tay). Bàn tay cầm đồ vật đưa cho người khác → trao, giao. Trao tiền cho người ta là trả tiền: 支付 (chi trả, thanh toán).",
+        "mnemonic": "Tay (寸) đưa cho người (亻) = Phó (付) — trao, trả."
+      }
+    ],
+    "summary": "Tay (又) cầm cành tre và tay (寸) trao cho người (亻) — 支付: chi trả.",
+    "example": {
+      "hanzi": "你可以用手機支付。",
+      "pinyin": "Nǐ kěyǐ yòng shǒujī zhīfù.",
+      "meaning": "Bạn có thể thanh toán bằng điện thoại."
+    }
+  },
+  {
+    "id": "b4_8-88",
+    "hanzi": "總理",
+    "pinyin": "zǒnglǐ",
+    "hanViet": "Tổng Lý",
+    "meaning": "thủ tướng",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "總",
+        "pinyin": "zǒng",
+        "structure": "糹 (bộ Mịch – sợi tơ) + 悤 (Thông) · giản thể 总",
+        "story": "Bên trái là bộ Mịch (糹 – sợi tơ), bên phải là chữ Thông (悤, đọc gần giống *zǒng*), chủ yếu để gợi âm. Những sợi tơ rời rạc được gom lại buộc chung một bó → gộp lại, tổng cộng, tóm lại (總而言之 – tóm lại là). Gom hết lại mà tính thì rốt cuộc cũng xong, nên 總算 nghĩa là cuối cùng thì cũng.",
+        "mnemonic": "Sợi tơ (糸) gom buộc một bó = Tổng (總) — gộp lại, tóm lại."
+      },
+      {
+        "char": "理",
+        "pinyin": "lǐ",
+        "structure": "王 (bộ Ngọc – ngọc) + 里 (Lý)",
+        "story": "Bên trái là bộ Ngọc (王 – ngọc), bên phải là chữ Lý (里 – làng), đọc *lǐ* và cho luôn âm của chữ. Nghĩa gốc là mài ngọc theo đúng thớ vân. Làm theo thớ thì có lẽ, có trật tự, nên 理 là lẽ phải, sắp xếp, quản lý (經理), và cả quy luật của một lĩnh vực: 心理 – tâm lý, 生理 – sinh lý, 地理 – địa lý.",
+        "mnemonic": "Mài ngọc (王) theo thớ như bờ ruộng làng (里) = Lý (理) — lẽ, sắp xếp."
+      }
+    ],
+    "summary": "Sợi tơ (糹) gom một mối và ngọc (王) được mài theo vân — 總理: thủ tướng.",
+    "example": {
+      "hanzi": "德國總理來台灣訪問。",
+      "pinyin": "Déguó zǒnglǐ lái Táiwān fǎngwèn.",
+      "meaning": "Thủ tướng Đức đến thăm Đài Loan."
+    }
+  },
+  {
+    "id": "b4_8-89",
+    "hanzi": "梅克爾",
+    "pinyin": "Méikè'ěr",
+    "hanViet": "Mai Khắc Nhĩ",
+    "meaning": "Merkel (tên riêng)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "梅",
+        "pinyin": "méi",
+        "structure": "木 (bộ Mộc – cây) + 每 (Mỗi)",
+        "story": "Bên trái là bộ Mộc (木 – cây), bên phải là chữ Mỗi (每), đọc gần giống *méi* nên mượn âm. Nghĩa là cây mai, cây mơ (梅花 – hoa mai). Trong 梅克爾 (Merkel), chữ này được chọn chỉ vì âm *méi*.",
+        "mnemonic": "Cây (木) mỗi (每) xuân nở hoa = Mai (梅) — cây mai."
+      },
+      {
+        "char": "克",
+        "pinyin": "kè",
+        "structure": "Hình vẽ người gánh vật nặng (nay viết 古 trên 儿)",
+        "story": "Chữ này nay viết như chữ Cổ (古) đặt trên bộ Nhân đi (儿 – đôi chân người), nhưng cách tách này chỉ theo dáng chữ ngày nay. Hình cổ vẽ một người khom mình đội vật nặng hoặc đội mũ giáp; giới nghiên cứu còn tranh luận. Nghĩa xưa là gánh vác nổi, rồi thành thắng được, kìm được (克制 – kiềm chế). 克服 = thắng được cho khuất phục, tức vượt qua.",
+        "mnemonic": "Người (儿) gánh nổi vật nặng (古) trên vai = Khắc (克) — thắng được."
+      },
+      {
+        "char": "爾",
+        "pinyin": "ěr",
+        "structure": "尒 (Nhĩ) + 冂 (khung) + 㸚 (hoa văn đan chéo) · giản thể 尔",
+        "story": "Trên cùng là chữ Nhĩ (尒, *ěr*) gợi âm, đọc y như cả chữ; bên dưới là cái khung (冂) chứa hoa văn đan chéo (㸚). Nghĩa gốc được giải là đẹp, rực rỡ như khung có hoa văn; còn nghĩa “ngươi, như thế” là nghĩa mượn âm, không sinh ra từ hình chữ, và hình gốc của chữ vẫn còn nhiều cách giải. Trong 邱吉爾 (Churchill), 爾 chỉ được chọn vì âm, để ghi “-ll”.",
+        "mnemonic": "Khung (冂) hoa văn đan chéo (㸚) mang âm Nhĩ (尒) = Nhĩ (爾) — ngươi, như thế; dùng ghi âm."
+      }
+    ],
+    "summary": "Cây (木) mai, người gánh nặng (克) và hoa văn đan chéo (爾) — 梅克爾: Merkel.",
+    "example": {
+      "hanzi": "梅克爾是德國的前總理。",
+      "pinyin": "Méikè'ěr shì Déguó de qián zǒnglǐ.",
+      "meaning": "Merkel là cựu thủ tướng Đức."
+    }
+  },
+  {
+    "id": "b4_8-90",
+    "hanzi": "承認",
+    "pinyin": "chéngrèn",
+    "hanViet": "Thừa Nhận",
+    "meaning": "thừa nhận",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "承",
+        "pinyin": "chéng",
+        "structure": "Hai tay (廾) đỡ người quỳ + 手 (tay)",
+        "story": "Chữ này vẽ hai bàn tay nâng đỡ một người đang quỳ, phía dưới thêm chữ Thủ (手 – tay). Đưa tay nâng lên, đón lấy → đỡ, đón nhận, gánh vác (承擔 – gánh vác). Nhận lấy điều gì về phía mình là 承認 (thừa nhận).",
+        "mnemonic": "Hai tay (廾) nâng đỡ, đón lấy = Thừa (承) — đỡ, nhận."
+      },
+      {
+        "char": "認",
+        "pinyin": "rèn",
+        "structure": "言 (bộ Ngôn – lời nói) + 忍 (Nhẫn) · giản thể 认",
+        "story": "Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Nhẫn (忍), đọc gần giống *rèn* nên mượn âm. Đây là chữ ra đời khá muộn, nghĩa là nhận ra, biết rõ (認識 – quen biết), rồi nói ra rằng mình nhận → thừa nhận (承認).",
+        "mnemonic": "Lời (言) nói ra rằng mình nhận = Nhận (認) — nhận ra, thừa nhận."
+      }
+    ],
+    "summary": "Hai tay (廾) đón lấy và lời (言) nói ra rằng mình nhận — 承認: thừa nhận.",
+    "example": {
+      "hanzi": "他承認是自己的錯。",
+      "pinyin": "Tā chéngrèn shì zìjǐ de cuò.",
+      "meaning": "Anh ấy thừa nhận là lỗi của mình."
+    }
+  },
+  {
+    "id": "b4_8-91",
+    "hanzi": "低估",
+    "pinyin": "dīgū",
+    "hanViet": "Đê Cổ",
+    "meaning": "đánh giá thấp",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "低",
+        "pinyin": "dī",
+        "structure": "亻 (bộ Nhân – người) + 氐 (Đê – đáy, gốc)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đê (氐 – đáy, gốc), vừa gợi âm *dī* vừa gợi ý chỗ thấp dưới đáy. Nghĩa là thấp, ở phía dưới: 低空 là tầng trời thấp, 低估 là đánh giá thấp. Để dễ nhớ, hãy hình dung người (亻) cúi xuống sát tận đáy.",
+        "mnemonic": "Người (亻) cúi xuống sát đáy (氐) = Đê (低) — thấp."
+      },
+      {
+        "char": "估",
+        "pinyin": "gū",
+        "structure": "亻 (bộ Nhân – người) + 古 (Cổ – xưa)",
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cổ (古 – xưa), đọc gần giống *gū* nên mượn âm. Đây là chữ ra đời muộn, nghĩa là người ta định giá hàng hóa → ước tính, đánh giá. 低估 là đánh giá thấp hơn thực tế.",
+        "mnemonic": "Người (亻) ước giá đồ cổ (古) = Cổ (估) — ước tính."
+      }
+    ],
+    "summary": "Người (亻) cúi thấp và người (亻) ước giá — 低估: đánh giá thấp.",
+    "example": {
+      "hanzi": "我低估了這次考試的難度。",
+      "pinyin": "Wǒ dīgūle zhè cì kǎoshì de nándù.",
+      "meaning": "Tôi đã đánh giá thấp độ khó của kỳ thi này."
+    }
+  },
+  {
+    "id": "b4_8-92",
+    "hanzi": "和平",
+    "pinyin": "hépíng",
+    "hanViet": "Hòa Bình",
+    "meaning": "hòa bình",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "和",
+        "pinyin": "hé",
+        "structure": "禾 (bộ Hòa – lúa) + 口 (bộ Khẩu – miệng)",
+        "story": "Bên phải là bộ Khẩu (口 – miệng), bên trái là bộ Hòa (禾 – cây lúa), cùng đọc *hé* nên mượn âm. Nghĩa xưa là tiếng hát đáp lại nhau cho ăn khớp → hòa hợp, hòa thuận. Không còn tranh chấp, mọi bên hòa thuận yên ổn là 和平 (hòa bình).",
+        "mnemonic": "Miệng (口) hát đáp nhau cho khớp = Hòa (和) — hòa hợp."
+      },
+      {
+        "char": "平",
+        "pinyin": "píng",
+        "structure": "Nét ngang phẳng, hai chấm cân đối hai bên",
+        "story": "Nguồn gốc hình chữ chưa thật rõ. Để dễ nhớ, hãy nhìn nét ngang trên cùng như một mặt nước phẳng lặng, hai chấm hai bên cân đối như cán cân thăng bằng. Phẳng, cân bằng thì yên ổn, không có gì khác lạ → bằng phẳng, yên, bình thường: 平時 (ngày thường), 平靜 (bình tĩnh), 和平 (hòa bình).",
+        "mnemonic": "Mặt nước phẳng, hai bên cân đối = Bình (平) — phẳng, yên, thường."
+      }
+    ],
+    "summary": "Miệng (口) hát hòa nhau và mặt nước phẳng lặng — 和平: hòa bình.",
+    "example": {
+      "hanzi": "大家都希望世界和平。",
+      "pinyin": "Dàjiā dōu xīwàng shìjiè hépíng.",
+      "meaning": "Mọi người đều mong thế giới hòa bình."
+    }
+  },
+  {
+    "id": "b4_8-93",
+    "hanzi": "對策",
+    "pinyin": "duìcè",
+    "hanViet": "Đối Sách",
+    "meaning": "đối sách, biện pháp đối phó",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "對",
+        "pinyin": "duì",
+        "structure": "丵 (giá đèn) + 土 (đất) + 寸 (bộ Thốn – bàn tay)",
+        "story": "Bên trái là hình cây giá đèn nhiều răng (丵) đặt trên đất (土), bên phải là bộ Thốn (寸 - bàn tay). Tay đặt cây giá đèn xuống cho thẳng, quay đúng mặt về phía người đối diện → đối diện, hướng thẳng vào (正對門 - đối diện ngay cửa). Từ đó còn có nghĩa đối với (對待 - đối đãi), đúng (對了) và một đôi (一對).",
+        "mnemonic": "Tay (寸) đặt cây đèn (丵) đúng hướng đối diện = Đối (對) — đối, đúng."
+      },
+      {
+        "char": "策",
+        "pinyin": "cè",
+        "structure": "⺮ (bộ Trúc – tre) + 朿 (Thứ – cái gai)",
+        "story": "Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Thứ (朿 – cái gai), đọc gần giống *cè* nên mượn âm. Nghĩa gốc là cây roi tre có đầu nhọn để thúc ngựa; người xưa cũng viết trên thẻ tre → mưu kế, kế sách. 對策 là kế sách để đối phó.",
+        "mnemonic": "Roi tre (⺮) đầu nhọn (朿) thúc ngựa = Sách (策) — roi; kế sách."
+      }
+    ],
+    "summary": "Bàn tay (寸) đối đáp và roi tre (⺮) thúc ngựa — 對策: đối sách.",
+    "example": {
+      "hanzi": "政府想出了新的對策。",
+      "pinyin": "Zhèngfǔ xiǎng chūle xīn de duìcè.",
+      "meaning": "Chính phủ đã nghĩ ra đối sách mới."
+    }
+  },
+  {
+    "id": "b4_8-94",
+    "hanzi": "販運",
+    "pinyin": "fànyùn",
+    "hanViet": "Phiến Vận",
+    "meaning": "buôn bán, vận chuyển trái phép (người, hàng lậu)",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "販",
+        "pinyin": "fàn",
+        "structure": "貝 (bộ Bối – tiền của) + 反 (Phản – lật lại) · giản thể 贩",
+        "story": "Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Phản (反 – lật lại), đọc gần giống *fàn* nên mượn âm. Mua rẻ rồi lật tay bán đắt → buôn bán, buôn đi bán lại. Từ đó có kẻ buôn (販子) và vận chuyển hàng buôn lậu (販運).",
+        "mnemonic": "Tiền (貝) lật qua lật lại (反) = Phiến (販) — buôn."
+      },
+      {
+        "char": "運",
+        "pinyin": "yùn",
+        "structure": "辶 (Sước – bước đi) + 軍 (Quân – đoàn xe) · giản thể 运",
+        "story": "Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Quân (軍 – đoàn xe quân), gợi âm *jūn* → *yùn*. Đoàn xe (軍) lăn bánh đi (辶) → dời chuyển, đưa ra dùng (運用). Vòng xoay của đời người cũng gọi là vận: vận mệnh (命運), vận may (一命二運三風水).",
+        "mnemonic": "Đoàn xe (軍) lăn bánh đi (辶) = Vận (運) — chuyển, vận may."
+      }
+    ],
+    "summary": "Tiền (貝) lật qua lật lại và đoàn xe (軍) chuyển đi (辶) — 販運: buôn bán, vận chuyển trái phép (người, hàng lậu).",
+    "example": {
+      "hanzi": "警察抓到了販運人口的人。",
+      "pinyin": "Jǐngchá zhuādàole fànyùn rénkǒu de rén.",
+      "meaning": "Cảnh sát đã bắt được những kẻ buôn người."
+    }
+  },
+  {
+    "id": "b4_8-95",
+    "hanzi": "首要之務",
+    "pinyin": "shǒuyào zhīwù",
+    "hanViet": "Thủ Yếu Chi Vụ",
+    "meaning": "nhiệm vụ hàng đầu",
+    "lesson": "4_8",
+    "characters": [
+      {
+        "char": "首",
+        "pinyin": "shǒu",
+        "structure": "Hình vẽ cái đầu: tóc (丷) trên, mặt (自) dưới",
+        "story": "Cả chữ là hình vẽ cái đầu: mấy nét trên cùng là tóc, phần dưới trông như chữ Tự (自 – cái mũi) là khuôn mặt. Đầu ở trên cùng cơ thể, nên 首 nghĩa là đầu, rồi đứng đầu, thứ nhất: 首先 (trước hết), 首度 (lần đầu tiên), 首要之務 (việc hàng đầu).",
+        "mnemonic": "Mái tóc (丷) trên khuôn mặt (自) = Thủ (首) — đầu, đứng đầu."
+      },
+      {
+        "char": "要",
+        "pinyin": "yào",
+        "structure": "Hình vẽ người chống tay vào eo",
+        "story": "Chữ này vẽ một người chống hai tay vào eo; nay trông như 西 trên 女 nhưng thật ra là hình eo lưng và người. Eo là phần giữa, chỗ then chốt của thân người → quan trọng, cần thiết, muốn (需要). 首要之務 là việc quan trọng hàng đầu.",
+        "mnemonic": "Eo là chỗ then chốt của thân người = Yếu (要) — quan trọng."
+      },
+      {
+        "char": "之",
+        "pinyin": "zhī",
+        "structure": "止 (bàn chân) + 一 (vạch xuất phát)",
+        "story": "Chữ khắc cổ vẽ bàn chân (止) đặt trên một vạch (一) là chỗ xuất phát: chân bước ra → đi tới; sách xưa lại giải là cỏ mọc vươn khỏi đất, nên nguồn gốc còn tranh cãi. Về sau 之 được mượn làm trợ từ “của” (giống 的) hoặc thay cho “điều đó”. Trong 總而言之: tóm (總) lại mà nói (言) điều đó (之).",
+        "mnemonic": "Bàn chân (止) bước ra khỏi vạch (一) = Chi (之) — đi tới; của."
+      },
+      {
+        "char": "務",
+        "pinyin": "wù",
+        "structure": "敄 (Vụ) + 力 (bộ Lực – sức) · giản thể 务",
+        "story": "Dưới là bộ Lực (力 – sức), trên là chữ Vụ (敄 – tay cầm gậy, giáo), đọc *wù* và cho luôn âm của chữ. Nghĩa gốc là dồn sức mà làm cho kịp. Việc phải dốc sức lo chính là nhiệm vụ, công việc; 業務 là công việc chuyên môn, kinh doanh.",
+        "mnemonic": "Cầm giáo, cầm gậy (敄), dốc sức (力) làm cho xong = Vụ (務) — việc phải làm."
+      }
+    ],
+    "summary": "Cái đầu (首), eo người (女) then chốt, bàn chân (止) và sức (力) dồn vào — 首要之務: nhiệm vụ hàng đầu.",
+    "example": {
+      "hanzi": "現在的首要之務是找工作。",
+      "pinyin": "Xiànzài de shǒuyào zhīwù shì zhǎo gōngzuò.",
+      "meaning": "Việc hàng đầu bây giờ là tìm việc làm."
+    }
   }
 ];

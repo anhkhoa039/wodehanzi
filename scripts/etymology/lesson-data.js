@@ -27,7 +27,7 @@ function saveData(data) {
 
 // Lesson keys whose character analyses are canonical, highest priority first.
 // A lesson is canonical for itself and everything after it in this order.
-const CANON_ORDER = ["4_4", "4_3", "4_2", "4_1", "3_9", "3_8", "3_7", "3_6"];
+const CANON_ORDER = ["4_8", "4_7", "4_6", "4_5", "4_4", "4_3", "4_2", "4_1", "3_9", "3_8", "3_7", "3_6"];
 
 // Book 4 onwards is written in story style, so it only copies from its own book.
 function canonicalLessonsFor(lesson) {
