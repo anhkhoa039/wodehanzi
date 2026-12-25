@@ -40,6 +40,8 @@ python3 scripts/etymology/shuowen-check.py <lesson> [--table out.md]  # verify �
   summary, example: { hanzi, pinyin, meaning } }
 ```
 
+Optional `part` (1 生詞一, 2 生詞二, 3 word from the lesson text missing from the book's lists, 4 extra word from another edition) and `bookNo` (number in the book's list) tag a lesson's entries by textbook section; `app.js` then lists that lesson in book order with a part filter (currently Book 4 lessons 1–2, checked against the printed 2019 edition — the other Book 4 lessons come from a crawl of a different edition and 4_8, 4_10, 4_11 differ noticeably from it). Existing ids never change when entries are re-tagged or added, because study progress is keyed by id.
+
 **Lesson keys and id schemes are mixed by source** (and `app.js` branches on them, e.g. `lessonTag()`):
 
 | Source | `lesson` value | id pattern |

@@ -8,8 +8,8 @@ Hỗ trợ chạy hoàn toàn tĩnh (**Static Web / GitHub Pages**) không cần
 
 ## 🌟 Tính năng nổi bật
 
-- **🀄 Kho từ vựng phong phú (2.610+ từ vựng)**:
-  - **Giáo trình Đương đại 4 (當代 4)**: Bài 1–12 với 997 từ vựng, giải thích chiết tự theo lối kể chuyện dễ hiểu. Khi mở trang, ứng dụng mặc định hiển thị **Book 4 – 第十二課**.
+- **🀄 Kho từ vựng phong phú (2.720+ từ vựng)**:
+  - **Giáo trình Đương đại 4 (當代 4)**: Bài 1–12 với 1.105 từ vựng, giải thích chiết tự theo lối kể chuyện dễ hiểu. Bài 1–2 đã đối chiếu với sách in và chia theo phần: 生詞一 (hội thoại), 生詞二 (bài đọc), từ thêm từ bài khóa và từ mở rộng (của phiên bản sách khác) — chọn phần bằng thanh lọc ngay dưới tiêu đề bài. Khi mở trang, ứng dụng mặc định hiển thị **Book 4 – 第十二課**.
   - **Giáo trình Đương đại 3 (當代 3)**: Toàn bộ 12 bài học với 776 từ vựng được biên soạn chi tiết.
   - **Giáo trình Đương đại 2 (當代 2)**: Bài 3–15 với 544 từ vựng.
   - **TOCFL A1**: 7 chủ đề với 161 từ vựng cốt lõi.
@@ -102,7 +102,7 @@ Trang web được thiết kế chuẩn static web, cực kỳ tương thích v�
 │
 ├── js/
 │   ├── app.js              # Logic điều khiển, flashcard, quiz, game ghép cặp, swipe mobile
-│   ├── data.js             # Cơ sở dữ liệu 2.610+ từ vựng chiết tự & ví dụ
+│   ├── data.js             # Cơ sở dữ liệu 2.720+ từ vựng chiết tự & ví dụ
 │   ├── mindmaps.js         # Bảng chia chủ đề (nhánh → id từ) cho màn hình Sơ đồ, theo từng bài
 │   ├── mindmap.js          # Vẽ sơ đồ toả tròn bằng SVG, kéo/phóng to, mở chi tiết từ
 │   └── ai-import.js        # Module tích hợp Gemini AI phân tích từ vựng mới
