@@ -330,8 +330,8 @@
     - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Liệt (列 – hàng lối), đọc gần giống *lì*. Nghĩa xưa là so sánh, đặt ngang nhau. Để dễ nhớ: xếp người và vật thành hàng cạnh nhau để so, nên 例 là cái mẫu để so, ví dụ (例子, 例如 – ví dụ như).
     - *Mẹo nhớ:* Người (亻) xếp hàng (列) để so = Lệ (例) — ví dụ, mẫu.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 請你舉一個例子。
   - **Phiên âm:** Qǐng nǐ jǔ yí ge lìzi.
@@ -594,8 +594,8 @@
     - Trên là bộ Miên (宀, mái nhà), dưới là chữ Thỉ (豕, con lợn): dạng chữ cổ nhất vẽ con lợn dưới mái nhà. Nguồn gốc còn tranh cãi; có thuyết cho là chuồng lợn, có thuyết coi 豕 chỉ để gợi âm. Để dễ nhớ: dưới mái có nuôi lợn là nhà có của ăn, đủ thành gia đình. Nghĩa: nhà, gia đình (家長 - phụ huynh, 家教 - gia sư).
     - *Mẹo nhớ:* Mái nhà (宀) có con lợn (豕) = Gia (家) — nhà.
   - **長** (zhǎng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
 - **Ví dụ:**
   - **Hán tự:** 家長都很關心孩子的成績。
   - **Phiên âm:** Jiāzhǎng dōu hěn guānxīn háizi de chéngjī.

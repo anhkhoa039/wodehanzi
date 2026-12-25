@@ -1011,8 +1011,8 @@
     - Phía dưới là bộ Nữ (女 – phụ nữ); phía trên là một bàn tay (又, viết biến dạng) cùng mái tóc cài trâm. Hình người phụ nữ được vấn tóc lên – dáng người đã có chồng. Người xưa còn giải thích bàn tay là tay lo việc nhà. Nghĩa: vợ (妻子).
     - *Mẹo nhớ:* Tay (又) vấn tóc cho người phụ nữ (女) = Thê (妻) — vợ.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 他的妻子是老師。
   - **Phiên âm:** Tā de qīzi shì lǎoshī.
@@ -1638,8 +1638,8 @@
     - Phía dưới là chữ Xa (車 – xe), phía trên là chữ Phi (非), đọc gần giống *bèi* nên mượn âm. Nghĩa gốc là một đoàn xe xếp hàng theo lượt → hàng, lớp, lứa người, thế hệ (長輩 – bậc trên). 一輩子 là trọn một đời người.
     - *Mẹo nhớ:* Đoàn xe (車) nối nhau từng lớp = Bối (輩) — lớp người, đời.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 我一輩子都不會忘記你。
   - **Phiên âm:** Wǒ yíbèizi dōu bú huì wàngjì nǐ.
