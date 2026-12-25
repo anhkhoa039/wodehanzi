@@ -45159,8 +45159,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Túi mật (月) to dám lên tiếng (詹) cùng hậu tố 子 — 膽子: lá gan, lòng can đảm.",
@@ -45568,8 +45568,8 @@ const LESSON_DATA = [
         "char": "於",
         "pinyin": "yú",
         "structure": "Hình con quạ (cách viết khác của 烏)",
-        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
-        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại."
       }
     ],
     "summary": "Rễ cây chưa nhú lên (不), mũi tên cắm tới đất (至) và con quạ đậu ở đó (於) — 不至於: chưa đến mức.",
@@ -47622,8 +47622,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Ống tre (⺮) khoét lỗ để thổi, thêm hậu tố 子 — 笛子: cây sáo.",
@@ -49106,8 +49106,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Người (亻) xếp theo hàng lối (列) làm mẫu và hậu tố đứa trẻ (子) — 例子: ví dụ.",
@@ -49542,8 +49542,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "zhǎng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       }
     ],
     "summary": "Mái nhà (宀) có con lợn (豕) và cụ già tóc dài chống gậy (長) đứng đầu — 家長: phụ huynh.",
@@ -50740,8 +50740,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Kim loại (金) mài bóng soi trọn (竟) bóng hình, thêm hậu tố đứa trẻ (子) — 鏡子: cái gương.",
@@ -51624,8 +51624,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Đồ đựng (皿) miệng loe như chia (分) ra hai bên, thêm hậu tố 子 — 盆子: cái chậu.",
@@ -57130,8 +57130,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Rương gỗ (木) cất đồ và đứa trẻ (子) đứng cuối làm đuôi từ — 櫃子: cái tủ.",
@@ -57310,8 +57310,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Cây gỗ (木) chủ chốt đỡ mái và đứa trẻ (子) làm đuôi từ — 柱子: cây cột, cột trụ.",
@@ -57781,8 +57781,8 @@ const LESSON_DATA = [
         "char": "他",
         "pinyin": "tā",
         "structure": "亻 (bộ Nhân – người) + 也 (Dã)",
-        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
-        "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”."
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa gốc là “người khác, cái khác” (其他 – cái khác), rồi thành “anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
+        "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — khác; anh ấy."
       }
     ],
     "summary": "Hai chữ Cát (吉) và Tha (他) chọn vì âm, ghép thành tiếng “guitar” — 吉他: đàn guitar.",
@@ -57864,8 +57864,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "zhǎng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       }
     ],
     "summary": "Trẻ (子) học dưới mái nhà và cụ già tóc dài (長) lớn tuổi hơn — 學長: đàn anh khóa trên.",
@@ -58388,8 +58388,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Một (一) cái, một nét chỉ xuống (下) và đuôi từ (子) — 一下子...一下子...: lúc thì..., lúc thì... (thay đổi liên tục).",
@@ -58543,8 +58543,8 @@ const LESSON_DATA = [
         "char": "於",
         "pinyin": "yú",
         "structure": "Hình con quạ (cách viết khác của 烏)",
-        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
-        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại."
       }
     ],
     "summary": "Tay (又) cầm thịt là có, góp thêm sức (力) và con quạ (烏) đậu ở đâu — 有助於: có ích cho, giúp ích cho.",
@@ -58693,8 +58693,8 @@ const LESSON_DATA = [
         "char": "於",
         "pinyin": "yú",
         "structure": "Hình con quạ (cách viết khác của 烏)",
-        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
-        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại."
       },
       {
         "char": "是",
@@ -58857,8 +58857,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "zhǎng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       }
     ],
     "summary": "Gom lại (亼) tụ họp và cụ già tóc dài (長) đứng đầu — 會長: hội trưởng, chủ tịch hội.",
@@ -62613,8 +62613,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Tiền (貝) lật qua lật lại và đứa trẻ (子) làm hậu tố — 販子: kẻ buôn (người, hàng lậu); con buôn.",
@@ -62643,8 +62643,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "zhǎng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       }
     ],
     "summary": "Sức (力) giúp thêm và cụ già tóc dài (長) lớn lên — 助長: tiếp tay, cổ xúy.",
@@ -64642,8 +64642,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Người phụ nữ (女) được bàn tay (又) vấn tóc, thêm hậu tố (子) — 妻子: vợ.",
@@ -65709,8 +65709,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Một (一) lớp người như đoàn xe (車) nối nhau — 一輩子: cả đời.",
@@ -66222,8 +66222,8 @@ const LESSON_DATA = [
         "char": "於",
         "pinyin": "yú",
         "structure": "Hình con quạ (cách viết khác của 烏)",
-        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
-        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại."
       }
     ],
     "summary": "Quá mức (甘) đến tận (一) chỗ đó (烏) — 甚至於: thậm chí đến mức.",
@@ -67141,8 +67141,8 @@ const LESSON_DATA = [
         "char": "於",
         "pinyin": "yú",
         "structure": "Hình con quạ (cách viết khác của 烏)",
-        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.",
-        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại."
+        "story": "Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.",
+        "mnemonic": "Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại."
       }
     ],
     "summary": "Dao cắt lúa (禾) có lợi ở (烏) đó — 利於: có lợi cho.",
@@ -67963,8 +67963,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zǐ",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       },
       {
         "char": "郵",
@@ -68067,8 +68067,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "cháng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       }
     ],
     "summary": "Tay (寸) xoay con suốt một chiều và cụ già tóc dài (長) — 專長: sở trường.",
@@ -68270,8 +68270,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zǐ",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       },
       {
         "char": "女",
@@ -68794,8 +68794,8 @@ const LESSON_DATA = [
         "char": "他",
         "pinyin": "tā",
         "structure": "亻 (bộ Nhân – người) + 也 (Dã)",
-        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
-        "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”."
+        "story": "Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa gốc là “người khác, cái khác” (其他 – cái khác), rồi thành “anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.",
+        "mnemonic": "Người (亻) kia, không phải mình = Tha (他) — khác; anh ấy."
       }
     ],
     "summary": "Người (亻) kia, không phải mình — 他: khác.",
@@ -69786,8 +69786,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zǐ",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       },
       {
         "char": "女",
@@ -70026,8 +70026,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "zhǎng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       },
       {
         "char": "日",
@@ -71672,8 +71672,8 @@ const LESSON_DATA = [
         "char": "長",
         "pinyin": "cháng",
         "structure": "Hình vẽ cụ già tóc dài chống gậy · giản thể 长",
-        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
-        "mnemonic": "Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu."
+        "story": "Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.",
+        "mnemonic": "Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu."
       },
       {
         "char": "短",
@@ -74417,8 +74417,8 @@ const LESSON_DATA = [
         "char": "子",
         "pinyin": "zi",
         "structure": "Hình vẽ đứa trẻ dang tay, chân quấn tã",
-        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
-        "mnemonic": "Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ."
+        "story": "Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.",
+        "mnemonic": "Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ."
       }
     ],
     "summary": "Mặt trời (日) mọc lặn từng ngày cùng hậu tố đứa trẻ (子) — 日子: ngày tháng, cuộc sống.",

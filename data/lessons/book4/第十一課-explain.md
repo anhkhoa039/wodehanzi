@@ -555,8 +555,8 @@
 - **Tổng quan:** Đứa con trai (子) và con gái (女) — 子女: con cái.
 - **Phân tích chữ Hán:**
   - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
   - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
     - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
     - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
@@ -699,8 +699,8 @@
     - Trên là bộ Miên (宀, mái nhà), dưới là chữ Thỉ (豕, con lợn): dạng chữ cổ nhất vẽ con lợn dưới mái nhà. Nguồn gốc còn tranh cãi; có thuyết cho là chuồng lợn, có thuyết coi 豕 chỉ để gợi âm. Để dễ nhớ: dưới mái có nuôi lợn là nhà có của ăn, đủ thành gia đình. Nghĩa: nhà, gia đình (家長 - phụ huynh, 家教 - gia sư).
     - *Mẹo nhớ:* Mái nhà (宀) có con lợn (豕) = Gia (家) — nhà.
   - **長** (zhǎng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
   - **日** (rì) — Hình vẽ mặt trời: vòng tròn có nét giữa:
     - Chữ 日 là hình vẽ mặt trời: một vòng tròn (nay viết vuông) với một nét ở giữa. Nghĩa là mặt trời, rồi ngày (日常 – thường ngày). 日 còn là tên gọi tắt của Nhật Bản (日本).
     - *Mẹo nhớ:* Vòng tròn (囗) có nét giữa (一) = Nhật (日) — mặt trời, ngày.
@@ -1677,8 +1677,8 @@
     - Bên trái là bộ Xa (車 – cỗ xe), bên phải là chữ Giao (交 – giao nhau), đọc *jiāo* gần giống *jiào* nên gợi âm. Nghĩa xưa là thanh gỗ ngang trên thành xe; nghĩa “so sánh, so tài” là nghĩa có về sau. Để dễ nhớ, hãy hình dung hai cỗ xe chạy giao nhau để so xem bên nào hơn (一較長短 – so tài cao thấp).
     - *Mẹo nhớ:* Hai xe (車) giao nhau (交) so tài = Giảo (較) — so, so sánh.
   - **長** (cháng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
   - **短** (duǎn) — 矢 (Thỉ – mũi tên) + 豆 (Đậu – bát cao chân):
     - Bên trái là bộ Thỉ (矢 – mũi tên), bên phải là chữ Đậu (豆 – bát cao chân), chỉ giữ âm (*dòu*, nay đọc *duǎn*). Xưa đo dài ngắn thì lấy cây tên làm chuẩn; vật nào không dài bằng cây tên là ngắn. Để dễ nhớ: cây tên đặt cạnh cái bát thấp lùn. Vì thế 短 là ngắn (短褲 – quần đùi); 縮短 = rút ngắn.
     - *Mẹo nhớ:* Lấy mũi tên (矢) đo, chỉ cao bằng cái bát (豆) = Đoản (短) — ngắn.

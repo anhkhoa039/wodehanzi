@@ -534,8 +534,8 @@
     - Trên là bộ Trúc (⺮, cây tre) cho nghĩa; dưới là chữ Do (由, *yóu*) ở đây chỉ để ghi âm. Ống tre khoét lỗ (xưa ghi là bảy lỗ) để thổi → cây sáo. 笛子 = cây sáo; 子 chỉ là đuôi thêm vào để thành danh từ.
     - *Mẹo nhớ:* Ống tre (⺮) khoét lỗ, đọc như 由 = Địch (笛) — cây sáo.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 笛子的聲音很好聽。
   - **Phiên âm:** Dízi de shēngyīn hěn hǎotīng.

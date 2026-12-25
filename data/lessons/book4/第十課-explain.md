@@ -240,8 +240,8 @@
     - Nét ngang dưới cùng (一) là mặt đất, phần trên là một vật từ trên cao lao xuống. Sách xưa bảo đó là con chim sà xuống đất, chữ cổ lại vẽ mũi tên cắm xuống; cách nào cũng là “chạm tới nơi”. Từ đó 至 nghĩa là đến, tới, tới mức: 不至於 là chưa đến mức, 甚至 là thậm chí.
     - *Mẹo nhớ:* Mũi tên cắm chạm đất (一) = Chí (至) — đến, tới mức.
   - **於** (yú) — Hình con quạ (cách viết khác của 烏):
-    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.
-    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại.
+    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.
+    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại.
 - **Ví dụ:**
   - **Hán tự:** 他忙得甚至於忘了吃飯。
   - **Phiên âm:** Tā máng de shènzhìyú wàngle chīfàn.
@@ -783,8 +783,8 @@
     - Bên trái là bộ Hòa (禾 - cây lúa chín), bên phải là bộ Đao (刂 - con dao). Dao sắc cắt lúa nhanh gọn, mùa gặt được nhiều → sắc bén, thuận lợi, có lợi (便利性 - tính tiện lợi).
     - *Mẹo nhớ:* Dao sắc (刂) cắt lúa chín (禾) = Lợi (利) — sắc, có lợi.
   - **於** (yú) — Hình con quạ (cách viết khác của 烏):
-    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.
-    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại.
+    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.
+    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại.
 - **Ví dụ:**
   - **Hán tự:** 早睡早起利於健康。
   - **Phiên âm:** Zǎo shuì zǎo qǐ lìyú jiànkāng.
@@ -1269,8 +1269,8 @@
     - Trên là bộ Vũ (雨 – mưa), dưới là chữ Thân (申), vốn là hình tia chớp xé ngang trời. Trong cơn mưa giông, tia chớp giáng xuống mang theo sức mạnh lớn — đó là sấm chớp, rồi thành điện. Ngày nay thứ gì chạy bằng điện cũng có 電: 電腦 (máy tính), 電影院 (rạp chiếu phim).
     - *Mẹo nhớ:* Mưa (雨) có tia chớp (申) giáng xuống = Điện (電) — điện, chớp.
   - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
   - **郵** (yóu) — 垂 (Thùy – biên giới) + 阝 (bộ Ấp – vùng đất) · giản thể 邮:
     - Bên trái là chữ Thùy (垂 – rủ xuống; ở đây chỉ vùng biên), bên phải là bộ Ấp (阝 – vùng đất, làng). Nghĩa gốc là nhà trạm ở vùng biên, nơi người đưa thư dừng lại chuyển tin. Từ đó 郵 là bưu, việc gửi thư từ: 郵件 là thư gửi đi, 電子郵件 là thư điện tử.
     - *Mẹo nhớ:* Nhà trạm ở vùng biên (垂) của làng (阝) chuyển thư = Bưu (郵) — thư từ, bưu điện.
@@ -1329,8 +1329,8 @@
     - Phía trên là chữ Chuyên (叀 – hình con suốt để quay sợi), vừa cho nghĩa vừa gợi âm; phía dưới là chữ Thốn (寸 – bàn tay). Bàn tay xoay con suốt cứ quay đều một chiều, không lệch đi đâu → chuyên một việc, tập trung. Giỏi riêng một việc thì gọi là 專長 (sở trường).
     - *Mẹo nhớ:* Tay (寸) xoay con suốt (叀) một chiều = Chuyên (專) — chuyên một việc.
   - **長** (cháng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
 - **Ví dụ:**
   - **Hán tự:** 你的專長是什麼？
   - **Phiên âm:** Nǐ de zhuāncháng shì shénme?
@@ -1452,8 +1452,8 @@
 - **Tổng quan:** Đứa trẻ quấn tã (子) và người con gái ngồi quỳ (女) — 子女: con cái.
 - **Phân tích chữ Hán:**
   - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
   - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
     - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
     - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
@@ -1764,8 +1764,8 @@
 - **Tổng quan:** Người (亻) kia, không phải mình — 他: khác.
 - **Phân tích chữ Hán:**
   - **他** (tā) — 亻 (bộ Nhân – người) + 也 (Dã):
-    - Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
-    - *Mẹo nhớ:* Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”.
+    - Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa gốc là “người khác, cái khác” (其他 – cái khác), rồi thành “anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
+    - *Mẹo nhớ:* Người (亻) kia, không phải mình = Tha (他) — khác; anh ấy.
 - **Ví dụ:**
   - **Hán tự:** 請寄履歷表及其他資料。
   - **Phiên âm:** Qǐng jì lǚlìbiǎo jí qítā zīliào.

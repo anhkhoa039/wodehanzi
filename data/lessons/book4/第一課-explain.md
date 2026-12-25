@@ -381,8 +381,8 @@
     - Bên trái là bộ Nhục (月 – thịt, bộ phận cơ thể), bên phải là chữ Chiêm (詹 – nói nhiều), đọc *zhān*, gợi âm *dǎn*. Nghĩa gốc là túi mật nằm liền với gan; người xưa tin lòng can đảm nằm ở mật. 詹 ở đây chỉ để ghi âm; để dễ nhớ, hãy hình dung mật to thì dám lên tiếng. Vì thế 膽子 là lá gan, còn 大膽 là to gan, táo bạo.
     - *Mẹo nhớ:* Mật (月) to thì dám lên tiếng (詹) = Đảm (膽) — túi mật, can đảm.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 他膽子很小，不敢一個人走夜路。
   - **Phiên âm:** Tā dǎnzi hěn xiǎo, bù gǎn yí ge rén zǒu yèlù.
@@ -618,8 +618,8 @@
     - Nét ngang dưới cùng (一) là mặt đất, phần trên là một vật từ trên cao lao xuống. Sách xưa bảo đó là con chim sà xuống đất, chữ cổ lại vẽ mũi tên cắm xuống; cách nào cũng là “chạm tới nơi”. Từ đó 至 nghĩa là đến, tới, tới mức: 不至於 là chưa đến mức, 甚至 là thậm chí.
     - *Mẹo nhớ:* Mũi tên cắm chạm đất (一) = Chí (至) — đến, tới mức.
   - **於** (yú) — Hình con quạ (cách viết khác của 烏):
-    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.
-    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại.
+    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.
+    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại.
 - **Ví dụ:**
   - **Hán tự:** 他很忙，但不至於沒時間吃飯。
   - **Phiên âm:** Tā hěn máng, dàn búzhìyú méi shíjiān chīfàn.

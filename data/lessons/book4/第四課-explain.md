@@ -465,8 +465,8 @@
     - Bên trái là bộ Kim (金 - kim loại), bên phải là chữ Cánh (竟 - trọn, hết), đọc *jìng* giống hệt cả chữ. Gương thời xưa làm bằng đồng mài bóng để soi bóng hình → cái gương (鏡子), rồi mở rộng sang kính đeo mắt (眼鏡). 竟 chủ yếu để ghi âm; để dễ nhớ: tấm kim loại soi trọn dáng người.
     - *Mẹo nhớ:* Kim loại (金) soi trọn (竟) bóng người = Kính (鏡) — cái gương.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 她每天出門前都照鏡子。
   - **Phiên âm:** Tā měitiān chūmén qián dōu zhào jìngzi.
@@ -993,8 +993,8 @@
     - Phía dưới là bộ Mãnh (皿 – đồ đựng) cho nghĩa, phía trên là chữ Phân (分 – chia, *fēn*) gợi âm, đọc gần giống *pén*. Một đồ đựng miệng rộng chính là cái chậu, cái bồn. Để dễ nhớ, hãy hình dung miệng chậu loe rộng như bị chia (分) toác ra hai bên. Ta gặp chữ này trong 盆子 (cái chậu) và 聚寶盆 (chậu tụ bảo – chậu gom của báu).
     - *Mẹo nhớ:* Đồ đựng (皿) miệng loe rộng, đọc như Phân (分) = Bồn (盆) — cái chậu.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 媽媽用盆子洗菜。
   - **Phiên âm:** Māma yòng pénzi xǐ cài.

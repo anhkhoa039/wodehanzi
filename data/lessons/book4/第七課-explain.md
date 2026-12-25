@@ -60,8 +60,8 @@
     - Trên là chữ Sĩ (士 – kẻ sĩ, người có học), dưới là bộ Khẩu (口 – miệng, lời nói). Nghĩa gốc là tốt lành. Ở chữ khắc cổ nhất, phần trên không phải 士 mà là hình một vật đặt trên vật chứa, cách giải chưa thống nhất; để dễ nhớ, hãy hình dung lời nói (口) của kẻ sĩ (士) là lời hay → tốt lành, may mắn (吉祥 – cát tường). Trong 邱吉爾 (Churchill), 吉 chỉ được chọn vì âm.
     - *Mẹo nhớ:* Kẻ sĩ (士) nói lời (口) hay = Cát (吉) — tốt lành.
   - **他** (tā) — 亻 (bộ Nhân – người) + 也 (Dã):
-    - Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa thường gặp là “người khác, anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
-    - *Mẹo nhớ:* Người (亻) kia, không phải mình = Tha (他) — anh ấy; ở đây ghi âm “-tar”.
+    - Bên trái là bộ Nhân (亻 – người), bên phải trông như chữ Dã (也) nhưng vốn là chữ 它 (*tā*) viết biến đi, nên giữ âm *tā*. Nghĩa gốc là “người khác, cái khác” (其他 – cái khác), rồi thành “anh ấy”; trong 吉他, chữ này được chọn chỉ vì âm *tā*, ghép với 吉 để phiên âm tiếng Anh “guitar”.
+    - *Mẹo nhớ:* Người (亻) kia, không phải mình = Tha (他) — khác; anh ấy.
 - **Ví dụ:**
   - **Hán tự:** 我想學吉他。
   - **Phiên âm:** Wǒ xiǎng xué jítā.
@@ -111,8 +111,8 @@
     - Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.
     - *Mẹo nhớ:* Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học.
   - **長** (zhǎng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
 - **Ví dụ:**
   - **Hán tự:** 學長教我怎麼選課。
   - **Phiên âm:** Xuézhǎng jiāo wǒ zěnme xuǎn kè.
@@ -423,8 +423,8 @@
     - Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).
     - *Mẹo nhớ:* Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 今天的天氣一下子冷，一下子熱。
   - **Phiên âm:** Jīntiān de tiānqì yíxiàzi lěng, yíxiàzi rè.
@@ -510,8 +510,8 @@
     - Bên phải là bộ Lực (力 – sức), cho nghĩa; bên trái là chữ Thả (且), ở đây dùng để gợi âm. Góp thêm sức (力) cho người khác → giúp, trợ giúp (有助於 – có ích cho). Giúp quá đà thành tiếp tay cho điều xấu (助長).
     - *Mẹo nhớ:* Góp thêm sức (力) cho người = Trợ (助) — giúp.
   - **於** (yú) — Hình con quạ (cách viết khác của 烏):
-    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.
-    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại.
+    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.
+    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại.
 - **Ví dụ:**
   - **Hán tự:** 多運動有助於身體健康。
   - **Phiên âm:** Duō yùndòng yǒuzhùyú shēntǐ jiànkāng.
@@ -600,8 +600,8 @@
 - **Tổng quan:** Con quạ (烏) đậu ở đó và mặt trời (日) ngay chính giữa — 於是: thế là, do đó.
 - **Phân tích chữ Hán:**
   - **於** (yú) — Hình con quạ (cách viết khác của 烏):
-    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức.
-    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Vu (於) — ở, tại.
+    - Chữ này vốn là một cách viết khác của 烏 (Ô – con quạ): bên trái là thân, bên phải là đôi cánh xòe. Từ rất sớm nó được mượn âm để làm chữ “ở, tại, đối với”, giống như 于. Trong 不至於, 於 đi sau 至 thành “đến mức”, nên 不至於 là chưa đến mức; trong 利於, 有助於, 於 là “cho, đối với”.
+    - *Mẹo nhớ:* Con quạ (烏) đậu ở đâu thì “ở tại” đó = Ư (於) — ở, tại.
   - **是** (shì) — 日 (Nhật – mặt trời) + 正 (Chính – ngay thẳng, viết biến dạng):
     - Phía trên là chữ Nhật (日 – mặt trời), phía dưới là chữ Chính (正 – ngay thẳng) viết biến dạng, trông như chữ Sơ (疋) nhưng thật ra là 正. Nghĩa xưa là thẳng, đúng: ngay thẳng như mặt trời giữa trưa. Từ “đúng vậy” mà thành chữ “là”: luôn là thế (總是), thế là (於是).
     - *Mẹo nhớ:* Ngay thẳng (正) dưới mặt trời (日) = Thị (是) — đúng, là.
@@ -696,8 +696,8 @@
     - Trên là chữ Tập (亼 – gom lại), dưới là chữ Tằng (曾 – chồng thêm) viết gọn. Gom lại rồi chồng thêm → nhiều thứ, nhiều người tụ về một chỗ → hội họp, cuộc họp (開會), buổi đông người đến nghe (音樂會). Một cách giải hiện đại khác lại thấy ở đây hình cái nắp đậy khít lên nồi chõ.
     - *Mẹo nhớ:* Gom lại (亼) và chồng thêm (曾) = Hội (會) — tụ họp.
   - **長** (zhǎng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
 - **Ví dụ:**
   - **Hán tự:** 他是學生會的會長。
   - **Phiên âm:** Tā shì xuéshēnghuì de huìzhǎng.

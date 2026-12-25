@@ -1566,8 +1566,8 @@
     - Bên trái là bộ Bối (貝 – vỏ sò, tiền của), bên phải là chữ Phản (反 – lật lại), đọc gần giống *fàn* nên mượn âm. Mua rẻ rồi lật tay bán đắt → buôn bán, buôn đi bán lại. Từ đó có kẻ buôn (販子) và vận chuyển hàng buôn lậu (販運).
     - *Mẹo nhớ:* Tiền (貝) lật qua lật lại (反) = Phiến (販) — buôn.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 人口販子騙了很多難民。
   - **Phiên âm:** Rénkǒu fànzi piànle hěn duō nànmín.
@@ -1584,8 +1584,8 @@
     - Bên phải là bộ Lực (力 – sức), cho nghĩa; bên trái là chữ Thả (且), ở đây dùng để gợi âm. Góp thêm sức (力) cho người khác → giúp, trợ giúp (有助於 – có ích cho). Giúp quá đà thành tiếp tay cho điều xấu (助長).
     - *Mẹo nhớ:* Góp thêm sức (力) cho người = Trợ (助) — giúp.
   - **長** (zhǎng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
-    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, 很長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
-    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trưởng (長) — lớn, người đứng đầu.
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
 - **Ví dụ:**
   - **Hán tự:** 這樣做會助長壞習慣。
   - **Phiên âm:** Zhèyàng zuò huì zhùzhǎng huài xíguàn.

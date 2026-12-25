@@ -1278,8 +1278,8 @@
     - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Quỹ (匱 – cái rương), vừa gợi âm *guì* vừa cho nghĩa. Rương, hòm làm bằng gỗ để cất đồ → cái tủ: 櫃子.
     - *Mẹo nhớ:* Rương (匱) đóng bằng gỗ (木) = Quỹ (櫃) — cái tủ.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 衣服都放在櫃子裡。
   - **Phiên âm:** Yīfu dōu fàng zài guìzi lǐ.
@@ -1386,8 +1386,8 @@
     - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Chủ (主 – chính, chủ), đọc gần giống *zhù* nên mượn âm. Cây gỗ dựng đứng chống đỡ cả mái nhà → cây cột. Để dễ nhớ: cây gỗ “chủ chốt” của ngôi nhà.
     - *Mẹo nhớ:* Cây gỗ (木) chủ chốt (主) đỡ mái = Trụ (柱) — cây cột.
   - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
-    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Ở đây 子 đọc nhẹ *zi* và đứng cuối từ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
-    - *Mẹo nhớ:* Đứa trẻ quấn tã đứng cuối từ = Tử (子) — đuôi tạo danh từ.
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
 - **Ví dụ:**
   - **Hán tự:** 這棟大樓的柱子很堅固。
   - **Phiên âm:** Zhè dòng dàlóu de zhùzi hěn jiāngù.
