@@ -30,7 +30,7 @@ python3 scripts/etymology/shuowen-check.py <lesson> [--table out.md]  # verify �
 
 ## Architecture
 
-**No modules, load order matters.** `index.html` is the whole SPA and loads plain scripts in this order: `js/data.js` → `js/mindmaps.js` → `js/app.js` → `js/mindmap.js` → `js/ai-import.js`. They communicate through globals (`LESSON_DATA`, `window.LESSON_MINDMAPS`). Styles are `css/style.css` (design system, light/dark themes) overridden by `css/refresh.css`.
+**No modules, load order matters.** `index.html` is the whole SPA and loads plain scripts in this order: `js/data.js` → `js/mindmaps.js` → `js/srs.js` → `js/app.js` → `js/mindmap.js` → `js/ai-import.js`. They communicate through globals (`LESSON_DATA`, `window.LESSON_MINDMAPS`, `window.SRS`). Styles are `css/style.css` (design system, light/dark themes) overridden by `css/refresh.css`.
 
 **`js/data.js` is the database.** It is exactly `const LESSON_DATA = ` + `JSON.stringify(data, null, 2)` + `;\n` (~52k lines, ~1.9k entries). Do not hand-edit it with ad-hoc formatting: scripts parse it as JSON between the first `[` and last `]` and re-serialize it, and `verify-lesson.js` diffs it against git to ensure only the target lesson changed. Prefer the `scripts/etymology/lesson-data.js` helpers (`loadData`/`saveData`). Entry shape:
 
@@ -62,6 +62,8 @@ Adding a new lesson also requires an `<option value="4_5">` in the `#lesson-sele
 **`data/lessons/**/*-explain.md`** are generated exports of `data.js` (via `export-md.js`) — regenerate rather than edit. `*-生詞.md` files are source vocabulary lists.
 
 **Local server (`server.js`)** serves the repo statically and exposes `POST /api/append-lesson`, `POST /api/append-word`, `GET /api/check-ids`; it appends JSON before the final `];` in `data.js`. On GitHub Pages these writes are unavailable, so `ai-import.js` falls back to copy/download, and user-added words persist in `localStorage` (`tocfl_custom_words`, alongside `tocfl_mastered` and `tocfl_theme`).
+
+**Spaced repetition (`js/srs.js`)** is an FSRS-5 scheduler with the 19 published default weights, no DOM; due dates fall on local midnight. Per-word state lives in `localStorage.tocfl_srs` (`{s, d, due, last, reps, lapses}`), with `tocfl_srs_settings` (new words per day) and `tocfl_srs_daily` (today's counts). The "Ôn tập" tab calls `SRS.review(id, grade, now, {countNew: true})` (counts toward the daily new-word limit); Flashcard know/don't-know and Quiz answers call `SRS.practice(id, grade)`, which only records new, due or failed cards so extra practice cannot stretch intervals. `importAll` validates the file and keeps the previous progress in `tocfl_srs_backup`. The character hub (click a glyph in the word modal) and quiz distractors share one index built in `app.js` from `characters[].structure` (CJK glyph followed by `(` = a component).
 
 ## Workflow conventions
 

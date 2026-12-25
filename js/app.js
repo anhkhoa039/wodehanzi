@@ -269,6 +269,7 @@
     $$(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + view));
 
     if (view === "study") renderStudyGrid();
+    if (view === "review") initReview();
     if (view === "flashcard") initFlashcards();
     if (view === "quiz") initQuiz();
     if (view === "practice") initPractice();
@@ -283,10 +284,12 @@
     updateProgressBar();
 
     if (currentView === "study") renderStudyGrid();
+    if (currentView === "review") initReview();
     if (currentView === "flashcard") initFlashcards();
     if (currentView === "quiz") initQuiz();
     if (currentView === "practice") initPractice();
     if (currentView === "mindmap" && typeof window.initMindmap === 'function') window.initMindmap(lesson);
+    updateReviewBadge();
   }
 
   function setTheme(theme) {
@@ -554,7 +557,7 @@
 
     // Character breakdowns
     html += `<div class="modal-section">
-      <div class="modal-section-title">📐 Phân tích từng chữ</div>`;
+      <div class="modal-section-title">📐 Phân tích từng chữ <span class="modal-section-hint">bấm vào chữ để xem các từ cùng chữ</span></div>`;
 
     item.characters.forEach((c) => {
       const audioBtn = `<button class="char-audio-btn" data-speak="${escapeHtml(c.char)}" title="Phát âm ${c.char}" aria-label="Phát âm ${c.char}">
@@ -564,7 +567,7 @@
         html += `
         <div class="modal-char-block mcb-story">
           <div class="mcb-header">
-            <span class="mcb-char">${c.char}</span>
+            <button class="mcb-char mcb-char-link" data-char="${escapeHtml(c.char)}" title="Xem trang chữ ${escapeHtml(c.char)}: các từ cùng chữ, chữ cùng thành phần">${escapeHtml(c.char)}</button>
             <div class="mcb-meta">
               <span class="mcb-pinyin">${escapeHtml(c.pinyin)}</span>
               <span class="mcb-formula">${escapeHtml(c.structure)}</span>
@@ -581,7 +584,7 @@
       html += `
         <div class="modal-char-block">
           <div class="mcb-header">
-            <span class="mcb-char">${c.char}</span>
+            <button class="mcb-char mcb-char-link" data-char="${escapeHtml(c.char)}" title="Xem trang chữ ${escapeHtml(c.char)}: các từ cùng chữ, chữ cùng thành phần">${escapeHtml(c.char)}</button>
             <div class="mcb-meta">
               <span class="mcb-pinyin">${escapeHtml(c.pinyin)}</span>
               ${st.label ? `<span class="mcb-type">${escapeHtml(st.label)}</span>` : ''}
@@ -706,6 +709,10 @@
       btn.addEventListener("click", () => speakChinese(btn.dataset.speak));
     });
 
+    content.querySelectorAll(".mcb-char-link").forEach(btn => {
+      btn.addEventListener("click", () => openCharView(btn.dataset.char, id));
+    });
+
     if (item.example) {
       const exSpeakBtn = $("#modal-ex-speak-btn");
       if (exSpeakBtn) exSpeakBtn.addEventListener("click", () => speakChinese(item.example.hanzi));
@@ -750,6 +757,143 @@
     }, 300);
   }
 
+  // --- Character hub: one page per character ---
+  // Index every character analysed in LESSON_DATA: the words that contain it, its best
+  // analysis (story style first) and the components named in its structure formula.
+  const COMPONENT_RE = /([\u2E80-\u9FFF\uF900-\uFAFF\u{20000}-\u{3FFFF}])\s*\(/gu;
+  let charIndexCache = null;
+  let charIndexSize = -1;
+
+  function componentsOf(structure, ch) {
+    const out = [];
+    for (const m of String(structure || "").matchAll(COMPONENT_RE)) {
+      if (m[1] !== ch && !out.includes(m[1])) out.push(m[1]);
+    }
+    return out;
+  }
+
+  function getCharIndex() {
+    if (charIndexCache && charIndexSize === LESSON_DATA.length) return charIndexCache;
+    const chars = new Map();
+    for (const e of LESSON_DATA) {
+      for (const c of e.characters || []) {
+        if (!c || !c.char) continue;
+        if (!chars.has(c.char)) chars.set(c.char, { char: c.char, words: [], analyses: [] });
+        const rec = chars.get(c.char);
+        if (!rec.words.includes(e)) rec.words.push(e);
+        if (c.structure || c.story) rec.analyses.push(c);
+      }
+    }
+    const comps = new Map();
+    for (const [ch, rec] of chars) {
+      rec.best = rec.analyses.find(isStoryStyle) || rec.analyses[0] || null;
+      rec.components = rec.best ? componentsOf(rec.best.structure, ch) : [];
+      rec.components.forEach(k => {
+        if (!comps.has(k)) comps.set(k, new Set());
+        comps.get(k).add(ch);
+      });
+    }
+    charIndexCache = { chars, comps };
+    charIndexSize = LESSON_DATA.length;
+    wordCompCache = new WeakMap();
+    return charIndexCache;
+  }
+
+  // Components of every character in a word, for "looks similar" distractors.
+  let wordCompCache = new WeakMap();
+  function wordComponents(item) {
+    if (wordCompCache.has(item)) return wordCompCache.get(item);
+    const idx = getCharIndex();
+    const set = new Set();
+    for (const c of item.characters || []) {
+      const rec = idx.chars.get(c.char);
+      if (rec) rec.components.forEach(k => set.add(k));
+    }
+    wordCompCache.set(item, set);
+    return set;
+  }
+
+  // "Băng (冫) ra lệnh (令) = Lãnh (冷) — lạnh." → { hv: "Lãnh", gloss: "lạnh" }
+  function readingFromMnemonic(mnemonic, ch) {
+    const safe = ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const m = String(mnemonic || "").match(new RegExp("=\\s*([^=]+?)\\s*\\(" + safe + "\\)\\s*—\\s*(.+?)\\.?$"));
+    return m ? { hv: m[1].trim(), gloss: m[2].trim() } : null;
+  }
+
+  function openCharView(ch, fromId) {
+    const idx = getCharIndex();
+    const rec = idx.chars.get(ch);
+    if (!rec) return;
+    const from = LESSON_DATA.find(d => d.id === fromId);
+    const best = rec.best;
+    const reading = best ? readingFromMnemonic(best.mnemonic, ch) : null;
+    const pinyins = [...new Set(rec.words.map(w => (w.characters.find(c => c.char === ch) || {}).pinyin).filter(Boolean))];
+
+    let analysis = "";
+    if (best) {
+      const formula = isStoryStyle(best) ? best.structure : (parseStructure(best.structure).label || "");
+      analysis = `
+        <div class="modal-char-block mcb-story">
+          ${formula ? `<div class="mcb-formula char-hub-formula">${escapeHtml(formula)}</div>` : ""}
+          ${best.story ? `<p class="mcb-story-text">${formatEtymology(best.story)}</p>` : ""}
+          ${!isStoryStyle(best) && !best.story ? `<p class="mcb-story-text">${formatEtymology(parseStructure(best.structure).body)}</p>` : ""}
+          ${best.mnemonic ? `<p class="mcb-tip"><span class="mcb-tip-label">Mẹo nhớ</span>${formatEtymology(best.mnemonic)}</p>` : ""}
+        </div>`;
+    }
+
+    const words = [...rec.words].sort((a, b) => (String(a.lesson) === currentLesson ? -1 : 0) - (String(b.lesson) === currentLesson ? -1 : 0));
+    const wordList = words.map(w => `
+      <button class="char-hub-word" data-id="${escapeHtml(w.id)}">
+        <span class="chw-hanzi">${escapeHtml(w.hanzi)}</span>
+        <span class="chw-py">${escapeHtml(w.pinyin)}</span>
+        <span class="chw-mean">${escapeHtml(w.meaning)}</span>
+        <span class="chw-tag">${escapeHtml(lessonTag(w.lesson))}</span>
+      </button>`).join("");
+
+    const families = rec.components.map(k => {
+      const kin = [...(idx.comps.get(k) || [])].filter(c => c !== ch).slice(0, 30);
+      if (!kin.length) return "";
+      const kRec = idx.chars.get(k);
+      return `
+        <div class="char-hub-family">
+          <div class="chf-head">${kRec ? `<button class="chf-chip chf-comp" data-char="${escapeHtml(k)}">${escapeHtml(k)}</button>` : `<span class="chf-comp">${escapeHtml(k)}</span>`}
+            <span>cùng có thành phần ${escapeHtml(k)}</span></div>
+          <div class="chf-chips">${kin.map(c => `<button class="chf-chip" data-char="${escapeHtml(c)}">${escapeHtml(c)}</button>`).join("")}</div>
+        </div>`;
+    }).join("");
+
+    $("#modal-content").innerHTML = `
+      <div class="char-hub">
+        ${from ? `<button class="char-hub-back" id="char-hub-back">← Quay lại ${escapeHtml(from.hanzi)}</button>` : ""}
+        <div class="char-hub-head">
+          <span class="char-hub-glyph">${escapeHtml(ch)}</span>
+          <div class="char-hub-meta">
+            <div class="char-hub-py">${escapeHtml(pinyins.join(" · "))}</div>
+            ${reading ? `<div class="char-hub-hv">${escapeHtml(reading.hv)} — ${escapeHtml(reading.gloss)}</div>` : ""}
+            <div class="char-hub-count">Có trong ${rec.words.length} từ</div>
+          </div>
+          <button class="char-audio-btn" data-speak="${escapeHtml(ch)}" title="Phát âm ${escapeHtml(ch)}" aria-label="Phát âm ${escapeHtml(ch)}">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+          </button>
+        </div>
+        ${analysis ? `<div class="modal-section"><div class="modal-section-title">📐 Phân tích chữ</div>${analysis}</div>` : ""}
+        <div class="modal-section">
+          <div class="modal-section-title">📚 Các từ có chữ ${escapeHtml(ch)}</div>
+          <div class="char-hub-words">${wordList}</div>
+        </div>
+        ${families ? `<div class="modal-section"><div class="modal-section-title">🧩 Chữ cùng thành phần</div>${families}</div>` : ""}
+      </div>`;
+
+    const content = $("#modal-content");
+    const back = $("#char-hub-back");
+    if (back) back.addEventListener("click", () => openModal(fromId));
+    content.querySelectorAll(".char-hub-word").forEach(b => b.addEventListener("click", () => openModal(b.dataset.id)));
+    content.querySelectorAll(".chf-chip[data-char]").forEach(b => b.addEventListener("click", () => openCharView(b.dataset.char, fromId)));
+    content.querySelectorAll(".char-audio-btn").forEach(b => b.addEventListener("click", () => speakChinese(b.dataset.speak)));
+    const modal = $("#detail-modal");
+    if (modal) modal.scrollTop = 0;
+  }
+
   // --- Manual Word Addition Module ---
   function getCustomWords() {
     try {
@@ -760,6 +904,7 @@
   }
 
   function saveCustomWordLocally(newItem) {
+    charIndexCache = null;
     const list = getCustomWords();
     const existingIndex = list.findIndex(d => d.id === newItem.id);
     if (existingIndex >= 0) {
@@ -779,6 +924,7 @@
   }
 
   function deleteCustomWord(id) {
+    charIndexCache = null;
     const item = LESSON_DATA.find(d => d.id === id);
     const hanzi = item ? item.hanzi : "";
     if (!confirm(`Bạn có chắc chắn muốn xóa từ "${hanzi}" đã thêm khỏi danh sách không?`)) {
@@ -1240,7 +1386,10 @@
       else count = parseInt(countSelect.value) || 10;
     }
 
-    quizItems = shuffle(data).slice(0, Math.min(data.length, count));
+    const wanted = $("#quiz-type-select") ? $("#quiz-type-select").value : "mix";
+    const fitting = wanted === "mix" ? data : data.filter(d => quizTypesFor(d).includes(wanted));
+    const source = fitting.length >= 4 ? fitting : data;
+    quizItems = shuffle(source).slice(0, Math.min(source.length, count));
     quizIndex = 0;
     quizCorrect = 0;
 
@@ -1252,6 +1401,81 @@
     renderQuizQuestion();
   }
 
+  // Tone-mark variants of a pinyin string, used as wrong answers ("qíwàng" → "qīwàng", "qìwáng" …).
+  const TONE_MARKS = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "ūúǔù", "ü": "ǖǘǚǜ" };
+  function pinyinVariants(py, n) {
+    const chars = [...py];
+    const marked = [];
+    chars.forEach((ch, i) => {
+      const low = ch.toLowerCase();
+      for (const [base, tones] of Object.entries(TONE_MARKS)) {
+        const k = tones.indexOf(low);
+        if (k >= 0) marked.push({ i, base, k, upper: ch !== low });
+      }
+    });
+    const out = new Set();
+    for (let guard = 0; marked.length && out.size < n && guard < 80; guard++) {
+      const next = [...chars];
+      const picks = shuffle(marked).slice(0, marked.length > 1 && Math.random() < 0.5 ? 2 : 1);
+      picks.forEach(m => {
+        let k;
+        do { k = Math.floor(Math.random() * 4); } while (k === m.k);
+        const v = TONE_MARKS[m.base][k];
+        next[m.i] = m.upper ? v.toUpperCase() : v;
+      });
+      const v = next.join("");
+      if (v !== py) out.add(v);
+    }
+    return [...out];
+  }
+
+  // Wrong answers that look like the right one: same characters, shared components,
+  // same length; drawn from the current list first, then from the whole dataset.
+  const normMeaning = (m) => String(m || "").toLowerCase().replace(/\([^)]*\)/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const normPinyin = (p) => String(p || "").toLowerCase().replace(/[^\p{L}]+/gu, "");
+  function isAlsoCorrect(item, d) {
+    return d.hanzi === item.hanzi || normMeaning(d.meaning) === normMeaning(item.meaning) || normPinyin(d.pinyin) === normPinyin(item.pinyin);
+  }
+
+  function pickDistractors(item, n, keyFn) {
+    const local = getFilteredData().filter(d => d.id !== item.id && !isAlsoCorrect(item, d));
+    const pool = local.length >= n * 3 ? local
+      : local.concat(LESSON_DATA.filter(d => d.id !== item.id && !local.includes(d) && !isAlsoCorrect(item, d)));
+    const itemChars = new Set([...item.hanzi]);
+    const itemComps = wordComponents(item);
+    const len = [...item.hanzi].length;
+    const scored = pool.map(d => {
+      let s = Math.random() * 2;
+      for (const ch of d.hanzi) if (itemChars.has(ch)) s += 2;
+      for (const k of wordComponents(d)) if (itemComps.has(k)) { s += 1.5; break; }
+      if ([...d.hanzi].length === len) s += 1;
+      if (local.includes(d)) s += 1;
+      return { d, s };
+    }).sort((a, b) => b.s - a.s);
+    const seen = new Set([keyFn(item)]);
+    const out = [];
+    for (const { d } of scored.slice(0, 40)) {
+      const k = keyFn(d);
+      if (!k || seen.has(k)) continue;
+      seen.add(k);
+      out.push(d);
+      if (out.length === n) break;
+    }
+    return out;
+  }
+
+  function canCloze(item) {
+    return !!(item.example && item.example.hanzi && !/[.…\-]/.test(item.hanzi) && item.example.hanzi.includes(item.hanzi));
+  }
+
+  function quizTypesFor(item) {
+    const types = ["hanzi-to-meaning", "meaning-to-hanzi"];
+    if ('speechSynthesis' in window) types.push("listen");
+    if (pinyinVariants(item.pinyin, 3).length === 3) types.push("pinyin");
+    if (canCloze(item)) types.push("cloze");
+    return types;
+  }
+
   function renderQuizQuestion() {
     if (quizIndex >= quizItems.length) {
       showQuizComplete();
@@ -1259,49 +1483,59 @@
     }
 
     const item = quizItems[quizIndex];
-    const allData = getFilteredData();
+    const wanted = $("#quiz-type-select") ? $("#quiz-type-select").value : "mix";
+    const types = quizTypesFor(item);
+    const qType = wanted === "mix" ? types[Math.floor(Math.random() * types.length)]
+      : (types.includes(wanted) ? wanted : "hanzi-to-meaning");
 
-    // Generate question type randomly
-    const qType = Math.random() < 0.5 ? "hanzi-to-meaning" : "meaning-to-hanzi";
-
+    const hanziOpt = (text) => `<span class="quiz-opt-hanzi">${escapeHtml(text)}</span>`;
     let questionHtml = "";
-    let correctAnswer = "";
     let options = [];
 
     if (qType === "hanzi-to-meaning") {
-      questionHtml = `<span class="q-hanzi">${item.hanzi}</span>Chữ trên có nghĩa là gì?`;
-      correctAnswer = `${item.hanViet} — ${item.meaning}`;
-
-      // Get 3 wrong options
-      const wrongItems = shuffle(allData.filter(d => d.id !== item.id)).slice(0, 3);
-      options = shuffle([
-        { text: correctAnswer, correct: true },
-        ...wrongItems.map(w => ({ text: `${w.hanViet} — ${w.meaning}`, correct: false }))
-      ]);
+      questionHtml = `<span class="q-hanzi">${escapeHtml(item.hanzi)}</span>Từ trên có nghĩa là gì?`;
+      const label = d => `${d.hanViet} — ${d.meaning}`;
+      options = [{ html: escapeHtml(label(item)), correct: true },
+        ...pickDistractors(item, 3, d => d.meaning).map(d => ({ html: escapeHtml(label(d)), correct: false }))];
+    } else if (qType === "meaning-to-hanzi") {
+      questionHtml = `Nghĩa: <strong>"${escapeHtml(item.hanViet)} — ${escapeHtml(item.meaning)}"</strong><br>Từ nào dưới đây là đúng?`;
+      options = [{ html: hanziOpt(item.hanzi), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
+    } else if (qType === "listen") {
+      questionHtml = `<button class="q-listen-btn" id="q-listen-btn" aria-label="Nghe lại">🔊 Nghe lại</button>Nghe và chọn từ bạn vừa nghe`;
+      options = [{ html: hanziOpt(item.hanzi), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
+    } else if (qType === "pinyin") {
+      questionHtml = `<span class="q-hanzi">${escapeHtml(item.hanzi)}</span>Chọn cách đọc đúng (chú ý thanh điệu)`;
+      options = [{ html: `<span class="quiz-opt-py">${escapeHtml(item.pinyin)}</span>`, correct: true },
+        ...pinyinVariants(item.pinyin, 3).map(v => ({ html: `<span class="quiz-opt-py">${escapeHtml(v)}</span>`, correct: false }))];
     } else {
-      questionHtml = `Nghĩa: <strong>"${item.hanViet} — ${item.meaning}"</strong><br>Chữ Hán nào dưới đây là đúng?`;
-      correctAnswer = item.hanzi;
-
-      const wrongItems = shuffle(allData.filter(d => d.id !== item.id)).slice(0, 3);
-      options = shuffle([
-        { text: item.hanzi, correct: true },
-        ...wrongItems.map(w => ({ text: w.hanzi, correct: false }))
-      ]);
+      const ex = item.example;
+      const blank = `<span class="q-blank">${"＿".repeat([...item.hanzi].length)}</span>`;
+      const sentence = ex.hanzi.split(item.hanzi).map(escapeHtml).join(blank);
+      questionHtml = `<span class="q-sentence">${sentence}</span><span class="q-sentence-vi">${escapeHtml(ex.meaning)}</span>Chọn từ điền vào chỗ trống`;
+      options = [{ html: hanziOpt(item.hanzi), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
     }
 
     $("#quiz-question").innerHTML = questionHtml;
     const optContainer = $("#quiz-options");
-    optContainer.innerHTML = options.map((o, i) => `
-      <button class="quiz-option" data-correct="${o.correct}" data-index="${i}">
-        ${qType === "meaning-to-hanzi" ? `<span style="font-family:var(--font-hanzi);font-size:24px;font-weight:700;">${o.text}</span>` : o.text}
-      </button>
+    optContainer.innerHTML = shuffle(options).map((o, i) => `
+      <button class="quiz-option" data-correct="${o.correct}" data-index="${i}">${o.html}</button>
     `).join("");
 
-    // Attach handlers
     optContainer.querySelectorAll(".quiz-option").forEach(btn => {
       btn.addEventListener("click", handleQuizAnswer);
     });
 
+    const listenBtn = $("#q-listen-btn");
+    if (listenBtn) {
+      listenBtn.addEventListener("click", () => speakChinese(item.hanzi));
+      speakChinese(item.hanzi);
+    }
+
+    const feedback = $("#quiz-feedback");
+    if (feedback) { feedback.hidden = true; feedback.innerHTML = ""; }
     $("#quiz-next-btn").style.display = "none";
   }
 
@@ -1309,6 +1543,7 @@
     const btn = e.currentTarget;
     const correct = btn.dataset.correct === "true";
     const allBtns = $$(".quiz-option");
+    const item = quizItems[quizIndex];
 
     // Disable all buttons
     allBtns.forEach(b => {
@@ -1324,6 +1559,18 @@
       $("#quiz-correct").textContent = quizCorrect;
     } else {
       btn.classList.add("wrong");
+    }
+
+    // Every answer also counts as a review in the spaced-repetition schedule.
+    if (item && window.SRS) { SRS.practice(item.id, correct ? 3 : 1); updateReviewBadge(); }
+
+    const feedback = $("#quiz-feedback");
+    if (feedback && item) {
+      feedback.innerHTML = `<button class="qf-word" data-id="${escapeHtml(item.id)}" title="Xem chi tiết">${escapeHtml(item.hanzi)}</button>
+        <span class="qf-py">${escapeHtml(item.pinyin)}</span>
+        <span class="qf-mean">${escapeHtml(item.hanViet)} — ${escapeHtml(item.meaning)}</span>`;
+      feedback.hidden = false;
+      feedback.querySelector(".qf-word").addEventListener("click", () => openModal(item.id));
     }
 
     $("#quiz-next-btn").style.display = "block";
@@ -1344,6 +1591,141 @@
   }
 
   
+  // --- Review (spaced repetition) ---
+  // The review queue covers the selected lesson ("Tất cả bài" = everything): cards that are
+  // due, oldest first, then new cards up to the daily limit, in lesson order.
+  let rvQueue = [];
+  let rvShown = false;
+
+  function reviewScope() {
+    return currentLesson === "all" ? LESSON_DATA : LESSON_DATA.filter(d => String(d.lesson) === currentLesson);
+  }
+
+  function reviewCounts(now = Date.now()) {
+    const scope = reviewScope();
+    const due = scope.filter(d => SRS.isDue(d.id, now));
+    const newLeft = Math.max(0, SRS.settings().newPerDay - SRS.today(now).newCount);
+    const fresh = scope.filter(d => SRS.isNew(d.id)).slice(0, newLeft);
+    return { due, fresh };
+  }
+
+  function updateReviewBadge() {
+    const badge = $("#nav-review-badge");
+    if (!badge || !window.SRS) return;
+    const { due, fresh } = reviewCounts();
+    const n = due.length + fresh.length;
+    badge.textContent = n > 99 ? "99+" : String(n);
+    badge.hidden = n === 0;
+  }
+
+  function initReview() {
+    if (!window.SRS) return;
+    const now = Date.now();
+    const { due, fresh } = reviewCounts(now);
+    due.sort((a, b) => SRS.get(a.id).due - SRS.get(b.id).due);
+    rvQueue = [...due, ...fresh];
+    const sel = $("#rv-new-per-day");
+    if (sel) sel.value = String(SRS.settings().newPerDay);
+    const opt = $("#lesson-select") && $("#lesson-select").selectedOptions[0];
+    const lessonName = currentLesson === "all" ? "tất cả các bài" : (opt ? opt.textContent : lessonTag(currentLesson));
+    $("#rv-scope").textContent = `Phạm vi: ${lessonName}`;
+    renderReviewCard();
+  }
+
+  function renderReviewStats() {
+    const { due, fresh } = reviewCounts();
+    $("#rv-due-count").textContent = due.length;
+    $("#rv-new-count").textContent = fresh.length;
+    $("#rv-done-count").textContent = SRS.today().reviewCount;
+    updateReviewBadge();
+  }
+
+  function renderReviewCard() {
+    renderReviewStats();
+    const item = rvQueue[0];
+    const card = $("#review-card");
+    const empty = $("#review-empty");
+    if (!item) {
+      card.hidden = true;
+      empty.hidden = false;
+      const scope = reviewScope();
+      const learned = scope.filter(d => !SRS.isNew(d.id)).length;
+      $("#rv-empty-text").textContent = `Đã học ${learned}/${scope.length} từ của phạm vi này. Quay lại sau để ôn những từ đến hạn, hoặc tăng số từ mới mỗi ngày.`;
+      return;
+    }
+    card.hidden = false;
+    empty.hidden = true;
+    rvShown = false;
+    const isNew = SRS.isNew(item.id);
+    const tag = $("#rv-card-tag");
+    tag.textContent = isNew ? "Từ mới" : "Ôn lại";
+    tag.className = "rv-card-tag " + (isNew ? "is-new" : "is-due");
+    $("#rv-hanzi").textContent = item.hanzi;
+    $("#rv-answer").hidden = true;
+    $("#rv-grades").hidden = true;
+    $("#rv-show-btn").hidden = false;
+  }
+
+  function showReviewAnswer() {
+    const item = rvQueue[0];
+    if (!item || rvShown) return;
+    rvShown = true;
+    const ex = item.example;
+    $("#rv-answer").innerHTML = `
+      <div class="rv-py">${escapeHtml(item.pinyin)}</div>
+      <div class="rv-meaning">${escapeHtml(item.hanViet)} — ${escapeHtml(item.meaning)}</div>
+      ${item.summary ? `<div class="rv-summary">${escapeHtml(item.summary)}</div>` : ""}
+      ${ex ? `<div class="rv-example"><div class="rv-ex-hanzi">${escapeHtml(ex.hanzi)}</div><div class="rv-ex-py">${escapeHtml(ex.pinyin)}</div><div class="rv-ex-vi">${escapeHtml(ex.meaning)}</div></div>` : ""}
+      <button class="rv-detail-btn" id="rv-detail-btn">Xem phân tích từng chữ →</button>`;
+    $("#rv-detail-btn").addEventListener("click", () => openModal(item.id));
+    const labels = SRS.preview(item.id);
+    $$("#rv-grades .rv-grade").forEach((b, i) => { b.querySelector("span").textContent = labels[i]; });
+    $("#rv-answer").hidden = false;
+    $("#rv-grades").hidden = false;
+    $("#rv-show-btn").hidden = true;
+    speakChinese(item.hanzi);
+  }
+
+  function gradeReview(g) {
+    const item = rvQueue[0];
+    if (!item || !rvShown) return;
+    SRS.review(item.id, g, Date.now(), { countNew: true });
+    rvQueue.shift();
+    if (g === 1) rvQueue.push(item); // gặp lại ở cuối lượt này
+    renderReviewCard();
+  }
+
+  function exportProgress() {
+    const blob = new Blob([JSON.stringify(SRS.exportAll(), null, 2)], { type: "application/json" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = `tocfl-tien-do-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    showToast("Đã tải file sao lưu tiến độ");
+  }
+
+  function importProgress(file) {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result);
+        const n = SRS.validateImport(data);
+        if (!confirm(`Thay tiến độ hiện tại bằng file này (${n} từ)? Bản hiện tại sẽ được giữ lại một bản sao lưu trong trình duyệt.`)) return;
+        SRS.importAll(data);
+        masteredIds = JSON.parse(localStorage.getItem("tocfl_mastered") || "[]");
+        updateProgressBar();
+        initReview();
+        showToast("Đã khôi phục tiến độ học");
+      } catch (err) {
+        showToast("Không đọc được file: " + err.message);
+      }
+    };
+    reader.readAsText(file);
+  }
+
   // --- Practice (Matching Game) ---
   function initPractice() {
     const data = getFilteredData();
@@ -1558,12 +1940,14 @@
       if (fcIndex < fcItems.length - 1) { fcIndex++; renderFlashcard(); }
     });
     $("#fc-know").addEventListener("click", () => {
+      if (fcItems[fcIndex] && window.SRS) { SRS.practice(fcItems[fcIndex].id, 3); updateReviewBadge(); }
       fcKnown++;
       $("#score-known").textContent = fcKnown;
       if (fcIndex < fcItems.length - 1) { fcIndex++; renderFlashcard(); }
       else showToast('Đã xem hết các thẻ flashcard!');
     });
     $("#fc-dunno").addEventListener("click", () => {
+      if (fcItems[fcIndex] && window.SRS) { SRS.practice(fcItems[fcIndex].id, 1); updateReviewBadge(); }
       fcUnknown++;
       $("#score-unknown").textContent = fcUnknown;
       // Push to end for review later
@@ -1603,6 +1987,26 @@
     if (quizCountSelect) {
       quizCountSelect.addEventListener("change", initQuiz);
     }
+    const quizTypeSelect = $("#quiz-type-select");
+    if (quizTypeSelect) {
+      quizTypeSelect.addEventListener("change", initQuiz);
+    }
+
+    // Review (spaced repetition)
+    $("#rv-show-btn").addEventListener("click", showReviewAnswer);
+    $("#rv-hanzi").addEventListener("click", showReviewAnswer);
+    $$("#rv-grades .rv-grade").forEach(b => b.addEventListener("click", () => gradeReview(Number(b.dataset.grade))));
+    $("#rv-audio").addEventListener("click", () => { if (rvQueue[0]) speakChinese(rvQueue[0].hanzi); });
+    $("#rv-new-per-day").addEventListener("change", (e) => {
+      SRS.setSettings({ newPerDay: Number(e.target.value) });
+      initReview();
+    });
+    $("#rv-export-btn").addEventListener("click", exportProgress);
+    $("#rv-import-btn").addEventListener("click", () => $("#rv-import-file").click());
+    $("#rv-import-file").addEventListener("change", (e) => {
+      if (e.target.files[0]) importProgress(e.target.files[0]);
+      e.target.value = "";
+    });
 
     // --- Manual Add Word Modal Events ---
     const btnOpenAddWord = $("#btn-open-add-word");
@@ -1733,6 +2137,16 @@
         return;
       }
       
+      // Review shortcuts: Space shows the answer, 1–4 grade it, S speaks
+      const focusTag = document.activeElement ? document.activeElement.tagName : "";
+      if (currentView === "review" && !isInputActive && focusTag !== "SELECT"
+          && !(focusTag === "BUTTON" && (e.key === " " || e.key === "Enter"))) {
+        if (e.key === " " || e.key === "Enter") { e.preventDefault(); showReviewAnswer(); }
+        if (["1", "2", "3", "4"].includes(e.key)) gradeReview(Number(e.key));
+        if (e.key.toLowerCase() === "s" && rvQueue[0]) speakChinese(rvQueue[0].hanzi);
+        return;
+      }
+
       // Flashcard Navigation
       if (currentView === "flashcard" && !isInputActive) {
         if (e.key === " " || e.key === "Enter") { e.preventDefault(); flipCard(); }
@@ -1786,6 +2200,7 @@
 
     renderStudyGrid();
     updateProgressBar();
+    updateReviewBadge();
   }
 
   // Run when DOM ready

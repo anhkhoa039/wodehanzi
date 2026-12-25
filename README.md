@@ -19,13 +19,15 @@ Hỗ trợ chạy hoàn toàn tĩnh (**Static Web / GitHub Pages**) không cần
   - Câu chuyện nguồn gốc tượng hình/hội ý sinh động (Story).
   - Câu khẩu quyết ghi nhớ nhanh (Mnemonic).
   - Âm Hán-Việt chuẩn xác và câu ví dụ ngữ cảnh thực tế kèm Pinyin.
+  - **Trang chữ**: bấm vào một chữ trong phần phân tích để xem mọi từ có chữ đó và các chữ cùng thành phần (ví dụ 地 → 土 → 城, 場…).
 - **🔊 Phát âm chuẩn (Audio TTS)**:
   - Tích hợp công nghệ Web Speech API phát âm tiếng Trung phồn thể (`zh-TW`) tốc độ chuẩn cho người học.
 - **🃏 Các chế độ học tập đa dạng**:
   - 📖 **Học tập (Study Grid)**: Lướt và tra cứu thẻ từ vựng với bộ lọc theo trạng thái (Tất cả / Đã thuộc / Chưa thuộc).
+  - 🔁 **Ôn tập (lặp lại ngắt quãng FSRS)**: Mỗi ngày app đưa ra các từ đến hạn và một số từ mới (chỉnh được); chấm Quên / Khó / Được / Dễ để app hẹn ngày ôn tiếp. Kết quả Flashcard và Kiểm tra cũng được ghi vào lịch. Có nút Xuất / Nhập tiến độ để sao lưu hoặc chuyển máy.
   - 🎴 **Flashcard**: Thẻ lật từ vựng 3D, đánh dấu tiến độ ghi nhớ.
   - 🧩 **Luyện tập ghép cặp (Memory Match)**: Trò chơi tìm cặp từ Hán - Nghĩa tiếng Việt giúp tăng phản xạ.
-  - 📝 **Trắc nghiệm (Quiz)**: Kiểm tra nhận diện mặt chữ và nghĩa với điểm số chi tiết.
+  - 📝 **Trắc nghiệm (Quiz)**: 6 dạng câu hỏi — Chữ → Nghĩa, Nghĩa → Chữ, Nghe → Chữ, Chọn pinyin đúng thanh điệu, Điền từ vào câu ví dụ, hoặc Hỗn hợp. Đáp án nhiễu ưu tiên từ cùng bài, cùng chữ hoặc cùng thành phần nên khó đoán mò.
   - 🗺️ **Sơ đồ (Mindmap)**: Sơ đồ tư duy toả tròn chia từ vựng của bài theo chủ đề; kéo/phóng to (cả chụm hai ngón), bấm nhánh để thu gọn, bấm từ để mở chi tiết. Hiện có cho Book 3 第七課, 第八課, 第九課 và Book 4 第一課 đến 第十二課 — thêm bài mới bằng cách khai báo nhánh trong `js/mindmaps.js`.
 - **🤖 Nhập liệu thông minh bằng Gemini AI**:
   - Nhập danh sách từ thô -> Gemini AI tự động phân tích chiết tự, tạo câu chuyện và câu ví dụ theo đúng format chuẩn.
