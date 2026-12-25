@@ -966,3 +966,14 @@ span.chf-comp { padding: 0 6px; }
     .chw-tag { display: none; }
     .nav-badge { right: 0; top: -2px; }
 }
+
+/* ===== Quiz / matching toggles: auto-next and pinyin ===== */
+.play-toggles { justify-content: center; flex-wrap: wrap; margin: 0 0 16px; }
+.opt-py, .card-py, .q-sentence-py { display: none; }
+.show-pinyin .opt-py { display: block; font-family: var(--font-body); font-size: 13px; font-weight: 500; color: var(--accent-1); margin-top: 2px; }
+.show-pinyin .q-py { margin: -4px 0 10px; font-size: 16px; }
+.show-pinyin .card-py { display: block; font-size: 12px; font-weight: 500; color: var(--accent-1); margin-top: 4px; }
+/* Câu ví dụ: pinyin chỉ hiện sau khi trả lời để không lộ đáp án */
+.show-pinyin .quiz-card.answered .q-sentence-py { display: block; font-size: 14px; color: var(--text-muted); margin: 2px 0 4px; }
+.q-read-btn { display: flex; width: fit-content; margin: 6px auto 12px; }
+.q-blank.filled { color: var(--accent-1); font-weight: 700; border-bottom: 2px solid var(--accent-1); }
