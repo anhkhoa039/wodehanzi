@@ -8,6 +8,23 @@
   let currentLesson = "4_12";
   let searchQuery = "";
   let currentStatusFilter = "all"; // "all" | "unmastered" | "mastered"
+  let currentPart = "all"; // "all" | 1 生詞一 | 2 生詞二 | 3 từ trong bài khóa | 4 từ mở rộng
+  const PART_LABELS = { 1: "生詞一 · Hội thoại", 2: "生詞二 · Bài đọc", 3: "Từ thêm từ bài khóa", 4: "Từ mở rộng" };
+  const PART_HINTS = {
+    1: "Từ vựng phần hội thoại trong sách",
+    2: "Từ vựng phần bài đọc (短文) trong sách",
+    3: "Từ có trong hội thoại / bài đọc nhưng sách không liệt kê",
+    4: "Từ của phiên bản sách khác, giữ lại để không mất tiến độ",
+  };
+
+  // Lessons whose entries carry a textbook part are listed part by part, in book order.
+  function lessonHasParts(lesson) {
+    return lesson !== "all" && LESSON_DATA.some(d => String(d.lesson) === lesson && d.part);
+  }
+  function byBookOrder(data) {
+    const rank = (d) => (d.part || 9) * 1000 + (d.bookNo || 500);
+    return data.map((d, i) => [d, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(x => x[0]);
+  }
   let masteredIds = JSON.parse(localStorage.getItem("tocfl_mastered") || "[]");
 
   // Custom Words state
@@ -172,6 +189,10 @@
     let data = LESSON_DATA;
     if (currentLesson !== "all") {
       data = data.filter(d => String(d.lesson) === currentLesson);
+      if (lessonHasParts(currentLesson)) {
+        data = byBookOrder(data);
+        if (currentPart !== "all") data = data.filter(d => (d.part || 4) === currentPart);
+      }
     }
     if (searchQuery.trim() !== "") {
       const q = searchQuery.trim().toLowerCase();
@@ -208,6 +229,7 @@
     let baseData = LESSON_DATA;
     if (currentLesson !== "all") {
       baseData = baseData.filter(d => String(d.lesson) === currentLesson);
+      if (currentPart !== "all" && lessonHasParts(currentLesson)) baseData = baseData.filter(d => (d.part || 4) === currentPart);
     }
     if (searchQuery.trim() !== "") {
       const q = searchQuery.trim().toLowerCase();
@@ -243,10 +265,32 @@
 
   function setStatusFilter(filter) {
     currentStatusFilter = filter;
-    $$(".study-filter-btn").forEach(btn => {
+    $$(".study-filter-btn[data-filter]").forEach(btn => {
       btn.classList.toggle("active", btn.dataset.filter === filter);
     });
     renderStudyGrid();
+  }
+
+  function renderPartFilter() {
+    const bar = $("#part-filter-bar");
+    if (!bar) return;
+    if (!lessonHasParts(currentLesson)) { bar.hidden = true; bar.innerHTML = ""; return; }
+    const entries = LESSON_DATA.filter(d => String(d.lesson) === currentLesson);
+    const counts = { 1: 0, 2: 0, 3: 0, 4: 0 };
+    entries.forEach(d => { counts[d.part || 4]++; });
+    const btn = (value, label, n, hint) => `<button class="study-filter-btn${currentPart === value ? " active" : ""}" data-part="${value}"${hint ? ` title="${escapeHtml(hint)}"` : ""}>${label} <span class="filter-count">${n}</span></button>`;
+    bar.innerHTML = btn("all", "Cả bài", entries.length, "")
+      + [1, 2, 3, 4].filter(p => counts[p]).map(p => btn(p, PART_LABELS[p], counts[p], PART_HINTS[p])).join("");
+    bar.hidden = false;
+    bar.querySelectorAll("[data-part]").forEach(b => b.addEventListener("click", () => setPart(b.dataset.part === "all" ? "all" : Number(b.dataset.part))));
+  }
+
+  // The part filter narrows every mode (study grid, flashcards, quiz, matching), like the lesson does.
+  function setPart(part) {
+    currentPart = part;
+    renderPartFilter();
+    updateProgressBar();
+    if (currentView === "study") renderStudyGrid();
   }
 
   function shuffle(arr) {
@@ -279,6 +323,8 @@
 
   function setLesson(lesson) {
     currentLesson = lesson;
+    currentPart = "all";
+    renderPartFilter();
     const select = $("#lesson-select");
     if (select) select.value = lesson;
     updateProgressBar();
@@ -366,7 +412,16 @@
     }
 
     const showTag = currentLesson === "all" || searchQuery.trim() !== "";
-    grid.innerHTML = data.map((item, i) => `
+    const withHeads = currentPart === "all" && lessonHasParts(currentLesson);
+    let lastPart = null;
+    const partHead = (item) => {
+      if (!withHeads) return "";
+      const p = item.part || 4;
+      if (p === lastPart) return "";
+      lastPart = p;
+      return `<div class="study-part-head"><span>${PART_LABELS[p]}</span><small>${PART_HINTS[p]}</small></div>`;
+    };
+    grid.innerHTML = data.map((item, i) => partHead(item) + `
       <div class="study-card ${isMastered(item.id) ? 'mastered' : ''} ${item.isCustom ? 'custom-word' : ''}"
            data-id="${item.id}"
            tabindex="0"
@@ -463,7 +518,8 @@
     }
     const currentItem = LESSON_DATA.find(d => d.id === currentModalId);
     if (currentItem) {
-      const lessonItems = LESSON_DATA.filter(d => String(d.lesson) === String(currentItem.lesson));
+      let lessonItems = LESSON_DATA.filter(d => String(d.lesson) === String(currentItem.lesson));
+      if (lessonHasParts(String(currentItem.lesson))) lessonItems = byBookOrder(lessonItems);
       if (lessonItems.some(d => d.id === currentModalId)) return lessonItems;
     }
     return LESSON_DATA;
@@ -1893,7 +1949,7 @@
     });
 
     // Study status filter buttons
-    $$(".study-filter-btn").forEach(btn => {
+    $$(".study-filter-btn[data-filter]").forEach(btn => {
       btn.addEventListener("click", () => {
         setStatusFilter(btn.dataset.filter);
       });
@@ -2266,6 +2322,7 @@
       };
     }
 
+    renderPartFilter();
     renderStudyGrid();
     updateProgressBar();
     updateReviewBadge();
