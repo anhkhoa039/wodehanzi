@@ -1375,7 +1375,34 @@
   }
 
   // --- Quiz ---
+  const PLAY_PREFS_KEY = "tocfl_play_prefs";
+  function playPrefs() {
+    try { return Object.assign({ quizAuto: false, quizPinyin: false, practiceAuto: false, practicePinyin: false },
+      JSON.parse(localStorage.getItem(PLAY_PREFS_KEY) || "{}")); }
+    catch (e) { return { quizAuto: false, quizPinyin: false, practiceAuto: false, practicePinyin: false }; }
+  }
+  function setPlayPref(key, value) {
+    const prefs = playPrefs();
+    prefs[key] = value;
+    try { localStorage.setItem(PLAY_PREFS_KEY, JSON.stringify(prefs)); } catch (e) { /* chỉ mất tuỳ chọn */ }
+    applyPlayPrefs();
+  }
+  function applyPlayPrefs() {
+    const prefs = playPrefs();
+    const quizView = $("#view-quiz"), practiceView = $("#view-practice");
+    if (quizView) quizView.classList.toggle("show-pinyin", prefs.quizPinyin);
+    if (practiceView) practiceView.classList.toggle("show-pinyin", prefs.practicePinyin);
+    [["#quiz-auto-toggle", "quizAuto"], ["#quiz-pinyin-toggle", "quizPinyin"],
+     ["#practice-auto-toggle", "practiceAuto"], ["#practice-pinyin-toggle", "practicePinyin"]].forEach(([sel, key]) => {
+      if ($(sel)) $(sel).checked = prefs[key];
+    });
+  }
+
+  let quizAutoTimer = null;
+  function clearQuizAuto() { if (quizAutoTimer) { clearTimeout(quizAutoTimer); quizAutoTimer = null; } }
+
   function initQuiz() {
+    clearQuizAuto();
     const data = getFilteredData();
     if (data.length < 4) return;
 
@@ -1482,29 +1509,32 @@
       return;
     }
 
+    clearQuizAuto();
+    $("#quiz-card").classList.remove("answered");
     const item = quizItems[quizIndex];
     const wanted = $("#quiz-type-select") ? $("#quiz-type-select").value : "mix";
     const types = quizTypesFor(item);
     const qType = wanted === "mix" ? types[Math.floor(Math.random() * types.length)]
       : (types.includes(wanted) ? wanted : "hanzi-to-meaning");
 
-    const hanziOpt = (text) => `<span class="quiz-opt-hanzi">${escapeHtml(text)}</span>`;
+    const hanziOpt = (text, py) => `<span class="quiz-opt-hanzi">${escapeHtml(text)}</span>`
+      + (py ? `<span class="opt-py">${escapeHtml(py)}</span>` : "");
     let questionHtml = "";
     let options = [];
 
     if (qType === "hanzi-to-meaning") {
-      questionHtml = `<span class="q-hanzi">${escapeHtml(item.hanzi)}</span>Từ trên có nghĩa là gì?`;
+      questionHtml = `<span class="q-hanzi">${escapeHtml(item.hanzi)}</span><span class="opt-py q-py">${escapeHtml(item.pinyin)}</span>Từ trên có nghĩa là gì?`;
       const label = d => `${d.hanViet} — ${d.meaning}`;
       options = [{ html: escapeHtml(label(item)), correct: true },
         ...pickDistractors(item, 3, d => d.meaning).map(d => ({ html: escapeHtml(label(d)), correct: false }))];
     } else if (qType === "meaning-to-hanzi") {
       questionHtml = `Nghĩa: <strong>"${escapeHtml(item.hanViet)} — ${escapeHtml(item.meaning)}"</strong><br>Từ nào dưới đây là đúng?`;
-      options = [{ html: hanziOpt(item.hanzi), correct: true },
-        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
+      options = [{ html: hanziOpt(item.hanzi, item.pinyin), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi, d.pinyin), correct: false }))];
     } else if (qType === "listen") {
       questionHtml = `<button class="q-listen-btn" id="q-listen-btn" aria-label="Nghe lại">🔊 Nghe lại</button>Nghe và chọn từ bạn vừa nghe`;
-      options = [{ html: hanziOpt(item.hanzi), correct: true },
-        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
+      options = [{ html: hanziOpt(item.hanzi, item.pinyin), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi, d.pinyin), correct: false }))];
     } else if (qType === "pinyin") {
       questionHtml = `<span class="q-hanzi">${escapeHtml(item.hanzi)}</span>Chọn cách đọc đúng (chú ý thanh điệu)`;
       options = [{ html: `<span class="quiz-opt-py">${escapeHtml(item.pinyin)}</span>`, correct: true },
@@ -1513,9 +1543,13 @@
       const ex = item.example;
       const blank = `<span class="q-blank">${"＿".repeat([...item.hanzi].length)}</span>`;
       const sentence = ex.hanzi.split(item.hanzi).map(escapeHtml).join(blank);
-      questionHtml = `<span class="q-sentence">${sentence}</span><span class="q-sentence-vi">${escapeHtml(ex.meaning)}</span>Chọn từ điền vào chỗ trống`;
-      options = [{ html: hanziOpt(item.hanzi), correct: true },
-        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi), correct: false }))];
+      questionHtml = `<span class="q-sentence">${sentence}</span>`
+        + `<span class="q-sentence-py">${escapeHtml(ex.pinyin || "")}</span>`
+        + `<span class="q-sentence-vi">${escapeHtml(ex.meaning)}</span>`
+        + `<button class="q-listen-btn q-read-btn" id="q-read-btn" aria-label="Đọc câu ví dụ">🔊 Đọc câu</button>`
+        + `Chọn từ điền vào chỗ trống`;
+      options = [{ html: hanziOpt(item.hanzi, item.pinyin), correct: true },
+        ...pickDistractors(item, 3, d => d.hanzi).map(d => ({ html: hanziOpt(d.hanzi, d.pinyin), correct: false }))];
     }
 
     $("#quiz-question").innerHTML = questionHtml;
@@ -1533,6 +1567,8 @@
       listenBtn.addEventListener("click", () => speakChinese(item.hanzi));
       speakChinese(item.hanzi);
     }
+    const readBtn = $("#q-read-btn");
+    if (readBtn) readBtn.addEventListener("click", () => speakChinese(item.example.hanzi));
 
     const feedback = $("#quiz-feedback");
     if (feedback) { feedback.hidden = true; feedback.innerHTML = ""; }
@@ -1573,7 +1609,24 @@
       feedback.querySelector(".qf-word").addEventListener("click", () => openModal(item.id));
     }
 
+    $("#quiz-card").classList.add("answered");
+    const isCloze = !!$("#q-read-btn");
+    if (isCloze && item) {
+      $$("#quiz-question .q-blank").forEach(b => { b.textContent = item.hanzi; b.classList.add("filled"); });
+      speakChinese(item.example.hanzi);
+    }
+
     $("#quiz-next-btn").style.display = "block";
+
+    if (playPrefs().quizAuto) {
+      // Đủ thời gian để đọc đáp án (và nghe hết câu ở dạng điền từ) trước khi sang câu mới.
+      const readMs = isCloze && item ? 1200 + [...item.example.hanzi].length * 320 : 0;
+      const delay = Math.max(correct ? 1300 : 2800, readMs);
+      quizAutoTimer = setTimeout(() => {
+        quizAutoTimer = null;
+        if (currentView === "quiz" && $("#quiz-next-btn").style.display !== "none") $("#quiz-next-btn").click();
+      }, delay);
+    }
   }
 
   function showQuizComplete() {
@@ -1746,7 +1799,7 @@
     // Create 2 cards per item (Hanzi and Meaning)
     const cards = [];
     items.forEach(item => {
-      cards.push({ type: 'hanzi', text: item.hanzi, id: item.id });
+      cards.push({ type: 'hanzi', text: item.hanzi, id: item.id, pinyin: item.pinyin });
       cards.push({ type: 'meaning', text: item.meaning, id: item.id });
     });
     
@@ -1755,7 +1808,8 @@
     
     grid.innerHTML = shuffledCards.map((card, i) => `
       <div class="match-card" data-id="${card.id}" data-type="${card.type}" data-index="${i}" tabindex="0" role="button" aria-label="Thẻ ghép từ: ${escapeHtml(card.text)}">
-        <span class="card-text">${card.text}</span>
+        <span class="card-text">${escapeHtml(card.text)}</span>
+        ${card.pinyin ? `<span class="card-py">${escapeHtml(card.pinyin)}</span>` : ""}
       </div>
     `).join('');
     
@@ -1801,10 +1855,15 @@
           $("#practice-score").textContent = practiceMatchedCount;
           
           if (practiceMatchedCount === practiceTotalPairs) {
-            setTimeout(() => {
-              $("#matching-grid").style.display = "none";
-              $("#practice-complete").style.display = "block";
-            }, 600);
+            if (playPrefs().practiceAuto) {
+              showToast("Hoàn thành! Sang ván mới…");
+              setTimeout(() => { if (currentView === "practice") initPractice(); }, 1200);
+            } else {
+              setTimeout(() => {
+                $("#matching-grid").style.display = "none";
+                $("#practice-complete").style.display = "block";
+              }, 600);
+            }
           }
           
           practiceSelectedCard = null;
@@ -1983,6 +2042,15 @@
     });
     $("#quiz-restart-btn").addEventListener("click", initQuiz);
     $("#practice-restart-btn").addEventListener("click", initPractice);
+    [["#quiz-auto-toggle", "quizAuto"], ["#quiz-pinyin-toggle", "quizPinyin"],
+     ["#practice-auto-toggle", "practiceAuto"], ["#practice-pinyin-toggle", "practicePinyin"]].forEach(([sel, key]) => {
+      const box = $(sel);
+      if (box) box.addEventListener("change", () => {
+        setPlayPref(key, box.checked);
+        if (key === "quizAuto" && !box.checked) clearQuizAuto();
+      });
+    });
+    applyPlayPrefs();
     const quizCountSelect = $("#quiz-count-select");
     if (quizCountSelect) {
       quizCountSelect.addEventListener("change", initQuiz);
