@@ -339,8 +339,8 @@
     - Bên trái là bộ Trùng (虫 – sâu bọ, con vật nhỏ), bên phải là chữ Khả (可), dùng để gợi âm. Đây là chữ người Đài Loan dùng để ghi tiếng Đài “ô”, nghĩa là con hàu (蚵仔). Hàu nằm trong bộ Trùng vì người xưa xếp các con vật nhỏ ở nước vào nhóm này.
     - *Mẹo nhớ:* Con vật nhỏ (虫) ở biển = Hà (蚵) — con hàu.
   - **仔** (zǐ) — 亻 (người) + 子 (Tử – đứa trẻ):
-    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Tử (子 – đứa trẻ), đọc *zǐ* gần giống *zǎi*. Nghĩa “cậu trai, đứa nhỏ” đọc *zǎi* là cách nói địa phương miền Nam Trung Quốc có về sau, không phải nghĩa xưa của chữ. Để dễ nhớ: người (亻) còn trẻ như đứa con (子) → cậu trai; 牛仔 là cậu trai chăn bò → cao bồi.
-    - *Mẹo nhớ:* Người (亻) trẻ như đứa con (子) = Tử (仔) — cậu trai.
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Tử (子 – đứa trẻ), cũng gợi âm. Đọc *zǐ*, chữ có trong 仔細: chăm chút từng li như người (亻) chăm đứa con nhỏ (子) → kỹ lưỡng. Đọc *zǎi* là cách nói miền Nam Trung Quốc có về sau: cậu trai, con nhỏ (牛仔 – cao bồi, 蚵仔煎).
+    - *Mẹo nhớ:* Người (亻) chăm đứa con (子) từng li = Tử (仔) — kỹ lưỡng; cậu trai.
   - **煎** (jiān) — 前 (Tiền – phía trước) + 灬 (bộ Hỏa – lửa):
     - Phía trên là chữ Tiền (前 – phía trước), đọc gần giống *jiān* nên mượn âm; phía dưới là bộ Hỏa (灬 – bốn chấm lửa). Lửa ở dưới đun nóng chảo → chiên, rán với ít dầu (蚵仔煎); cũng dùng cho việc sắc thuốc trên lửa nhỏ.
     - *Mẹo nhớ:* Đặt chảo trên lửa (灬) = Tiên (煎) — chiên, rán.

@@ -1314,3 +1314,288 @@
 
 ---
 
+## 72. 嚇 (xià) [Hách]
+
+- **Ý nghĩa:** dọa, làm cho sợ; bị sợ
+- **Tổng quan:** Miệng (口) hét to, mặt đỏ rực (赫) — 嚇: dọa, làm cho sợ.
+- **Phân tích chữ Hán:**
+  - **嚇** (xià) — 口 (bộ Khẩu – miệng) + 赫 (Hách – đỏ rực) · giản thể 吓:
+    - Bên trái là bộ Khẩu (口 – cái miệng), bên phải là chữ Hách (赫 – đỏ rực, hai chữ Xích 赤 đứng cạnh nhau), mượn để gợi âm (赫 đọc *hè*; chính 嚇 cũng có cách đọc *hè*, như 恐嚇). Miệng hét lên một tiếng thật to làm người khác giật mình → dọa, làm cho sợ. Bị dọa đến phát khóc thì nói 被嚇哭了.
+    - *Mẹo nhớ:* Miệng (口) hét to, mặt đỏ rực (赫) = Hách (嚇) — dọa sợ.
+- **Ví dụ:**
+  - **Hán tự:** 好多女生都因為覺得恐怖片太可怕而被嚇哭了。
+  - **Phiên âm:** Hǎoduō nǚshēng dōu yīnwèi juéde kǒngbùpiàn tài kěpà ér bèi xià kū le.
+  - **Dịch nghĩa:** Nhiều bạn nữ thấy phim kinh dị quá đáng sợ nên bị dọa đến phát khóc.
+
+---
+
+## 73. 哭 (kū) [Khốc]
+
+- **Ý nghĩa:** khóc
+- **Tổng quan:** Hai cái miệng (口) kêu la và con chó (犬) tru lên — 哭: khóc.
+- **Phân tích chữ Hán:**
+  - **哭** (kū) — 吅 (hai chữ Khẩu – kêu la) + 犬 (Khuyển – chó):
+    - Phía trên là hai cái miệng (口口) cùng kêu la, phía dưới trông như chữ Khuyển (犬 – con chó). Sách chữ cổ giải thích phần dưới là chữ Ngục (獄) viết gọn, chỉ để gợi âm; nguồn gốc thật còn bàn cãi. Để dễ nhớ, hãy hình dung con chó tru lên bằng hai cái miệng như tiếng gào khóc → khóc thành tiếng.
+    - *Mẹo nhớ:* Chó (犬) há hai miệng (口口) tru lên = Khốc (哭) — khóc.
+- **Ví dụ:**
+  - **Hán tự:** 好多女生都因為覺得恐怖片太可怕而被嚇哭了。
+  - **Phiên âm:** Hǎoduō nǚshēng dōu yīnwèi juéde kǒngbùpiàn tài kěpà ér bèi xià kū le.
+  - **Dịch nghĩa:** Nhiều bạn nữ thấy phim kinh dị quá đáng sợ nên bị dọa đến phát khóc.
+
+---
+
+## 74. 打氣 (dǎqì) [Đả Khí]
+
+- **Ý nghĩa:** cổ vũ, động viên
+- **Tổng quan:** Tay (扌) bơm thêm hơi (气) — 打氣: cổ vũ, động viên.
+- **Phân tích chữ Hán:**
+  - **打** (dǎ) — 扌 (tay) + 丁 (Đinh – cái đinh):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Đinh (丁 – cái đinh), đọc *dīng* gần giống *dǎ* và cũng gợi vật bị đập. Tay nện vào đầu đinh → đánh, đập. Về sau 打 thành động từ cho nhiều việc làm bằng tay: mở (打開), trang điểm (打扮), cổ vũ (加油打氣).
+    - *Mẹo nhớ:* Tay (扌) đập đinh (丁) = Đả (打) — đánh.
+  - **氣** (qì) — 气 (Khí – hơi) + 米 (Mễ – gạo):
+    - Bên ngoài là chữ Khí (气 – hơi, mây), cũng là phần gợi âm *qì*; bên trong là chữ Mễ (米 – gạo). Nghĩa xưa của 氣 là gạo biếu khách, về sau nó nhận luôn nghĩa “hơi, khí” của 气. Để dễ nhớ: hơi bốc lên (气) từ nồi gạo (米) đang nấu → hơi, khí, hơi thở (喘氣), rồi khí thế (加油打氣) và khí độ của người: 小氣 là “khí nhỏ” → hẹp hòi, keo kiệt.
+    - *Mẹo nhớ:* Hơi bốc lên (气) từ gạo (米) nấu = Khí (氣) — hơi, khí.
+- **Ví dụ:**
+  - **Hán tự:** 在她心情不好時，大家往往會給她加油打氣、安慰她。
+  - **Phiên âm:** Zài tā xīnqíng bù hǎo shí, dàjiā wǎngwǎng huì gěi tā jiāyóu dǎqì, ānwèi tā.
+  - **Dịch nghĩa:** Những lúc cô ấy buồn, mọi người thường cổ vũ, động viên và an ủi cô ấy.
+
+---
+
+## 75. 高中生 (gāozhōngshēng) [Cao Trung Sinh]
+
+- **Ý nghĩa:** học sinh cấp ba (trung học phổ thông)
+- **Tổng quan:** Lầu cao (高), ở giữa (中) và mầm cây mọc lên (生) — 高中生: học sinh cấp ba.
+- **Phân tích chữ Hán:**
+  - **高** (gāo) — Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa:
+    - 高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.
+    - *Mẹo nhớ:* Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao.
+  - **中** (zhōng) — Hình nét dọc xuyên giữa ô vuông (口):
+    - Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.
+    - *Mẹo nhớ:* Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+- **Ví dụ:**
+  - **Hán tự:** 高中生小玲和也在念高中的阿建第一次在網路聊天室裡碰到。
+  - **Phiên âm:** Gāozhōngshēng Xiǎolíng hàn yě zài niàn gāozhōng de Ā Jiàn dì-yī cì zài wǎnglù liáotiānshì lǐ pèngdào.
+  - **Dịch nghĩa:** Cô học sinh cấp ba Tiểu Linh và A Kiến, cũng đang học cấp ba, lần đầu tình cờ gặp nhau trong một phòng chat trên mạng.
+
+---
+
+## 76. 碰到 (pèngdào) [Bính Đáo]
+
+- **Ý nghĩa:** tình cờ gặp, đụng phải
+- **Tổng quan:** Hòn đá (石) va vào nhau và tới (至) nơi — 碰到: tình cờ gặp.
+- **Phân tích chữ Hán:**
+  - **碰** (pèng) — 石 (bộ Thạch – đá) + 並 (Tịnh – cùng nhau):
+    - Bên trái là bộ Thạch (石 – hòn đá), bên phải là chữ Tịnh (並 – đứng sát cạnh nhau), dùng để gợi âm. Chữ ra đời muộn. Để dễ nhớ, hãy hình dung hai hòn đá bị dồn sát vào nhau thì va “cộp” một cái → đụng, va: 碰到 (va phải).
+    - *Mẹo nhớ:* Hai hòn đá (石) dồn sát (並) vào nhau = Bính (碰) — đụng, va.
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+- **Ví dụ:**
+  - **Hán tự:** 高中生小玲和也在念高中的阿建第一次在網路聊天室裡碰到。
+  - **Phiên âm:** Gāozhōngshēng Xiǎolíng hàn yě zài niàn gāozhōng de Ā Jiàn dì-yī cì zài wǎnglù liáotiānshì lǐ pèngdào.
+  - **Dịch nghĩa:** Cô học sinh cấp ba Tiểu Linh và A Kiến, cũng đang học cấp ba, lần đầu tình cờ gặp nhau trong một phòng chat trên mạng.
+
+---
+
+## 77. 而已 (éryǐ) [Nhi Dĩ]
+
+- **Ý nghĩa:** mà thôi, chỉ … thôi
+- **Tổng quan:** Râu (而) nối lời và nét khép một nửa (已) dừng lại — 而已: mà thôi, chỉ … thôi.
+- **Phân tích chữ Hán:**
+  - **而** (ér) — Hình vẽ chòm râu dưới cằm:
+    - Chữ 而 vốn vẽ chòm râu: nét ngang trên là cằm, các nét dưới là sợi râu rủ xuống. Nghĩa “mà, và, rồi” là mượn âm, không liên quan đến hình chòm râu; 而 dùng để nối vế trước với vế sau (總而言之 – tóm lại mà nói). Để dễ nhớ, hãy hình dung sợi râu rủ xuống nối liền như 而 nối hai vế câu.
+    - *Mẹo nhớ:* Chòm râu rủ nối liền hai vế = Nhi (而) — mà, và.
+  - **已** (yǐ) — Một nét gập, nét cuối hở một nửa:
+    - Chữ Dĩ (已) trông rất giống chữ Kỷ (己 – mình) và chữ Tị (巳 – chi Tị); xưa 已 và 巳 vốn là một, nguồn gốc hình vẽ không rõ, chữ được mượn để chỉ “đã, thôi, dừng”. Để phân biệt, hãy nhớ: 己 hở hẳn, 已 khép một nửa, 巳 khép kín. Đặt cuối câu như 而已 thì nghĩa là “… mà thôi”.
+    - *Mẹo nhớ:* Nét cuối khép một nửa, việc dừng ở đó = Dĩ (已) — đã, thôi.
+- **Ví dụ:**
+  - **Hán tự:** 不晚啊，現在才八點半而已。
+  - **Phiên âm:** Bù wǎn a, xiànzài cái bā diǎn bàn éryǐ.
+  - **Dịch nghĩa:** Đâu có muộn, bây giờ mới tám giờ rưỡi thôi mà.
+
+---
+
+## 78. 租房子 (zū fángzi) [Tô Phòng Tử]
+
+- **Ý nghĩa:** thuê nhà
+- **Tổng quan:** Nộp lúa (禾) để thuê, căn nhà có cửa (戶) và hậu tố (子) — 租房子: thuê nhà.
+- **Phân tích chữ Hán:**
+  - **租** (zū) — 禾 (bộ Hòa – lúa) + 且 (Thả):
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Thả (且), chỉ để gợi âm (như trong 祖 *zǔ*, 組 *zǔ*). Nghĩa gốc là thuế ruộng: làm ruộng thì phải nộp lúa. Từ “nộp lúa để được dùng đất” mà ra nghĩa thuê, tiền thuê (租房子 – thuê nhà).
+    - *Mẹo nhớ:* Nộp lúa (禾) để được dùng đất = Tô (租) — thuê.
+  - **房** (fáng) — 戶 (bộ Hộ – cánh cửa) + 方 (Phương – vuông):
+    - Phía trên bên trái là bộ Hộ (戶 – cánh cửa một cánh), bên trong là chữ Phương (方), đọc gần giống *fáng* nên mượn âm. Nghĩa xưa là gian buồng có cửa riêng nằm bên cạnh gian chính; từ đó có nghĩa căn phòng, rồi rộng ra là nhà cửa (房價 – giá nhà). Để dễ nhớ, hãy hình dung mở cánh cửa ra là thấy một căn phòng vuông vức.
+    - *Mẹo nhớ:* Cánh cửa (戶) mở vào căn phòng vuông (方) = Phòng (房) — phòng, nhà.
+  - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+- **Ví dụ:**
+  - **Hán tự:** 大學畢業後來台北工作，自己在外面租房子。
+  - **Phiên âm:** Dàxué bìyè hòu lái Táiběi gōngzuò, zìjǐ zài wàimiàn zū fángzi.
+  - **Dịch nghĩa:** Tốt nghiệp đại học xong thì lên Đài Bắc làm việc, tự thuê nhà ở bên ngoài.
+
+---
+
+## 79. 可怕 (kěpà) [Khả Phạ]
+
+- **Ý nghĩa:** đáng sợ
+- **Tổng quan:** Đáng (可) để trái tim (忄) sợ — 可怕: đáng sợ.
+- **Phân tích chữ Hán:**
+  - **可** (kě) — 口 (bộ Khẩu – miệng) + 丂 (Khảo):
+    - Bên ngoài là nét 丂 (Khảo, gợi hơi thở bật ra), bên trong là bộ Khẩu (口 – miệng); 丂 cũng gợi âm. Miệng nói lời ưng thuận → được, có thể. 有機可乘 nghĩa là có cơ hội có thể lợi dụng.
+    - *Mẹo nhớ:* Miệng (口) nói “được” = Khả (可) — có thể.
+  - **怕** (pà) — 忄 (Tâm – lòng) + 白 (Bạch – trắng):
+    - Bên trái là bộ Tâm đứng (忄 – lòng), bên phải là chữ Bạch (白 – màu trắng), ở đây để gợi âm (*bái*, nay đọc *pà*). Nghĩa xưa của 怕 là lòng lặng yên; nghĩa “sợ” có về sau, không suy ra được từ các phần. Để dễ nhớ, hãy hình dung trong lòng sợ đến mặt trắng bệch (害怕 – sợ hãi). 哪怕 = nào có sợ gì, tức cho dù.
+    - *Mẹo nhớ:* Lòng (忄) sợ mặt trắng bệch (白) = Phạ (怕) — sợ.
+- **Ví dụ:**
+  - **Hán tự:** 好多女生都因為覺得恐怖片太可怕而被嚇哭了。
+  - **Phiên âm:** Hǎoduō nǚshēng dōu yīnwèi juéde kǒngbùpiàn tài kěpà ér bèi xià kū le.
+  - **Dịch nghĩa:** Nhiều bạn nữ thấy phim kinh dị quá đáng sợ nên bị dọa đến phát khóc.
+
+---
+
+## 80. 新聞 (xīnwén) [Tân Văn]
+
+- **Ý nghĩa:** tin tức; báo chí
+- **Tổng quan:** Rìu (斤) chặt củi mới và tai (耳) áp vào cửa (門) nghe — 新聞: tin tức.
+- **Phân tích chữ Hán:**
+  - **新** (xīn) — 辛 (Tân) + 木 (Mộc – cây) + 斤 (bộ Cân – cái rìu):
+    - Bên trái là chữ Tân (辛) đặt trên chữ Mộc (木 – cây), bên phải là bộ Cân (斤 – cái rìu). Nghĩa gốc là cầm rìu chặt cây lấy củi; 辛 đọc *xīn* nên gợi âm. Về sau chữ được mượn để chỉ “mới”. Để dễ nhớ, hãy hình dung mặt gỗ vừa bổ ra còn mới tinh → mới, vừa có (新生兒 – trẻ mới sinh).
+    - *Mẹo nhớ:* Rìu (斤) bổ cây (木) lộ thớ gỗ mới tinh = Tân (新) — mới.
+  - **聞** (wén) — 門 (Môn – cửa) + 耳 (bộ Nhĩ – tai) · giản thể 闻:
+    - Bên ngoài là chữ Môn (門 – cánh cửa), đọc gần giống *wén* nên mượn âm; bên trong là bộ Nhĩ (耳 – cái tai) cho nghĩa. Áp tai vào cửa để nghe → nghe, nghe thấy (百聞不如一見 – trăm nghe không bằng một thấy). Điều nghe được, tin mới nghe → tin tức (新聞).
+    - *Mẹo nhớ:* Áp tai (耳) vào cửa (門) mà nghe = Văn (聞) — nghe, tin tức.
+- **Ví dụ:**
+  - **Hán tự:** 爸爸從事新聞媒體方面的工作，早出晚歸。
+  - **Phiên âm:** Bàba cóngshì xīnwén méitǐ fāngmiàn de gōngzuò, zǎo chū wǎn guī.
+  - **Dịch nghĩa:** Bố làm việc trong ngành báo chí truyền thông, đi sớm về khuya.
+
+---
+
+## 81. 上線 (shàngxiàn) [Thượng Tuyến]
+
+- **Ý nghĩa:** lên mạng, vào trực tuyến (online)
+- **Tổng quan:** Đi lên (上) đường sợi tơ (糸) — 上線: lên mạng, online.
+- **Phân tích chữ Hán:**
+  - **上** (shàng) — Nét ngắn đặt trên một vạch mốc:
+    - Người xưa vẽ một vạch ngang làm mốc, rồi đặt một nét ngắn phía trên để chỉ “ở trên”. Từ “ở trên” mà ra “đi lên, bước vào, bắt đầu một việc”: 上班 là vào ca làm (上班族 – dân công sở), 上癮 là bị cuốn vào thành nghiện. Còn 線上 là “trên mạng” — trực tuyến.
+    - *Mẹo nhớ:* Nét ngắn nằm trên vạch mốc = Thượng (上) — trên, lên.
+  - **線** (xiàn) — 糸 (sợi tơ) + 泉 (Tuyền – dòng suối) · giản thể 线:
+    - Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Tuyền (泉 – dòng suối), đọc *quán*, ở đây chỉ để gợi âm *xiàn*. Để dễ nhớ: sợi tơ kéo dài mãi như dòng suối chảy → sợi chỉ, rồi đường dây, tuyến đường. 線上 là ở trên (上) đường truyền (線), tức trực tuyến.
+    - *Mẹo nhớ:* Sợi tơ (糸) dài như dòng suối (泉) = Tuyến (線) — sợi chỉ, đường dây.
+- **Ví dụ:**
+  - **Hán tự:** 網友們看見小玲上線了，都會熱情地跟她打招呼。
+  - **Phiên âm:** Wǎngyǒumen kànjiàn Xiǎolíng shàngxiàn le, dōu huì rèqíng de gēn tā dǎ zhāohū.
+  - **Dịch nghĩa:** Các bạn trên mạng thấy Tiểu Linh online là đều nhiệt tình chào hỏi cô ấy.
+
+---
+
+## 82. 加油 (jiāyóu) [Gia Du]
+
+- **Ý nghĩa:** cổ vũ, tiếp sức; cố lên!
+- **Tổng quan:** Thêm sức (力) và rót thêm dầu (氵) — 加油: cố lên, cổ vũ.
+- **Phân tích chữ Hán:**
+  - **加** (jiā) — 力 (bộ Lực – sức) + 口 (bộ Khẩu – miệng):
+    - Bên trái là bộ Lực (力 – sức), bên phải là bộ Khẩu (口 – miệng). Ra sức nói thêm vào — nghĩa gốc là thêm thắt lời nói, rồi thành thêm, cộng. Vì thế có 加班 (làm thêm giờ), 更加 (càng thêm), 加起來 (cộng lại), 加油打氣 (cổ vũ).
+    - *Mẹo nhớ:* Ra sức (力) nói thêm (口) = Gia (加) — thêm vào.
+  - **油** (yóu) — 氵 (nước) + 由 (Do):
+    - Bên trái là bộ Thủy (氵 – nước, chất lỏng), bên phải là chữ Do (由 – từ, do), đọc *yóu* y như cả chữ. Xưa 油 là tên một con sông; nghĩa “dầu” là nghĩa mượn về sau. Để dễ nhớ: chất lỏng (氵) ép ra từ (由) hạt → dầu. 加油 là châm thêm dầu cho đèn, cho máy chạy tiếp → cố lên, cổ vũ (加油打氣).
+    - *Mẹo nhớ:* Chất lỏng (氵) ép ra từ (由) hạt = Du (油) — dầu.
+- **Ví dụ:**
+  - **Hán tự:** 在她心情不好時，大家往往會給她加油打氣、安慰她。
+  - **Phiên âm:** Zài tā xīnqíng bù hǎo shí, dàjiā wǎngwǎng huì gěi tā jiāyóu dǎqì, ānwèi tā.
+  - **Dịch nghĩa:** Những lúc cô ấy buồn, mọi người thường cổ vũ, động viên và an ủi cô ấy.
+
+---
+
+## 83. 兄弟姐妹 (xiōngdì jiěmèi) [Huynh Đệ Thư Muội]
+
+- **Ý nghĩa:** anh chị em
+- **Tổng quan:** Người miệng to (口) làm anh, em (弟), người nữ (女) làm chị, em gái (未) — 兄弟姐妹: anh chị em.
+- **Phân tích chữ Hán:**
+  - **兄** (xiōng) — 口 (bộ Khẩu – miệng) + 儿 (bộ Nhân đi – người):
+    - Phía trên là bộ Khẩu (口 – cái miệng), phía dưới là bộ Nhân đi (儿 – đôi chân người). Nghĩa gốc là người lớn tuổi hơn. Để dễ nhớ, hãy hình dung một người có cái miệng to ở trên, hay nói và dặn dò các em → anh, người anh (兄弟姐妹 – anh chị em).
+    - *Mẹo nhớ:* Người (儿) có cái miệng (口) hay dặn em = Huynh (兄) — anh.
+  - **弟** (dì) — Hình vẽ cây cọc (弋) có dây quấn từng vòng:
+    - Chữ cổ vẽ một cây cọc (弋 – Dặc) có sợi dây da quấn quanh từng vòng theo thứ tự; phần trông như chữ Cung (弓) thật ra là sợi dây quấn, không phải cây cung. Vòng trước vòng sau → thứ tự (nghĩa này nay viết 第). Từ “thứ tự” mà ra người sinh sau, đứng hàng dưới → em trai (表弟 – em họ).
+    - *Mẹo nhớ:* Dây quấn từng vòng quanh cọc (弋) theo thứ tự = Đệ (弟) — em trai.
+  - **姐** (jiě) — 女 (bộ Nữ – phụ nữ) + 且 (Thả):
+    - Bên trái là bộ Nữ (女 – người phụ nữ) cho nghĩa, bên phải là chữ Thả (且, đọc *qiě*), đọc gần giống *jiě* nên mượn âm. Xưa có vùng dùng chữ này để gọi mẹ; về sau nó chỉ người con gái lớn tuổi hơn mình trong nhà → chị (姐姐, 兄弟姐妹).
+    - *Mẹo nhớ:* Người nữ (女) lớn hơn mình = Thư (姐) — chị.
+  - **妹** (mèi) — 女 (bộ Nữ – con gái) + 未 (Vị – chưa):
+    - Bên trái là bộ Nữ (女 – con gái), bên phải là chữ Vị (未 – chưa), đọc gần giống *mèi* nên mượn âm. Nghĩa gốc là em gái; trong 學妹, đó là “em gái” cùng trường, tức bạn nữ khóa dưới. Để dễ nhớ, hãy hình dung cô bé (女) chưa (未) lớn bằng mình.
+    - *Mẹo nhớ:* Cô gái (女) chưa (未) lớn bằng mình = Muội (妹) — em gái.
+- **Ví dụ:**
+  - **Hán tự:** 在小玲心裡，這個聊天室裡住著很多沒見過面的兄弟姐妹。
+  - **Phiên âm:** Zài Xiǎolíng xīn lǐ, zhège liáotiānshì lǐ zhùzhe hěn duō méi jiànguò miàn de xiōngdì jiěmèi.
+  - **Dịch nghĩa:** Trong lòng Tiểu Linh, phòng chat này có rất nhiều anh chị em chưa từng gặp mặt.
+
+---
+
+## 84. 線上遊戲 (xiànshàng yóuxì) [Tuyến Thượng Du Hí]
+
+- **Ý nghĩa:** trò chơi trực tuyến, game online
+- **Tổng quan:** Sợi tơ (糸) nối mạng, đi lên (上), dạo chơi (辶) và múa giáo (戈) — 線上遊戲: game online.
+- **Phân tích chữ Hán:**
+  - **線** (xiàn) — 糸 (sợi tơ) + 泉 (Tuyền – dòng suối) · giản thể 线:
+    - Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Tuyền (泉 – dòng suối), đọc *quán*, ở đây chỉ để gợi âm *xiàn*. Để dễ nhớ: sợi tơ kéo dài mãi như dòng suối chảy → sợi chỉ, rồi đường dây, tuyến đường. 線上 là ở trên (上) đường truyền (線), tức trực tuyến.
+    - *Mẹo nhớ:* Sợi tơ (糸) dài như dòng suối (泉) = Tuyến (線) — sợi chỉ, đường dây.
+  - **上** (shàng) — Nét ngắn đặt trên một vạch mốc:
+    - Người xưa vẽ một vạch ngang làm mốc, rồi đặt một nét ngắn phía trên để chỉ “ở trên”. Từ “ở trên” mà ra “đi lên, bước vào, bắt đầu một việc”: 上班 là vào ca làm (上班族 – dân công sở), 上癮 là bị cuốn vào thành nghiện. Còn 線上 là “trên mạng” — trực tuyến.
+    - *Mẹo nhớ:* Nét ngắn nằm trên vạch mốc = Thượng (上) — trên, lên.
+  - **遊** (yóu) — 辶 (bộ Sước – bước đi) + 斿 (Du – lá cờ bay) · giản thể 游:
+    - Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Du (斿 – dải cờ bay phấp phới), vừa gợi âm *yóu* vừa gợi hình lá cờ lượn theo gió. Bước đi lượn lờ như lá cờ bay → đi chơi, rong ruổi, đi khắp nơi không chốn cố định. Người cứ lang thang ngoài đường, không có nhà để ở là 遊民 (người vô gia cư).
+    - *Mẹo nhớ:* Bước đi (辶) theo lá cờ bay (斿) = Du (遊) — rong ruổi, lang thang.
+  - **戲** (xì) — 䖒 (Hy – đồ đựng vẽ hổ) + 戈 (bộ Qua – cây giáo) · giản thể 戏:
+    - Bên phải là bộ Qua (戈 – cây giáo); bên trái trông giống chữ Hư (虛) nhưng thật ra là chữ Hy (䖒 – đồ đựng có vẽ đầu hổ), đọc gần giống *xì* nên mượn âm. Nghĩa xưa liên quan đến binh khí, quân đội; về sau thành múa giáo biểu diễn, đùa vui → trò chơi (遊戲), tuồng kịch (國家戲劇院).
+    - *Mẹo nhớ:* Múa giáo (戈) bên chiếc bình vẽ hổ (䖒) cho vui = Hí (戲) — trò chơi, kịch.
+- **Ví dụ:**
+  - **Hán tự:** 玩線上遊戲也是小玲紓解壓力的方法。
+  - **Phiên âm:** Wán xiànshàng yóuxì yě shì Xiǎolíng shūjiě yālì de fāngfǎ.
+  - **Dịch nghĩa:** Chơi game online cũng là một cách để Tiểu Linh giải tỏa áp lực.
+
+---
+
+## 85. 大小事 (dàxiǎoshì) [Đại Tiểu Sự]
+
+- **Ý nghĩa:** mọi chuyện lớn nhỏ
+- **Tổng quan:** Người dang tay (大) to lớn, mấy chấm nhỏ (小) và bàn tay (⺕) cầm cây cán làm việc (事) — 大小事: mọi chuyện lớn nhỏ.
+- **Phân tích chữ Hán:**
+  - **大** (dà) — Hình vẽ người dang rộng tay chân:
+    - Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.
+    - *Mẹo nhớ:* Người dang hai tay hai chân = Đại (大) — to lớn.
+  - **小** (xiǎo) — Hình vẽ ba nét nhỏ:
+    - 小 là hình vẽ ba nét nhỏ xíu, như một vật bị chia vụn thành mấy hạt li ti. Nó ngược hẳn với 大 (Đại – to lớn, người dang rộng tay). Nghĩa là nhỏ bé (小提琴 – vĩ cầm), hay đặt trước tên gọi cho thân mật (小玲 – Tiểu Linh); còn 小氣 là bụng dạ nhỏ, tức keo kiệt.
+    - *Mẹo nhớ:* Ba nét nhỏ xíu = Tiểu (小) — nhỏ bé.
+  - **事** (shì) — Hình vẽ bàn tay (⺕) cầm cây cán:
+    - Chữ 事 vẽ một bàn tay (⺕) cầm cây cán có treo đồ vật phía trên, giống chữ Sử (史 – người ghi chép). Tay cầm dụng cụ đi làm phận sự → công việc, rồi mở rộng thành sự việc, chuyện: việc xảy ra (事件), trước khi việc xảy ra (事前).
+    - *Mẹo nhớ:* Tay (⺕) cầm cán đi làm phận sự = Sự (事) — việc.
+- **Ví dụ:**
+  - **Hán tự:** 就有許多網友在線上聊著今天發生的大小事。
+  - **Phiên âm:** Jiù yǒu xǔduō wǎngyǒu zài xiànshàng liáozhe jīntiān fāshēng de dàxiǎoshì.
+  - **Dịch nghĩa:** Đã có rất nhiều bạn trên mạng đang trò chuyện online về đủ chuyện lớn nhỏ xảy ra hôm nay.
+
+---
+
+## 86. 台南 (Táinán) [Đài Nam]
+
+- **Ý nghĩa:** Đài Nam (thành phố ở miền nam Đài Loan)
+- **Tổng quan:** Cái miệng (口) của chữ Đài (台) và phương nam (南) — 台南: thành phố Đài Nam ở miền nam Đài Loan.
+- **Phân tích chữ Hán:**
+  - **台** (tái) — 厶 (vốn là 㠯 – Dĩ) + 口 (Khẩu – miệng):
+    - Phía dưới là bộ Khẩu (口 – miệng), phía trên trông như 厶 nhưng vốn là chữ Dĩ (㠯), xưa dùng để gợi âm. Nghĩa gốc của 台 là vui; về sau nó được mượn thay chữ Đài (臺 – đài cao, cái bệ), nay đọc *tái*. Vì thế 台 là cái bệ, cái bàn (梳妝台 – bàn trang điểm) và có trong tên Đài Loan, Đài Đông (台東).
+    - *Mẹo nhớ:* Miệng (口) cười vui đứng trên bệ cao = Đài (台) — đài, bệ; Đài Loan.
+  - **南** (nán) — Hình vẽ chưa rõ gốc; phía trên giống 十:
+    - Chữ 南 vẽ gì thì đến nay vẫn chưa rõ; sách xưa giảng là cây cỏ đến phương nam thì cành lá sum suê. Nghĩa dùng từ rất sớm là hướng nam (南美洲 – Nam Mỹ). Để dễ nhớ, hãy hình dung một mái nhà có cây xanh mọc sum suê nhờ nắng ấm phương nam.
+    - *Mẹo nhớ:* Cây cỏ sum suê nhờ nắng ấm = Nam (南) — phía nam.
+- **Ví dụ:**
+  - **Hán tự:** 家在台南，大學畢業後來台北工作。
+  - **Phiên âm:** Jiā zài Táinán, dàxué bìyè hòu lái Táiběi gōngzuò.
+  - **Dịch nghĩa:** Nhà ở Đài Nam, tốt nghiệp đại học xong thì lên Đài Bắc làm việc.
+
+---
+
