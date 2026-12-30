@@ -1476,3 +1476,315 @@
 
 ---
 
+## 82. 累死了 (lèi sǐ le) [Lụy Tử Liễu]
+
+- **Ý nghĩa:** mệt chết đi được, mệt rã rời
+- **Tổng quan:** Việc chồng chất như dây tơ (糸) buộc nối, mệt như sắp chết (死) — 累死了: mệt chết đi được.
+- **Phân tích chữ Hán:**
+  - **累** (lèi) — 田 (Điền – ruộng) + 糸 (bộ Mịch – sợi tơ):
+    - Chữ xưa viết 纍: bộ Mịch (糸 – sợi tơ) ghép với chữ Lôi (畾 – ba thửa ruộng liền nhau), đọc gần giống *léi* nên mượn âm; nay rút gọn còn 田 ở trên, 糸 ở dưới. Nghĩa gốc là dây buộc nối tiếp, chồng chất lên nhau. Việc chồng chất đè lên người thì sinh mệt, nên đọc *lèi* là mệt (累死了 – mệt chết đi được).
+    - *Mẹo nhớ:* Dây tơ (糸) buộc chồng chất từng lớp (田) = Lụy (累) — mệt.
+  - **死** (sǐ) — 歹 (bộ Ngạt – xương tàn) + 匕 (vốn là 人 – người):
+    - Bên trái là bộ Ngạt (歹 - xương tàn), bên phải trông như chữ Chủy (匕) nhưng thật ra là một người (人). Hình vẽ cổ là người cúi bên đống xương tàn → chết, lìa đời. Trong khẩu ngữ, 死 còn dùng để nhấn mạnh mức độ hoặc sự chắc chắn (死定了 - chết chắc rồi).
+    - *Mẹo nhớ:* Người (人) cúi bên xương tàn (歹) = Tử (死) — chết.
+  - **了** (le) — Hình đứa trẻ (子) không có hai tay:
+    - Hình vẽ đứa trẻ (子) không có hai cánh tay; nghĩa “xong, hết” và cách đọc *le* là mượn âm, không sinh ra từ hình này. Khi đọc *le*, 了 đứng sau động từ hoặc cuối câu để báo việc đã xảy ra hay tình hình đã đổi (死定了 - chết chắc rồi). Để dễ nhớ: đứa bé buông thõng hai tay — việc đã xong.
+    - *Mẹo nhớ:* Đứa trẻ (子) buông mất hai tay, việc đã xong = Liễu (了) — rồi, xong.
+- **Ví dụ:**
+  - **Hán tự:** 總算把所有的東西都搬過來了，累死了！
+  - **Phiên âm:** Zǒngsuàn bǎ suǒyǒu de dōngxi dōu bān guòlái le, lèi sǐ le!
+  - **Dịch nghĩa:** Cuối cùng cũng chuyển hết đồ đạc sang rồi, mệt chết đi được!
+
+---
+
+## 83. 坐下 (zuòxià) [Tọa Hạ]
+
+- **Ý nghĩa:** ngồi xuống
+- **Tổng quan:** Hai người (人) ngồi trên đất (土) rồi hạ (下) xuống — 坐下: ngồi xuống.
+- **Phân tích chữ Hán:**
+  - **坐** (zuò) — 人 + 人 (hai người) + 土 (bộ Thổ – đất):
+    - Phía dưới là bộ Thổ (土 – đất), phía trên là hai chữ Nhân (人 – người) đặt đối nhau. Hai người dừng chân, ngồi xuống mặt đất đối diện nhau → ngồi. Thêm 下 (xuống) thành 坐下 – ngồi xuống.
+    - *Mẹo nhớ:* Hai người (人人) ngồi trên đất (土) = Tọa (坐) — ngồi.
+  - **下** (xià) — 一 (vạch ngang) + nét chỉ xuống dưới:
+    - Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).
+    - *Mẹo nhớ:* Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo.
+- **Ví dụ:**
+  - **Hán tự:** 欸！別急著坐下，先把一些大家具擺好吧。
+  - **Phiên âm:** Èi! Bié jízhe zuòxià, xiān bǎ yìxiē dà jiājù bǎi hǎo ba.
+  - **Dịch nghĩa:** Này! Đừng vội ngồi xuống, xếp mấy món đồ nội thất lớn cho xong trước đã.
+
+---
+
+## 84. 旁邊 (pángbiān) [Bàng Biên]
+
+- **Ý nghĩa:** bên cạnh
+- **Tổng quan:** Một phương (方) lệch sang bên, nơi bờ mép (邊) — 旁邊: bên cạnh.
+- **Phân tích chữ Hán:**
+  - **旁** (páng) — Phần đầu (trông như 立) + 方 (Phương – hướng):
+    - Phía dưới là chữ Phương (方 – phương hướng), đọc gần giống *páng* nên gợi âm. Phần trên trông như chữ Lập (立) nhưng thật ra là nét biến đổi của dạng chữ cổ, nguồn gốc không rõ. Nghĩa xưa là rộng khắp mọi phía, rồi thành “phía cạnh, bên cạnh” (旁邊). Để dễ nhớ, hãy hình dung đứng ở một phương lệch sang bên.
+    - *Mẹo nhớ:* Đứng lệch về một phương (方) = Bàng (旁) — bên cạnh.
+  - **邊** (biān) — 辶 (bộ Sước – bước đi) + 臱 (Miên):
+    - Bên ngoài là bộ Sước (辶 - bước đi), bên trong là chữ Miên (臱, đọc *mián*), gợi âm *biān*. Nghĩa xưa là đi men theo mép vực → mép, rìa, bên cạnh (旁邊, 身邊 - bên mình). 周邊 là các phía xung quanh, vùng lân cận.
+    - *Mẹo nhớ:* Bước đi (辶) men theo mép vực = Biên (邊) — mép, bên cạnh.
+- **Ví dụ:**
+  - **Hán tự:** 床要放在哪裡呀？衣櫥旁邊好不好？
+  - **Phiên âm:** Chuáng yào fàng zài nǎlǐ ya? Yīchú pángbiān hǎo bù hǎo?
+  - **Dịch nghĩa:** Giường đặt ở đâu đây? Cạnh tủ quần áo có được không?
+
+---
+
+## 85. 進出 (jìnchū) [Tiến Xuất]
+
+- **Ý nghĩa:** ra vào, đi ra đi vào
+- **Tổng quan:** Bước vào (進) rồi đi ra (出) — 進出: ra vào.
+- **Phân tích chữ Hán:**
+  - **進** (jìn) — 辶 (bộ Sước – bước đi) + 隹 (Chuy – chim) · giản thể 进:
+    - Bộ Sước (辶 – bước đi) ôm lấy chữ Chuy (隹 – chim đuôi ngắn). Vai trò của 隹 ở đây còn bàn cãi: sách xưa coi nó chỉ để ghi âm, còn chữ cổ lại vẽ con chim trên bàn chân. Để dễ nhớ: chim chỉ bay tới trước, không bay lùi, cộng với bước đi (辶) → tiến lên, đi vào (進入, 躲進, 掉進).
+    - *Mẹo nhớ:* Chim (隹) chỉ bay tới trước trên đường đi (辶) = Tiến (進) — tiến vào.
+  - **出** (chū) — Hình vẽ bàn chân (止) bước ra khỏi hố (凵):
+    - Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.
+    - *Mẹo nhớ:* Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra.
+- **Ví dụ:**
+  - **Hán tự:** 那裡太擠了，進出不方便。
+  - **Phiên âm:** Nàlǐ tài jǐ le, jìnchū bù fāngbiàn.
+  - **Dịch nghĩa:** Chỗ đó chật quá, ra vào không tiện.
+
+---
+
+## 86. 而是 (érshì) [Nhi Thị]
+
+- **Ý nghĩa:** mà là (không phải A, mà là B)
+- **Tổng quan:** Từ nối (而) chuyển ý sang điều đúng (是) — 而是: mà là.
+- **Phân tích chữ Hán:**
+  - **而** (ér) — Hình vẽ chòm râu dưới cằm:
+    - Chữ 而 vốn vẽ chòm râu: nét ngang trên là cằm, các nét dưới là sợi râu rủ xuống. Nghĩa “mà, và, rồi” là mượn âm, không liên quan đến hình chòm râu; 而 dùng để nối vế trước với vế sau (總而言之 – tóm lại mà nói). Để dễ nhớ, hãy hình dung sợi râu rủ xuống nối liền như 而 nối hai vế câu.
+    - *Mẹo nhớ:* Chòm râu rủ nối liền hai vế = Nhi (而) — mà, và.
+  - **是** (shì) — 日 (Nhật – mặt trời) + 正 (Chính – ngay thẳng, viết biến dạng):
+    - Phía trên là chữ Nhật (日 – mặt trời), phía dưới là chữ Chính (正 – ngay thẳng) viết biến dạng, trông như chữ Sơ (疋) nhưng thật ra là 正. Nghĩa xưa là thẳng, đúng: ngay thẳng như mặt trời giữa trưa. Từ “đúng vậy” mà thành chữ “là”: luôn là thế (總是), thế là (於是).
+    - *Mẹo nhớ:* Ngay thẳng (正) dưới mặt trời (日) = Thị (是) — đúng, là.
+- **Ví dụ:**
+  - **Hán tự:** 這並不是迷信，而是有科學根據的。
+  - **Phiên âm:** Zhè bìng bú shì míxìn, ér shì yǒu kēxué gēnjù de.
+  - **Dịch nghĩa:** Đây hoàn toàn không phải mê tín, mà là có căn cứ khoa học.
+
+---
+
+## 87. 做不成 (zuòbùchéng) [Tố Bất Thành]
+
+- **Ý nghĩa:** không làm nổi, chẳng làm được (việc gì)
+- **Tổng quan:** Làm (做) mà không (不) thành (成) — 做不成: không làm nổi, chẳng làm được việc gì.
+- **Phân tích chữ Hán:**
+  - **做** (zuò) — 亻 (bộ Nhân – người) + 故 (Cố – cũ, việc):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cố (故). Đây là chữ ra đời muộn, dùng như một cách viết khác của 作 (làm); cách ghép không rõ nguồn gốc. Nghĩa là làm; 做夢 là “làm một giấc mơ” → nằm mơ. Để dễ nhớ, hãy hình dung một người ngày nào cũng làm lại việc cũ.
+    - *Mẹo nhớ:* Người (亻) làm lại việc cũ (故) = Tố (做) — làm.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **成** (chéng) — 戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh):
+    - Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.
+    - *Mẹo nhớ:* Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành.
+- **Ví dụ:**
+  - **Hán tự:** 如果太在意那些說法，就什麼事都做不成了。
+  - **Phiên âm:** Rúguǒ tài zàiyì nàxiē shuōfǎ, jiù shénme shì dōu zuò bù chéng le.
+  - **Dịch nghĩa:** Nếu quá để tâm đến những lời ấy thì chẳng làm được việc gì cả.
+
+---
+
+## 88. 亂說 (luànshuō) [Loạn Thuyết]
+
+- **Ý nghĩa:** nói bừa, nói linh tinh
+- **Tổng quan:** Tơ rối phải dùng que (乙) gỡ, lời nói (言) thì tuôn ra lung tung — 亂說: nói bừa, nói linh tinh.
+- **Phân tích chữ Hán:**
+  - **亂** (luàn) — 𤔔 (hai tay gỡ tơ rối) + 乙 (Ất – que gỡ) · giản thể 乱:
+    - Bên trái là hình hai bàn tay, một trên một dưới, đang gỡ cuộn tơ quấn trên khung; bên phải là chữ Ất (乙), như cái que dùng để gỡ. Tơ đang rối mới phải gỡ, nên 亂 mang nghĩa rối, lộn xộn. Đứng trước động từ, nó nghĩa là “bừa, lung tung” (亂說 – nói bừa).
+    - *Mẹo nhớ:* Hai tay cầm que (乙) gỡ cuộn tơ rối = Loạn (亂) — rối, bừa.
+  - **說** (shuō) — 言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说:
+    - Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).
+    - *Mẹo nhớ:* Lời (言) của người mở miệng (兌) = Thuyết (說) — nói.
+- **Ví dụ:**
+  - **Hán tự:** 你不懂不要亂說好不好！
+  - **Phiên âm:** Nǐ bù dǒng búyào luànshuō hǎo bù hǎo!
+  - **Dịch nghĩa:** Anh không hiểu thì đừng nói bừa được không!
+
+---
+
+## 89. 居住者 (jūzhùzhě) [Cư Trú Giả]
+
+- **Ý nghĩa:** người cư trú, người sống trong nhà
+- **Tổng quan:** Người (亻) ở lại (住) một chỗ (居), thêm hậu tố chỉ người (者) — 居住者: người cư trú, người sống trong nhà.
+- **Phân tích chữ Hán:**
+  - **居** (jū) — 尸 (bộ Thi – người ngồi) + 古 (Cổ – xưa):
+    - Phía trên là bộ Thi (尸 – hình người ngồi), phía dưới là chữ Cổ (古 – xưa), dùng để gợi âm. Người ngồi yên một chỗ từ xưa đến nay → ở, cư trú (居住).
+    - *Mẹo nhớ:* Người (尸) ngồi yên ở đó từ xưa (古) = Cư (居) — ở.
+  - **住** (zhù) — 亻 (bộ Nhân – người) + 主 (Chủ – ngọn đèn):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Chủ (主, vốn là ngọn đèn), đọc gần giống *zhù*. Người dừng lại bên ngọn đèn — chỗ có đèn là chỗ mình ở → ở, cư trú (居住, 住宅 – nhà ở). Từ “dừng lại một chỗ” còn ra nghĩa giữ chặt: 記住 – nhớ chắc.
+    - *Mẹo nhớ:* Người (亻) dừng bên ngọn đèn (主) = Trú (住) — ở, giữ lại.
+  - **者** (zhě) — Phần trên trông như 耂 + phần dưới trông như 日:
+    - Hình gốc của chữ này chưa rõ; nay phần trên trông như bộ Lão (耂), phần dưới trông như chữ Nhật (日). Nó đứng sau từ khác để chỉ người làm hoặc chịu việc đó: 受害者 là người bị hại. Để dễ nhớ, hãy hình dung một ông lão (耂) kể chuyện về người này người kia.
+    - *Mẹo nhớ:* Ông lão (耂) kể về người ấy = Giả (者) — người (làm, chịu việc).
+- **Ví dụ:**
+  - **Hán tự:** 如果在牆上掛很凶猛的動物，就會讓居住者的脾氣暴躁、容易衝動。
+  - **Phiên âm:** Rúguǒ zài qiáng shàng guà hěn xiōngměng de dòngwù, jiù huì ràng jūzhùzhě de píqì bàozào, róngyì chōngdòng.
+  - **Dịch nghĩa:** Nếu treo hình con vật hung dữ trên tường thì sẽ khiến người sống trong nhà nóng nảy, dễ bốc đồng.
+
+---
+
+## 90. 大概 (dàgài) [Đại Khái]
+
+- **Ý nghĩa:** có lẽ, đại khái, khoảng chừng
+- **Tổng quan:** Que gỗ (木) gạt bằng cho lấy cái lớn (大) — 大概: có lẽ, đại khái.
+- **Phân tích chữ Hán:**
+  - **大** (dà) — Hình vẽ người dang rộng tay chân:
+    - Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.
+    - *Mẹo nhớ:* Người dang hai tay hai chân = Đại (大) — to lớn.
+  - **概** (gài) — 木 (bộ Mộc – gỗ) + 既 (Ký):
+    - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Ký (既) để gợi âm (*jì*, xưa đọc gần *gài*). Nghĩa gốc là que gỗ gạt ngang miệng cái đấu khi đong thóc cho bằng. Gạt cho bằng thì chỉ lấy phần chung, bỏ chi tiết → nét chung, đại thể, nên 大概 là đại khái, có lẽ.
+    - *Mẹo nhớ:* Que gỗ (木) gạt bằng miệng đấu = Khái (概) — đại thể.
+- **Ví dụ:**
+  - **Hán tự:** 一般來說，選一個房子，大概會考慮幾個條件。
+  - **Phiên âm:** Yìbān lái shuō, xuǎn yí ge fángzi, dàgài huì kǎolǜ jǐ ge tiáojiàn.
+  - **Dịch nghĩa:** Nói chung, khi chọn một căn nhà, người ta đại khái sẽ cân nhắc vài điều kiện.
+
+---
+
+## 91. 不只 (bùzhǐ) [Bất Chỉ]
+
+- **Ý nghĩa:** không chỉ
+- **Tổng quan:** Không (不) dừng ở một hơi miệng (口) — 不只: không chỉ.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **只** (zhǐ) — 口 (bộ Khẩu – miệng) + 八 (hơi thở đi xuống):
+    - Phía trên là bộ Khẩu (口 – cái miệng), phía dưới là hai nét như chữ Bát (八), vẽ hơi thở thoát ra khi nói. Gốc là một trợ từ cuối câu; nghĩa “chỉ, chỉ có” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung miệng chỉ thở ra một hơi ngắn → chỉ có thế (不只 – không chỉ).
+    - *Mẹo nhớ:* Miệng (口) chỉ thở ra một hơi (八) = Chỉ (只) — chỉ có.
+- **Ví dụ:**
+  - **Hán tự:** 不只是上面所提到的幾個，風水的好壞也成為重要的考慮條件了。
+  - **Phiên âm:** Bù zhǐ shì shàngmiàn suǒ tídào de jǐ ge, fēngshuǐ de hǎohuài yě chéngwéi zhòngyào de kǎolǜ tiáojiàn le.
+  - **Dịch nghĩa:** Không chỉ mấy điều nói ở trên, phong thủy tốt hay xấu cũng đã trở thành một điều kiện quan trọng cần cân nhắc.
+
+---
+
+## 92. 好壞 (hǎohuài) [Hảo Hoại]
+
+- **Ý nghĩa:** tốt xấu, tốt hay xấu
+- **Tổng quan:** Người mẹ ôm con (好) là tốt, tường đất (土) sụp đổ là xấu — 好壞: tốt hay xấu.
+- **Phân tích chữ Hán:**
+  - **好** (hǎo) — 女 (bộ Nữ – phụ nữ) + 子 (Tử – đứa con):
+    - Bên trái là bộ Nữ (女 – người mẹ), bên phải là chữ Tử (子 – đứa con). Mẹ bế con là hình ảnh tốt đẹp, nên đọc *hǎo* là tốt, đẹp (良好, 美好). Thấy tốt thì ưa, nên đọc *hào* (Hán-Việt: Hiếu) là thích, ham thích (嗜好 – sở thích).
+    - *Mẹo nhớ:* Mẹ (女) bế con (子) = Hảo, Hiếu (好) — tốt; ham thích.
+  - **壞** (huài) — 土 (bộ Thổ – đất) + 褱 (Hoài) · giản thể 坏:
+    - Bên trái là bộ Thổ (土 – đất), bên phải là chữ Hoài (褱), đọc gần giống *huài* nên mượn âm. Nghĩa gốc là đổ nát, hư hỏng; bộ Thổ gợi hình tường đất sụp đổ. Từ đó thành hỏng, rồi xấu, tồi (好壞 – tốt hay xấu).
+    - *Mẹo nhớ:* Tường đất (土) sụp đổ = Hoại (壞) — hỏng, xấu.
+- **Ví dụ:**
+  - **Hán tự:** 不只是上面所提到的幾個，風水的好壞也成為重要的考慮條件了。
+  - **Phiên âm:** Bù zhǐ shì shàngmiàn suǒ tídào de jǐ ge, fēngshuǐ de hǎohuài yě chéngwéi zhòngyào de kǎolǜ tiáojiàn le.
+  - **Dịch nghĩa:** Không chỉ mấy điều nói ở trên, phong thủy tốt hay xấu cũng đã trở thành một điều kiện quan trọng cần cân nhắc.
+
+---
+
+## 93. 棟 (dòng) [Đống]
+
+- **Ý nghĩa:** tòa, căn (lượng từ cho nhà, tòa nhà)
+- **Tổng quan:** Mỗi căn nhà có một xà nóc bằng gỗ (木) — 棟: tòa, căn (lượng từ cho nhà).
+- **Phân tích chữ Hán:**
+  - **棟** (dòng) — 木 (bộ Mộc – gỗ) + 東 (Đông – phía đông) · giản thể 栋:
+    - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Đông (東), đọc gần giống *dòng* nên mượn âm. Nghĩa gốc là cây xà nóc, thanh gỗ cao nhất đỡ mái nhà. Mỗi căn nhà có một xà nóc, nên 棟 thành lượng từ đếm nhà: 一棟建築 – một tòa nhà.
+    - *Mẹo nhớ:* Thanh gỗ (木) nóc nhà = Đống (棟) — tòa (nhà).
+- **Ví dụ:**
+  - **Hán tự:** 雖然它是一棟非常現代的建築，可是建築師參考了許多風水的想法。
+  - **Phiên âm:** Suīrán tā shì yí dòng fēicháng xiàndài de jiànzhú, kěshì jiànzhúshī cānkǎo le xǔduō fēngshuǐ de xiǎngfǎ.
+  - **Dịch nghĩa:** Tuy nó là một tòa nhà rất hiện đại, nhưng kiến trúc sư đã tham khảo nhiều ý tưởng phong thủy.
+
+---
+
+## 94. 建築師 (jiànzhúshī) [Kiến Trúc Sư]
+
+- **Ý nghĩa:** kiến trúc sư
+- **Tổng quan:** Dựng (建) và nện chày gỗ (木) đắp tường, người thầy (師) trong nghề — 建築師: kiến trúc sư.
+- **Phân tích chữ Hán:**
+  - **建** (jiàn) — 廴 (bộ Dẫn – bước dài) + 聿 (Duật – tay cầm bút):
+    - Bên trong là chữ Duật (聿 – tay cầm bút), bao bên ngoài là bộ Dẫn (廴 – bước dài, kéo dài). Tay cầm bút vạch ra phép tắc, rồi cho thi hành lâu dài — đó là dựng nên, lập ra. Từ đó 建 mang nghĩa xây dựng (建造, 建設公司 – công ty xây dựng).
+    - *Mẹo nhớ:* Tay cầm bút (聿) vạch kế hoạch, đi tiếp lâu dài (廴) = Kiến (建) — dựng nên.
+  - **築** (zhú) — 筑 (Trúc – một loại đàn) + 木 (bộ Mộc – gỗ) · giản thể 筑:
+    - Phía dưới là bộ Mộc (木 – gỗ), phần trên là chữ Trúc (筑 – một loại đàn xưa, có bộ Trúc 竹 tre), đọc gần giống *zhú* (Đài Loan; đại lục đọc *zhù*) nên mượn âm. Nghĩa gốc là dùng chày gỗ nện đất cho chặt để đắp tường; từ đó thành xây, xây dựng (建築師 – kiến trúc sư).
+    - *Mẹo nhớ:* Chày gỗ (木) nện đất đắp tường = Trúc (築) — xây dựng.
+  - **師** (shī) — 𠂤 (Đôi – gò đất) + 帀 (Táp – vây quanh):
+    - Bên trái là chữ Đôi (𠂤 – gò đất, nơi đóng quân), bên phải là chữ Táp (帀 – đi vòng quanh). Quân lính đóng trại vây quanh gò đất, nên ban đầu 師 chỉ đoàn quân. Người dẫn dắt, dạy bảo binh sĩ là thầy, nên 師 nghĩa là thầy (老師) và người làm nghề chuyên môn (風水師 – thầy phong thủy, 律師 – luật sư).
+    - *Mẹo nhớ:* Quân vây quanh (帀) gò đất (𠂤) nghe người dẫn đầu dạy bảo = Sư (師) — thầy.
+- **Ví dụ:**
+  - **Hán tự:** 雖然它是一棟非常現代的建築，可是建築師參考了許多風水的想法。
+  - **Phiên âm:** Suīrán tā shì yí dòng fēicháng xiàndài de jiànzhú, kěshì jiànzhúshī cānkǎo le xǔduō fēngshuǐ de xiǎngfǎ.
+  - **Dịch nghĩa:** Tuy nó là một tòa nhà rất hiện đại, nhưng kiến trúc sư đã tham khảo nhiều ý tưởng phong thủy.
+
+---
+
+## 95. 樓 (lóu) [Lâu]
+
+- **Ý nghĩa:** tầng, lầu; tòa nhà
+- **Tổng quan:** Nhà gỗ (木) xây chồng nhiều tầng — 樓: tầng, lầu; tòa nhà.
+- **Phân tích chữ Hán:**
+  - **樓** (lóu) — 木 (bộ Mộc – gỗ) + 婁 (Lâu) · giản thể 楼:
+    - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Lâu (婁), đọc gần giống *lóu* nên mượn âm. Nghĩa gốc là nhà gỗ có nhiều tầng chồng lên nhau, tức nhà lầu. Từ đó 樓 vừa là tòa nhà (大樓), vừa là tầng lầu (八層樓 – tám tầng lầu).
+    - *Mẹo nhớ:* Nhà gỗ (木) nhiều tầng = Lâu (樓) — lầu, tầng.
+- **Ví dụ:**
+  - **Hán tự:** 它像一個個往上疊的盆子，每八層樓是一個盆子。
+  - **Phiên âm:** Tā xiàng yí gège wǎng shàng dié de pénzi, měi bā céng lóu shì yí ge pénzi.
+  - **Dịch nghĩa:** Nó giống những cái chậu chồng lên nhau từng cái một, cứ tám tầng lầu là một cái chậu.
+
+---
+
+## 96. 飛龍 (fēilóng) [Phi Long]
+
+- **Ý nghĩa:** rồng bay
+- **Tổng quan:** Con rồng (龍) đang bay (飛) — 飛龍: rồng bay.
+- **Phân tích chữ Hán:**
+  - **飛** (fēi) — Hình vẽ con chim dang cánh bay · giản thể 飞:
+    - Cả chữ là hình vẽ con chim đang bay: hai bên là đôi cánh xòe ra, giữa là thân và đầu chim. Nghĩa là bay. 低空飛過 là “bay sát qua ở tầm thấp” — vừa đủ điểm để đậu.
+    - *Mẹo nhớ:* Chim dang đôi cánh bay lên = Phi (飛) — bay.
+  - **龍** (lóng) — Hình vẽ con rồng: mào 立, thân 月, nét uốn lượn · giản thể 龙:
+    - Dạng chữ cổ nhất vẽ một con vật thân dài uốn cong, đầu có mào, miệng há — con rồng tưởng tượng. Chữ ngày nay có thể nhìn thành: mào trên đầu trông như chữ Lập (立), thân mình là chữ Nhục (月 – thịt, thân), bên phải là những nét gấp khúc như đang bay. Sách xưa kể rồng xuân phân bay lên trời, thu phân lặn xuống vực. Rồng là biểu tượng quan trọng trong văn hóa Trung Hoa.
+    - *Mẹo nhớ:* Đầu đội mào (立), thân mình (月) uốn lượn bay lên = Long (龍) — con rồng.
+- **Ví dụ:**
+  - **Hán tự:** 每個「聚寶盆」的四個角都有代表吉祥的龍，加起來就有三十二條飛龍。
+  - **Phiên âm:** Měi ge "jùbǎopén" de sì ge jiǎo dōu yǒu dàibiǎo jíxiáng de lóng, jiā qǐlái jiù yǒu sānshí'èr tiáo fēilóng.
+  - **Dịch nghĩa:** Bốn góc của mỗi "chậu tụ bảo" đều có rồng tượng trưng cho điềm lành, cộng lại có tất cả ba mươi hai con rồng bay.
+
+---
+
+## 97. 到處 (dàochù) [Đáo Xứ]
+
+- **Ý nghĩa:** khắp nơi, chỗ nào cũng
+- **Tổng quan:** Đến (到) mọi chỗ (處) — 到處: khắp nơi.
+- **Phân tích chữ Hán:**
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+  - **處** (chù) — 虍 (Hô – vằn hổ) + 処 (Xứ – dừng nghỉ) · giản thể 处:
+    - Phần trong là chữ 処: bước chân (夂) dừng lại bên chiếc ghế (几) → dừng nghỉ; phần trên là bộ Hô (虍 – vằn hổ), thêm vào để gợi âm. Chỗ người ta dừng chân nghỉ lại là nơi chốn, địa điểm (*chù*). Lặp lại 處處 là nơi nào cũng vậy → khắp nơi.
+    - *Mẹo nhớ:* Chân (夂) dừng bên ghế (几) = Xứ (處) — nơi chốn.
+- **Ví dụ:**
+  - **Hán tự:** 走進大樓裡面，到處可見代表吉祥的「如意」。
+  - **Phiên âm:** Zǒu jìn dàlóu lǐmiàn, dàochù kějiàn dàibiǎo jíxiáng de "rúyì".
+  - **Dịch nghĩa:** Bước vào bên trong tòa nhà, chỗ nào cũng thấy hình "như ý" tượng trưng cho điềm lành.
+
+---
+
+## 98. 一共 (yígòng) [Nhất Cộng]
+
+- **Ý nghĩa:** tổng cộng, tất cả
+- **Tổng quan:** Gộp chung (共) lại làm một (一) — 一共: tổng cộng.
+- **Phân tích chữ Hán:**
+  - **一** (yí) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **共** (gòng) — 廿 (vật được nâng) + 廾 (hai tay):
+    - Phía trên là vật được nâng lên, phía dưới là hai bàn tay (廾) cùng đỡ. Nhiều tay cùng nâng một vật, nên nghĩa là cùng, chung (共同 – cùng nhau, chung).
+    - *Mẹo nhớ:* Hai tay (廾) cùng nâng một vật = Cộng (共) — cùng, chung.
+- **Ví dụ:**
+  - **Hán tự:** 下次如果你到台北101大樓去，可以算算裡面一共有多少個「如意」。
+  - **Phiên âm:** Xià cì rúguǒ nǐ dào Táiběi 101 dàlóu qù, kěyǐ suànsuan lǐmiàn yígòng yǒu duōshǎo ge "rúyì".
+  - **Dịch nghĩa:** Lần sau nếu bạn đến tòa nhà Taipei 101, có thể đếm thử xem bên trong có tổng cộng bao nhiêu "như ý".
+
+---
+
