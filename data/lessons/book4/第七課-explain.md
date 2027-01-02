@@ -1362,3 +1362,552 @@
 
 ---
 
+## 75. 博文 (Bówén) [Bác Văn]
+
+- **Ý nghĩa:** Bác Văn (tên nam sinh viên năm tư, đàn anh trong bài)
+- **Tổng quan:** Trải rộng (尃) khắp mười phương (十) và có hoa văn (文) — 博文: Bác Văn, tên đàn anh năm tư.
+- **Phân tích chữ Hán:**
+  - **博** (bó) — 十 (Thập – mười) + 尃 (Phu – trải ra):
+    - Bên trái là chữ Thập (十 – số mười, đủ cả mười phương), bên phải là chữ Phu (尃 – trải rộng ra), cũng gợi âm *bó*. Trải rộng ra khắp mười phương → rộng lớn, thông suốt mọi điều, như trong uyên bác. Người học rộng biết nhiều được gọi là 博士 (tiến sĩ).
+    - *Mẹo nhớ:* Trải rộng (尃) khắp mười phương (十) = Bác (博) — rộng, uyên bác.
+  - **文** (wén) — Hình vẽ người có hoa văn trên ngực:
+    - Chữ vẽ một người đứng dang tay, trên ngực có nét vẽ hoa văn (như hình xăm). Nghĩa gốc là hoa văn, đường nét đan nhau → chữ viết, văn chương, văn hóa (文化); giấy tờ có chữ là văn bản (文件 – tài liệu).
+    - *Mẹo nhớ:* Người có hoa văn trên ngực = Văn (文) — hoa văn, chữ viết.
+- **Ví dụ:**
+  - **Hán tự:** 博文是大四的學長，常常幫學妹玉珍的忙。
+  - **Phiên âm:** Bówén shì dàsì de xuézhǎng, chángcháng bāng xuémèi Yùzhēn de máng.
+  - **Dịch nghĩa:** Bác Văn là đàn anh năm tư, thường giúp đỡ cô em khóa dưới Ngọc Trân.
+
+---
+
+## 76. 玉珍 (Yùzhēn) [Ngọc Trân]
+
+- **Ý nghĩa:** Ngọc Trân (tên nữ sinh viên năm hai, đàn em trong bài)
+- **Tổng quan:** Ba miếng ngọc xâu một dây (玉) và viên ngọc quý (王) — 玉珍: Ngọc Trân, tên cô sinh viên năm hai.
+- **Phân tích chữ Hán:**
+  - **玉** (yù) — Hình vẽ ba miếng ngọc xâu trên một sợi dây:
+    - Ba nét ngang là ba miếng ngọc, nét sổ là sợi dây xâu chúng lại. Vì trông giống chữ Vương (王) nên về sau thêm một chấm để phân biệt. Nghĩa là ngọc, đá quý đẹp; trong tên người, 玉 gợi vẻ đẹp trong trắng: Bạch Như Ngọc (白如玉) là “trắng như ngọc”.
+    - *Mẹo nhớ:* Ba miếng ngọc xâu một dây, thêm chấm = Ngọc (玉) — ngọc.
+  - **珍** (zhēn) — 王 (bộ Ngọc – ngọc) + 㐱 (Chẩn):
+    - Bên trái trông như chữ Vương (王) nhưng thật ra là bộ Ngọc (玉 – ngọc); bên phải là phần 㐱 (Chẩn), đọc gần giống *zhēn* nên mượn âm. Nghĩa gốc là ngọc quý, báu vật → quý báu, coi như của quý (珍惜). Để dễ nhớ, hãy hình dung viên ngọc tỏa ba vệt sáng (彡).
+    - *Mẹo nhớ:* Viên ngọc (王) lấp lánh tỏa sáng = Trân (珍) — quý báu.
+- **Ví dụ:**
+  - **Hán tự:** 何雅婷最近注意到同學玉珍上課時不太專心，目光總是跟著男同學何清源移動，於是雅婷下課後找了玉珍一起吃飯。
+  - **Phiên âm:** Hé Yǎtíng zuìjìn zhùyì dào tóngxué Yùzhēn shàngkè shí bú tài zhuānxīn, mùguāng zǒngshì gēnzhe nán tóngxué Hé Qīngyuán yídòng, yúshì Yǎtíng xiàkè hòu zhǎole Yùzhēn yìqǐ chīfàn.
+  - **Dịch nghĩa:** Gần đây Hà Nhã Đình để ý thấy bạn học Ngọc Trân trong giờ học không mấy tập trung, ánh mắt cứ dõi theo bạn nam Hà Thanh Nguyên, vì vậy sau giờ học Nhã Đình rủ Ngọc Trân đi ăn cùng.
+
+---
+
+## 77. 一下...一下... (yíxià...yíxià...) [Nhất Hạ... Nhất Hạ...]
+
+- **Ý nghĩa:** lúc thì…, lúc lại… (hai việc đổi qua đổi lại liên tục)
+- **Tổng quan:** Một nét ngang (一) với nét chỉ xuống dưới (下), lặp hai lần — 一下...一下...: lúc thì…, lúc lại….
+- **Phân tích chữ Hán:**
+  - **一** (yí) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **下** (xià) — 一 (vạch ngang) + nét chỉ xuống dưới:
+    - Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).
+    - *Mẹo nhớ:* Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo.
+- **Ví dụ:**
+  - **Hán tự:** 教授一下說要這樣做，一下說要那樣做，害我改來改去。
+  - **Phiên âm:** Jiàoshòu yíxià shuō yào zhèyàng zuò, yíxià shuō yào nàyàng zuò, hài wǒ gǎi lái gǎi qù.
+  - **Dịch nghĩa:** Giáo sư lúc thì bảo phải làm thế này, lúc lại bảo phải làm thế kia, khiến tôi sửa tới sửa lui.
+
+---
+
+## 78. 前一天 (qián yì tiān) [Tiền Nhất Thiên]
+
+- **Ý nghĩa:** ngày hôm trước, trước đó một ngày
+- **Tổng quan:** Chân trên thuyền tiến tới (舟), một nét (一) và bầu trời trên đầu người (大) — 前一天: ngày hôm trước.
+- **Phân tích chữ Hán:**
+  - **前** (qián) — 止 (Chỉ – bàn chân) + 舟 (Chu – thuyền), thêm 刂 về sau:
+    - Dạng cổ là bàn chân (止 – Chỉ) đứng trên con thuyền (舟 – Chu). Trong chữ ngày nay, phần trên là bàn chân viết biến dạng, 月 là thuyền biến dạng, còn bộ Đao (刂) được thêm vào về sau. Chân đứng yên trên thuyền mà thuyền vẫn trôi tới: tiến lên, phía trước, trước. 目前 = trước mắt → hiện tại.
+    - *Mẹo nhớ:* Chân (止) đứng trên thuyền (舟) trôi tới = Tiền (前) — phía trước.
+  - **一** (yì) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **天** (tiān) — 大 (người dang tay) + nét ngang trên đầu:
+    - Phía dưới là chữ Đại (大 – người dang rộng tay), trên đỉnh đầu vẽ thêm một nét ngang. Khoảng không vô tận phía trên đầu người chính là bầu trời. Từ trời mà ra nghĩa “ngày”; còn 聊天 là nói chuyện trên trời dưới đất — tán gẫu đủ thứ (聊天室 – phòng chat).
+    - *Mẹo nhớ:* Khoảng không trên đầu người (大) = Thiên (天) — trời.
+- **Ví dụ:**
+  - **Hán tự:** 情人節的前一天，玉珍親手做了巧克力，想送給清源。
+  - **Phiên âm:** Qíngrénjié de qián yì tiān, Yùzhēn qīnshǒu zuòle qiǎokèlì, xiǎng sòng gěi Qīngyuán.
+  - **Dịch nghĩa:** Một ngày trước Lễ Tình nhân, Ngọc Trân tự tay làm sô-cô-la, định tặng Thanh Nguyên.
+
+---
+
+## 79. 已讀不回 (yǐdú bùhuí) [Dĩ Độc Bất Hồi]
+
+- **Ý nghĩa:** đã xem mà không trả lời (tin nhắn)
+- **Tổng quan:** Việc đã xong (已), đọc thành lời (言), rễ không nhú lên (不) và vòng xoáy quay về (回) — 已讀不回: đã xem mà không trả lời.
+- **Phân tích chữ Hán:**
+  - **已** (yǐ) — Một nét gập, nét cuối hở một nửa:
+    - Chữ Dĩ (已) trông rất giống chữ Kỷ (己 – mình) và chữ Tị (巳 – chi Tị); xưa 已 và 巳 vốn là một, nguồn gốc hình vẽ không rõ, chữ được mượn để chỉ “đã, thôi, dừng”. Để phân biệt, hãy nhớ: 己 hở hẳn, 已 khép một nửa, 巳 khép kín. Đặt cuối câu như 而已 thì nghĩa là “… mà thôi”.
+    - *Mẹo nhớ:* Nét cuối khép một nửa, việc dừng ở đó = Dĩ (已) — đã, thôi.
+  - **讀** (dú) — 言 (bộ Ngôn – lời nói) + 賣 (chữ cổ Dục) · giản thể 读:
+    - Bên trái là bộ Ngôn (言 – lời nói). Bên phải trông như chữ Mại (賣 – bán) nhưng thật ra là một chữ cổ đọc *yù*, gợi âm *dú*. Nghĩa gốc là đọc to sách thành lời. Để dễ nhớ, hãy hình dung đọc to như người rao bán hàng. Nghĩa là đọc, đi học, như 就讀 – theo học.
+    - *Mẹo nhớ:* Đọc thành lời (言) to như rao bán (賣) = Độc (讀) — đọc.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **回** (huí) — Hình vẽ vòng xoáy cuộn tròn:
+    - Cả chữ là hình một vòng xoáy: vòng ngoài bọc vòng trong, như dòng nước cuộn tròn. Nghĩa xưa là xoay vòng. Xoay một vòng thì quay về chỗ cũ → quay lại, trở về. Trong 話說回來, lời nói “quay trở lại” nhìn mặt bên kia của vấn đề → nói đi cũng phải nói lại.
+    - *Mẹo nhớ:* Vòng xoáy cuộn quay về chỗ cũ = Hồi (回) — trở về.
+- **Ví dụ:**
+  - **Hán tự:** 過了不久，清源發現，約會的時候，女朋友對他的態度沒有原來那麼溫柔了，動不動就生氣，傳給她的訊息也常常已讀不回。
+  - **Phiên âm:** Guòle bùjiǔ, Qīngyuán fāxiàn, yuēhuì de shíhòu, nǚpéngyǒu duì tā de tàidù méiyǒu yuánlái nàme wēnróu le, dòngbúdòng jiù shēngqì, chuán gěi tā de xùnxí yě chángcháng yǐdú bùhuí.
+  - **Dịch nghĩa:** Không lâu sau, Thanh Nguyên nhận ra lúc hẹn hò, bạn gái đối với anh không còn dịu dàng như trước, hơi một tí là giận, tin nhắn gửi cho cô ấy cũng thường bị “đã xem không trả lời”.
+
+---
+
+## 80. 一年級 (yìniánjí) [Nhất Niên Cấp]
+
+- **Ý nghĩa:** năm nhất (đại học), lớp một
+- **Tổng quan:** Một nét (一), người cõng lúa (禾) sau một vụ và sợi tơ (糸) xếp bậc — 一年級: năm nhất.
+- **Phân tích chữ Hán:**
+  - **一** (yì) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **年** (nián) — 禾 (Hòa – cây lúa) + 人 (Nhân – người):
+    - Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.
+    - *Mẹo nhớ:* Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm.
+  - **級** (jí) — 糸 (bộ Mịch – sợi tơ) + 及 (Cập) · giản thể 级:
+    - Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Cập (及 – bắt kịp), đọc *jí* và cho luôn âm của chữ. Nghĩa gốc là thứ bậc của sợi tơ: tơ được chia hạng tốt, xấu, hạng này nối tiếp kịp hạng kia. Từ đó 級 là cấp, bậc, lớp, như trong 限制級 – phim xếp vào cấp giới hạn độ tuổi.
+    - *Mẹo nhớ:* Sợi tơ (糸) xếp hạng nối tiếp kịp nhau (及) = Cấp (級) — bậc.
+- **Ví dụ:**
+  - **Hán tự:** 有幾個一年級的學弟要我教他們彈吉他。
+  - **Phiên âm:** Yǒu jǐ ge yì niánjí de xuédì yào wǒ jiāo tāmen tán jítā.
+  - **Dịch nghĩa:** Có mấy cậu em năm nhất nhờ tôi dạy họ đàn ghi-ta.
+
+---
+
+## 81. 女朋友 (nǚpéngyǒu) [Nữ Bằng Hữu]
+
+- **Ý nghĩa:** bạn gái (người yêu)
+- **Tổng quan:** Người phụ nữ (女), hai chuỗi vỏ sò thành cặp (朋) và hai bàn tay nắm nhau (又) — 女朋友: bạn gái.
+- **Phân tích chữ Hán:**
+  - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
+    - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
+    - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
+  - **朋** (péng) — Hình vẽ hai chuỗi vỏ sò treo cạnh nhau:
+    - Trông như hai chữ Nguyệt (月) đứng cạnh nhau, nhưng thật ra là hình vẽ hai chuỗi vỏ sò xâu dây treo song song — thời xưa vỏ sò được dùng làm tiền. Hai chuỗi luôn đi thành cặp, nên chữ được mượn để chỉ người đi cùng mình: bạn bè (朋友). Thêm 女 hay 男 phía trước thành bạn gái, bạn trai (女朋友, 男朋友).
+    - *Mẹo nhớ:* Hai chuỗi vỏ sò treo thành cặp = Bằng (朋) — bạn bè.
+  - **友** (yǒu) — 又 (tay) + 又 (tay):
+    - Chữ vẽ hai bàn tay (又 – Hựu, bàn tay phải) nắm lấy nhau, cùng hướng về một phía. Hai người chìa tay giúp đỡ nhau thì thành bạn bè. Vì thế 友 là bạn: 網友 (bạn trên mạng), 交友 (kết bạn).
+    - *Mẹo nhớ:* Hai bàn tay (又又) nắm lấy nhau = Hữu (友) — bạn bè.
+- **Ví dụ:**
+  - **Hán tự:** 可是我明天白天有兩個家教，晚上跟女朋友約好了，根本沒有時間。
+  - **Phiên âm:** Kěshì wǒ míngtiān báitiān yǒu liǎng ge jiājiào, wǎnshàng gēn nǚpéngyǒu yuē hǎo le, gēnběn méiyǒu shíjiān.
+  - **Dịch nghĩa:** Nhưng ngày mai ban ngày tôi có hai buổi dạy kèm, buổi tối đã hẹn với bạn gái rồi, hoàn toàn không có thời gian.
+
+---
+
+## 82. 男朋友 (nánpéngyǒu) [Nam Bằng Hữu]
+
+- **Ý nghĩa:** bạn trai (người yêu)
+- **Tổng quan:** Sức (力) ngoài ruộng (田), hai chuỗi vỏ sò thành cặp (朋) và hai bàn tay nắm nhau (又) — 男朋友: bạn trai.
+- **Phân tích chữ Hán:**
+  - **男** (nán) — 田 (Điền – ruộng) + 力 (Lực – sức):
+    - Phía trên là chữ Điền (田 – thửa ruộng), phía dưới là chữ Lực (力 – sức lực, gốc là hình cái cày). Người dùng sức cày ruộng là đàn ông, nên chữ có nghĩa là nam, con trai (男童 – bé trai).
+    - *Mẹo nhớ:* Dùng sức (力) ngoài ruộng (田) = Nam (男) — đàn ông, con trai.
+  - **朋** (péng) — Hình vẽ hai chuỗi vỏ sò treo cạnh nhau:
+    - Trông như hai chữ Nguyệt (月) đứng cạnh nhau, nhưng thật ra là hình vẽ hai chuỗi vỏ sò xâu dây treo song song — thời xưa vỏ sò được dùng làm tiền. Hai chuỗi luôn đi thành cặp, nên chữ được mượn để chỉ người đi cùng mình: bạn bè (朋友). Thêm 女 hay 男 phía trước thành bạn gái, bạn trai (女朋友, 男朋友).
+    - *Mẹo nhớ:* Hai chuỗi vỏ sò treo thành cặp = Bằng (朋) — bạn bè.
+  - **友** (yǒu) — 又 (tay) + 又 (tay):
+    - Chữ vẽ hai bàn tay (又 – Hựu, bàn tay phải) nắm lấy nhau, cùng hướng về một phía. Hai người chìa tay giúp đỡ nhau thì thành bạn bè. Vì thế 友 là bạn: 網友 (bạn trên mạng), 交友 (kết bạn).
+    - *Mẹo nhớ:* Hai bàn tay (又又) nắm lấy nhau = Hữu (友) — bạn bè.
+- **Ví dụ:**
+  - **Hán tự:** 不像我，到現在連個男朋友都沒有。
+  - **Phiên âm:** Bú xiàng wǒ, dào xiànzài lián ge nánpéngyǒu dōu méiyǒu.
+  - **Dịch nghĩa:** Không như tôi, đến giờ ngay cả một người bạn trai cũng chưa có.
+
+---
+
+## 83. 語言 (yǔyán) [Ngữ Ngôn]
+
+- **Ý nghĩa:** ngôn ngữ
+- **Tổng quan:** Lời nói (言) của ta (吾) và lời bay lên từ miệng (口) — 語言: ngôn ngữ.
+- **Phân tích chữ Hán:**
+  - **語** (yǔ) — 言 (bộ Ngôn – lời nói) + 吾 (Ngô – ta) · giản thể 语:
+    - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Ngô (吾 – ta), đọc gần giống *yǔ* nên mượn âm. Nghĩa gốc là bàn luận, trò chuyện → lời nói, tiếng nói, ngôn ngữ (台語, 日語, 外語 – ngoại ngữ).
+    - *Mẹo nhớ:* Lời (言) ta (吾) nói ra = Ngữ (語) — tiếng nói, ngôn ngữ.
+  - **言** (yán) — Nét trên + 口 (bộ Khẩu – miệng):
+    - Phía dưới là cái miệng (口). Theo sách xưa, phần nét phía trên là một chữ khác dùng để ghi âm; còn chữ khắc cổ trông như cái lưỡi thè ra khỏi miệng, nhưng cách giải này vẫn còn tranh cãi. Để dễ nhớ, hãy hình dung những nét lời bay lên từ miệng → lời nói, nói (名言 – câu nói nổi tiếng; 總而言之 – tóm lại mà nói).
+    - *Mẹo nhớ:* Nét lời bay lên từ miệng (口) = Ngôn (言) — lời nói.
+- **Ví dụ:**
+  - **Hán tự:** 例如加強我的語言能力，至少把一種外語學好一點。
+  - **Phiên âm:** Lìrú jiāqiáng wǒ de yǔyán nénglì, zhìshǎo bǎ yì zhǒng wàiyǔ xué hǎo yìdiǎn.
+  - **Dịch nghĩa:** Ví dụ như nâng cao khả năng ngôn ngữ của tôi, ít nhất là học một ngoại ngữ cho khá hơn một chút.
+
+---
+
+## 84. 普普通通 (pǔpǔtōngtōng) [Phổ Phổ Thông Thông]
+
+- **Ý nghĩa:** bình thường, thường thường, không có gì nổi bật
+- **Tổng quan:** Nắng (日) rọi đều lên người đứng ngang hàng (並) và bước đi (辶) thông suốt — 普普通通: bình thường, không nổi bật.
+- **Phân tích chữ Hán:**
+  - **普** (pǔ) — 並 (Tịnh – đứng ngang hàng) + 日 (Nhật – mặt trời):
+    - Phía trên là chữ Tịnh (並 – hai người đứng ngang hàng), phía dưới là chữ Nhật (日 – mặt trời). Nghĩa xưa là mặt trời nhạt, không chói; người xưa giải thích rằng khi nắng dịu thì xa gần trông đều như nhau, nên chữ có nghĩa “khắp, đều, chung cho mọi người”. Lặp lại trong 普普通通 thành “bình bình thường thường”, chẳng có gì nổi bật.
+    - *Mẹo nhớ:* Nắng (日) rọi đều lên người đứng ngang hàng (並) = Phổ (普) — khắp, phổ thông.
+  - **通** (tōng) — 辶 (bộ Sước – bước đi) + 甬 (Dũng):
+    - Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Dũng (甬), đọc gần giống *tōng* nên mượn âm. Đi một mạch tới nơi, không bị cản → thông suốt, đi qua được. 通往 là con đường thông tới, dẫn đến nơi nào đó.
+    - *Mẹo nhớ:* Đi (辶) một mạch tới nơi = Thông (通) — thông suốt.
+- **Ví dụ:**
+  - **Hán tự:** 現在我的英文普普通通，西班牙文考試也都是低空飛過，如果回到二年級，我一定會努力把外語學好。
+  - **Phiên âm:** Xiànzài wǒ de Yīngwén pǔpǔtōngtōng, Xībānyáwén kǎoshì yě dōu shì dīkōng fēiguò, rúguǒ huídào èr niánjí, wǒ yídìng huì nǔlì bǎ wàiyǔ xué hǎo.
+  - **Dịch nghĩa:** Bây giờ tiếng Anh của tôi bình thường thôi, thi tiếng Tây Ban Nha cũng toàn qua sát nút; nếu được quay lại năm hai, tôi nhất định sẽ cố gắng học giỏi ngoại ngữ.
+
+---
+
+## 85. 西班牙文 (Xībānyáwén) [Tây Ban Nha Văn]
+
+- **Ý nghĩa:** tiếng Tây Ban Nha
+- **Tổng quan:** Chim về tổ (西), dao chia ngọc (刂), răng cài khớp (牙) ghi âm tên nước và hoa văn (文) — 西班牙文: tiếng Tây Ban Nha.
+- **Phân tích chữ Hán:**
+  - **西** (xī) — Hình vẽ con chim đậu trên tổ:
+    - Đây là hình vẽ con chim đậu trên tổ (có người xem là hình cái tổ đan). Mặt trời lặn ở phía tây cũng là lúc chim về tổ, nên người xưa mượn chữ này để chỉ phương tây. 西元 là cách tính năm theo phương Tây → Công nguyên.
+    - *Mẹo nhớ:* Chim về tổ lúc mặt trời lặn = Tây (西) — phương tây.
+  - **班** (bān) — 王 + 刂 + 王 (hai miếng ngọc, giữa là dao):
+    - Hai bên là hai miếng ngọc (王 – bộ Ngọc), ở giữa là con dao nhỏ (刂, từ 刀 – Đao). Xưa người ta dùng dao chia ngọc làm thẻ cho các quan theo thứ bậc, nên 班 nghĩa là chia ra, xếp thành lớp. Chia giờ làm thành từng ca mà có 上班 (đi làm) và 加班 (tăng ca).
+    - *Mẹo nhớ:* Dao (刂) chia đôi ngọc (王王) = Ban (班) — lớp, ca làm.
+  - **牙** (yá) — Hình vẽ răng hàm trên và dưới cài khớp nhau:
+    - Chữ vẽ hai chiếc răng hàm, một trên một dưới, cài khớp vào nhau; nghĩa gốc là răng hàm, rồi chỉ răng nói chung (牙齒). Trong 西班牙 (Tây Ban Nha), 牙 không mang nghĩa răng mà chỉ được chọn để ghi âm tên nước *España*.
+    - *Mẹo nhớ:* Răng trên răng dưới cài khớp nhau = Nha (牙) — răng.
+  - **文** (wén) — Hình vẽ người có hoa văn trên ngực:
+    - Chữ vẽ một người đứng dang tay, trên ngực có nét vẽ hoa văn (như hình xăm). Nghĩa gốc là hoa văn, đường nét đan nhau → chữ viết, văn chương, văn hóa (文化); giấy tờ có chữ là văn bản (文件 – tài liệu).
+    - *Mẹo nhớ:* Người có hoa văn trên ngực = Văn (文) — hoa văn, chữ viết.
+- **Ví dụ:**
+  - **Hán tự:** 現在我的英文普普通通，西班牙文考試也都是低空飛過，如果回到二年級，我一定會努力把外語學好。
+  - **Phiên âm:** Xiànzài wǒ de Yīngwén pǔpǔtōngtōng, Xībānyáwén kǎoshì yě dōu shì dīkōng fēiguò, rúguǒ huídào èr niánjí, wǒ yídìng huì nǔlì bǎ wàiyǔ xué hǎo.
+  - **Dịch nghĩa:** Bây giờ tiếng Anh của tôi bình thường thôi, thi tiếng Tây Ban Nha cũng toàn qua sát nút; nếu được quay lại năm hai, tôi nhất định sẽ cố gắng học giỏi ngoại ngữ.
+
+---
+
+## 86. 積極 (jījí) [Tích Cực]
+
+- **Ý nghĩa:** tích cực, hăng hái, chủ động
+- **Tổng quan:** Lúa (禾) gom thành đống và thanh gỗ (木) ở chỗ cao nhất — 積極: tích cực, hăng hái, chủ động.
+- **Phân tích chữ Hán:**
+  - **積** (jī) — 禾 (bộ Hòa – cây lúa) + 責 (Trách) · giản thể 积:
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Trách (責 – đòi, trách nhiệm), dùng để gợi âm theo cách đọc xưa (nay nghe khác *jī*). Lúa gặt về được gom lại thành đống → gom góp, tích lại. Trong 積極, ý là dồn góp sức lực cho đến tận cùng: hăng hái, chủ động.
+    - *Mẹo nhớ:* Lúa (禾) gặt về gom thành đống = Tích (積) — tích góp.
+  - **極** (jí) — 木 (bộ Mộc – gỗ) + 亟 (Cức) · giản thể 极:
+    - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Cức (亟 – gấp gáp), đọc là *jí* nên mượn âm. Nghĩa gốc là cây xà nóc — thanh gỗ nằm ở chỗ cao nhất của mái nhà, nên chữ có nghĩa “đỉnh, tận cùng, cực kỳ”. Trong 積極, ý là đẩy sức lên mức cao nhất: tích cực, hăng hái.
+    - *Mẹo nhớ:* Thanh gỗ (木) nằm ở chỗ cao nhất mái nhà = Cực (極) — tận cùng, cực.
+- **Ví dụ:**
+  - **Hán tự:** 另外，我也會積極地申請當交換學生，不管是英文環境還是西文環境，都有助於外語的訓練。
+  - **Phiên âm:** Lìngwài, wǒ yě huì jījí de shēnqǐng dāng jiāohuàn xuéshēng, bùguǎn shì Yīngwén huánjìng háishì Xīwén huánjìng, dōu yǒuzhù yú wàiyǔ de xùnliàn.
+  - **Dịch nghĩa:** Ngoài ra, tôi cũng sẽ tích cực nộp đơn làm sinh viên trao đổi; dù là môi trường tiếng Anh hay tiếng Tây Ban Nha thì đều có ích cho việc rèn luyện ngoại ngữ.
+
+---
+
+## 87. 交換學生 (jiāohuàn xuéshēng) [Giao Hoán Học Sinh]
+
+- **Ý nghĩa:** sinh viên trao đổi
+- **Tổng quan:** Bắt chéo chân (交), tay (扌) trao đổi, trẻ (子) học dưới mái và mầm (屮) nhú lên — 交換學生: sinh viên trao đổi.
+- **Phân tích chữ Hán:**
+  - **交** (jiāo) — Hình vẽ người bắt chéo hai chân:
+    - 交 vẽ một người đứng dang tay, hai cẳng chân bắt chéo nhau: phần trên (亠) là đầu và tay, phần dưới (乂) là hai chân giao nhau. Hai đường đan chéo thành giao nhau, qua lại, trao đổi (交換). Người với người qua lại thì kết giao: 交友 – kết bạn.
+    - *Mẹo nhớ:* Người bắt chéo hai chân (乂) = Giao (交) — giao nhau, kết giao.
+  - **換** (huàn) — 扌 (Thủ – bàn tay) + 奐 (Hoán) · giản thể 换:
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Hoán (奐), đọc giống hệt *huàn*. Một tay đưa vật này ra, tay kia nhận vật khác về: đó là đổi, thay (換衣服 – thay quần áo). 轉換 = chuyển đổi.
+    - *Mẹo nhớ:* Tay (扌) trao đi, tay kia nhận về (奐) = Hoán (換) — đổi.
+  - **學** (xué) — 臼 (hai tay) + 爻 (que tính) + 冖 (mái che) + 子 (trẻ):
+    - Trên cùng là hai bàn tay (臼) đang xếp những que tính đan chéo (爻); bên dưới, dưới mái che (冖) là một đứa trẻ (子). Phần hai tay (臼, đọc *jiù*) cũng gợi âm *xué*. Hãy hình dung người lớn bày que tính dạy đứa trẻ còn mơ hồ cho hiểu ra: đó là học (科學, 學問). Chữ 教 (dạy) cùng gốc: một bên dạy, một bên học.
+    - *Mẹo nhớ:* Hai tay (臼) bày que (爻) cho trẻ (子) dưới mái (冖) = Học (學) — học.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+- **Ví dụ:**
+  - **Hán tự:** 另外，我也會積極地申請當交換學生，不管是英文環境還是西文環境，都有助於外語的訓練。
+  - **Phiên âm:** Lìngwài, wǒ yě huì jījí de shēnqǐng dāng jiāohuàn xuéshēng, bùguǎn shì Yīngwén huánjìng háishì Xīwén huánjìng, dōu yǒuzhù yú wàiyǔ de xùnliàn.
+  - **Dịch nghĩa:** Ngoài ra, tôi cũng sẽ tích cực nộp đơn làm sinh viên trao đổi; dù là môi trường tiếng Anh hay tiếng Tây Ban Nha thì đều có ích cho việc rèn luyện ngoại ngữ.
+
+---
+
+## 88. 來得及 (láidejí) [Lai Đắc Cập]
+
+- **Ý nghĩa:** còn kịp, vẫn kịp
+- **Tổng quan:** Lúa mì đưa đến (來), đi đường nhặt được (彳) và tay với kịp người (又) — 來得及: còn kịp.
+- **Phân tích chữ Hán:**
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+  - **得** (de) — 彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay):
+    - Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.
+    - *Mẹo nhớ:* Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được.
+  - **及** (jí) — 人 (Nhân – người) + 又 (Hựu – bàn tay):
+    - Chữ vẽ một người (人) ở phía trước và một bàn tay (又) từ phía sau với tới chạm vào. Đuổi kịp, tóm được → kịp, đạt tới (及時 – kịp thời); từ “với tới, gộp thêm” mà có nghĩa và, cùng với — cách nói trang trọng, hay dùng trong văn viết (老師及學生).
+    - *Mẹo nhớ:* Tay (又) với kịp người (人) = Cập (及) — kịp, và.
+- **Ví dụ:**
+  - **Hán tự:** 學妹，妳現在才二年級，現在開始還來得及！
+  - **Phiên âm:** Xuémèi, nǐ xiànzài cái èr niánjí, xiànzài kāishǐ hái láidejí!
+  - **Dịch nghĩa:** Em à, bây giờ em mới năm hai, bắt đầu từ bây giờ vẫn còn kịp!
+
+---
+
+## 89. 籃球 (lánqiú) [Lam Cầu]
+
+- **Ý nghĩa:** bóng rổ
+- **Tổng quan:** Tre (⺮) đan thành rổ và ngọc (王) mài tròn — 籃球: bóng rổ.
+- **Phân tích chữ Hán:**
+  - **籃** (lán) — ⺮ (bộ Trúc – tre) + 監 (Giám) · giản thể 篮:
+    - Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Giám (監 – trông coi), dùng để gợi âm (cùng kiểu với 藍 *lán*). Đồ đan bằng tre để đựng là cái giỏ lớn → cái giỏ, cái rổ. 籃球 là bóng rổ: ném quả bóng vào cái rổ treo trên cao.
+    - *Mẹo nhớ:* Tre (⺮) đan thành giỏ, mượn âm Giám (監) = Lam (籃) — cái rổ.
+  - **球** (qiú) — 王 (bộ Ngọc – viên ngọc) + 求 (Cầu – tìm, xin):
+    - Bên trái trông như chữ Vương (王) nhưng thật ra là bộ Ngọc (viên ngọc), bên phải là chữ Cầu (求), đọc giống *qiú* nên mượn âm. Nghĩa xưa là một thứ ngọc đẹp; về sau chữ dùng cho vật tròn: quả cầu, quả bóng, rồi trái đất tròn (地球 – trái đất, 全球 – toàn cầu). Để dễ nhớ, hãy hình dung viên ngọc được mài tròn như quả cầu.
+    - *Mẹo nhớ:* Ngọc (王) mài tròn thành quả cầu = Cầu (球) — quả cầu, quả bóng.
+- **Ví dụ:**
+  - **Hán tự:** 何清源是學校的風雲人物，不但擔任學生會的會長，還是籃球校隊隊員，長得高大、帥氣。
+  - **Phiên âm:** Hé Qīngyuán shì xuéxiào de fēngyún rénwù, búdàn dānrèn xuéshēnghuì de huìzhǎng, hái shì lánqiú xiàoduì duìyuán, zhǎng de gāodà, shuàiqì.
+  - **Dịch nghĩa:** Hà Thanh Nguyên là nhân vật nổi bật của trường, không những làm hội trưởng hội sinh viên mà còn là thành viên đội tuyển bóng rổ của trường, dáng người cao lớn, đẹp trai.
+
+---
+
+## 90. 迷死人 (mísǐrén) [Mê Tử Nhân]
+
+- **Ý nghĩa:** mê chết người, hút hồn
+- **Tổng quan:** Bước chân (辶) lạc lối, người bên xương tàn (歹) và hình người cất bước (人) — 迷死人: mê chết người, hút hồn.
+- **Phân tích chữ Hán:**
+  - **迷** (mí) — 辶 (Sước – bước đi) + 米 (Mễ – gạo):
+    - Bên trái là bộ Sước (辶 – lúc đi lúc dừng), bên phải là chữ Mễ (米 – hạt gạo), gợi âm *mǐ* → *mí*. Nghĩa gốc là rối trí, không rõ đường: bước chân đi rồi dừng, không biết về đâu → lạc lối, mê muội, say mê quên mình (沉迷). Để dễ nhớ: các nét của 米 tỏa ra tám ngả, đứng giữa đó dễ lạc đường.
+    - *Mẹo nhớ:* Bước chân (辶) lạc giữa tám ngả (米) = Mê (迷) — lạc lối, say mê.
+  - **死** (sǐ) — 歹 (bộ Ngạt – xương tàn) + 匕 (vốn là 人 – người):
+    - Bên trái là bộ Ngạt (歹 - xương tàn), bên phải trông như chữ Chủy (匕) nhưng thật ra là một người (人). Hình vẽ cổ là người cúi bên đống xương tàn → chết, lìa đời. Trong khẩu ngữ, 死 còn dùng để nhấn mạnh mức độ hoặc sự chắc chắn (死定了 - chết chắc rồi).
+    - *Mẹo nhớ:* Người (人) cúi bên xương tàn (歹) = Tử (死) — chết.
+  - **人** (rén) — Hình vẽ người đứng nghiêng, cất bước:
+    - 人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.
+    - *Mẹo nhớ:* Hình người cất bước đi = Nhân (人) — người.
+- **Ví dụ:**
+  - **Hán tự:** 他有一雙迷死人的眼睛，個性開朗、活潑。
+  - **Phiên âm:** Tā yǒu yì shuāng mísǐrén de yǎnjīng, gèxìng kāilǎng, huópō.
+  - **Dịch nghĩa:** Cậu ấy có đôi mắt hút hồn, tính cách vui vẻ, hoạt bát.
+
+---
+
+## 91. 笑聲 (xiàoshēng) [Tiếu Thanh]
+
+- **Ý nghĩa:** tiếng cười
+- **Tổng quan:** Tre (⺮) nghiêng như người cười (夭) và tai (耳) nghe tiếng — 笑聲: tiếng cười.
+- **Phân tích chữ Hán:**
+  - **笑** (xiào) — ⺮ (bộ Trúc – tre) + 夭 (Yêu – người nghiêng mình):
+    - Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Yêu (夭 – hình người nghiêng đầu, uốn mình). Nguồn gốc chữ này không rõ, sách xưa cũng để trống. Để dễ nhớ, hãy hình dung cành tre nghiêng ngả trong gió như người cười nghiêng cả người → cười.
+    - *Mẹo nhớ:* Tre (⺮) nghiêng ngả như người uốn mình (夭) = Tiếu (笑) — cười.
+  - **聲** (shēng) — 殸 (Khánh – cái khánh đá) + 耳 (bộ Nhĩ – tai) · giản thể 声:
+    - Phần trên trông như có chữ 士 nhưng thật ra là hình cái khánh treo (nhạc cụ bằng đá) và bàn tay cầm dùi gõ (殸), cũng gợi âm. Dưới là bộ Nhĩ (耳 – tai). Gõ khánh, tiếng vang vào tai → âm thanh, tiếng; tiếng nói từ trong lòng là tiếng lòng (心聲).
+    - *Mẹo nhớ:* Gõ khánh (殸) vang vào tai (耳) = Thanh (聲) — tiếng, âm thanh.
+- **Ví dụ:**
+  - **Hán tự:** 有他在的地方就笑聲不斷。
+  - **Phiên âm:** Yǒu tā zài de dìfāng jiù xiàoshēng búduàn.
+  - **Dịch nghĩa:** Nơi nào có cậu ấy thì tiếng cười không ngớt.
+
+---
+
+## 92. 弄不清楚 (nòng bù qīngchǔ) [Lộng Bất Thanh Sở]
+
+- **Ý nghĩa:** không làm rõ được, không hiểu nổi
+- **Tổng quan:** Hai tay (廾) loay hoay, rễ không nhú (不), nước (氵) không trong và rừng (林) không thưa — 弄不清楚: không làm rõ được, không hiểu nổi.
+- **Phân tích chữ Hán:**
+  - **弄** (nòng) — 王 (vốn là 玉 – ngọc) + 廾 (Củng – hai tay):
+    - Phía trên trông như chữ Vương (王) nhưng thật ra là chữ Ngọc (玉 – viên ngọc), phía dưới là 廾 (Củng – hai bàn tay nâng lên). Hai tay cầm viên ngọc mân mê, ngắm nghía → nghịch, chơi, rồi rộng ra là làm, xoay xở. Trong 弄不清楚, 弄 là “làm cho”: loay hoay mà vẫn không làm rõ được.
+    - *Mẹo nhớ:* Hai tay (廾) mân mê viên ngọc (玉) = Lộng (弄) — nghịch, làm.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **清** (qīng) — 氵 (nước) + 青 (Thanh):
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Thanh (青 – màu xanh, cũng đọc là *qīng*). Nước đã lắng xuống, trong xanh như màu cỏ non — đó là trong, sạch, không tạp. Rộng ra là thanh vắng, lặng lẽ (冷清 – vắng vẻ, quạnh quẽ).
+    - *Mẹo nhớ:* Nước (氵) trong xanh (青) = Thanh (清) — trong, thanh vắng.
+  - **楚** (chǔ) — 林 (Lâm – rừng cây) + 疋 (Sơ – bàn chân):
+    - Phía trên là chữ Lâm (林 – rừng cây), phía dưới là chữ Sơ (疋 – bàn chân), gợi âm. Nghĩa gốc là bụi cây gai mọc thành lùm, cũng là tên nước Sở thời xưa. Nghĩa “rõ ràng” trong 清楚 có về sau, không do các phần ghép mà ra; để dễ nhớ, hãy hình dung bước chân vào rừng thưa, nhìn rõ từng gốc cây.
+    - *Mẹo nhớ:* Chân (疋) bước vào rừng (林) thưa, thấy rõ từng cây = Sở (楚) — rõ ràng.
+- **Ví dụ:**
+  - **Hán tự:** 剛開始，那個女生的態度很曖昧，讓清源弄不清楚。
+  - **Phiên âm:** Gāng kāishǐ, nà ge nǚshēng de tàidù hěn àimèi, ràng Qīngyuán nòng bù qīngchǔ.
+  - **Dịch nghĩa:** Lúc đầu, thái độ của cô gái ấy rất mập mờ, khiến Thanh Nguyên không hiểu nổi.
+
+---
+
+## 93. 動不動 (dòngbúdòng) [Động Bất Động]
+
+- **Ý nghĩa:** hơi một tí là…, động một chút là…
+- **Tổng quan:** Dùng sức (力) đẩy vật nặng, xen giữa là chữ không (不) — 動不動: hơi một tí là….
+- **Phân tích chữ Hán:**
+  - **動** (dòng) — 重 (Trọng – nặng) + 力 (Lực – sức) · giản thể 动:
+    - Bên trái là chữ Trọng (重 – nặng), vừa gợi âm (*zhòng*, gần giống *dòng*) vừa góp nghĩa; bên phải là chữ Lực (力 – sức). Dùng sức đẩy vật nặng rời khỏi chỗ cũ, nên 動 là động, chuyển động: con vật biết chạy nhảy (動物), lòng bị lay động (感動), hay hành động bột phát (衝動).
+    - *Mẹo nhớ:* Dùng sức (力) đẩy vật nặng (重) = Động (動) — chuyển động.
+  - **不** (bú) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+- **Ví dụ:**
+  - **Hán tự:** 過了不久，清源發現，約會的時候，女朋友對他的態度沒有原來那麼溫柔了，動不動就生氣，傳給她的訊息也常常已讀不回。
+  - **Phiên âm:** Guòle bùjiǔ, Qīngyuán fāxiàn, yuēhuì de shíhòu, nǚpéngyǒu duì tā de tàidù méiyǒu yuánlái nàme wēnróu le, dòngbúdòng jiù shēngqì, chuán gěi tā de xùnxí yě chángcháng yǐdú bùhuí.
+  - **Dịch nghĩa:** Không lâu sau, Thanh Nguyên nhận ra lúc hẹn hò, bạn gái đối với anh không còn dịu dàng như trước, hơi một tí là giận, tin nhắn gửi cho cô ấy cũng thường bị “đã xem không trả lời”.
+
+---
+
+## 94. 難道 (nándào) [Nan Đạo]
+
+- **Ý nghĩa:** chẳng lẽ…, lẽ nào… (câu hỏi tu từ)
+- **Tổng quan:** Chim (隹) dính đất sét khó bay và đầu (首) dẫn đường — 難道: chẳng lẽ, lẽ nào.
+- **Phân tích chữ Hán:**
+  - **難** (nán) — 堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难:
+    - Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.
+    - *Mẹo nhớ:* Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó.
+  - **道** (dào) — 辶 (Sước – bước đi) + 首 (Thủ – cái đầu):
+    - Bên ngoài là bộ Sước (辶 – bước đi), bên trong là chữ Thủ (首 – cái đầu). Đầu hướng về đâu thì chân bước tới đó, nên 道 là con đường (大道 – đại lộ, như 伯朗大道). Con đường đúng để sống là đạo lý (道德); 道 còn có nghĩa “nói” (道歉 – xin lỗi).
+    - *Mẹo nhớ:* Đầu (首) dẫn, chân (辶) đi = Đạo (道) — con đường.
+- **Ví dụ:**
+  - **Hán tự:** 榮華想：「難道她劈腿了？」
+  - **Phiên âm:** Rónghuá xiǎng: “Nándào tā pītuǐ le?”
+  - **Dịch nghĩa:** Vinh Hoa nghĩ: “Chẳng lẽ cô ấy bắt cá hai tay rồi sao?”
+
+---
+
+## 95. 中文系 (Zhōngwénxì) [Trung Văn Hệ]
+
+- **Ý nghĩa:** khoa Trung văn (khoa tiếng Trung)
+- **Tổng quan:** Nét xuyên giữa ô vuông (口), hoa văn (文) và sợi tơ (糸) nối thành mối — 中文系: khoa Trung văn.
+- **Phân tích chữ Hán:**
+  - **中** (zhōng) — Hình nét dọc xuyên giữa ô vuông (口):
+    - Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.
+    - *Mẹo nhớ:* Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong.
+  - **文** (wén) — Hình vẽ người có hoa văn trên ngực:
+    - Chữ vẽ một người đứng dang tay, trên ngực có nét vẽ hoa văn (như hình xăm). Nghĩa gốc là hoa văn, đường nét đan nhau → chữ viết, văn chương, văn hóa (文化); giấy tờ có chữ là văn bản (文件 – tài liệu).
+    - *Mẹo nhớ:* Người có hoa văn trên ngực = Văn (文) — hoa văn, chữ viết.
+  - **系** (xì) — 丿 (nét phẩy) + 糸 (bộ Mịch – sợi tơ):
+    - Phía dưới là bộ Mịch (糸 – sợi tơ), phía trên là một nét phẩy (丿), được ghi là phần gợi âm. Sợi tơ dùng để buộc, nối các thứ lại với nhau → nối liền, rồi “hệ thống” gồm nhiều phần gắn với nhau. Ở trường đại học, 系 là khoa, một nhóm ngành gắn với nhau (系花 – hoa khôi của khoa).
+    - *Mẹo nhớ:* Sợi tơ (糸) buộc nối thành một mối = Hệ (系) — hệ, khoa.
+- **Ví dụ:**
+  - **Hán tự:** 她聽榮華說，清源有一個交往不久的女朋友，那個女生是中文系的系花。
+  - **Phiên âm:** Tā tīng Rónghuá shuō, Qīngyuán yǒu yí ge jiāowǎng bùjiǔ de nǚpéngyǒu, nà ge nǚshēng shì Zhōngwénxì de xìhuā.
+  - **Dịch nghĩa:** Cô nghe Vinh Hoa kể rằng Thanh Nguyên có một cô bạn gái mới quen chưa lâu, cô gái đó là hoa khôi của khoa Trung văn.
+
+---
+
+## 96. 手牽手 (shǒu qiān shǒu) [Thủ Khiên Thủ]
+
+- **Ý nghĩa:** tay trong tay, nắm tay nhau
+- **Tổng quan:** Bàn tay xòe ngón (手) và sợi dây dắt con bò (牛) — 手牽手: tay trong tay.
+- **Phân tích chữ Hán:**
+  - **手** (shǒu) — Hình vẽ bàn tay xòe ngón:
+    - Chữ 手 là hình vẽ bàn tay: các nét ngang là những ngón tay xòe ra, nét dọc cong ở dưới là cổ tay. 手 là bàn tay, rồi chỉ việc làm bằng tay: tự tay (親手), tiện tay (隨手), đèn cầm tay (手電筒). Khi đứng bên trái chữ khác, nó viết thành bộ Thủ (扌).
+    - *Mẹo nhớ:* Năm ngón xòe ra trên cổ tay = Thủ (手) — bàn tay.
+  - **牽** (qiān) — 玄 (Huyền) + 冖 (sợi dây) + 牛 (Ngưu – bò) · giản thể 牵:
+    - Phía dưới là chữ Ngưu (牛 – con bò), nét móc ở giữa là hình sợi dây buộc bò, phía trên là chữ Huyền (玄), dùng để gợi âm. Kéo dây dắt bò đi về phía trước → dắt, kéo. Dắt tay người khác cũng là 牽 (牽手 – nắm tay).
+    - *Mẹo nhớ:* Kéo dây dắt con bò (牛) đi = Khiên (牽) — dắt, nắm.
+- **Ví dụ:**
+  - **Hán tự:** 有一次，榮華看見清源的女朋友跟一個男生手牽手散步，還看見那個男的吻了她。
+  - **Phiên âm:** Yǒu yí cì, Rónghuá kànjiàn Qīngyuán de nǚpéngyǒu gēn yí ge nánshēng shǒu qiān shǒu sànbù, hái kànjiàn nà ge nán de wěnle tā.
+  - **Dịch nghĩa:** Có một lần, Vinh Hoa thấy bạn gái của Thanh Nguyên tay trong tay đi dạo với một chàng trai, còn thấy anh ta hôn cô ấy.
+
+---
+
+## 97. 打算 (dǎsuàn) [Đả Toán]
+
+- **Ý nghĩa:** dự định, định
+- **Tổng quan:** Tay (扌) đập đinh và bày thẻ tre (⺮) ra tính — 打算: dự định.
+- **Phân tích chữ Hán:**
+  - **打** (dǎ) — 扌 (tay) + 丁 (Đinh – cái đinh):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Đinh (丁 – cái đinh), đọc *dīng* gần giống *dǎ* và cũng gợi vật bị đập. Tay nện vào đầu đinh → đánh, đập. Về sau 打 thành động từ cho nhiều việc làm bằng tay: mở (打開), trang điểm (打扮), cổ vũ (加油打氣).
+    - *Mẹo nhớ:* Tay (扌) đập đinh (丁) = Đả (打) — đánh.
+  - **算** (suàn) — ⺮ (bộ Trúc – tre) + 具 (Cụ – bày đủ):
+    - Phía trên là bộ Trúc (⺮ – tre), ở đây là những thẻ tre dùng để đếm; phía dưới là chữ Cụ (具 – bày đủ). Bày đủ thẻ tre ra mà đếm → tính, tính toán. Từ “tính” mà ra “tính là, coi như”: tính tới tính lui rốt cuộc cũng xong → 總算 (cuối cùng thì cũng).
+    - *Mẹo nhớ:* Bày đủ (具) thẻ tre (⺮) ra đếm = Toán (算) — tính.
+- **Ví dụ:**
+  - **Hán tự:** 聽到這裡，雅婷打算馬上去告訴玉珍，讓玉珍趁這個機會把清源搶過來。
+  - **Phiên âm:** Tīngdào zhèlǐ, Yǎtíng dǎsuàn mǎshàng qù gàosù Yùzhēn, ràng Yùzhēn chèn zhè ge jīhuì bǎ Qīngyuán qiǎng guòlái.
+  - **Dịch nghĩa:** Nghe đến đây, Nhã Đình định lập tức đi báo cho Ngọc Trân, để Ngọc Trân nhân cơ hội này giành lấy Thanh Nguyên.
+
+---
+
+## 98. 玩個夠 (wán ge gòu) [Ngoạn Cá Cú]
+
+- **Ý nghĩa:** chơi cho thỏa, chơi cho đã
+- **Tổng quan:** Mân mê ngọc (王), đếm từng người (亻) và có nhiều (多) là đủ — 玩個夠: chơi cho thỏa.
+- **Phân tích chữ Hán:**
+  - **玩** (wán) — 王 (bộ Ngọc – viên ngọc) + 元 (Nguyên):
+    - Bên trái là bộ Ngọc (王 – dạng của 玉 khi đứng bên trái), bên phải là chữ Nguyên (元 – đầu, khởi đầu), đọc gần giống *wán* nên mượn âm. Cầm viên ngọc lật qua lật lại ngắm cho vui → mân mê, chơi đùa. Trong 玩個夠, 玩 là vui chơi.
+    - *Mẹo nhớ:* Mân mê viên ngọc (王), mượn âm Nguyên (元) = Ngoạn (玩) — chơi.
+  - **個** (ge) — 亻 (bộ Nhân – người) + 固 (Cố) · giản thể 个:
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Cố (固 – vững chắc), gợi âm (*gù* gần giống *gè*). Chữ dùng để đếm từng người, từng vật: cái, chiếc, người (一個人). Trong 玩個夠, 個 đứng giữa động từ và phần kết quả, đọc nhẹ *ge*, nhấn mạnh làm cho đến mức trọn vẹn.
+    - *Mẹo nhớ:* Đếm từng người (亻) một = Cá (個) — cái, chiếc.
+  - **夠** (gòu) — 句 (Cú) + 多 (Đa – nhiều) · giản thể 够:
+    - Bên trái là chữ Cú (句 – câu), có cách đọc xưa *gōu* nên dùng để gợi âm *gòu*; bên phải là chữ Đa (多 – nhiều). Có nhiều rồi thì đủ → đủ, đạt mức. Trong 玩個夠 là chơi đến khi đủ, thỏa thích; trong 足夠 là đầy đủ.
+    - *Mẹo nhớ:* Có nhiều (多), mượn âm Cú (句) = Cú (夠) — đủ.
+- **Ví dụ:**
+  - **Hán tự:** 我二、三年級的時候也覺得一生就上一次大學，當然要談戀愛、玩個夠。
+  - **Phiên âm:** Wǒ èr, sān niánjí de shíhòu yě juéde yìshēng jiù shàng yí cì dàxué, dāngrán yào tán liàn'ài, wán ge gòu.
+  - **Dịch nghĩa:** Hồi năm hai, năm ba tôi cũng nghĩ cả đời chỉ học đại học một lần, đương nhiên phải yêu đương, chơi cho thỏa.
+
+---
+
+## 99. 畢不了業 (bì bù liǎo yè) [Tất Bất Liễu Nghiệp]
+
+- **Ý nghĩa:** không tốt nghiệp được
+- **Tổng quan:** Lưới (田) gom trọn, rễ không nhú (不), đứa trẻ (子) buông tay và ván răng cưa trên giá chuông (業) — 畢不了業: không tốt nghiệp được.
+- **Phân tích chữ Hán:**
+  - **畢** (bì) — 田 (lưới) + cán cầm phía dưới · giản thể 毕:
+    - Cả chữ là hình vẽ chiếc lưới săn có cán: phần trên trông như chữ Điền (田 – ruộng) nhưng thật ra là tấm lưới, phần dưới là cán để cầm. Nghĩa gốc là lưới bắt chim thú. Nay 畢 dùng với nghĩa xong, hết (畢業 – tốt nghiệp); để dễ nhớ, hãy hình dung lưới chụp xuống là gom trọn, không sót con nào.
+    - *Mẹo nhớ:* Lưới (田) chụp xuống gom trọn = Tất (畢) — xong, hết.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **了** (liǎo) — Hình đứa trẻ (子) không có hai tay:
+    - Hình vẽ đứa trẻ (子) không có hai cánh tay; nghĩa “xong, hết” và cách đọc *le* là mượn âm, không sinh ra từ hình này. Khi đọc *le*, 了 đứng sau động từ hoặc cuối câu để báo việc đã xảy ra hay tình hình đã đổi (死定了 - chết chắc rồi). Để dễ nhớ: đứa bé buông thõng hai tay — việc đã xong.
+    - *Mẹo nhớ:* Đứa trẻ (子) buông mất hai tay, việc đã xong = Liễu (了) — rồi, xong.
+  - **業** (yè) — Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业:
+    - Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.
+    - *Mẹo nhớ:* Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học.
+- **Ví dụ:**
+  - **Hán tự:** 做畢業展真的很痛苦，雖然我兩年後才要做，我想我還是早一點開始準備，免得到時候來不及，畢不了業。
+  - **Phiên âm:** Zuò bìyèzhǎn zhēn de hěn tòngkǔ, suīrán wǒ liǎng nián hòu cái yào zuò, wǒ xiǎng wǒ háishì zǎo yìdiǎn kāishǐ zhǔnbèi, miǎnde dào shíhòu láibùjí, bì bù liǎo yè.
+  - **Dịch nghĩa:** Làm triển lãm tốt nghiệp thật sự rất khổ; tuy hai năm nữa tôi mới phải làm, nhưng tôi nghĩ vẫn nên bắt đầu chuẩn bị sớm một chút, kẻo đến lúc đó không kịp, không tốt nghiệp được.
+
+---
+
+## 100. 交不出來 (jiāo bù chūlái) [Giao Bất Xuất Lai]
+
+- **Ý nghĩa:** không nộp được, không nộp kịp
+- **Tổng quan:** Bắt chéo chân (交), rễ không nhú (不), chân bước khỏi hố (凵) và lúa mì đưa đến (來) — 交不出來: không nộp được.
+- **Phân tích chữ Hán:**
+  - **交** (jiāo) — Hình vẽ người bắt chéo hai chân:
+    - 交 vẽ một người đứng dang tay, hai cẳng chân bắt chéo nhau: phần trên (亠) là đầu và tay, phần dưới (乂) là hai chân giao nhau. Hai đường đan chéo thành giao nhau, qua lại, trao đổi (交換). Người với người qua lại thì kết giao: 交友 – kết bạn.
+    - *Mẹo nhớ:* Người bắt chéo hai chân (乂) = Giao (交) — giao nhau, kết giao.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **出** (chū) — Hình vẽ bàn chân (止) bước ra khỏi hố (凵):
+    - Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.
+    - *Mẹo nhớ:* Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+- **Ví dụ:**
+  - **Hán tự:** 我不能去，我晚上要打工，得趁下午有空時去圖書館寫報告，要不然就交不出來了。
+  - **Phiên âm:** Wǒ bù néng qù, wǒ wǎnshàng yào dǎgōng, děi chèn xiàwǔ yǒu kòng shí qù túshūguǎn xiě bàogào, yàobùrán jiù jiāo bù chūlái le.
+  - **Dịch nghĩa:** Tôi không đi được, buổi tối tôi phải làm thêm, phải tranh thủ lúc chiều rảnh lên thư viện viết báo cáo, nếu không thì sẽ không nộp được.
+
+---
+
+## 101. 改來改去 (gǎi lái gǎi qù) [Cải Lai Cải Khứ]
+
+- **Ý nghĩa:** sửa tới sửa lui, sửa đi sửa lại
+- **Tổng quan:** Gậy (攵) gõ nhẹ mình để sửa, lúa mì đưa đến (來) rồi lại bước đi (去) — 改來改去: sửa tới sửa lui.
+- **Phân tích chữ Hán:**
+  - **改** (gǎi) — 己 (Kỷ – bản thân) + 攵 (bộ Phộc – gõ nhẹ):
+    - Bên trái là chữ Kỷ (己 – bản thân), bên phải là bộ Phộc (攵 – tay cầm gậy gõ nhẹ). Có lỗi thì gõ nhẹ vào mình cho tỉnh để sửa → sửa, đổi (改造 – cải tạo). Chữ khắc cổ có dạng viết với 巳 thay cho 己, nên hình gốc vẫn còn tranh luận.
+    - *Mẹo nhớ:* Gậy (攵) gõ nhẹ chính mình (己) = Cải (改) — sửa đổi.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+  - **去** (qù) — 大 (người) + 凵 (miệng hố, cửa):
+    - Chữ nay trông như chữ Thổ (土) trên chữ Khư (厶) nhưng thật ra phía trên vốn là hình người (大), phía dưới là một cái miệng hố hoặc cửa. Nghĩa gốc là người rời xa nhau, rời khỏi một nơi. Rời khỏi thì là đi (去), và cái gì rời khỏi mình thì mất đi (失去).
+    - *Mẹo nhớ:* Người (大) bước ra khỏi cửa (凵) = Khứ (去) — rời đi.
+- **Ví dụ:**
+  - **Hán tự:** 進度已經落後了，教授一下說要這樣做，一下說要那樣做，害我改來改去，現在連二分之一都還沒完成。
+  - **Phiên âm:** Jìndù yǐjīng luòhòu le, jiàoshòu yíxià shuō yào zhèyàng zuò, yíxià shuō yào nàyàng zuò, hài wǒ gǎi lái gǎi qù, xiànzài lián èr fēn zhī yī dōu hái méi wánchéng.
+  - **Dịch nghĩa:** Tiến độ đã chậm rồi, giáo sư lúc thì bảo làm thế này, lúc lại bảo làm thế kia, khiến tôi sửa tới sửa lui, giờ ngay cả một nửa cũng chưa xong.
+
+---
+

@@ -1509,3 +1509,516 @@
 
 ---
 
+## 82. 馬安同 (Mǎ Āntóng) [Mã An Đồng]
+
+- **Ý nghĩa:** Mã An Đồng (nhân vật trong bài hội thoại)
+- **Tổng quan:** Họ Mã (馬) với tên ghép từ An (安) và Đồng (同) — 馬安同: Mã An Đồng, nhân vật trong bài hội thoại.
+- **Phân tích chữ Hán:**
+  - **馬** (mǎ) — Hình vẽ con ngựa có bờm, đuôi và bốn chân · giản thể 马:
+    - Chữ 馬 là hình vẽ con ngựa đứng nghiêng: trên là đầu và những nét bờm tung bay, dưới là đuôi và bốn chân. Bốn chấm dưới cùng trông như bộ Hỏa (灬) nhưng thật ra là bốn chân ngựa. Ngoài nghĩa con ngựa, 馬 còn hay dùng để ghi âm “ma” trong tên nước ngoài (歐巴馬 – Obama).
+    - *Mẹo nhớ:* Bờm tung, đuôi dài, bốn chân phi = Mã (馬) — con ngựa.
+  - **安** (ān) — 宀 (mái nhà) + 女 (phụ nữ):
+    - Trên là bộ Miên (宀 – mái nhà), dưới là chữ Nữ (女 – người phụ nữ). Người phụ nữ ngồi yên dưới mái nhà thì cả nhà yên ổn, bình an. Từ đó 安 là yên, làm cho yên: 安慰 (an ủi), 不安 (không yên, bất an).
+    - *Mẹo nhớ:* Phụ nữ (女) ở yên dưới mái nhà (宀) = An (安) — yên ổn.
+  - **同** (tóng) — 𠔼 (mái che chung) + 口 (Khẩu – miệng):
+    - Trên là một khung che có nét ngang bên trong (𠔼 – mái che chung), dưới là chữ Khẩu (口 – miệng). Mọi người dưới cùng một mái che, cùng một miệng nói chung lời → họp lại, cùng, giống nhau. 同時 = cùng (同) lúc (時) → đồng thời.
+    - *Mẹo nhớ:* Dưới một mái che (𠔼), một tiếng nói (口) = Đồng (同) — cùng.
+- **Ví dụ:**
+  - **Hán tự:** 在台灣生活了一段時間以後，馬安同覺得台灣的物價比他剛來的時候上漲了不少。
+  - **Phiên âm:** Zài Táiwān shēnghuóle yí duàn shíjiān yǐhòu, Mǎ Āntóng juéde Táiwān de wùjià bǐ tā gāng lái de shíhou shàngzhǎngle bù shǎo.
+  - **Dịch nghĩa:** Sống ở Đài Loan một thời gian, Mã An Đồng thấy giá cả ở Đài Loan đã tăng lên không ít so với lúc anh ấy mới đến.
+
+---
+
+## 83. 問題 (wèntí) [Vấn Đề]
+
+- **Ý nghĩa:** vấn đề; câu hỏi
+- **Tổng quan:** Miệng (口) hỏi qua cửa (門) về điều ghi trên đầu (頁) — 問題: vấn đề, câu hỏi.
+- **Phân tích chữ Hán:**
+  - **問** (wèn) — 門 (Môn – cửa) + 口 (bộ Khẩu – miệng):
+    - Khung ngoài là chữ Môn (門 – cửa), gợi âm (*mén* gần giống *wèn*); bên trong là bộ Khẩu (口 – miệng). Đứng ở cửa mở miệng hỏi thăm chủ nhà → hỏi. 學問 là hiểu biết có được nhờ học và hỏi → học vấn, tri thức.
+    - *Mẹo nhớ:* Miệng (口) hỏi vọng qua cửa (門) = Vấn (問) — hỏi.
+  - **題** (tí) — 是 (Thị) + 頁 (bộ Hiệt – cái đầu) · giản thể 题:
+    - Bên phải là bộ Hiệt (頁 – cái đầu người), cho nghĩa; bên trái là chữ Thị (是), dùng để gợi âm *tí*. Nghĩa gốc là cái trán, phần nằm phía trước trên đầu. Từ chỗ “nằm ở đầu” mà ra đầu đề viết trên cùng, rồi đề tài, câu hỏi cần giải quyết (問題).
+    - *Mẹo nhớ:* Cái đầu (頁) chỗ trán ghi đề = Đề (題) — đầu đề, vấn đề.
+- **Ví dụ:**
+  - **Hán tự:** 這的確是個很嚴重的問題。
+  - **Phiên âm:** Zhè díquè shì ge hěn yánzhòng de wèntí.
+  - **Dịch nghĩa:** Đây quả thật là một vấn đề rất nghiêm trọng.
+
+---
+
+## 84. 國家 (guójiā) [Quốc Gia]
+
+- **Ý nghĩa:** đất nước, quốc gia
+- **Tổng quan:** Vòng thành (囗) có người cầm giáo giữ và mái nhà (宀) có con lợn (豕) — 國家: đất nước, quốc gia.
+- **Phân tích chữ Hán:**
+  - **國** (guó) — 囗 (bộ Vi – vòng thành) + 或 (Hoặc) · giản thể 国:
+    - Bên ngoài là bộ Vi (囗 – vòng thành bao quanh), bên trong là chữ Hoặc (或 – ấp có lính canh). Hãy hình dung một vùng đất có người cầm giáo canh giữ (或), lại được vòng thành (囗) bao bọc bên ngoài → đất nước, quốc gia. Ta gặp chữ này trong 英國 (nước Anh), 中國 (Trung Quốc).
+    - *Mẹo nhớ:* Ấp có người cầm giáo giữ (或) trong vòng thành (囗) = Quốc (國) — nước.
+  - **家** (jiā) — 宀 (bộ Miên – mái nhà) + 豕 (Thỉ – con lợn):
+    - Trên là bộ Miên (宀, mái nhà), dưới là chữ Thỉ (豕, con lợn): dạng chữ cổ nhất vẽ con lợn dưới mái nhà. Nguồn gốc còn tranh cãi; có thuyết cho là chuồng lợn, có thuyết coi 豕 chỉ để gợi âm. Để dễ nhớ: dưới mái có nuôi lợn là nhà có của ăn, đủ thành gia đình. Nghĩa: nhà, gia đình (家長 - phụ huynh, 家教 - gia sư).
+    - *Mẹo nhớ:* Mái nhà (宀) có con lợn (豕) = Gia (家) — nhà.
+- **Ví dụ:**
+  - **Hán tự:** 我也這麼認為，但也聽到不少負面的看法，批評這種人浪費國家的教育資源。
+  - **Phiên âm:** Wǒ yě zhème rènwéi, dàn yě tīngdào bù shǎo fùmiàn de kànfǎ, pīpíng zhè zhǒng rén làngfèi guójiā de jiàoyù zīyuán.
+  - **Dịch nghĩa:** Tôi cũng nghĩ vậy, nhưng cũng nghe không ít ý kiến tiêu cực, chê những người như thế lãng phí tài nguyên giáo dục của quốc gia.
+
+---
+
+## 85. 父母 (fùmǔ) [Phụ Mẫu]
+
+- **Ý nghĩa:** cha mẹ
+- **Tổng quan:** Bàn tay (又) cầm gậy dạy con và người mẹ (母) — 父母: cha mẹ.
+- **Phân tích chữ Hán:**
+  - **父** (fù) — Hình vẽ bàn tay (又) cầm cây gậy:
+    - Chữ vẽ một bàn tay (又 – tay) giơ cây gậy lên. Người cầm gậy dẫn dắt, dạy bảo cả nhà là người cha, nên 父 nghĩa là cha (父母 – cha mẹ). Chữ này cũng dùng cho bậc trên bên nội, như 祖父母 (ông bà nội).
+    - *Mẹo nhớ:* Tay (又) cầm gậy dạy con = Phụ (父) — cha.
+  - **母** (mǔ) — Hình người phụ nữ (女) có hai chấm là bầu sữa:
+    - Chữ vẽ một người phụ nữ (女) đang quỳ, thêm hai chấm ở ngực là bầu sữa nuôi con. Người cho con bú chính là mẹ. Từ “mẹ” rộng ra là cái gốc sinh ra thứ khác: tiếng nói học được từ mẹ là tiếng mẹ đẻ (母語).
+    - *Mẹo nhớ:* Người phụ nữ (女) có bầu sữa nuôi con = Mẫu (母) — mẹ.
+- **Ví dụ:**
+  - **Hán tự:** 所謂「靠爸族」是指靠父母生活嗎？
+  - **Phiên âm:** Suǒwèi “kàobàzú” shì zhǐ kào fùmǔ shēnghuó ma?
+  - **Dịch nghĩa:** Cái gọi là “靠爸族” là chỉ những người sống dựa vào cha mẹ à?
+
+---
+
+## 86. 哪裡 (nǎlǐ) [Na Lý]
+
+- **Ý nghĩa:** ở đâu; (hỏi vặn) làm sao mà, làm gì có
+- **Tổng quan:** Miệng (口) hỏi “kia (那) là đâu?” ở bên trong (衤) — 哪裡: ở đâu; làm gì có.
+- **Phân tích chữ Hán:**
+  - **哪** (nǎ) — 口 (Khẩu – miệng) + 那 (Na – kia):
+    - Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Na (那 – kia, đó), đọc gần giống *nǎ*. Người ta thêm cái miệng vào 那 để ghi tiếng hỏi: “cái kia là cái nào?”, nên 哪 nghĩa là nào, đâu (哪裡 – ở đâu). 哪怕 = nào có sợ gì, tức là cho dù, kể cả.
+    - *Mẹo nhớ:* Miệng (口) hỏi “kia (那) là đâu?” = Na (哪) — nào, đâu.
+  - **裡** (lǐ) — 衤 (bộ Y – áo) + 里 (Lý) · giản thể 里:
+    - Bên trái là bộ Y (衤 – áo), bên phải là chữ Lý (里 – làng xóm), đọc *lǐ* y như cả chữ. Nghĩa xưa là lớp lót bên trong áo; từ “mặt trong của áo” mà ra nghĩa bên trong, phía trong. 心裡 là bên trong lòng. Chữ còn có dạng 裏, kẹp 里 vào giữa chữ 衣 (áo).
+    - *Mẹo nhớ:* Mặt trong áo (衤) đọc như Lý (里) = Lý (裡) — bên trong.
+- **Ví dụ:**
+  - **Hán tự:** 我哪裡有時間看連續劇？
+  - **Phiên âm:** Wǒ nǎlǐ yǒu shíjiān kàn liánxùjù?
+  - **Dịch nghĩa:** Tôi làm gì có thời gian xem phim truyền hình dài tập?
+
+---
+
+## 87. 有名 (yǒumíng) [Hữu Danh]
+
+- **Ý nghĩa:** nổi tiếng
+- **Tổng quan:** Có (有) cái tên mà trời tối (夕) cũng phải mở miệng (口) gọi — 有名: nổi tiếng.
+- **Phân tích chữ Hán:**
+  - **有** (yǒu) — 又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt):
+    - Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).
+    - *Mẹo nhớ:* Tay (又) cầm miếng thịt (月) = Hữu (有) — có.
+  - **名** (míng) — 夕 (Tịch – buổi tối) + 口 (miệng):
+    - Trên là chữ Tịch (夕 - buổi tối), dưới là bộ Khẩu (口 - miệng). Trời tối không nhìn thấy mặt nhau, nên phải mở miệng xưng tên → tên. Từ “tên” ra “có tiếng”: 知名 - nổi tiếng, 名言 - danh ngôn, câu nói nổi tiếng.
+    - *Mẹo nhớ:* Trời tối (夕) phải mở miệng (口) xưng tên = Danh (名) — tên.
+- **Ví dụ:**
+  - **Hán tự:** 這個賣雞排的老闆很有名嗎？
+  - **Phiên âm:** Zhège mài jīpái de lǎobǎn hěn yǒumíng ma?
+  - **Dịch nghĩa:** Ông chủ bán gà rán miếng này nổi tiếng lắm à?
+
+---
+
+## 88. 聽說 (tīngshuō) [Thính Thuyết]
+
+- **Ý nghĩa:** nghe nói
+- **Tổng quan:** Tai nghe (聽) lời người khác nói (言) — 聽說: nghe nói.
+- **Phân tích chữ Hán:**
+  - **聽** (tīng) — 耳 (bộ Nhĩ – tai) + 𡈼 (Đĩnh) + 悳 (Đức – lòng ngay) · giản thể 听:
+    - Bên trái phía trên là bộ Nhĩ (耳 – tai); phía dưới trông như chữ Nhâm (壬) nhưng thật ra là chữ Đĩnh (𡈼 – người đứng thẳng), đọc *tǐng*, gợi âm. Bên phải là chữ Đức (悳 – lòng ngay thẳng). Dỏng tai, để lòng ngay mà nghe → nghe. 打聽 là đi nghe ngóng, hỏi han tin tức.
+    - *Mẹo nhớ:* Tai (耳) chăm chú, lòng ngay (悳) = Thính (聽) — nghe.
+  - **說** (shuō) — 言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说:
+    - Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).
+    - *Mẹo nhớ:* Lời (言) của người mở miệng (兌) = Thuyết (說) — nói.
+- **Ví dụ:**
+  - **Hán tự:** 你沒聽說過嗎？
+  - **Phiên âm:** Nǐ méi tīngshuōguo ma?
+  - **Dịch nghĩa:** Bạn chưa nghe nói à?
+
+---
+
+## 89. 去年 (qùnián) [Khứ Niên]
+
+- **Ý nghĩa:** năm ngoái
+- **Tổng quan:** Năm (年) đã đi qua (去) — 去年: năm ngoái.
+- **Phân tích chữ Hán:**
+  - **去** (qù) — 大 (người) + 凵 (miệng hố, cửa):
+    - Chữ nay trông như chữ Thổ (土) trên chữ Khư (厶) nhưng thật ra phía trên vốn là hình người (大), phía dưới là một cái miệng hố hoặc cửa. Nghĩa gốc là người rời xa nhau, rời khỏi một nơi. Rời khỏi thì là đi (去), và cái gì rời khỏi mình thì mất đi (失去).
+    - *Mẹo nhớ:* Người (大) bước ra khỏi cửa (凵) = Khứ (去) — rời đi.
+  - **年** (nián) — 禾 (Hòa – cây lúa) + 人 (Nhân – người):
+    - Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.
+    - *Mẹo nhớ:* Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm.
+- **Ví dụ:**
+  - **Hán tự:** 他是我們學校的校友，去年剛得到博士學位。
+  - **Phiên âm:** Tā shì wǒmen xuéxiào de xiàoyǒu, qùnián gāng dédào bóshì xuéwèi.
+  - **Dịch nghĩa:** Anh ấy là cựu sinh viên trường chúng tôi, năm ngoái vừa nhận được bằng tiến sĩ.
+
+---
+
+## 90. 得到 (dédào) [Đắc Đáo]
+
+- **Ý nghĩa:** được, đạt được, nhận được
+- **Tổng quan:** Tay (寸) nhặt được tiền và đến (至) tận nơi — 得到: được, đạt được.
+- **Phân tích chữ Hán:**
+  - **得** (dé) — 彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay):
+    - Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.
+    - *Mẹo nhớ:* Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được.
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+- **Ví dụ:**
+  - **Hán tự:** 他是我們學校的校友，去年剛得到博士學位。
+  - **Phiên âm:** Tā shì wǒmen xuéxiào de xiàoyǒu, qùnián gāng dédào bóshì xuéwèi.
+  - **Dịch nghĩa:** Anh ấy là cựu sinh viên trường chúng tôi, năm ngoái vừa nhận được bằng tiến sĩ.
+
+---
+
+## 91. 賺錢 (zhuànqián) [Trám Tiền]
+
+- **Ý nghĩa:** kiếm tiền
+- **Tổng quan:** Tiền (貝) gộp gấp đôi (兼) thành những miếng kim loại (金) — 賺錢: kiếm tiền.
+- **Phân tích chữ Hán:**
+  - **賺** (zhuàn) — 貝 (bộ Bối – tiền) + 兼 (Kiêm – gộp cả hai) · giản thể 赚:
+    - Bên trái là bộ Bối (貝 – vỏ sò, tiền xưa), cho nghĩa tiền bạc; bên phải là chữ Kiêm (兼 – gộp cả hai), phần này chủ yếu để ghi âm. Đây là chữ ra đời muộn, nghĩa là kiếm được tiền, có lời (賺錢). Để dễ nhớ, hãy hình dung tiền (貝) vào túi gộp lại gấp đôi (兼).
+    - *Mẹo nhớ:* Tiền (貝) gộp lại gấp đôi (兼) = Trám (賺) — kiếm tiền, có lời.
+  - **錢** (qián) — 金 (Kim – kim loại) + 戔 (Tiên) · giản thể 钱:
+    - Bên trái là bộ Kim (金 – kim loại) cho nghĩa, bên phải là chữ Tiên (戔, *jiān*) gợi âm, đọc gần giống *qián*. Xưa kia 錢 là tên một nông cụ bằng kim loại để xới đất; người ta thường giải rằng tiền đồng thời cổ được đúc theo hình nông cụ này nên mượn luôn tên gọi. Từ đó 錢 nghĩa là tiền (錢幣 – tiền xu, 咬錢龜 – rùa ngậm tiền).
+    - *Mẹo nhớ:* Kim loại (金) đúc thành miếng, đọc như Tiên (戔) = Tiền (錢) — tiền.
+- **Ví dụ:**
+  - **Hán tự:** 賣雞排並不丟臉，不偷不搶，靠自己賺錢，很好啊！
+  - **Phiên âm:** Mài jīpái bìng bù diūliǎn, bù tōu bù qiǎng, kào zìjǐ zhuànqián, hěn hǎo a!
+  - **Dịch nghĩa:** Bán gà rán miếng đâu có gì xấu hổ, không trộm không cướp, tự mình kiếm tiền, tốt quá còn gì!
+
+---
+
+## 92. 資源 (zīyuán) [Tư Nguyên]
+
+- **Ý nghĩa:** tài nguyên, nguồn lực
+- **Tổng quan:** Tiền của (貝) xếp theo thứ (次) và nguồn nước (氵) — 資源: tài nguyên.
+- **Phân tích chữ Hán:**
+  - **資** (zī) — 次 (Thứ – kế tiếp) + 貝 (bộ Bối – tiền xưa) · giản thể 资:
+    - Phía dưới là bộ Bối (貝 – vỏ sò, thời xưa dùng làm tiền), phía trên là chữ Thứ (次), dùng để gợi âm. Nghĩa là của cải, tiền bạc, vốn liếng (資金 – vốn); từ đó có tiền chi trả và tư liệu nói chung. 薪資 là tiền lương. Để dễ nhớ, hãy hình dung tiền xếp từng thứ một thành của cải.
+    - *Mẹo nhớ:* Tiền (貝) xếp từng thứ (次) = Tư (資) — của cải, tiền.
+  - **源** (yuán) — 氵 (bộ Thủy – nước) + 原 (Nguyên – nguồn):
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Nguyên (原 – nguồn), vừa gợi âm *yuán* vừa cho nghĩa. Chỗ nước bắt đầu chảy ra → nguồn, cội nguồn. Trong tên 何清源, chữ này được chọn vì ý đẹp “nguồn nước trong”.
+    - *Mẹo nhớ:* Nước (氵) bắt đầu từ nguồn (原) = Nguyên (源) — nguồn.
+- **Ví dụ:**
+  - **Hán tự:** 我也這麼認為，但也聽到不少負面的看法，批評這種人浪費國家的教育資源。
+  - **Phiên âm:** Wǒ yě zhème rènwéi, dàn yě tīngdào bù shǎo fùmiàn de kànfǎ, pīpíng zhè zhǒng rén làngfèi guójiā de jiàoyù zīyuán.
+  - **Dịch nghĩa:** Tôi cũng nghĩ vậy, nhưng cũng nghe không ít ý kiến tiêu cực, chê những người như thế lãng phí tài nguyên giáo dục của quốc gia.
+
+---
+
+## 93. 念不起 (niànbùqǐ) [Niệm Bất Khởi]
+
+- **Ý nghĩa:** không đủ tiền đi học
+- **Tổng quan:** Muốn học (念) mà không (不) đứng dậy bước đi (走) nổi — 念不起: không đủ tiền đi học.
+- **Phân tích chữ Hán:**
+  - **念** (niàn) — 今 (Kim – bây giờ) + 心 (bộ Tâm – tim):
+    - Phía trên là chữ Kim (今 – bây giờ), gợi âm theo cách đọc xưa; phía dưới là bộ Tâm (心 – tim). Nghĩa gốc là lúc nào cũng nghĩ đến: điều gì “bây giờ” vẫn còn trong tim → nhớ, nghĩ đến (思念). Về sau còn có nghĩa đọc, học (念書).
+    - *Mẹo nhớ:* Bây giờ (今) vẫn còn trong tim (心) = Niệm (念) — nhớ, nghĩ đến.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **起** (qǐ) — 走 (Tẩu – đi) + 巳 (Tị), nay viết thành 己:
+    - Bên trái là bộ Tẩu (走 – chạy, đi). Bên phải trông như chữ Kỷ (己) nhưng thật ra vốn là chữ Tị (巳), chỉ để ghi âm. Nghĩa gốc là đứng dậy được: đứng lên rồi bước đi → dậy, bắt đầu, nổi lên. Vì thế 起初 là lúc bắt đầu; còn trong 加起來, 起來 đi sau động từ cho nghĩa gom lại, cộng dồn.
+    - *Mẹo nhớ:* Đứng dậy rồi bước đi (走) = Khởi (起) — dậy, bắt đầu.
+- **Ví dụ:**
+  - **Hán tự:** 在我的國家並沒有這個問題，因為大多數人都念不起大學。
+  - **Phiên âm:** Zài wǒ de guójiā bìng méiyǒu zhège wèntí, yīnwèi dàduōshù rén dōu niànbùqǐ dàxué.
+  - **Dịch nghĩa:** Ở nước tôi hoàn toàn không có vấn đề này, vì phần lớn mọi người đều không đủ tiền học đại học.
+
+---
+
+## 94. 靠爸族 (kàobàzú) [Kháo Ba Tộc]
+
+- **Ý nghĩa:** người dựa dẫm vào bố mẹ (tiền bạc, quan hệ của bố mẹ)
+- **Tổng quan:** Tựa lưng (非) vào người cha (父), tụ lại thành nhóm dưới cờ (㫃) — 靠爸族: người dựa dẫm vào bố mẹ.
+- **Phân tích chữ Hán:**
+  - **靠** (kào) — 告 (Cáo – báo) + 非 (Phi – trái ngược):
+    - Phía trên là chữ Cáo (告 – báo cho biết), đọc gần giống *kào* nên mượn âm; phía dưới là chữ Phi (非), vẽ hai cánh quay ngược hướng nhau. Nghĩa xưa là quay lưng với nhau; hai người quay lưng thì tựa lưng vào nhau, nên 靠 thành dựa, tựa, rồi trông cậy (靠爸族 – người dựa vào bố).
+    - *Mẹo nhớ:* Quay lưng (非) tựa vào nhau = Kháo (靠) — dựa, trông cậy.
+  - **爸** (bà) — 父 (Phụ – cha) + 巴 (Ba):
+    - Phía trên là chữ Phụ (父 – cha), cho nghĩa; phía dưới là chữ Ba (巴), đọc gần giống *bà* nên mượn âm. Đây là chữ ra đời muộn, ghi tiếng gọi thân mật “ba, bố” (靠爸族 – người dựa vào bố). Dễ nhớ vì tiếng Việt cũng gọi cha là “ba”.
+    - *Mẹo nhớ:* Cha (父) gọi là “ba” (巴) = Ba (爸) — bố, ba.
+  - **族** (zú) — 㫃 (Yển – lá cờ) + 矢 (Thỉ – mũi tên):
+    - Phía trên là lá cờ (㫃 – Yển), phía dưới là mũi tên (矢 – Thỉ). Hình vẽ xưa cho thấy những mũi tên tụ dưới một lá cờ — đội quân của một dòng họ. Từ đó 族 là nhóm người cùng gốc (gia tộc, dân tộc), rồi nhóm người giống nhau: 上班族 là dân công sở.
+    - *Mẹo nhớ:* Mũi tên (矢) tụ dưới cờ (㫃) = Tộc (族) — dòng họ, nhóm người.
+- **Ví dụ:**
+  - **Hán tự:** 不過話說回來，能自食其力的人比那些「靠爸族」好多了。
+  - **Phiên âm:** Búguò huà shuō huílái, néng zìshíqílì de rén bǐ nàxiē “kàobàzú” hǎo duō le.
+  - **Dịch nghĩa:** Nhưng nói đi cũng phải nói lại, người tự nuôi sống được bản thân còn hơn nhiều so với đám “靠爸族” (dựa dẫm vào bố mẹ).
+
+---
+
+## 95. 有錢 (yǒuqián) [Hữu Tiền]
+
+- **Ý nghĩa:** giàu, có tiền
+- **Tổng quan:** Có (有) nhiều miếng kim loại (金) đúc thành tiền — 有錢: giàu, có tiền.
+- **Phân tích chữ Hán:**
+  - **有** (yǒu) — 又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt):
+    - Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).
+    - *Mẹo nhớ:* Tay (又) cầm miếng thịt (月) = Hữu (有) — có.
+  - **錢** (qián) — 金 (Kim – kim loại) + 戔 (Tiên) · giản thể 钱:
+    - Bên trái là bộ Kim (金 – kim loại) cho nghĩa, bên phải là chữ Tiên (戔, *jiān*) gợi âm, đọc gần giống *qián*. Xưa kia 錢 là tên một nông cụ bằng kim loại để xới đất; người ta thường giải rằng tiền đồng thời cổ được đúc theo hình nông cụ này nên mượn luôn tên gọi. Từ đó 錢 nghĩa là tiền (錢幣 – tiền xu, 咬錢龜 – rùa ngậm tiền).
+    - *Mẹo nhớ:* Kim loại (金) đúc thành miếng, đọc như Tiên (戔) = Tiền (錢) — tiền.
+- **Ví dụ:**
+  - **Hán tự:** 我沒有有錢的父母，得趕快去圖書館看書了，畢業後我得靠自己啊！
+  - **Phiên âm:** Wǒ méiyǒu yǒuqián de fùmǔ, děi gǎnkuài qù túshūguǎn kànshū le, bìyè hòu wǒ děi kào zìjǐ a!
+  - **Dịch nghĩa:** Tôi không có bố mẹ giàu, phải mau đi thư viện học bài thôi, tốt nghiệp xong tôi phải tự lo cho mình!
+
+---
+
+## 96. 趕快 (gǎnkuài) [Cản Khoái]
+
+- **Ý nghĩa:** mau, nhanh lên
+- **Tổng quan:** Chạy (走) vội cho kịp với tấm lòng (忄) nóng ruột — 趕快: mau, nhanh lên.
+- **Phân tích chữ Hán:**
+  - **趕** (gǎn) — 走 (bộ Tẩu – chạy) + 旱 (Hạn) · giản thể 赶:
+    - Bên trái là bộ Tẩu (走 – chạy), cho nghĩa; bên phải là chữ Hạn (旱 – khô hạn), đọc gần giống *gǎn* nên mượn âm. Chạy theo cho kịp → đuổi, đuổi kịp, rồi vội vàng, làm gấp (趕快 – mau lên).
+    - *Mẹo nhớ:* Chạy (走) cho kịp = Cản (趕) — đuổi, vội.
+  - **快** (kuài) — 忄 (bộ Tâm – lòng) + 夬 (Quái):
+    - Bên trái là bộ Tâm đứng (忄 – lòng), bên phải là chữ Quái (夬), đọc gần giống *kuài* nên gợi âm. Nghĩa gốc là trong lòng vui sướng, khoan khoái; từ đó có nghĩa nhanh, mau. Để dễ nhớ, hãy hình dung lòng phơi phới thì làm gì cũng nhanh (盡快 – nhanh nhất có thể).
+    - *Mẹo nhớ:* Lòng (忄) phơi phới làm việc thật mau = Khoái (快) — nhanh, vui.
+- **Ví dụ:**
+  - **Hán tự:** 我沒有有錢的父母，得趕快去圖書館看書了，畢業後我得靠自己啊！
+  - **Phiên âm:** Wǒ méiyǒu yǒuqián de fùmǔ, děi gǎnkuài qù túshūguǎn kànshū le, bìyè hòu wǒ děi kào zìjǐ a!
+  - **Dịch nghĩa:** Tôi không có bố mẹ giàu, phải mau đi thư viện học bài thôi, tốt nghiệp xong tôi phải tự lo cho mình!
+
+---
+
+## 97. 拿到 (nádào) [Nã Đáo]
+
+- **Ý nghĩa:** lấy được, nhận được
+- **Tổng quan:** Tay (手) khép lại nắm đồ rồi đến (至) nơi — 拿到: lấy được, nhận được.
+- **Phân tích chữ Hán:**
+  - **拿** (ná) — 合 (Hợp – khép lại) + 手 (bộ Thủ – tay):
+    - Phía trên là chữ Hợp (合 – khép lại), phía dưới là bộ Thủ (手 – bàn tay). Bàn tay khép lại nắm chặt đồ vật → cầm, lấy (拿到 – lấy được, nhận được). Đây là lối viết về sau của một chữ cổ cùng nghĩa.
+    - *Mẹo nhớ:* Tay (手) khép lại (合) nắm đồ = Nã (拿) — cầm, lấy.
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+- **Ví dụ:**
+  - **Hán tự:** 希望我吃了以後，也可以早一點拿到博士學位。
+  - **Phiên âm:** Xīwàng wǒ chīle yǐhòu, yě kěyǐ zǎo yìdiǎn nádào bóshì xuéwèi.
+  - **Dịch nghĩa:** Mong là ăn xong, tôi cũng có thể sớm lấy được bằng tiến sĩ.
+
+---
+
+## 98. 年輕人 (niánqīngrén) [Niên Khinh Nhân]
+
+- **Ý nghĩa:** người trẻ, thanh niên
+- **Tổng quan:** Tuổi (年) còn nhẹ như cỗ xe (車) nhẹ, là một người (人) — 年輕人: người trẻ, thanh niên.
+- **Phân tích chữ Hán:**
+  - **年** (nián) — 禾 (Hòa – cây lúa) + 人 (Nhân – người):
+    - Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.
+    - *Mẹo nhớ:* Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm.
+  - **輕** (qīng) — 車 (bộ Xa – xe) + 巠 (Kinh) · giản thể 轻:
+    - Bên trái là bộ Xa (車 – cỗ xe), bên phải là chữ Kinh (巠), đọc gần giống *qīng* nên mượn âm. Nghĩa xưa là loại xe nhẹ, chạy nhanh; từ đó 輕 nghĩa là nhẹ, rồi ít, non (年輕 – tuổi còn ít, trẻ).
+    - *Mẹo nhớ:* Cỗ xe (車) nhẹ chạy vun vút = Khinh (輕) — nhẹ.
+  - **人** (rén) — Hình vẽ người đứng nghiêng, cất bước:
+    - 人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.
+    - *Mẹo nhớ:* Hình người cất bước đi = Nhân (人) — người.
+- **Ví dụ:**
+  - **Hán tự:** 一般大學剛畢業的年輕人，不是找不到工作，就是每個月的薪水只能勉強生活。
+  - **Phiên âm:** Yìbān dàxué gāng bìyè de niánqīngrén, bú shì zhǎobúdào gōngzuò, jiù shì měi ge yuè de xīnshuǐ zhǐ néng miǎnqiǎng shēnghuó.
+  - **Dịch nghĩa:** Những người trẻ vừa tốt nghiệp đại học thường không phải không tìm được việc thì cũng là lương mỗi tháng chỉ đủ sống chật vật.
+
+---
+
+## 99. 找不到 (zhǎobúdào) [Trảo Bất Đáo]
+
+- **Ý nghĩa:** không tìm thấy, không tìm được
+- **Tổng quan:** Tay (扌) cầm giáo (戈) lùng mãi mà không (不) đến (至) được — 找不到: không tìm thấy.
+- **Phân tích chữ Hán:**
+  - **找** (zhǎo) — 扌 (bộ Thủ – tay) + 戈 (Qua – cây giáo):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Qua (戈 – cây giáo). Nghĩa “tìm” có về sau và nguồn gốc của nó chưa rõ; trước kia chữ này có lúc dùng với nghĩa chèo thuyền. Để dễ nhớ, hãy hình dung tay cầm giáo lùng khắp nơi để tìm (找不到 – tìm không ra).
+    - *Mẹo nhớ:* Tay (扌) cầm giáo (戈) lùng tìm = Trảo (找) — tìm.
+  - **不** (bú) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+- **Ví dụ:**
+  - **Hán tự:** 一般大學剛畢業的年輕人，不是找不到工作，就是每個月的薪水只能勉強生活。
+  - **Phiên âm:** Yìbān dàxué gāng bìyè de niánqīngrén, bú shì zhǎobúdào gōngzuò, jiù shì měi ge yuè de xīnshuǐ zhǐ néng miǎnqiǎng shēnghuó.
+  - **Dịch nghĩa:** Những người trẻ vừa tốt nghiệp đại học thường không phải không tìm được việc thì cũng là lương mỗi tháng chỉ đủ sống chật vật.
+
+---
+
+## 100. 買不起 (mǎibùqǐ) [Mãi Bất Khởi]
+
+- **Ý nghĩa:** không đủ tiền mua, mua không nổi
+- **Tổng quan:** Dùng tiền (貝) lưới (罒) hàng về mà không (不) kham nổi (起) — 買不起: không đủ tiền mua.
+- **Phân tích chữ Hán:**
+  - **買** (mǎi) — 罒 (cái lưới) + 貝 (bộ Bối – tiền) · giản thể 买:
+    - Phía trên là cái lưới (罒, lối viết gọn của 网), phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Dùng tiền (貝) để “lưới” hàng hóa về tay mình → mua (買不起 – không đủ tiền mua). Chữ 賣 (bán) có thêm phần trông như chữ Sĩ (士) nhưng thật ra là chữ Xuất (出 – ra): hàng đi ra là bán.
+    - *Mẹo nhớ:* Lưới (罒) gom hàng bằng tiền (貝) = Mãi (買) — mua.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **起** (qǐ) — 走 (Tẩu – đi) + 巳 (Tị), nay viết thành 己:
+    - Bên trái là bộ Tẩu (走 – chạy, đi). Bên phải trông như chữ Kỷ (己) nhưng thật ra vốn là chữ Tị (巳), chỉ để ghi âm. Nghĩa gốc là đứng dậy được: đứng lên rồi bước đi → dậy, bắt đầu, nổi lên. Vì thế 起初 là lúc bắt đầu; còn trong 加起來, 起來 đi sau động từ cho nghĩa gom lại, cộng dồn.
+    - *Mẹo nhớ:* Đứng dậy rồi bước đi (走) = Khởi (起) — dậy, bắt đầu.
+- **Ví dụ:**
+  - **Hán tự:** 有些人還成立了「無殼蝸牛」組織，抗議台灣地價和房價高漲，造成貧富不均，人民買不起房子。
+  - **Phiên âm:** Yǒuxiē rén hái chénglìle “wúké wōniú” zǔzhī, kàngyì Táiwān dìjià hé fángjià gāozhǎng, zàochéng pínfù bù jūn, rénmín mǎibùqǐ fángzi.
+  - **Dịch nghĩa:** Có người còn lập ra tổ chức “Ốc sên không vỏ”, phản đối giá đất và giá nhà ở Đài Loan tăng vọt, gây ra giàu nghèo chênh lệch, khiến người dân không mua nổi nhà.
+
+---
+
+## 101. 特別 (tèbié) [Đặc Biệt]
+
+- **Ý nghĩa:** đặc biệt; nhất là
+- **Tổng quan:** Bò đực (牛) nổi bật giữa bầy và dao (刂) tách riêng ra — 特別: đặc biệt.
+- **Phân tích chữ Hán:**
+  - **特** (tè) — 牛 (Ngưu – con bò) + 寺 (Tự):
+    - Bên trái là bộ Ngưu (牛 – con bò), bên phải là chữ Tự (寺), mượn âm (*sì* → *tè*). Nghĩa xưa là con bò đực giống; nghĩa “đặc biệt” (特別) có về sau, chưa rõ đi từ đâu. Để dễ nhớ: con bò đực đầu đàn nổi bật hẳn giữa bầy → đặc biệt. Trong 模特兒, 特 chủ yếu ghi âm *tè* của chữ “model”.
+    - *Mẹo nhớ:* Bò đực (牛) nổi bật giữa bầy = Đặc (特) — đặc biệt.
+  - **別** (bié) — 冎 (Quả – xương) + 刂 (bộ Đao – con dao) · giản thể 别:
+    - Bên phải là bộ Đao (刂 – con dao). Bên trái trông như chữ Lánh (另) nhưng thật ra là hình khúc xương (冎) viết biến đi. Dùng dao lóc xương ra từng phần → tách rời, chia ra, rồi khác nhau, phân biệt. 性別 là sự phân biệt về giới: nam hay nữ.
+    - *Mẹo nhớ:* Dao (刂) lóc xương (冎) ra từng phần = Biệt (別) — tách ra, khác nhau.
+- **Ví dụ:**
+  - **Hán tự:** 雖然跟其他國家比起來，台灣的失業率並不特別高，但人民卻覺得生活苦哈哈的，很多人都是「窮忙族」。
+  - **Phiên âm:** Suīrán gēn qítā guójiā bǐ qǐlái, Táiwān de shīyèlǜ bìng bú tèbié gāo, dàn rénmín què juéde shēnghuó kǔhāhā de, hěn duō rén dōu shì “qióngmángzú”.
+  - **Dịch nghĩa:** Tuy so với các nước khác, tỉ lệ thất nghiệp ở Đài Loan không hề đặc biệt cao, nhưng người dân lại thấy cuộc sống khốn khó, rất nhiều người là “窮忙族” (làm lụng vất vả mà vẫn nghèo).
+
+---
+
+## 102. 窮忙族 (qióngmángzú) [Cùng Mang Tộc]
+
+- **Ý nghĩa:** người làm lụng vất vả mà vẫn nghèo
+- **Tổng quan:** Nghèo (窮) mà tim (忄) bận rộn, tụ thành nhóm dưới cờ (㫃) — 窮忙族: người làm lụng vất vả mà vẫn nghèo.
+- **Phân tích chữ Hán:**
+  - **窮** (qióng) — 穴 (bộ Huyệt – hang) + 躬 (Cung – khom mình) · giản thể 穷:
+    - Phía trên là bộ Huyệt (穴 – cái hang), phía dưới là chữ Cung (躬 – khom mình), dùng để gợi âm. Nghĩa gốc là đến tận cùng, hết đường; cùng đường thì túng quẫn → nghèo (貧窮). Trong 窮忙, 窮 là nghèo: bận tối mắt mà vẫn nghèo. Để dễ nhớ, hãy hình dung khom mình chui tới tận cuối hang mà không còn lối ra.
+    - *Mẹo nhớ:* Khom mình (躬) chui tới cuối hang (穴) = Cùng (窮) — cùng đường, nghèo.
+  - **忙** (máng) — 忄 (Tâm – trái tim) + 亡 (Vong – mất):
+    - Bên trái là bộ Tâm đứng (忄 – trái tim), bên phải là chữ Vong (亡 – mất), vừa gợi âm (*wáng* → *máng*) vừa góp nghĩa. Việc nhiều đến mức trái tim như bị đánh mất, quên hết mọi thứ khác → bận, bận rộn (忙碌).
+    - *Mẹo nhớ:* Tim (忄) bận đến mất (亡) hồn = Mang (忙) — bận.
+  - **族** (zú) — 㫃 (Yển – lá cờ) + 矢 (Thỉ – mũi tên):
+    - Phía trên là lá cờ (㫃 – Yển), phía dưới là mũi tên (矢 – Thỉ). Hình vẽ xưa cho thấy những mũi tên tụ dưới một lá cờ — đội quân của một dòng họ. Từ đó 族 là nhóm người cùng gốc (gia tộc, dân tộc), rồi nhóm người giống nhau: 上班族 là dân công sở.
+    - *Mẹo nhớ:* Mũi tên (矢) tụ dưới cờ (㫃) = Tộc (族) — dòng họ, nhóm người.
+- **Ví dụ:**
+  - **Hán tự:** 雖然跟其他國家比起來，台灣的失業率並不特別高，但人民卻覺得生活苦哈哈的，很多人都是「窮忙族」。
+  - **Phiên âm:** Suīrán gēn qítā guójiā bǐ qǐlái, Táiwān de shīyèlǜ bìng bú tèbié gāo, dàn rénmín què juéde shēnghuó kǔhāhā de, hěn duō rén dōu shì “qióngmángzú”.
+  - **Dịch nghĩa:** Tuy so với các nước khác, tỉ lệ thất nghiệp ở Đài Loan không hề đặc biệt cao, nhưng người dân lại thấy cuộc sống khốn khó, rất nhiều người là “窮忙族” (làm lụng vất vả mà vẫn nghèo).
+
+---
+
+## 103. 不景氣 (bùjǐngqì) [Bất Cảnh Khí]
+
+- **Ý nghĩa:** kinh tế suy thoái, ế ẩm
+- **Tổng quan:** Không (不) có ánh mặt trời (日) và hơi (气) ấm — 不景氣: kinh tế suy thoái.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **景** (jǐng) — 日 (bộ Nhật – mặt trời) + 京 (Kinh – kinh đô):
+    - Phía trên là bộ Nhật (日 – mặt trời), phía dưới là chữ Kinh (京), đọc gần giống *jǐng* nên gợi âm. Nghĩa gốc là ánh sáng mặt trời; có ánh sáng mới thấy cảnh vật → cảnh, quang cảnh, rồi tình hình chung. 景氣 là “quang cảnh” của nền kinh tế: tình hình kinh tế.
+    - *Mẹo nhớ:* Mặt trời (日) soi sáng kinh đô (京) = Cảnh (景) — cảnh, tình hình.
+  - **氣** (qì) — 气 (Khí – hơi) + 米 (Mễ – gạo):
+    - Bên ngoài là chữ Khí (气 – hơi, mây), cũng là phần gợi âm *qì*; bên trong là chữ Mễ (米 – gạo). Nghĩa xưa của 氣 là gạo biếu khách, về sau nó nhận luôn nghĩa “hơi, khí” của 气. Để dễ nhớ: hơi bốc lên (气) từ nồi gạo (米) đang nấu → hơi, khí, hơi thở (喘氣), rồi khí thế (加油打氣) và khí độ của người: 小氣 là “khí nhỏ” → hẹp hòi, keo kiệt.
+    - *Mẹo nhớ:* Hơi bốc lên (气) từ gạo (米) nấu = Khí (氣) — hơi, khí.
+- **Ví dụ:**
+  - **Hán tự:** 這種現象一方面受到全球經濟不景氣的影響，另一方面是因為政府所施行的經濟政策也有問題。
+  - **Phiên âm:** Zhè zhǒng xiànxiàng yì fāngmiàn shòudào quánqiú jīngjì bùjǐngqì de yǐngxiǎng, lìng yì fāngmiàn shì yīnwèi zhèngfǔ suǒ shīxíng de jīngjì zhèngcè yě yǒu wèntí.
+  - **Dịch nghĩa:** Hiện tượng này một mặt chịu ảnh hưởng của kinh tế toàn cầu suy thoái, mặt khác là vì chính sách kinh tế mà chính phủ thi hành cũng có vấn đề.
+
+---
+
+## 104. 不得不 (bùdébù) [Bất Đắc Bất]
+
+- **Ý nghĩa:** buộc phải, không thể không
+- **Tổng quan:** Không (不) làm thì không (不) được (彳) — 不得不: buộc phải, không thể không.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **得** (dé) — 彳 (Xích – bước đi) + 旦 (vốn là 貝 – tiền) + 寸 (Thốn – tay):
+    - Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là 旦 (hình cổ là vỏ sò 貝 – tiền), dưới là Thốn (寸 – bàn tay). Đi đường, tay nhặt được tiền: được, đạt được (取得), đáng (值得). Khi đọc *de*, nó nối động từ với phần bổ sung phía sau (忙得過來 – lo xuể); trong 懂得 (hiểu, biết) nó chỉ là đuôi từ.
+    - *Mẹo nhớ:* Đi đường (彳) tay (寸) nhặt được tiền (貝→旦) = Đắc (得) — được.
+- **Ví dụ:**
+  - **Hán tự:** 在台灣找不到工作的，不得不去中國大陸或別的國家另謀發展。
+  - **Phiên âm:** Zài Táiwān zhǎobúdào gōngzuò de, bùdébù qù Zhōngguó dàlù huò bié de guójiā lìng móu fāzhǎn.
+  - **Dịch nghĩa:** Những người không tìm được việc ở Đài Loan buộc phải sang Trung Quốc đại lục hoặc nước khác tìm đường phát triển.
+
+---
+
+## 105. 別人 (biérén) [Biệt Nhân]
+
+- **Ý nghĩa:** người khác
+- **Tổng quan:** Dao (刂) tách riêng ra một người (人) khác — 別人: người khác.
+- **Phân tích chữ Hán:**
+  - **別** (bié) — 冎 (Quả – xương) + 刂 (bộ Đao – con dao) · giản thể 别:
+    - Bên phải là bộ Đao (刂 – con dao). Bên trái trông như chữ Lánh (另) nhưng thật ra là hình khúc xương (冎) viết biến đi. Dùng dao lóc xương ra từng phần → tách rời, chia ra, rồi khác nhau, phân biệt. 性別 là sự phân biệt về giới: nam hay nữ.
+    - *Mẹo nhớ:* Dao (刂) lóc xương (冎) ra từng phần = Biệt (別) — tách ra, khác nhau.
+  - **人** (rén) — Hình vẽ người đứng nghiêng, cất bước:
+    - 人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.
+    - *Mẹo nhớ:* Hình người cất bước đi = Nhân (人) — người.
+- **Ví dụ:**
+  - **Hán tự:** 另外還有一個現象就是每個人都想當老闆，不想看別人的臉色，所以在台灣有不少只有三、四個人的小公司。
+  - **Phiên âm:** Lìngwài hái yǒu yí ge xiànxiàng jiù shì měi ge rén dōu xiǎng dāng lǎobǎn, bù xiǎng kàn biérén de liǎnsè, suǒyǐ zài Táiwān yǒu bù shǎo zhǐ yǒu sān, sì ge rén de xiǎo gōngsī.
+  - **Dịch nghĩa:** Ngoài ra còn một hiện tượng nữa là ai cũng muốn làm ông chủ, không muốn nhìn sắc mặt người khác, nên ở Đài Loan có không ít công ty nhỏ chỉ có ba, bốn người.
+
+---
+
+## 106. 八成 (bāchéng) [Bát Thành]
+
+- **Ý nghĩa:** tám phần mười, 80%
+- **Tổng quan:** Hai nét tách ra (八) cùng rìu (戊) nện đinh thành từng phần — 八成: tám phần mười, 80%.
+- **Phân tích chữ Hán:**
+  - **八** (bā) — Hình vẽ hai nét tách ra hai bên:
+    - Chữ vẽ hai nét quay lưng tách ra hai phía, nghĩa gốc là chia ra. Về sau chữ được mượn để ghi số tám; nghĩa “chia” nay nằm trong chữ Phân (分). Trong 八成, 成 là một phần mười, nên 八成 là tám phần mười, tức 80%.
+    - *Mẹo nhớ:* Hai nét tách ra hai bên = Bát (八) — tám.
+  - **成** (chéng) — 戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh):
+    - Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.
+    - *Mẹo nhớ:* Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành.
+- **Ví dụ:**
+  - **Hán tự:** 根據新聞報導指出，台灣有八成的年輕人想自己創業，而且大部分都想從事餐飲業。
+  - **Phiên âm:** Gēnjù xīnwén bàodǎo zhǐchū, Táiwān yǒu bāchéng de niánqīngrén xiǎng zìjǐ chuàngyè, érqiě dàbùfèn dōu xiǎng cóngshì cānyǐnyè.
+  - **Dịch nghĩa:** Theo tin tức cho biết, ở Đài Loan có tám phần mười người trẻ muốn tự khởi nghiệp, hơn nữa phần lớn đều muốn làm ngành ăn uống.
+
+---
+
+## 107. 更別說 (gèngbiéshuō) [Cánh Biệt Thuyết]
+
+- **Ý nghĩa:** huống chi là, nói gì đến
+- **Tổng quan:** Thúc thêm (攴) nữa cũng đừng (別) nói (言) tới — 更別說: huống chi là, nói gì đến.
+- **Phân tích chữ Hán:**
+  - **更** (gèng) — Gốc là 丙 (Bính) + 攴 (Phộc – tay cầm que gõ):
+    - Chữ cổ có chữ Bính (丙) ở trên gợi âm, bộ Phộc (攴 – tay cầm que gõ) ở dưới; nay hai phần dính liền, phần trên trông như chữ Viết (曰). Tay cầm que gõ thúc cho đổi khác → thay đổi (更改). Nghĩa “càng, hơn nữa” (đọc *gèng*, 更加) có về sau, chưa rõ đi từ nghĩa “đổi” ra sao; để dễ nhớ: đổi thêm một lần nữa → càng hơn trước.
+    - *Mẹo nhớ:* Que gõ (攴) thúc đổi khác thêm nữa = Cánh (更) — càng, hơn nữa.
+  - **別** (bié) — 冎 (Quả – xương) + 刂 (bộ Đao – con dao) · giản thể 别:
+    - Bên phải là bộ Đao (刂 – con dao). Bên trái trông như chữ Lánh (另) nhưng thật ra là hình khúc xương (冎) viết biến đi. Dùng dao lóc xương ra từng phần → tách rời, chia ra, rồi khác nhau, phân biệt. 性別 là sự phân biệt về giới: nam hay nữ.
+    - *Mẹo nhớ:* Dao (刂) lóc xương (冎) ra từng phần = Biệt (別) — tách ra, khác nhau.
+  - **說** (shuō) — 言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说:
+    - Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).
+    - *Mẹo nhớ:* Lời (言) của người mở miệng (兌) = Thuyết (說) — nói.
+- **Ví dụ:**
+  - **Hán tự:** 不少人辛苦工作了很多年，卻根本存不了什麼錢，更別說有能力買房子了。
+  - **Phiên âm:** Bù shǎo rén xīnkǔ gōngzuòle hěn duō nián, què gēnběn cúnbùliǎo shénme qián, gèng biéshuō yǒu nénglì mǎi fángzi le.
+  - **Dịch nghĩa:** Không ít người làm việc vất vả nhiều năm mà chẳng hề để dành được bao nhiêu tiền, nói gì đến có khả năng mua nhà.
+
+---
+
+## 108. 房子 (fángzi) [Phòng Tử]
+
+- **Ý nghĩa:** căn nhà
+- **Tổng quan:** Cánh cửa (戶) mở vào phòng vuông (方), thêm đuôi danh từ (子) — 房子: căn nhà.
+- **Phân tích chữ Hán:**
+  - **房** (fáng) — 戶 (bộ Hộ – cánh cửa) + 方 (Phương – vuông):
+    - Phía trên bên trái là bộ Hộ (戶 – cánh cửa một cánh), bên trong là chữ Phương (方), đọc gần giống *fáng* nên mượn âm. Nghĩa xưa là gian buồng có cửa riêng nằm bên cạnh gian chính; từ đó có nghĩa căn phòng, rồi rộng ra là nhà cửa (房價 – giá nhà). Để dễ nhớ, hãy hình dung mở cánh cửa ra là thấy một căn phòng vuông vức.
+    - *Mẹo nhớ:* Cánh cửa (戶) mở vào căn phòng vuông (方) = Phòng (房) — phòng, nhà.
+  - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+- **Ví dụ:**
+  - **Hán tự:** 不少人辛苦工作了很多年，卻根本存不了什麼錢，更別說有能力買房子了。
+  - **Phiên âm:** Bù shǎo rén xīnkǔ gōngzuòle hěn duō nián, què gēnběn cúnbùliǎo shénme qián, gèng biéshuō yǒu nénglì mǎi fángzi le.
+  - **Dịch nghĩa:** Không ít người làm việc vất vả nhiều năm mà chẳng hề để dành được bao nhiêu tiền, nói gì đến có khả năng mua nhà.
+
+---
+
