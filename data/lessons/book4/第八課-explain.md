@@ -1764,3 +1764,2079 @@
 
 ---
 
+## 96. 王麗華 (Wáng Lìhuá) [Vương Lệ Hoa]
+
+- **Ý nghĩa:** Vương Lệ Hoa (tên một phụ nữ Đài Loan)
+- **Tổng quan:** Họ Vương (王), hươu (鹿) lộng lẫy, cây trổ hoa (艹) — 王麗華: Vương Lệ Hoa, tên một phụ nữ Đài Loan.
+- **Phân tích chữ Hán:**
+  - **王** (Wáng) — Hình lưỡi rìu lớn – biểu tượng quyền lực:
+    - Chữ cổ vẽ một lưỡi rìu lớn, vật tượng trưng cho quyền lực của người đứng đầu → vua (王). Người xưa còn giải thích ba nét ngang là trời, đất, người, nét dọc nối cả ba là bậc vua. Ở đây 王 là họ Vương, một họ rất phổ biến.
+    - *Mẹo nhớ:* Một nét nối trời, đất, người = Vương (王) — vua; họ Vương.
+  - **麗** (lì) — 丽 (đôi vật trang sức) + 鹿 (Lộc – con hươu):
+    - Phía dưới là chữ Lộc (鹿 – con hươu), phía trên là 丽: hai vật đi thành đôi, cũng dùng để gợi âm *lì*. Chữ cổ vẽ con hươu với cặp gạc đẹp đẽ trên đầu, nên 麗 mang nghĩa đẹp, lộng lẫy (美麗). Trong tên người như 李文麗, chữ này được chọn vì nghĩa đẹp.
+    - *Mẹo nhớ:* Hươu (鹿) mang đôi gạc (丽) lộng lẫy = Lệ (麗) — đẹp.
+  - **華** (huá) — 艹 (bộ Thảo – cỏ cây) + hình cây trổ hoa · giản thể 华:
+    - Phía trên là bộ Thảo (艹 – cỏ cây), phần dưới là hình một cây trổ đầy hoa lá. Nghĩa gốc là hoa, rồi rực rỡ, tốt đẹp; người Trung Hoa cũng dùng chữ này để tự gọi mình (中華). Trong tên 林榮華, chữ này được chọn vì ý rực rỡ, tốt đẹp.
+    - *Mẹo nhớ:* Cây cỏ (艹) trổ đầy hoa = Hoa (華) — hoa, rực rỡ.
+- **Ví dụ:**
+  - **Hán tự:** 王麗華是魯亞在台灣的好朋友。
+  - **Phiên âm:** Wáng Lìhuá shì Lǔ Yǎ zài Táiwān de hǎo péngyǒu.
+  - **Dịch nghĩa:** Vương Lệ Hoa là bạn thân của Lỗ Á ở Đài Loan.
+
+---
+
+## 97. 魯亞 (Lǔ Yǎ) [Lỗ Á]
+
+- **Ý nghĩa:** Lỗ Á (tên một nam sinh người Thổ Nhĩ Kỳ)
+- **Tổng quan:** Con cá (魚) và người khom lưng (亞) chỉ dùng ghi âm — 魯亞: Lỗ Á, tên một nam sinh người Thổ Nhĩ Kỳ.
+- **Phân tích chữ Hán:**
+  - **魯** (lǔ) — 魚 (Ngư – cá) + 日 (phần dưới):
+    - Phía trên là chữ Ngư (魚 – con cá), phía dưới trông như chữ Nhật (日) nhưng dạng cổ vốn là cái miệng (口). 魯 là tên nước Lỗ thời xưa (quê Khổng Tử) và là một họ; trong tên 魯亞, chữ này chỉ được chọn vì đọc gần âm “Lu”.
+    - *Mẹo nhớ:* Con cá (魚) trên miệng (日) = Lỗ (魯) — họ Lỗ, dùng ghi âm tên.
+  - **亞** (Yǎ) — Hình vẽ người khom lưng · giản thể 亚:
+    - Cách giải thích xưa cho rằng chữ này vẽ một người gù, khom lưng; nguồn gốc thật còn bàn cãi. Nghĩa quen thuộc là đứng thứ hai, kém một bậc (亞軍 – á quân), và dùng để ghi âm *yà/yǎ* trong tên nước, như châu Á. Trong 索馬利亞, nó chỉ để ghi âm.
+    - *Mẹo nhớ:* Người khom lưng đứng sau = Á (亞) — thứ hai; ghi âm tên.
+- **Ví dụ:**
+  - **Hán tự:** 魯亞，來公園散步嗎？
+  - **Phiên âm:** Lǔ Yǎ, lái gōngyuán sànbù ma?
+  - **Dịch nghĩa:** Lỗ Á, đến công viên đi dạo à?
+
+---
+
+## 98. 論文 (lùnwén) [Luận Văn]
+
+- **Ý nghĩa:** luận văn, bài báo khoa học
+- **Tổng quan:** Lời nói (言) xếp có thứ tự viết thành chữ (文) — 論文: luận văn, bài báo khoa học.
+- **Phân tích chữ Hán:**
+  - **論** (lùn) — 言 (bộ Ngôn – lời nói) + 侖 (Luân – có thứ tự) · giản thể 论:
+    - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Luân (侖 – sắp xếp có thứ tự), đọc gần giống *lùn* nên mượn âm. Lời nói được sắp xếp có thứ tự, có lý lẽ → bàn bạc, bàn luận; ý chính được đưa ra để bàn là luận điểm (論點). 無論 là “không bàn đến” → bất luận, dù… cũng.
+    - *Mẹo nhớ:* Lời nói (言) xếp có thứ tự (侖) = Luận (論) — bàn luận.
+  - **文** (wén) — Hình vẽ người có hoa văn trên ngực:
+    - Chữ vẽ một người đứng dang tay, trên ngực có nét vẽ hoa văn (như hình xăm). Nghĩa gốc là hoa văn, đường nét đan nhau → chữ viết, văn chương, văn hóa (文化); giấy tờ có chữ là văn bản (文件 – tài liệu).
+    - *Mẹo nhớ:* Người có hoa văn trên ngực = Văn (文) — hoa văn, chữ viết.
+- **Ví dụ:**
+  - **Hán tự:** 論文寫完了嗎？
+  - **Phiên âm:** Lùnwén xiě wán le ma?
+  - **Dịch nghĩa:** Luận văn viết xong chưa?
+
+---
+
+## 99. 反正 (fǎnzhèng) [Phản Chính]
+
+- **Ý nghĩa:** dù sao thì, đằng nào cũng
+- **Tổng quan:** Lật ngược (又) hay để ngay (止) thì kết quả vẫn thế — 反正: dù sao thì, đằng nào cũng.
+- **Phân tích chữ Hán:**
+  - **反** (fǎn) — 厂 (vách đá) + 又 (Hựu – bàn tay):
+    - Phía dưới là chữ Hựu (又 – bàn tay), phía trên là nét vách đá (厂). Bàn tay lật vật gì đó úp ngược lại → lật, ngược. Kết quả xảy ra ngược với điều mình nghĩ thì nói 反而 (ngược lại).
+    - *Mẹo nhớ:* Bàn tay (又) lật úp lại = Phản (反) — ngược.
+  - **正** (zhèng) — 一 (vạch đích) + 止 (Chỉ – bàn chân):
+    - Trên là một vạch (一) — chữ cổ vẽ ô vuông chỉ thành ấp, nơi cần đi tới; dưới là chữ Chỉ (止 – bàn chân). Bàn chân tiến thẳng về đích → đi thẳng tới, rồi ngay thẳng, đúng. Từ “thẳng” mà ra phía chính, phía trước: mặt chính, tích cực (正面), đối diện ngay cửa (正對門).
+    - *Mẹo nhớ:* Chân (止) bước thẳng tới vạch (一) = Chính (正) — ngay, đúng.
+- **Ví dụ:**
+  - **Hán tự:** 有話直說吧，反正我們那麼熟了，就算你說錯了，我也不會生氣的。
+  - **Phiên âm:** Yǒuhuà zhíshuō ba, fǎnzhèng wǒmen nàme shú le, jiùsuàn nǐ shuōcuò le, wǒ yě bú huì shēngqì de.
+  - **Dịch nghĩa:** Có gì cứ nói thẳng đi, dù sao chúng ta cũng thân nhau như vậy rồi, dù bạn có nói sai thì mình cũng không giận đâu.
+
+---
+
+## 100. 不只 (bùzhǐ) [Bất Chỉ]
+
+- **Ý nghĩa:** không chỉ
+- **Tổng quan:** Không (不) phải chỉ (口) có một — 不只: không chỉ.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **只** (zhǐ) — 口 (bộ Khẩu – miệng) + 八 (hơi thở đi xuống):
+    - Phía trên là bộ Khẩu (口 – cái miệng), phía dưới là hai nét như chữ Bát (八), vẽ hơi thở thoát ra khi nói. Gốc là một trợ từ cuối câu; nghĩa “chỉ, chỉ có” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung miệng chỉ thở ra một hơi ngắn → chỉ có thế (不只 – không chỉ).
+    - *Mẹo nhớ:* Miệng (口) chỉ thở ra một hơi (八) = Chỉ (只) — chỉ có.
+- **Ví dụ:**
+  - **Hán tự:** 我常來公園散步，不只看過一次娃娃推車裡坐著的並不是小孩，而是一隻狗。
+  - **Phiên âm:** Wǒ cháng lái gōngyuán sànbù, bùzhǐ kànguò yí cì wáwa tuīchē lǐ zuòzhe de bìng bú shì xiǎohái, ér shì yì zhī gǒu.
+  - **Dịch nghĩa:** Mình hay đến công viên đi dạo, không chỉ một lần thấy thứ ngồi trong xe đẩy em bé không phải là trẻ con mà là một con chó.
+
+---
+
+## 101. 哈 (hā) [Cáp]
+
+- **Ý nghĩa:** ha (tiếng cười, thán từ)
+- **Tổng quan:** Miệng (口) bật tiếng ha — 哈: ha (tiếng cười, thán từ).
+- **Phân tích chữ Hán:**
+  - **哈** (hā) — 口 (bộ Khẩu – miệng) + 合 (Hợp – khép lại):
+    - Bên trái là bộ Khẩu (口 – miệng), bên phải là chữ Hợp (合), dùng để gợi âm. 哈 chủ yếu ghi tiếng: tiếng cười “ha ha”, tiếng hà hơi. Trong 苦哈哈, 哈哈 đứng sau làm đuôi lặp lại, nhấn mạnh vẻ khổ sở kéo dài.
+    - *Mẹo nhớ:* Miệng (口) bật tiếng ha = Cáp (哈) — tiếng ha ha.
+- **Ví dụ:**
+  - **Hán tự:** 哈！哈！哈！那是因為現在不少台灣人覺得養孩子又花錢又辛苦。
+  - **Phiên âm:** Hā! Hā! Hā! Nà shì yīnwèi xiànzài bù shǎo Táiwān rén juéde yǎng háizi yòu huā qián yòu xīnkǔ.
+  - **Dịch nghĩa:** Ha ha ha! Đó là vì hiện nay không ít người Đài Loan thấy nuôi con vừa tốn tiền vừa vất vả.
+
+---
+
+## 102. 代替 (dàitì) [Đại Thế]
+
+- **Ý nghĩa:** thay thế, thay cho
+- **Tổng quan:** Người (亻) thay nhau cắm cọc, hai người (夫夫) đổi chỗ — 代替: thay thế, thay cho.
+- **Phân tích chữ Hán:**
+  - **代** (dài) — 亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây):
+    - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).
+    - *Mẹo nhớ:* Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời.
+  - **替** (tì) — 夫 + 夫 (hai chữ Phu – người) + 曰 (phần dưới):
+    - Phía trên là hai chữ Phu (夫 – người đàn ông) đứng cạnh nhau, phía dưới trông như chữ Viết (曰) nhưng xưa là phần gợi âm. Dạng cổ vẽ hai người đứng song song mà một người thấp xuống, tức một người rút ra để người kia vào chỗ → thay, thay thế (代替).
+    - *Mẹo nhớ:* Hai người (夫夫) đổi chỗ cho nhau = Thế (替) — thay.
+- **Ví dụ:**
+  - **Hán tự:** 那是因為現在不少台灣人覺得養孩子又花錢又辛苦，結了婚不生小孩的人，就會考慮養寵物代替小孩；至於不婚的人因為獨自一人生活，難免會覺得孤單寂寞，因此就想養寵物陪伴。
+  - **Phiên âm:** Nà shì yīnwèi xiànzài bù shǎo Táiwān rén juéde yǎng háizi yòu huā qián yòu xīnkǔ, jiéle hūn bù shēng xiǎohái de rén, jiù huì kǎolǜ yǎng chǒngwù dàitì xiǎohái; zhìyú bù hūn de rén yīnwèi dúzì yì rén shēnghuó, nánmiǎn huì juéde gūdān jìmò, yīncǐ jiù xiǎng yǎng chǒngwù péibàn.
+  - **Dịch nghĩa:** Đó là vì hiện nay không ít người Đài Loan thấy nuôi con vừa tốn tiền vừa vất vả, nên những người đã kết hôn mà không sinh con sẽ tính đến chuyện nuôi thú cưng thay cho con; còn người không kết hôn thì vì sống một mình, khó tránh khỏi cảm thấy cô đơn, lẻ loi, nên muốn nuôi thú cưng để làm bạn.
+
+---
+
+## 103. 獨自 (dúzì) [Độc Tự]
+
+- **Ý nghĩa:** một mình, tự mình
+- **Tổng quan:** Con chó (犭) lẻ loi, chỉ có bản thân (自) — 獨自: một mình, tự mình.
+- **Phân tích chữ Hán:**
+  - **獨** (dú) — 犭 (bộ Khuyển – con chó) + 蜀 (Thục) · giản thể 独:
+    - Bên trái là bộ Khuyển (犭 – con chó), bên phải là chữ Thục (蜀), dùng để gợi âm. Người xưa nói: dê đi thành bầy (群), còn chó hay gây gổ nên sống lẻ một mình → một mình, đơn độc, chỉ một. 獨木舟 là thuyền làm từ một thân cây duy nhất.
+    - *Mẹo nhớ:* Con chó (犭) sống lẻ một mình = Độc (獨) — một mình, chỉ một.
+  - **自** (zì) — Hình vẽ cái mũi:
+    - 自 là hình vẽ chiếc mũi người nhìn từ phía trước. Người xưa khi nói về mình thường chỉ tay vào mũi, nên 自 chuyển sang nghĩa bản thân, tự mình. 自在 = tự mình thoải mái, ung dung.
+    - *Mẹo nhớ:* Chỉ tay vào mũi chính mình = Tự (自) — bản thân.
+- **Ví dụ:**
+  - **Hán tự:** 那是因為現在不少台灣人覺得養孩子又花錢又辛苦，結了婚不生小孩的人，就會考慮養寵物代替小孩；至於不婚的人因為獨自一人生活，難免會覺得孤單寂寞，因此就想養寵物陪伴。
+  - **Phiên âm:** Nà shì yīnwèi xiànzài bù shǎo Táiwān rén juéde yǎng háizi yòu huā qián yòu xīnkǔ, jiéle hūn bù shēng xiǎohái de rén, jiù huì kǎolǜ yǎng chǒngwù dàitì xiǎohái; zhìyú bù hūn de rén yīnwèi dúzì yì rén shēnghuó, nánmiǎn huì juéde gūdān jìmò, yīncǐ jiù xiǎng yǎng chǒngwù péibàn.
+  - **Dịch nghĩa:** Đó là vì hiện nay không ít người Đài Loan thấy nuôi con vừa tốn tiền vừa vất vả, nên những người đã kết hôn mà không sinh con sẽ tính đến chuyện nuôi thú cưng thay cho con; còn người không kết hôn thì vì sống một mình, khó tránh khỏi cảm thấy cô đơn, lẻ loi, nên muốn nuôi thú cưng để làm bạn.
+
+---
+
+## 104. 難免 (nánmiǎn) [Nan Miễn]
+
+- **Ý nghĩa:** khó tránh khỏi
+- **Tổng quan:** Chim (隹) dính đất khó bay, khó mà tránh (免) được — 難免: khó tránh khỏi.
+- **Phân tích chữ Hán:**
+  - **難** (nán) — 堇 (Cẩn – đất sét) + 隹 (bộ Chuy – chim) · giản thể 难:
+    - Bên phải là bộ Chuy (隹, chim đuôi ngắn); bên trái là chữ Cẩn (堇, *jǐn*, đất sét dính) viết biến dạng, gợi âm. Thuở xưa chữ là tên một loài chim; nghĩa “khó” chỉ là mượn âm. Để dễ nhớ: chim sa vào đất sét dính thì khó mà thoát ra → khó, gian nan (困難). 難免 = khó (難) tránh (免); 難關 = cửa ải (關) khó qua.
+    - *Mẹo nhớ:* Chim (隹) dính đất sét (堇) khó bay = Nan (難) — khó.
+  - **免** (miǎn) — Hình vẽ người (儿) đội mũ:
+    - Phần dưới là bộ Nhân đi (儿 – đôi chân người), phần trên thường được hiểu là cái mũ đội trên đầu; nhiều người cho đây là chữ gốc của Miện (冕 – mũ miện). Vì sao chữ mang nghĩa “tránh khỏi, bỏ đi” thì chưa giải thích chắc được; để dễ nhớ, hãy hình dung người tháo mũ xuống, trút được gánh nặng, nên 免 là miễn, tránh khỏi (免費 – miễn phí). 難免 = khó mà tránh. Đừng nhầm với 兔 (thỏ), có thêm một chấm.
+    - *Mẹo nhớ:* Người (儿) tháo mũ trút bỏ gánh nặng = Miễn (免) — tránh khỏi, miễn.
+- **Ví dụ:**
+  - **Hán tự:** 那是因為現在不少台灣人覺得養孩子又花錢又辛苦，結了婚不生小孩的人，就會考慮養寵物代替小孩；至於不婚的人因為獨自一人生活，難免會覺得孤單寂寞，因此就想養寵物陪伴。
+  - **Phiên âm:** Nà shì yīnwèi xiànzài bù shǎo Táiwān rén juéde yǎng háizi yòu huā qián yòu xīnkǔ, jiéle hūn bù shēng xiǎohái de rén, jiù huì kǎolǜ yǎng chǒngwù dàitì xiǎohái; zhìyú bù hūn de rén yīnwèi dúzì yì rén shēnghuó, nánmiǎn huì juéde gūdān jìmò, yīncǐ jiù xiǎng yǎng chǒngwù péibàn.
+  - **Dịch nghĩa:** Đó là vì hiện nay không ít người Đài Loan thấy nuôi con vừa tốn tiền vừa vất vả, nên những người đã kết hôn mà không sinh con sẽ tính đến chuyện nuôi thú cưng thay cho con; còn người không kết hôn thì vì sống một mình, khó tránh khỏi cảm thấy cô đơn, lẻ loi, nên muốn nuôi thú cưng để làm bạn.
+
+---
+
+## 105. 費用 (fèiyòng) [Phí Dụng]
+
+- **Ý nghĩa:** chi phí, phí tổn
+- **Tổng quan:** Tiền (貝) tiêu ra để dùng (用) — 費用: chi phí, phí tổn.
+- **Phân tích chữ Hán:**
+  - **費** (fèi) — 弗 (Phất – chẳng) + 貝 (bộ Bối – tiền) · giản thể 费:
+    - Phía trên là chữ Phất (弗 – chẳng, không), đọc *fú* gần giống *fèi* nên gợi âm; phía dưới là bộ Bối (貝 – vỏ sò, tiền xưa). Nghĩa xưa là tiêu tán tiền của. Tiền (貝) tiêu ra rồi chẳng (弗) còn lại → tiêu tốn, chi phí, hao phí (浪費 – lãng phí).
+    - *Mẹo nhớ:* Tiền (貝) tiêu ra chẳng (弗) còn = Phí (費) — tiêu tốn.
+  - **用** (yòng) — Hình vẽ cái thùng gỗ có đai (theo nhiều người giải):
+    - Nguồn gốc chữ 用 còn bàn cãi. Nhiều người hiểu hình chữ xưa là cái thùng gỗ có đai — một vật đem ra dùng hằng ngày; sách cổ thì giải là “có thể đem ra làm”. Cả hai cách đều dẫn tới nghĩa: dùng, sử dụng (運用 – vận dụng).
+    - *Mẹo nhớ:* Cái thùng có đai (用) đem ra dùng = Dụng (用) — dùng.
+- **Ví dụ:**
+  - **Hán tự:** 養一個孩子所需要的費用當然遠遠超過養一隻狗，但是你們不是有傳宗接代的觀念嗎？
+  - **Phiên âm:** Yǎng yí ge háizi suǒ xūyào de fèiyòng dāngrán yuǎnyuǎn chāoguò yǎng yì zhī gǒu, dànshì nǐmen bú shì yǒu chuánzōng jiēdài de guānniàn ma?
+  - **Dịch nghĩa:** Chi phí cần để nuôi một đứa con đương nhiên vượt xa nuôi một con chó, nhưng chẳng phải các bạn có quan niệm nối dõi tông đường sao?
+
+---
+
+## 106. 觀念 (guānniàn) [Quan Niệm]
+
+- **Ý nghĩa:** quan niệm, cách nghĩ
+- **Tổng quan:** Nhìn (見) rồi ghi trong tim (心) — 觀念: quan niệm, cách nghĩ.
+- **Phân tích chữ Hán:**
+  - **觀** (guān) — 雚 (Quán – chim mắt to) + 見 (bộ Kiến – nhìn):
+    - Bên trái là chữ Quán (雚 - chim mào mắt tròn to, đọc *guàn*), gợi âm *guān*; bên phải là bộ Kiến (見 - nhìn). Con chim mắt to tròn nhìn chăm chú, thêm 見 → nhìn kỹ, quan sát (觀察), ngắm cảnh (觀光). 外觀 là cái nhìn thấy được ở bên ngoài → vẻ ngoài.
+    - *Mẹo nhớ:* Mắt tròn chim mào (雚) + nhìn (見) = Quan (觀) — ngắm, xem.
+  - **念** (niàn) — 今 (Kim – bây giờ) + 心 (bộ Tâm – tim):
+    - Phía trên là chữ Kim (今 – bây giờ), gợi âm theo cách đọc xưa; phía dưới là bộ Tâm (心 – tim). Nghĩa gốc là lúc nào cũng nghĩ đến: điều gì “bây giờ” vẫn còn trong tim → nhớ, nghĩ đến (思念). Về sau còn có nghĩa đọc, học (念書).
+    - *Mẹo nhớ:* Bây giờ (今) vẫn còn trong tim (心) = Niệm (念) — nhớ, nghĩ đến.
+- **Ví dụ:**
+  - **Hán tự:** 養一個孩子所需要的費用當然遠遠超過養一隻狗，但是你們不是有傳宗接代的觀念嗎？
+  - **Phiên âm:** Yǎng yí ge háizi suǒ xūyào de fèiyòng dāngrán yuǎnyuǎn chāoguò yǎng yì zhī gǒu, dànshì nǐmen bú shì yǒu chuánzōng jiēdài de guānniàn ma?
+  - **Dịch nghĩa:** Chi phí cần để nuôi một đứa con đương nhiên vượt xa nuôi một con chó, nhưng chẳng phải các bạn có quan niệm nối dõi tông đường sao?
+
+---
+
+## 107. 代 (dài) [Đại]
+
+- **Ý nghĩa:** thế hệ, đời
+- **Tổng quan:** Người (亻) nối nhau thay thế — 代: thế hệ, đời.
+- **Phân tích chữ Hán:**
+  - **代** (dài) — 亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây):
+    - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).
+    - *Mẹo nhớ:* Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛。
+  - **Phiên âm:** Niánqīng de yídài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn bị hôn nhân và gia đình trói buộc như cha mẹ mình.
+
+---
+
+## 108. 婚姻 (hūnyīn) [Hôn Nhân]
+
+- **Ý nghĩa:** hôn nhân
+- **Tổng quan:** Rước cô dâu (女) lúc chạng vạng (昏), về nương tựa (因) nhà chồng — 婚姻: hôn nhân.
+- **Phân tích chữ Hán:**
+  - **婚** (hūn) — 女 (bộ Nữ – phụ nữ) + 昏 (Hôn – chạng vạng):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hôn (昏 – lúc chạng vạng), vừa cho nghĩa vừa gợi âm *hūn*. Xưa lễ rước dâu làm vào lúc chiều tối, nên rước người con gái lúc chạng vạng là cưới vợ, kết hôn (婚姻).
+    - *Mẹo nhớ:* Rước cô dâu (女) lúc chạng vạng (昏) = Hôn (婚) — cưới, kết hôn.
+  - **姻** (yīn) — 女 (bộ Nữ – phụ nữ) + 因 (Nhân – dựa vào):
+    - Bên trái là bộ Nữ (女 – người con gái), bên phải là chữ Nhân (因 – dựa vào), vừa cho nghĩa vừa gợi âm *yīn*. Nghĩa gốc là nhà chồng, nơi người con gái về nương tựa. Từ đó 姻 chỉ quan hệ do cưới hỏi mà có (婚姻 – hôn nhân).
+    - *Mẹo nhớ:* Người con gái (女) về nương tựa (因) nhà chồng = Nhân (姻) — thông gia, hôn nhân.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 109. 束縛 (shùfú) [Thúc Phược]
+
+- **Ý nghĩa:** trói buộc, ràng buộc
+- **Tổng quan:** Dây (口) buộc bó củi (木), dây tơ (糸) trói chặt — 束縛: trói buộc, ràng buộc.
+- **Phân tích chữ Hán:**
+  - **束** (shù) — 木 (Mộc – cây, củi) + 口 (vòng dây buộc):
+    - Giữa là chữ Mộc (木 – cây, củi), quanh thân có một vòng trông như chữ Khẩu (口) nhưng thật ra là sợi dây buộc. Bó củi bị dây buộc chặt → bó, buộc, trói (束縛, 無拘無束 – không gì ràng buộc). Buộc nút lại là xong việc, nên 結束 nghĩa là kết thúc.
+    - *Mẹo nhớ:* Dây (口) buộc chặt bó củi (木) = Thúc (束) — bó, buộc.
+  - **縛** (fú) — 糸 (bộ Mịch – sợi tơ) + 尃 (Phu) · giản thể 缚:
+    - Bên trái là bộ Mịch (糸 – sợi tơ, dây), cho nghĩa dây buộc; bên phải là chữ Phu (尃), đọc gần giống *fú* nên mượn âm. Lấy dây quấn chặt là trói, buộc; ghép với 束 thành 束縛 – trói buộc, ràng buộc, cả nghĩa bóng như bị hôn nhân, gia đình ràng buộc.
+    - *Mẹo nhớ:* Dây (糸) trói chặt, âm Phu (尃) = Phược (縛) — trói buộc.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 110. 追求 (zhuīqiú) [Truy Cầu]
+
+- **Ý nghĩa:** theo đuổi
+- **Tổng quan:** Bước (辶) đuổi theo tìm chiếc áo lông quý (求) — 追求: theo đuổi.
+- **Phân tích chữ Hán:**
+  - **追** (zhuī) — 辶 (bộ Sước – bước đi) + 𠂤 (Đôi – gò đất):
+    - Bên ngoài là bộ Sước (辶 – bước đi), bên trong là 𠂤 (Đôi – gò đất nhỏ), đọc gần giống *zhuī* nên mượn âm. Bước nhanh theo sau → đuổi theo. Đuổi theo một người để chiếm được cảm tình là theo đuổi, tán tỉnh.
+    - *Mẹo nhớ:* Bước (辶) nhanh qua gò đất (𠂤) mà đuổi = Truy (追) — đuổi theo.
+  - **求** (qiú) — Hình vẽ chiếc áo da lông thú:
+    - Dạng cổ của 求 vẽ một chiếc áo da lông thú, lông xù ra hai bên; đó là chữ gốc của 裘 (áo lông). Về sau chữ này được mượn để chỉ tìm kiếm, xin, mong muốn, còn áo lông thì thêm 衣 thành 裘. Để dễ nhớ: áo lông quý phải đi tìm mới có → theo đuổi (追求).
+    - *Mẹo nhớ:* Áo lông quý phải đi tìm mới có = Cầu (求) — tìm, mong cầu.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 111. 倒是 (dàoshì) [Đảo Thị]
+
+- **Ý nghĩa:** ngược lại, thì lại
+- **Tổng quan:** Người (亻) đảo ngược lại mà vẫn là (是) thế — 倒是: ngược lại, thì lại.
+- **Phân tích chữ Hán:**
+  - **倒** (dào) — 亻 (bộ Nhân – người) + 到 (Đáo – đến):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.
+    - *Mẹo nhớ:* Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã.
+  - **是** (shì) — 日 (Nhật – mặt trời) + 正 (Chính – ngay thẳng, viết biến dạng):
+    - Phía trên là chữ Nhật (日 – mặt trời), phía dưới là chữ Chính (正 – ngay thẳng) viết biến dạng, trông như chữ Sơ (疋) nhưng thật ra là 正. Nghĩa xưa là thẳng, đúng: ngay thẳng như mặt trời giữa trưa. Từ “đúng vậy” mà thành chữ “là”: luôn là thế (總是), thế là (於是).
+    - *Mẹo nhớ:* Ngay thẳng (正) dưới mặt trời (日) = Thị (是) — đúng, là.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 112. 推行 (tuīxíng) [Thôi Hành]
+
+- **Ý nghĩa:** thúc đẩy thực hiện, triển khai
+- **Tổng quan:** Tay (扌) đẩy cho việc đi (彳) tới — 推行: thúc đẩy thực hiện, triển khai.
+- **Phân tích chữ Hán:**
+  - **推** (tuī) — 扌 (bộ Thủ – bàn tay) + 隹 (bộ Chuy):
+    - Bên trái là bộ Thủ (扌 - bàn tay), bên phải là bộ Chuy (隹 - chim đuôi ngắn, đọc *zhuī*), ở đây chỉ gợi âm *tuī*. Dùng tay đẩy vật ra phía trước → đẩy (推門 - đẩy cửa), rồi đẩy mạnh, tiến cử (推薦). 推翻 là đẩy cho lật nhào → lật đổ, bác bỏ. Để dễ nhớ, hình dung bàn tay hất con chim bay đi.
+    - *Mẹo nhớ:* Bàn tay (扌) hất con chim (隹) bay ra phía trước = Thôi (推) — đẩy.
+  - **行** (xíng) — Hình vẽ ngã tư đường, nay là 彳 (Xích) + 亍 (Xúc):
+    - Dạng chữ cổ nhất là hình một ngã tư đường. Về sau chữ tách thành hai nửa: bộ Xích (彳, bước chân trái) và bộ Xúc (亍, bước chân phải), như từng bước chân đi lại liên tục trên con đường. Nghĩa gốc là đường đi, đi lại, rồi làm, thực hành. 流行 = lan chảy (流) và đi khắp nơi (行) → thịnh hành.
+    - *Mẹo nhớ:* Nửa trái (彳) ghép nửa phải (亍) của ngã tư = Hành (行) — đi, đường đi.
+- **Ví dụ:**
+  - **Hán tự:** 難道政府沒有推行什麼政策來鼓勵生育嗎？
+  - **Phiên âm:** Nándào zhèngfǔ méiyǒu tuīxíng shénme zhèngcè lái gǔlì shēngyù ma?
+  - **Dịch nghĩa:** Chẳng lẽ chính phủ không thực hiện chính sách nào để khuyến khích sinh con sao?
+
+---
+
+## 113. 生育 (shēngyù) [Sinh Dục]
+
+- **Ý nghĩa:** sinh con, sinh đẻ
+- **Tổng quan:** Mầm (屮) nhú lên, nuôi thân thể (月) lớn — 生育: sinh con, sinh đẻ.
+- **Phân tích chữ Hán:**
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+  - **育** (yù) — 𠫓 (đứa trẻ lộn ngược) + 月 (bộ Nhục – thịt):
+    - Phía trên là hình đứa trẻ chúc đầu xuống (chữ Tử 子 lộn ngược), như lúc em bé chào đời; phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, thân thể), cũng gợi âm theo cách đọc xưa. Sinh con ra rồi nuôi cho thân thể lớn lên → nuôi dưỡng; nuôi rồi dạy cho nên người → giáo dục (教育).
+    - *Mẹo nhớ:* Sinh con (𠫓) rồi nuôi thân thể (月) lớn lên = Dục (育) — nuôi, dạy dỗ.
+- **Ví dụ:**
+  - **Hán tự:** 難道政府沒有推行什麼政策來鼓勵生育嗎？
+  - **Phiên âm:** Nándào zhèngfǔ méiyǒu tuīxíng shénme zhèngcè lái gǔlì shēngyù ma?
+  - **Dịch nghĩa:** Chẳng lẽ chính phủ không thực hiện chính sách nào để khuyến khích sinh con sao?
+
+---
+
+## 114. 補助 (bǔzhù) [Bổ Trợ]
+
+- **Ý nghĩa:** trợ cấp; hỗ trợ tiền
+- **Tổng quan:** Vá áo (衤) bù chỗ thiếu, góp thêm sức (力) — 補助: trợ cấp, hỗ trợ tiền.
+- **Phân tích chữ Hán:**
+  - **補** (bǔ) — 衤 (bộ Y – áo) + 甫 (Phủ) · giản thể 补:
+    - Bên trái là bộ Y (衤 – áo), bên phải là chữ Phủ (甫), đọc gần giống *bǔ* nên mượn âm. Nghĩa gốc là vá áo rách cho lành; từ đó thành bù thêm chỗ thiếu: 補助 (trợ cấp, bù thêm tiền), 補習 (học thêm cho đủ).
+    - *Mẹo nhớ:* Vá áo (衤) chỗ rách = Bổ (補) — vá, bù thêm.
+  - **助** (zhù) — 且 (Thả) + 力 (bộ Lực – sức):
+    - Bên phải là bộ Lực (力 – sức), cho nghĩa; bên trái là chữ Thả (且), ở đây dùng để gợi âm. Góp thêm sức (力) cho người khác → giúp, trợ giúp (有助於 – có ích cho). Giúp quá đà thành tiếp tay cho điều xấu (助長).
+    - *Mẹo nhớ:* Góp thêm sức (力) cho người = Trợ (助) — giúp.
+- **Ví dụ:**
+  - **Hán tự:** 雖然政府提出了一些補助生育的政策，但是一般人還是覺得補助得不夠，所以寧可選擇不生孩子。
+  - **Phiên âm:** Suīrán zhèngfǔ tíchūle yìxiē bǔzhù shēngyù de zhèngcè, dànshì yìbān rén háishì juéde bǔzhù de búgòu, suǒyǐ nìngkě xuǎnzé bù shēng háizi.
+  - **Dịch nghĩa:** Tuy chính phủ đã đưa ra một số chính sách trợ cấp sinh con, nhưng người bình thường vẫn thấy trợ cấp chưa đủ, nên thà chọn không sinh con.
+
+---
+
+## 115. 老人 (lǎorén) [Lão Nhân]
+
+- **Ý nghĩa:** người già, người cao tuổi
+- **Tổng quan:** Người có râu tóc bạc (耂) là người (人) già — 老人: người già, người cao tuổi.
+- **Phân tích chữ Hán:**
+  - **老** (lǎo) — 耂 (người có râu tóc) + 匕 (Hóa):
+    - Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).
+    - *Mẹo nhớ:* Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già.
+  - **人** (rén) — Hình vẽ người đứng nghiêng, cất bước:
+    - 人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.
+    - *Mẹo nhớ:* Hình người cất bước đi = Nhân (人) — người.
+- **Ví dụ:**
+  - **Hán tự:** 那麼，台灣以後會不會到處都只看得到老人呢？
+  - **Phiên âm:** Nàme, Táiwān yǐhòu huì bú huì dàochù dōu zhǐ kàn de dào lǎorén ne?
+  - **Dịch nghĩa:** Vậy sau này ở Đài Loan liệu có phải đi đâu cũng chỉ thấy người già không?
+
+---
+
+## 116. 夫婦 (fūfù) [Phu Phụ]
+
+- **Ý nghĩa:** vợ chồng
+- **Tổng quan:** Người lớn cài trâm (一) và người nữ cầm chổi (帚) — 夫婦: vợ chồng.
+- **Phân tích chữ Hán:**
+  - **夫** (fū) — 大 (Đại – người lớn) + 一 (cây trâm cài tóc):
+    - Chữ Đại (大) vẽ một người dang tay chân, thêm một nét ngang trên đầu là cây trâm cài tóc. Người xưa đến tuổi trưởng thành thì búi tóc, cài trâm, nên 夫 chỉ người đàn ông trưởng thành, rồi là người chồng (夫婦 – vợ chồng).
+    - *Mẹo nhớ:* Người lớn (大) cài trâm (一) = Phu (夫) — đàn ông, chồng.
+  - **婦** (fù) — 女 (bộ Nữ – phụ nữ) + 帚 (Trửu – cái chổi) · giản thể 妇:
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Trửu (帚 – cái chổi): người phụ nữ cầm chổi quét dọn nhà, hình ảnh người vợ trong gia đình xưa. Từ đó 婦 là người vợ, người phụ nữ: 夫婦 (vợ chồng), 婦女 (phụ nữ), 婦產科 (khoa sản phụ).
+    - *Mẹo nhớ:* Người nữ (女) cầm chổi (帚) = Phụ (婦) — vợ, phụ nữ.
+- **Ví dụ:**
+  - **Hán tự:** 很多夫婦就算願意生孩子，大多數也只生一個，現在很多孩子都是獨生子或獨生女。
+  - **Phiên âm:** Hěn duō fūfù jiùsuàn yuànyì shēng háizi, dàduōshù yě zhǐ shēng yí ge, xiànzài hěn duō háizi dōu shì dúshēngzǐ huò dúshēngnǚ.
+  - **Dịch nghĩa:** Nhiều cặp vợ chồng dù muốn sinh con thì phần lớn cũng chỉ sinh một đứa, bây giờ nhiều đứa trẻ là con trai một hoặc con gái một.
+
+---
+
+## 117. 獨生子 (dúshēngzǐ) [Độc Sinh Tử]
+
+- **Ý nghĩa:** con trai một
+- **Tổng quan:** Chỉ một (犭 lẻ loi) lần sinh (生) ra đứa con (子) — 獨生子: con trai một.
+- **Phân tích chữ Hán:**
+  - **獨** (dú) — 犭 (bộ Khuyển – con chó) + 蜀 (Thục) · giản thể 独:
+    - Bên trái là bộ Khuyển (犭 – con chó), bên phải là chữ Thục (蜀), dùng để gợi âm. Người xưa nói: dê đi thành bầy (群), còn chó hay gây gổ nên sống lẻ một mình → một mình, đơn độc, chỉ một. 獨木舟 là thuyền làm từ một thân cây duy nhất.
+    - *Mẹo nhớ:* Con chó (犭) sống lẻ một mình = Độc (獨) — một mình, chỉ một.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+  - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+- **Ví dụ:**
+  - **Hán tự:** 很多夫婦就算願意生孩子，大多數也只生一個，現在很多孩子都是獨生子或獨生女。
+  - **Phiên âm:** Hěn duō fūfù jiùsuàn yuànyì shēng háizi, dàduōshù yě zhǐ shēng yí ge, xiànzài hěn duō háizi dōu shì dúshēngzǐ huò dúshēngnǚ.
+  - **Dịch nghĩa:** Nhiều cặp vợ chồng dù muốn sinh con thì phần lớn cũng chỉ sinh một đứa, bây giờ nhiều đứa trẻ là con trai một hoặc con gái một.
+
+---
+
+## 118. 寵 (chǒng) [Sủng]
+
+- **Ý nghĩa:** cưng chiều, nuông chiều
+- **Tổng quan:** Nuôi rồng (龍) dưới mái nhà (宀) — 寵: cưng chiều, nuông chiều.
+- **Phân tích chữ Hán:**
+  - **寵** (chǒng) — 宀 (bộ Miên – mái nhà) + 龍 (Long – rồng) · giản thể 宠:
+    - Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Long (龍 – con rồng), dùng để gợi âm (*lóng* → *chǒng*). Nghĩa xưa là được ở chỗ tôn quý trong nhà; từ đó là được yêu chiều, cưng quá mức: 寵 (chiều chuộng), 寵壞 (chiều hư), 寵物 (thú cưng).
+    - *Mẹo nhớ:* Nuôi rồng (龍) trong nhà (宀) mà cưng = Sủng (寵) — cưng chiều.
+- **Ví dụ:**
+  - **Hán tự:** 結果很多父母都把孩子寵壞了。
+  - **Phiên âm:** Jiéguǒ hěn duō fùmǔ dōu bǎ háizi chǒnghuài le.
+  - **Dịch nghĩa:** Kết quả là nhiều bậc cha mẹ đã nuông chiều con đến hư.
+
+---
+
+## 119. 職業 (zhíyè) [Chức Nghiệp]
+
+- **Ý nghĩa:** nghề nghiệp
+- **Tổng quan:** Tai (耳) nghe rõ phần việc, tấm ván trên giá chuông (業) — 職業: nghề nghiệp.
+- **Phân tích chữ Hán:**
+  - **職** (zhí) — 耳 (bộ Nhĩ – tai) + 戠 (Chí) · giản thể 职:
+    - Bên trái là bộ Nhĩ (耳, cái tai) cho nghĩa; bên phải là chữ Chí (戠, *zhí*) cho âm, đọc y hệt *zhí*. Nghĩa xưa là lắng tai nhớ cả việc nhỏ. Người được giao việc phải nghe rõ, nhớ kỹ phần việc của mình → chức phận, công việc (職業 - nghề nghiệp, 公職 - việc nhà nước).
+    - *Mẹo nhớ:* Tai (耳) nghe rõ phần việc, âm Chí (戠) = Chức (職) — chức phận, nghề.
+  - **業** (yè) — Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业:
+    - Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.
+    - *Mẹo nhớ:* Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học.
+- **Ví dụ:**
+  - **Hán tự:** 孩子少對很多職業的影響也很大，像老師、婦產科醫生等。
+  - **Phiên âm:** Háizi shǎo duì hěn duō zhíyè de yǐngxiǎng yě hěn dà, xiàng lǎoshī, fùchǎnkē yīshēng děng.
+  - **Dịch nghĩa:** Trẻ em ít cũng ảnh hưởng lớn đến nhiều nghề, như giáo viên, bác sĩ sản phụ khoa, v.v.
+
+---
+
+## 120. 婦產科 (fùchǎnkē) [Phụ Sản Khoa]
+
+- **Ý nghĩa:** khoa sản phụ
+- **Tổng quan:** Người nữ cầm chổi (帚), sinh ra (生), chia hạng bằng đấu (斗) — 婦產科: khoa sản phụ.
+- **Phân tích chữ Hán:**
+  - **婦** (fù) — 女 (bộ Nữ – phụ nữ) + 帚 (Trửu – cái chổi) · giản thể 妇:
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Trửu (帚 – cái chổi): người phụ nữ cầm chổi quét dọn nhà, hình ảnh người vợ trong gia đình xưa. Từ đó 婦 là người vợ, người phụ nữ: 夫婦 (vợ chồng), 婦女 (phụ nữ), 婦產科 (khoa sản phụ).
+    - *Mẹo nhớ:* Người nữ (女) cầm chổi (帚) = Phụ (婦) — vợ, phụ nữ.
+  - **產** (chǎn) — 彥 (Ngạn, viết gọn) + 生 (Sinh – sinh ra) · giản thể 产:
+    - Phía dưới là chữ Sinh (生 – mầm cây mọc lên), phía trên là chữ Ngạn (彥) viết gọn, chỉ để gợi âm. Nghĩa gốc là sinh ra: sinh con, cây cho trái, người làm ra của cải. Vì thế 產 vừa là làm ra (產生, 生產力), vừa là thứ làm ra và giữ được — tài sản (資產, 財產).
+    - *Mẹo nhớ:* Mầm (生) mọc lên, sinh ra của cải = Sản (產) — sinh ra, của cải.
+  - **科** (kē) — 禾 (bộ Hòa – lúa) + 斗 (Đấu – cái đấu):
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Đấu (斗 – cái đấu để đong). Đong lúa bằng đấu để chia loại, xếp hạng → loại, môn, ngành (科學 – khoa học).
+    - *Mẹo nhớ:* Đong lúa (禾) bằng đấu (斗) chia hạng = Khoa (科) — khoa, môn.
+- **Ví dụ:**
+  - **Hán tự:** 孩子少對很多職業的影響也很大，像老師、婦產科醫生等。
+  - **Phiên âm:** Háizi shǎo duì hěn duō zhíyè de yǐngxiǎng yě hěn dà, xiàng lǎoshī, fùchǎnkē yīshēng děng.
+  - **Dịch nghĩa:** Trẻ em ít cũng ảnh hưởng lớn đến nhiều nghề, như giáo viên, bác sĩ sản phụ khoa, v.v.
+
+---
+
+## 121. 失業 (shīyè) [Thất Nghiệp]
+
+- **Ý nghĩa:** thất nghiệp, mất việc
+- **Tổng quan:** Tuột khỏi bàn tay (手) cái nghề (業) — 失業: thất nghiệp, mất việc.
+- **Phân tích chữ Hán:**
+  - **失** (shī) — 手 (Thủ – bàn tay) + 乙 (Ất – nét cong):
+    - Chữ vốn là bàn tay (手) với một nét cong là chữ Ất (乙) dùng để gợi âm; nay hai phần đã dính liền nên khó nhận ra. Nghĩa gốc là buông, để tuột khỏi tay. Vật tuột khỏi tay thì mất: mất đi (失去).
+    - *Mẹo nhớ:* Vật tuột khỏi bàn tay (手) = Thất (失) — mất.
+  - **業** (yè) — Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业:
+    - Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.
+    - *Mẹo nhớ:* Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học.
+- **Ví dụ:**
+  - **Hán tự:** 難怪我的朋友最近失業了。
+  - **Phiên âm:** Nánguài wǒ de péngyǒu zuìjìn shīyè le.
+  - **Dịch nghĩa:** Thảo nào bạn mình dạo này bị thất nghiệp.
+
+---
+
+## 122. 補習班 (bǔxíbān) [Bổ Tập Ban]
+
+- **Ý nghĩa:** trung tâm học thêm, lò luyện thi
+- **Tổng quan:** Vá (衤) chỗ thiếu, chim tập vỗ cánh (羽), chia lớp bằng dao (刂) — 補習班: trung tâm học thêm, lò luyện thi.
+- **Phân tích chữ Hán:**
+  - **補** (bǔ) — 衤 (bộ Y – áo) + 甫 (Phủ) · giản thể 补:
+    - Bên trái là bộ Y (衤 – áo), bên phải là chữ Phủ (甫), đọc gần giống *bǔ* nên mượn âm. Nghĩa gốc là vá áo rách cho lành; từ đó thành bù thêm chỗ thiếu: 補助 (trợ cấp, bù thêm tiền), 補習 (học thêm cho đủ).
+    - *Mẹo nhớ:* Vá áo (衤) chỗ rách = Bổ (補) — vá, bù thêm.
+  - **習** (xí) — 羽 (Vũ – lông cánh) + 白 (Bạch) · giản thể 习:
+    - Phía trên là chữ Vũ (羽 – lông cánh chim), phía dưới trông như chữ Bạch (白); nguồn gốc phần dưới chưa rõ, để dễ nhớ hãy hình dung đó là ánh mặt trời. Nghĩa gốc là chim non vỗ cánh bay đi bay lại nhiều lần → tập, luyện cho quen (實習 – tập làm việc thật).
+    - *Mẹo nhớ:* Chim non vỗ cánh (羽) suốt ngày (白) = Tập (習) — tập, luyện.
+  - **班** (bān) — 王 + 刂 + 王 (hai miếng ngọc, giữa là dao):
+    - Hai bên là hai miếng ngọc (王 – bộ Ngọc), ở giữa là con dao nhỏ (刂, từ 刀 – Đao). Xưa người ta dùng dao chia ngọc làm thẻ cho các quan theo thứ bậc, nên 班 nghĩa là chia ra, xếp thành lớp. Chia giờ làm thành từng ca mà có 上班 (đi làm) và 加班 (tăng ca).
+    - *Mẹo nhớ:* Dao (刂) chia đôi ngọc (王王) = Ban (班) — lớp, ca làm.
+- **Ví dụ:**
+  - **Hán tự:** 她本來在補習班教英文，可是老闆告訴她，最近學生越來越少，所以不得不結束營業。
+  - **Phiên âm:** Tā běnlái zài bǔxíbān jiāo Yīngwén, kěshì lǎobǎn gàosù tā, zuìjìn xuéshēng yuè lái yuè shǎo, suǒyǐ bùdébù jiéshù yíngyè.
+  - **Dịch nghĩa:** Cô ấy vốn dạy tiếng Anh ở trung tâm học thêm, nhưng ông chủ nói với cô rằng dạo này học sinh ngày càng ít nên buộc phải đóng cửa.
+
+---
+
+## 123. 不可思議 (bùkě sīyì) [Bất Khả Tư Nghị]
+
+- **Ý nghĩa:** khó tin, không thể hiểu nổi
+- **Tổng quan:** Không (不) thể (口) dùng đầu óc và tim (心) mà bàn (言) cho ra — 不可思議: khó tin, không thể hiểu nổi.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **可** (kě) — 口 (bộ Khẩu – miệng) + 丂 (Khảo):
+    - Bên ngoài là nét 丂 (Khảo, gợi hơi thở bật ra), bên trong là bộ Khẩu (口 – miệng); 丂 cũng gợi âm. Miệng nói lời ưng thuận → được, có thể. 有機可乘 nghĩa là có cơ hội có thể lợi dụng.
+    - *Mẹo nhớ:* Miệng (口) nói “được” = Khả (可) — có thể.
+  - **思** (sī) — 囟 (Tín – thóp đầu) + 心 (bộ Tâm – tim):
+    - Phía trên trông như chữ Điền (田 – ruộng) nhưng thật ra là cái thóp đầu (囟), đồng thời gợi âm theo cách đọc xưa; phía dưới là bộ Tâm (心 – tim). Người xưa nghĩ bằng cả đầu lẫn tim → suy nghĩ (思考). Nghĩ mãi về ai đó → nhớ (思念, 朝思暮想).
+    - *Mẹo nhớ:* Đầu (囟) và tim (心) cùng làm việc = Tư (思) — nghĩ, nhớ.
+  - **議** (yì) — 言 (bộ Ngôn – lời nói) + 義 (Nghĩa – lẽ phải) · giản thể 议:
+    - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Nghĩa (義 – lẽ phải), đọc *yì* nên cho âm. Dùng lời nói (言) bàn xem đâu là lẽ phải (義) → bàn bạc, bàn luận, ý kiến (會議 – hội nghị, 抗議 – nêu ý kiến phản đối).
+    - *Mẹo nhớ:* Lời nói (言) bàn về lẽ phải (義) = Nghị (議) — bàn bạc.
+- **Ví dụ:**
+  - **Hán tự:** 對了，有一件事我一直覺得很不可思議，但是又不好意思問。
+  - **Phiên âm:** Duì le, yǒu yí jiàn shì wǒ yìzhí juéde hěn bùkě sīyì, dànshì yòu bù hǎoyìsi wèn.
+  - **Dịch nghĩa:** À phải rồi, có một chuyện mình luôn thấy thật khó hiểu, nhưng lại ngại hỏi.
+
+---
+
+## 124. 有話直說 (yǒuhuà zhíshuō) [Hữu Thoại Trực Thuyết]
+
+- **Ý nghĩa:** có gì cứ nói thẳng
+- **Tổng quan:** Có (又) lời (言) thì nói thẳng như mắt (目) ngắm — 有話直說: có gì cứ nói thẳng.
+- **Phân tích chữ Hán:**
+  - **有** (yǒu) — 又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt):
+    - Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).
+    - *Mẹo nhớ:* Tay (又) cầm miếng thịt (月) = Hữu (有) — có.
+  - **話** (huà) — 言 (bộ Ngôn – lời nói) + 舌 (phần ghi âm) · giản thể 话:
+    - Bên trái là bộ Ngôn (言 – lời nói). Bên phải trông như chữ Thiệt (舌 – cái lưỡi) nhưng thật ra là một phần khác bị viết gọn lại, dùng để ghi âm. Nghĩa là lời nói, câu chuyện. Để dễ nhớ, cứ hình dung lời (言) phát ra từ đầu lưỡi → lời nói (話說回來 – nói đi cũng phải nói lại).
+    - *Mẹo nhớ:* Lời (言) phát ra từ đầu lưỡi = Thoại (話) — lời nói.
+  - **直** (zhí) — 十 (Thập – nét thẳng) + 目 (Mục – mắt) + 乚 (chỗ khuất):
+    - Giữa là con mắt (目 – Mục), phía trên là chữ Thập (十), ở đây là một nét thẳng đứng trước mắt; phía dưới bên trái là nét gập (乚 – chỗ khuất). Mắt ngắm theo đường thẳng, soi tới cả chỗ khuất mà không lệch: đó là thẳng, ngay thẳng, trực tiếp. 簡直 = nói gọn và thẳng → quả thật, đúng là.
+    - *Mẹo nhớ:* Mắt (目) ngắm theo nét thẳng (十), không sót chỗ khuất (乚) = Trực (直) — thẳng.
+  - **說** (shuō) — 言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说:
+    - Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).
+    - *Mẹo nhớ:* Lời (言) của người mở miệng (兌) = Thuyết (說) — nói.
+- **Ví dụ:**
+  - **Hán tự:** 有話直說吧，反正我們那麼熟了，就算你說錯了，我也不會生氣的。
+  - **Phiên âm:** Yǒuhuà zhíshuō ba, fǎnzhèng wǒmen nàme shú le, jiùsuàn nǐ shuōcuò le, wǒ yě bú huì shēngqì de.
+  - **Dịch nghĩa:** Có gì cứ nói thẳng đi, dù sao chúng ta cũng thân nhau như vậy rồi, dù bạn có nói sai thì mình cũng không giận đâu.
+
+---
+
+## 125. 娃娃推車 (wáwa tuīchē) [Oa Oa Thôi Xa]
+
+- **Ý nghĩa:** xe đẩy em bé
+- **Tổng quan:** Em bé (女) ngồi trên xe (車) được tay (扌) đẩy — 娃娃推車: xe đẩy em bé.
+- **Phân tích chữ Hán:**
+  - **娃** (wá) — 女 (bộ Nữ – phụ nữ) + 圭 (Khuê – thẻ ngọc):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Khuê (圭 – thẻ ngọc), dùng để ghi âm, giống như trong 蛙 *wā* (con ếch). Xưa vùng Ngô, Sở gọi con gái đẹp là 娃; nay 娃娃 chỉ em bé, búp bê, như 娃娃推車 (xe đẩy em bé).
+    - *Mẹo nhớ:* Cô gái (女) xinh như ngọc (圭) = Oa (娃) — em bé, búp bê.
+  - **推** (tuī) — 扌 (bộ Thủ – bàn tay) + 隹 (bộ Chuy):
+    - Bên trái là bộ Thủ (扌 - bàn tay), bên phải là bộ Chuy (隹 - chim đuôi ngắn, đọc *zhuī*), ở đây chỉ gợi âm *tuī*. Dùng tay đẩy vật ra phía trước → đẩy (推門 - đẩy cửa), rồi đẩy mạnh, tiến cử (推薦). 推翻 là đẩy cho lật nhào → lật đổ, bác bỏ. Để dễ nhớ, hình dung bàn tay hất con chim bay đi.
+    - *Mẹo nhớ:* Bàn tay (扌) hất con chim (隹) bay ra phía trước = Thôi (推) — đẩy.
+  - **車** (chē) — Hình vẽ cỗ xe nhìn từ trên xuống · giản thể 车:
+    - Đây là hình vẽ một cỗ xe thời xưa nhìn từ trên xuống: khung vuông ở giữa là thùng xe, nét ngang trên và dưới là hai bánh xe, nét sổ dọc xuyên qua là trục xe. Nghĩa là xe, mọi loại xe có bánh; 公車 là xe chung cho mọi người đi, tức xe buýt.
+    - *Mẹo nhớ:* Thùng xe có trục xuyên qua hai bánh = Xa (車) — xe.
+- **Ví dụ:**
+  - **Hán tự:** 我常來公園散步，不只看過一次娃娃推車裡坐著的並不是小孩，而是一隻狗。
+  - **Phiên âm:** Wǒ cháng lái gōngyuán sànbù, bùzhǐ kànguò yí cì wáwa tuīchē lǐ zuòzhe de bìng bú shì xiǎohái, ér shì yì zhī gǒu.
+  - **Dịch nghĩa:** Mình hay đến công viên đi dạo, không chỉ một lần thấy thứ ngồi trong xe đẩy em bé không phải là trẻ con mà là một con chó.
+
+---
+
+## 126. 不足為奇 (bùzú wéiqí) [Bất Túc Vi Kỳ]
+
+- **Ý nghĩa:** chẳng có gì lạ
+- **Tổng quan:** Không (不) đủ (止) để coi là (爫) chuyện lạ (大) — 不足為奇: chẳng có gì lạ.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **足** (zú) — 口 (đầu gối) + 止 (Chỉ – bàn chân):
+    - Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là đầu gối, phía dưới là chữ Chỉ (止 – bàn chân): cả chữ là hình cái chân. Nghĩa gốc là chân. Nghĩa “đủ” là nghĩa có về sau; để dễ nhớ, hãy hình dung đứng vững trên đủ đôi chân. Không đủ là 不足, đầy đủ của cải là 富足.
+    - *Mẹo nhớ:* Đầu gối trên bàn chân (止) = Túc (足) — chân; đủ.
+  - **為** (wéi) — 爫 (bàn tay) + hình con voi · giản thể 为:
+    - Phía trên là một bàn tay (爫), phần còn lại là hình con voi đã viết gọn thành nhiều nét. Tay người dắt voi đi làm việc nặng, nên nghĩa là làm, làm thành. Trong 為難, 為 đọc *wéi*: thấy việc thành khó, khó xử.
+    - *Mẹo nhớ:* Tay (爫) dắt voi đi làm việc = Vi (為) — làm.
+  - **奇** (qí) — 大 (Đại – to) + 可 (Khả – có thể):
+    - Phía trên là chữ Đại (大 – to lớn), phía dưới là chữ Khả (可 – có thể), cũng góp phần gợi âm. Nghĩa xưa là khác thường, lạ. Để dễ nhớ, hãy hình dung một điều to tát đến mức ai cũng hỏi “có thể sao?” → kỳ lạ, hiếm thấy (稀奇).
+    - *Mẹo nhớ:* Chuyện to (大) đến mức hỏi “có thể (可) sao?” = Kỳ (奇) — lạ.
+- **Ví dụ:**
+  - **Hán tự:** 你常看到狗坐娃娃車的事就不足為奇了。
+  - **Phiên âm:** Nǐ cháng kàndào gǒu zuò wáwa chē de shì jiù bùzú wéiqí le.
+  - **Dịch nghĩa:** Việc bạn hay thấy chó ngồi xe đẩy em bé thì cũng chẳng có gì lạ.
+
+---
+
+## 127. 遠遠 (yuǎnyuǎn) [Viễn Viễn]
+
+- **Ý nghĩa:** xa, hơn hẳn
+- **Tổng quan:** Bước đi (辶) thật dài, xa lại càng xa — 遠遠: xa, hơn hẳn.
+- **Phân tích chữ Hán:**
+  - **遠** (yuǎn) — 辶 (bộ Sước – bước đi) + 袁 (Viên) · giản thể 远:
+    - Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Viên (袁 – tà áo dài, đọc gần giống *yuǎn*). Bước đi mãi trên con đường dài mới tới được nơi xa, nên 遠 nghĩa là xa (遠距教學 – học từ xa). Để dễ nhớ, hãy hình dung con đường dài như tà áo dài kéo lê, đi hoài chưa tới.
+    - *Mẹo nhớ:* Bước đi (辶) dài như tà áo (袁) = Viễn (遠) — xa.
+- **Ví dụ:**
+  - **Hán tự:** 養一個孩子所需要的費用當然遠遠超過養一隻狗，但是你們不是有傳宗接代的觀念嗎？
+  - **Phiên âm:** Yǎng yí ge háizi suǒ xūyào de fèiyòng dāngrán yuǎnyuǎn chāoguò yǎng yì zhī gǒu, dànshì nǐmen bú shì yǒu chuánzōng jiēdài de guānniàn ma?
+  - **Dịch nghĩa:** Chi phí cần để nuôi một đứa con đương nhiên vượt xa nuôi một con chó, nhưng chẳng phải các bạn có quan niệm nối dõi tông đường sao?
+
+---
+
+## 128. 傳宗接代 (chuánzōng jiēdài) [Truyền Tông Tiếp Đại]
+
+- **Ý nghĩa:** nối dõi tông đường
+- **Tổng quan:** Người (亻) truyền bàn thờ tổ tiên (示), tay (扌) đón lấy nối đời (代) sau — 傳宗接代: nối dõi tông đường.
+- **Phân tích chữ Hán:**
+  - **傳** (chuán) — 亻 (bộ Nhân – người) + 專 (Chuyên – chuyên tâm) · giản thể 传:
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Chuyên (專), đọc gần giống *chuán* nên mượn âm. Xưa 傳 là trạm ngựa chuyển tin từ người này sang người khác, nên nghĩa chính là truyền, chuyển đi (傳達, 傳播). Đọc *zhuàn*, nó là bản ghi chép cuộc đời một người được truyền lại: truyện (自傳 – tự truyện).
+    - *Mẹo nhớ:* Người (亻) chuyên (專) chuyền tin cho người sau = Truyền, Truyện (傳) — truyền đi; truyện kể.
+  - **宗** (zōng) — 宀 (bộ Miên – mái nhà) + 示 (Thị – bàn thờ):
+    - Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Thị (示 – bàn thờ). Bàn thờ đặt dưới mái nhà là nhà thờ tổ tiên, từ đó 宗 chỉ tổ tiên, dòng họ. 傳宗接代 là truyền dòng họ, nối đời sau – nối dõi tông đường.
+    - *Mẹo nhớ:* Bàn thờ (示) dưới mái nhà (宀) = Tông (宗) — tổ tiên, dòng họ.
+  - **接** (jiē) — 扌 (bộ Thủ – tay) + 妾 (Thiếp – người hầu gái):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thiếp (妾 – người hầu gái), dùng để gợi âm. Tay đưa ra đón lấy, chạm vào nhau, nên nghĩa là đón, nối liền; từ đó ra nghĩa cái này nối tiếp cái kia (接連, 接二連三).
+    - *Mẹo nhớ:* Tay (扌) người hầu (妾) đón lấy, nối tiếp = Tiếp (接) — đón, nối liền.
+  - **代** (dài) — 亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây):
+    - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).
+    - *Mẹo nhớ:* Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời.
+- **Ví dụ:**
+  - **Hán tự:** 養一個孩子所需要的費用當然遠遠超過養一隻狗，但是你們不是有傳宗接代的觀念嗎？
+  - **Phiên âm:** Yǎng yí ge háizi suǒ xūyào de fèiyòng dāngrán yuǎnyuǎn chāoguò yǎng yì zhī gǒu, dànshì nǐmen bú shì yǒu chuánzōng jiēdài de guānniàn ma?
+  - **Dịch nghĩa:** Chi phí cần để nuôi một đứa con đương nhiên vượt xa nuôi một con chó, nhưng chẳng phải các bạn có quan niệm nối dõi tông đường sao?
+
+---
+
+## 129. 無拘無束 (wújū wúshù) [Vô Câu Vô Thúc]
+
+- **Ý nghĩa:** tự do tự tại, không gì ràng buộc
+- **Tổng quan:** Không (無) tay móc giữ (句), không dây buộc (口) — 無拘無束: tự do tự tại, không gì ràng buộc.
+- **Phân tích chữ Hán:**
+  - **無** (wú) — Hình vẽ người cầm tua múa · giản thể 无:
+    - Chữ cổ vẽ một người dang tay cầm tua để múa — đây là chữ gốc của 舞 (múa). Bốn chấm dưới trông như bộ Hỏa (灬) nhưng thật ra là nét còn lại của hình người múa. Hình này bị mượn âm để ghi nghĩa “không có”, nên người ta thêm chân thành 舞 để giữ nghĩa múa. Để dễ nhớ: múa xong là tan biến, chẳng còn gì → không, vô (無形中).
+    - *Mẹo nhớ:* Người múa tua (無) múa xong là tan biến = Vô (無) — không có.
+  - **拘** (jū) — 扌 (bộ Thủ – tay) + 句 (Câu – cong, móc):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Câu (句), vừa gợi âm (*jù* gần *jū*) vừa mang nghĩa xưa là cong, móc lại. Bàn tay móc giữ, không cho đi → giữ lại, bó buộc, gò bó. 無拘無束 là không gì giữ, không gì buộc: tự do tự tại.
+    - *Mẹo nhớ:* Tay (扌) móc (句) giữ lại = Câu (拘) — giữ, gò bó.
+  - **束** (shù) — 木 (Mộc – cây, củi) + 口 (vòng dây buộc):
+    - Giữa là chữ Mộc (木 – cây, củi), quanh thân có một vòng trông như chữ Khẩu (口) nhưng thật ra là sợi dây buộc. Bó củi bị dây buộc chặt → bó, buộc, trói (束縛, 無拘無束 – không gì ràng buộc). Buộc nút lại là xong việc, nên 結束 nghĩa là kết thúc.
+    - *Mẹo nhớ:* Dây (口) buộc chặt bó củi (木) = Thúc (束) — bó, buộc.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 130. 老一輩 (lǎoyíbèi) [Lão Nhất Bối]
+
+- **Ý nghĩa:** lớp người lớn tuổi, thế hệ trước
+- **Tổng quan:** Người già (耂) một (一) lớp nối nhau như đoàn xe (車) — 老一輩: lớp người lớn tuổi, thế hệ trước.
+- **Phân tích chữ Hán:**
+  - **老** (lǎo) — 耂 (người có râu tóc) + 匕 (Hóa):
+    - Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).
+    - *Mẹo nhớ:* Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già.
+  - **一** (yí) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **輩** (bèi) — 非 (Phi – không phải) + 車 (Xa – xe) · giản thể 辈:
+    - Phía dưới là chữ Xa (車 – xe), phía trên là chữ Phi (非), đọc gần giống *bèi* nên mượn âm. Nghĩa gốc là một đoàn xe xếp hàng theo lượt → hàng, lớp, lứa người, thế hệ (長輩 – bậc trên). 一輩子 là trọn một đời người.
+    - *Mẹo nhớ:* Đoàn xe (車) nối nhau từng lớp = Bối (輩) — lớp người, đời.
+- **Ví dụ:**
+  - **Hán tự:** 年輕的一代不願意像父母一樣被婚姻及家庭束縛，更喜歡追求自由，過著無拘無束的生活；老一輩的人倒是還有這種觀念。
+  - **Phiên âm:** Niánqīng de yí dài bú yuànyì xiàng fùmǔ yíyàng bèi hūnyīn jí jiātíng shùfú, gèng xǐhuān zhuīqiú zìyóu, guòzhe wújū wúshù de shēnghuó; lǎoyíbèi de rén dàoshì hái yǒu zhè zhǒng guānniàn.
+  - **Dịch nghĩa:** Thế hệ trẻ không muốn giống cha mẹ, bị hôn nhân và gia đình trói buộc; họ thích theo đuổi tự do hơn, sống một cuộc sống tự do tự tại; ngược lại, lớp người lớn tuổi thì vẫn còn quan niệm này.
+
+---
+
+## 131. 一胎化政策 (yìtāihuà zhèngcè) [Nhất Thai Hóa Chính Sách]
+
+- **Ý nghĩa:** chính sách một con
+- **Tổng quan:** Một (一) bào thai (月) biến (亻) thành quy định, cầm roi (攵) trị nước bằng kế sách (⺮) — 一胎化政策: chính sách một con.
+- **Phân tích chữ Hán:**
+  - **一** (yì) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **胎** (tāi) — 月 (bộ Nhục – thịt) + 台 (Thai):
+    - Bên trái trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, cơ thể); bên phải là chữ Thai (台), đọc gần giống *tāi* nên mượn âm. Xưa 胎 là bào thai ba tháng trong bụng mẹ; từ đó chỉ thai, lần sinh, đứa con. 一胎化 là mỗi nhà chỉ sinh một con.
+    - *Mẹo nhớ:* Thịt (月) lớn dần trong bụng mẹ = Thai (胎) — bào thai, con.
+  - **化** (huà) — 亻 (người đứng) + 𠤎 (Hóa – người lộn ngược):
+    - Bên trái là một người đứng (亻). Bên phải trông như chữ Chủy (匕 – cái thìa) nhưng thật ra là hình người lộn ngược (𠤎), cũng đọc *huà*. Người đứng rồi lộn ngược → đổi hẳn trạng thái, biến đổi (變化). 化妝 là biến đổi dung mạo bằng son phấn (妝) → trang điểm.
+    - *Mẹo nhớ:* Người đứng (亻) hóa người lộn ngược (𠤎) = Hóa (化) — biến đổi.
+  - **政** (zhèng) — 正 (Chính – ngay thẳng) + 攵 (bộ Phộc – tay cầm roi):
+    - Bên trái là chữ Chính (正 – ngay thẳng), vừa gợi âm *zhèng* vừa cho nghĩa; bên phải là bộ Phộc (攵 – tay cầm roi). Cầm roi uốn cho mọi việc ngay thẳng → cai trị, việc nước (政治 – chính trị; 政爭, 政客).
+    - *Mẹo nhớ:* Cầm roi (攵) uốn cho ngay (正) = Chính (政) — việc nước, cai trị.
+  - **策** (cè) — ⺮ (bộ Trúc – tre) + 朿 (Thứ – cái gai):
+    - Phía trên là bộ Trúc (⺮ – tre), phía dưới là chữ Thứ (朿 – cái gai), đọc gần giống *cè* nên mượn âm. Nghĩa gốc là cây roi tre có đầu nhọn để thúc ngựa; người xưa cũng viết trên thẻ tre → mưu kế, kế sách. 對策 là kế sách để đối phó.
+    - *Mẹo nhớ:* Roi tre (⺮) đầu nhọn (朿) thúc ngựa = Sách (策) — roi; kế sách.
+- **Ví dụ:**
+  - **Hán tự:** 中國以前施行「一胎化政策」，大部分的家庭也只有一個孩子。
+  - **Phiên âm:** Zhōngguó yǐqián shīxíng “yìtāihuà zhèngcè”, dà bùfèn de jiātíng yě zhǐ yǒu yí ge háizi.
+  - **Dịch nghĩa:** Trung Quốc trước đây thực hiện “chính sách một con”, phần lớn gia đình cũng chỉ có một đứa con.
+
+---
+
+## 132. 這下子 (zhèxiàzi) [Giá Hạ Tử]
+
+- **Ý nghĩa:** thế là, vậy là
+- **Tổng quan:** Bước (辶) tới chỗ này, rơi xuống (一) kết quả — 這下子: thế là, vậy là.
+- **Phân tích chữ Hán:**
+  - **這** (zhè) — 辶 (bộ Sước – bước đi) + 言 (Ngôn – lời nói) · giản thể 这:
+    - Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Ngôn (言 – lời nói). Chữ này có muộn, được dùng làm từ chỉ “này, đây” trong tiếng nói thường ngày; vì sao ghép hai phần này thì không rõ. Để dễ nhớ, hãy hình dung bước (辶) tới chỗ đang nói (言) là “đây này”; 這下子 là “thế là, vậy là”.
+    - *Mẹo nhớ:* Bước (辶) tới chỗ đang nói (言) = Giá (這) — này, đây.
+  - **下** (xià) — 一 (vạch ngang) + nét chỉ xuống dưới:
+    - Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).
+    - *Mẹo nhớ:* Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo.
+  - **子** (zi) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+- **Ví dụ:**
+  - **Hán tự:** 這下子她得另外再找工作了。
+  - **Phiên âm:** Zhèxiàzi tā děi lìngwài zài zhǎo gōngzuò le.
+  - **Dịch nghĩa:** Thế là cô ấy phải đi tìm việc khác rồi.
+
+---
+
+## 133. 已 (yǐ) [Dĩ]
+
+- **Ý nghĩa:** đã (văn viết)
+- **Tổng quan:** Nét cuối khép một nửa (已), việc đã dừng — 已: đã (văn viết).
+- **Phân tích chữ Hán:**
+  - **已** (yǐ) — Một nét gập, nét cuối hở một nửa:
+    - Chữ Dĩ (已) trông rất giống chữ Kỷ (己 – mình) và chữ Tị (巳 – chi Tị); xưa 已 và 巳 vốn là một, nguồn gốc hình vẽ không rõ, chữ được mượn để chỉ “đã, thôi, dừng”. Để phân biệt, hãy nhớ: 己 hở hẳn, 已 khép một nửa, 巳 khép kín. Đặt cuối câu như 而已 thì nghĩa là “… mà thôi”.
+    - *Mẹo nhớ:* Nét cuối khép một nửa, việc dừng ở đó = Dĩ (已) — đã, thôi.
+- **Ví dụ:**
+  - **Hán tự:** 不知道從什麼時候起，台灣已成為全球生育率最低的國家之一。
+  - **Phiên âm:** Bù zhīdào cóng shénme shíhòu qǐ, Táiwān yǐ chéngwéi quánqiú shēngyùlǜ zuì dī de guójiā zhī yī.
+  - **Dịch nghĩa:** Không biết từ lúc nào, Đài Loan đã trở thành một trong những nước có tỷ lệ sinh thấp nhất thế giới.
+
+---
+
+## 134. 生育率 (shēngyùlǜ) [Sinh Dục Suất]
+
+- **Ý nghĩa:** tỷ lệ sinh
+- **Tổng quan:** Mầm nhú (屮), nuôi thân (月) lớn, đếm theo lưới (率) — 生育率: tỷ lệ sinh.
+- **Phân tích chữ Hán:**
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+  - **育** (yù) — 𠫓 (đứa trẻ lộn ngược) + 月 (bộ Nhục – thịt):
+    - Phía trên là hình đứa trẻ chúc đầu xuống (chữ Tử 子 lộn ngược), như lúc em bé chào đời; phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, thân thể), cũng gợi âm theo cách đọc xưa. Sinh con ra rồi nuôi cho thân thể lớn lên → nuôi dưỡng; nuôi rồi dạy cho nên người → giáo dục (教育).
+    - *Mẹo nhớ:* Sinh con (𠫓) rồi nuôi thân thể (月) lớn lên = Dục (育) — nuôi, dạy dỗ.
+  - **率** (lǜ) — Hình vẽ tấm lưới tơ có cán ở trên và dưới:
+    - Chữ 率 là hình vẽ tấm lưới bắt chim: ở giữa là lưới tơ, hai bên là mắt lưới, trên dưới là cán cầm. Nghĩa “dẫn dắt” (đọc *shuài*) và “tỷ lệ, mức” (đọc *lǜ*, như trong 頻率 – tần suất) là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung kéo lưới thì cả bầy chim bị dẫn theo, rồi đếm xem bắt được mấy phần trong cả bầy → tỷ lệ.
+    - *Mẹo nhớ:* Kéo lưới (率) là cả bầy chim bị dẫn theo, đếm phần bắt được = Suất (率) — dẫn dắt; tỷ lệ.
+- **Ví dụ:**
+  - **Hán tự:** 不知道從什麼時候起，台灣已成為全球生育率最低的國家之一。
+  - **Phiên âm:** Bù zhīdào cóng shénme shíhòu qǐ, Táiwān yǐ chéngwéi quánqiú shēngyùlǜ zuì dī de guójiā zhī yī.
+  - **Dịch nghĩa:** Không biết từ lúc nào, Đài Loan đã trở thành một trong những nước có tỷ lệ sinh thấp nhất thế giới.
+
+---
+
+## 135. 離婚 (líhūn) [Ly Hôn]
+
+- **Ý nghĩa:** ly hôn
+- **Tổng quan:** Chim (隹) bay rời xa cuộc rước dâu (女) — 離婚: ly hôn.
+- **Phân tích chữ Hán:**
+  - **離** (lí) — 离 (Ly – thú núi) + 隹 (Chuy – chim) · giản thể 离:
+    - Bên phải là bộ Chuy (隹 – loài chim), bên trái là chữ Ly (离 – một loài thú núi), đọc giống hệt *lí*. Nghĩa xưa là chim vàng anh; nghĩa rời xa chỉ là mượn âm, không đến từ tên con chim. Để dễ nhớ: con chim bay rời khỏi con thú núi, nên 離 là rời đi, xa cách (離開 – rời khỏi). 距離 = khoảng cách.
+    - *Mẹo nhớ:* Chim (隹) bay rời con thú núi (离) = Ly (離) — rời xa.
+  - **婚** (hūn) — 女 (bộ Nữ – phụ nữ) + 昏 (Hôn – chạng vạng):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hôn (昏 – lúc chạng vạng), vừa cho nghĩa vừa gợi âm *hūn*. Xưa lễ rước dâu làm vào lúc chiều tối, nên rước người con gái lúc chạng vạng là cưới vợ, kết hôn (婚姻).
+    - *Mẹo nhớ:* Rước cô dâu (女) lúc chạng vạng (昏) = Hôn (婚) — cưới, kết hôn.
+- **Ví dụ:**
+  - **Hán tự:** 結了婚的人動不動就離婚，哪裡會考慮生兒育女這件事呢？
+  - **Phiên âm:** Jiéle hūn de rén dòngbúdòng jiù líhūn, nǎlǐ huì kǎolǜ shēng ér yù nǚ zhè jiàn shì ne?
+  - **Dịch nghĩa:** Người đã kết hôn thì hơi một chút là ly hôn, làm sao còn nghĩ đến chuyện sinh con đẻ cái?
+
+---
+
+## 136. 年齡 (niánlíng) [Niên Linh]
+
+- **Ý nghĩa:** tuổi, tuổi tác
+- **Tổng quan:** Đếm vụ lúa (禾) và xem răng (齒) — 年齡: tuổi, tuổi tác.
+- **Phân tích chữ Hán:**
+  - **年** (nián) — 禾 (Hòa – cây lúa) + 人 (Nhân – người):
+    - Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.
+    - *Mẹo nhớ:* Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm.
+  - **齡** (líng) — 齒 (bộ Xỉ – răng) + 令 (Lệnh) · giản thể 龄:
+    - Bên trái là bộ Xỉ (齒 – răng), bên phải là chữ Lệnh (令), đọc gần giống *líng* nên gợi âm. Nghĩa là tuổi, số năm đã sống. Để dễ nhớ, hãy nhớ người ta thường xem răng để đoán tuổi trâu ngựa; tuổi cao là 高齡.
+    - *Mẹo nhớ:* Xem răng (齒) đoán tuổi = Linh (齡) — tuổi.
+- **Ví dụ:**
+  - **Hán tự:** 另外值得注意的是，學歷越高者，生育的孩子越少，結婚年齡和生育的年齡也較大。
+  - **Phiên âm:** Lìngwài zhíde zhùyì de shì, xuélì yuè gāo zhě, shēngyù de háizi yuè shǎo, jiéhūn niánlíng hé shēngyù de niánlíng yě jiào dà.
+  - **Dịch nghĩa:** Ngoài ra, điều đáng chú ý là người học vấn càng cao thì sinh càng ít con, tuổi kết hôn và tuổi sinh con cũng lớn hơn.
+
+---
+
+## 137. 較 (jiào) [Giảo]
+
+- **Ý nghĩa:** tương đối, hơn (văn viết)
+- **Tổng quan:** Hai xe (車) giao nhau (交) so tài — 較: tương đối, hơn (văn viết).
+- **Phân tích chữ Hán:**
+  - **較** (jiào) — 車 (bộ Xa – xe) + 交 (Giao – giao nhau) · giản thể 较:
+    - Bên trái là bộ Xa (車 – cỗ xe), bên phải là chữ Giao (交 – giao nhau), đọc *jiāo* gần giống *jiào* nên gợi âm. Nghĩa xưa là thanh gỗ ngang trên thành xe; nghĩa “so sánh, so tài” là nghĩa có về sau. Để dễ nhớ, hãy hình dung hai cỗ xe chạy giao nhau để so xem bên nào hơn (一較長短 – so tài cao thấp).
+    - *Mẹo nhớ:* Hai xe (車) giao nhau (交) so tài = Giảo (較) — so, so sánh.
+- **Ví dụ:**
+  - **Hán tự:** 另外值得注意的是，學歷越高者，生育的孩子越少，結婚年齡和生育的年齡也較大。
+  - **Phiên âm:** Lìngwài zhíde zhùyì de shì, xuélì yuè gāo zhě, shēngyù de háizi yuè shǎo, jiéhūn niánlíng hé shēngyù de niánlíng yě jiào dà.
+  - **Dịch nghĩa:** Ngoài ra, điều đáng chú ý là người học vấn càng cao thì sinh càng ít con, tuổi kết hôn và tuổi sinh con cũng lớn hơn.
+
+---
+
+## 138. 使 (shǐ) [Sử]
+
+- **Ý nghĩa:** khiến, làm cho
+- **Tổng quan:** Người (亻) sai viên lại (吏) đi làm — 使: khiến, làm cho.
+- **Phân tích chữ Hán:**
+  - **使** (shǐ) — 亻 (Nhân – người) + 吏 (Lại – viên quan nhỏ):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Lại (吏 – viên quan nhỏ), mượn âm *lì* (nay đọc *shǐ*). Người sai viên lại đi làm việc: sai khiến, khiến cho, sứ giả (大使). “Khiến cho xảy ra” mở rộng thành giả sử, nếu: 即使 – dù cho, giả như.
+    - *Mẹo nhớ:* Người (亻) sai viên lại (吏) đi làm = Sử (使) — sai khiến, giả sử.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 139. 行業 (hángyè) [Hàng Nghiệp]
+
+- **Ý nghĩa:** ngành nghề
+- **Tổng quan:** Đường ngang dọc (彳) chia ra từng nghề (業) — 行業: ngành nghề.
+- **Phân tích chữ Hán:**
+  - **行** (háng) — Hình vẽ ngã tư đường, nay là 彳 (Xích) + 亍 (Xúc):
+    - Dạng chữ cổ nhất là hình một ngã tư đường. Về sau chữ tách thành hai nửa: bộ Xích (彳, bước chân trái) và bộ Xúc (亍, bước chân phải), như từng bước chân đi lại liên tục trên con đường. Nghĩa gốc là đường đi, đi lại, rồi làm, thực hành. 流行 = lan chảy (流) và đi khắp nơi (行) → thịnh hành.
+    - *Mẹo nhớ:* Nửa trái (彳) ghép nửa phải (亍) của ngã tư = Hành (行) — đi, đường đi.
+  - **業** (yè) — Hình vẽ tấm ván răng cưa trên giá treo chuông · giản thể 业:
+    - Chữ vẽ tấm ván lớn trên giá treo chuông trống, mép trên khắc răng cưa. Theo cách giải truyền thống, xưa bài học được ghi trên ván gỗ, nên 業 thành việc học, rồi nghề nghiệp (職業) và sự nghiệp. 業務 là công việc chuyên môn, như việc kinh doanh mà 業務經理 phụ trách.
+    - *Mẹo nhớ:* Tấm ván răng cưa trên giá treo chuông = Nghiệp (業) — nghề, việc học.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 140. 重大 (zhòngdà) [Trọng Đại]
+
+- **Ý nghĩa:** to lớn, nghiêm trọng
+- **Tổng quan:** Bao hàng (東) nặng mà lại to (大) — 重大: to lớn, nghiêm trọng.
+- **Phân tích chữ Hán:**
+  - **重** (zhòng) — 人 (người) + 東 (Đông – bao hàng) + 土 (đất):
+    - Xưa chữ này vẽ một người đứng trên đất, lưng đeo một bao hàng buộc hai đầu; bao ấy viết giống chữ Đông (東), đọc gần giống *zhòng* nên gợi âm. Người đeo bao nặng → nặng. Từ đó ra nghĩa nặng nề, nghiêm trọng (慘重 – thiệt hại nặng nề). Đọc *chóng* thì nghĩa là lặp lại.
+    - *Mẹo nhớ:* Người đeo bao hàng (東) trên lưng = Trọng (重) — nặng.
+  - **大** (dà) — Hình vẽ người dang rộng tay chân:
+    - Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.
+    - *Mẹo nhớ:* Người dang hai tay hai chân = Đại (大) — to lớn.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 141. 幼稚園 (yòuzhìyuán) [Ấu Trĩ Viên]
+
+- **Ý nghĩa:** trường mẫu giáo
+- **Tổng quan:** Sức còn nhỏ (幺), lúa còn non (禾), trong vòng rào (囗) — 幼稚園: trường mẫu giáo.
+- **Phân tích chữ Hán:**
+  - **幼** (yòu) — 幺 (Yêu – nhỏ) + 力 (Lực – sức):
+    - Bên trái là chữ Yêu (幺 – nhỏ, hình sợi tơ mảnh), bên phải là chữ Lực (力 – sức). Sức còn nhỏ, còn yếu → non nhỏ, trẻ nhỏ. 幼稚園 là vườn trẻ, trường mẫu giáo cho trẻ nhỏ.
+    - *Mẹo nhớ:* Sức (力) còn nhỏ (幺) = Ấu (幼) — nhỏ tuổi.
+  - **稚** (zhì) — 禾 (bộ Hòa – lúa) + 隹 (Chuy – chim):
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Chuy (隹 – chim đuôi ngắn), dùng để gợi âm (*zhuī* → *zhì*). Nghĩa gốc là cây lúa còn non; từ đó là non nớt, nhỏ dại. 幼稚 là nhỏ, non nớt; 幼稚園 là trường mẫu giáo.
+    - *Mẹo nhớ:* Lúa (禾) còn non = Trĩ (稚) — non, nhỏ.
+  - **園** (yuán) — 囗 (bộ Vi – vòng rào) + 袁 (Viên) · giản thể 园:
+    - Bên ngoài là bộ Vi (囗 – vòng rào bao quanh), bên trong là chữ Viên (袁), đọc giống *yuán* nên mượn âm. Nghĩa gốc là khu đất có rào để trồng cây ăn quả → vườn. Mở rộng ra là khu vực có rào để vui chơi, nuôi thú: vườn bách thú (動物園).
+    - *Mẹo nhớ:* Rào (囗) quanh khu đất trồng cây = Viên (園) — vườn.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 142. 招生 (zhāoshēng) [Chiêu Sinh]
+
+- **Ý nghĩa:** tuyển sinh
+- **Tổng quan:** Tay (扌) vẫy gọi học sinh (生) — 招生: tuyển sinh.
+- **Phân tích chữ Hán:**
+  - **招** (zhāo) — 扌 (tay) + 召 (Triệu – gọi đến):
+    - Bên trái là bộ Thủ (扌 – bàn tay) cho nghĩa, bên phải là chữ Triệu (召 – gọi đến, *zhào*) vừa gợi âm, đọc gần giống *zhāo*, vừa góp nghĩa. Tay (扌) vẫy cùng với lời gọi (召) → vẫy gọi, mời đến, thu hút. Ta gặp chữ này trong 招手 (vẫy tay) và 招財 (chiêu tài – gọi tiền tài đến).
+    - *Mẹo nhớ:* Tay (扌) vẫy, miệng gọi (召) = Chiêu (招) — vẫy gọi, thu hút.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 143. 減班 (jiǎnbān) [Giảm Ban]
+
+- **Ý nghĩa:** giảm bớt lớp
+- **Tổng quan:** Nước (氵) vơi bớt, số lớp chia bằng dao (刂) ít đi — 減班: giảm bớt lớp.
+- **Phân tích chữ Hán:**
+  - **減** (jiǎn) — 氵 (bộ Thủy – nước) + 咸 (Hàm) · giản thể 减:
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Hàm (咸 – đều, tất cả), dùng để gợi âm (*xián* → *jiǎn*). Nước vơi đi là hao bớt → giảm, bớt: 減班 (giảm bớt lớp), 減稅 (giảm thuế). Lưu ý giản thể 减 đổi bộ Thủy (氵) thành hai chấm băng (冫).
+    - *Mẹo nhớ:* Nước (氵) vơi bớt = Giảm (減) — bớt đi.
+  - **班** (bān) — 王 + 刂 + 王 (hai miếng ngọc, giữa là dao):
+    - Hai bên là hai miếng ngọc (王 – bộ Ngọc), ở giữa là con dao nhỏ (刂, từ 刀 – Đao). Xưa người ta dùng dao chia ngọc làm thẻ cho các quan theo thứ bậc, nên 班 nghĩa là chia ra, xếp thành lớp. Chia giờ làm thành từng ca mà có 上班 (đi làm) và 加班 (tăng ca).
+    - *Mẹo nhớ:* Dao (刂) chia đôi ngọc (王王) = Ban (班) — lớp, ca làm.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎnbān.
+  - **Dịch nghĩa:** Việc không kết hôn, không sinh con cũng khiến nhiều ngành nghề chịu ảnh hưởng nặng nề; không ít trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm bớt lớp.
+
+---
+
+## 144. 將 (jiāng) [Tương]
+
+- **Ý nghĩa:** sẽ, sắp
+- **Tổng quan:** Tay (寸) sắp đặt thịt lên ván (爿) — 將: sẽ, sắp.
+- **Phân tích chữ Hán:**
+  - **將** (jiāng) — 爿 (Tường – tấm ván) + 肉 (thịt) + 寸 (Thốn – bàn tay) · giản thể 将:
+    - Bên trái là chữ Tường (爿 – tấm ván), gợi âm (*qiáng* gần *jiāng*). Bên phải, phía trên trông như chữ Tịch (夕) nhưng thật ra là miếng thịt (肉), phía dưới là bộ Thốn (寸 – bàn tay). Nghĩa xưa là người cầm đầu, vị tướng; về sau mượn để nói “sắp, sẽ”. Trong 將近, 將 là “sắp tới”: sắp chạm tới một mức → gần, xấp xỉ.
+    - *Mẹo nhớ:* Tay (寸) cầm thịt (肉) sắp đặt lên ván (爿) = Tương (將) — sắp, sẽ.
+- **Ví dụ:**
+  - **Hán tự:** 昨天補習班的林老闆告訴她，補習班將營業到這個月底。
+  - **Phiên âm:** Zuótiān bǔxíbān de Lín lǎobǎn gàosù tā, bǔxíbān jiāng yíngyè dào zhège yuèdǐ.
+  - **Dịch nghĩa:** Hôm qua ông chủ Lâm của trung tâm học thêm nói với cô rằng trung tâm sẽ chỉ hoạt động đến cuối tháng này.
+
+---
+
+## 145. 少子化 (shǎozǐhuà) [Thiểu Tử Hóa]
+
+- **Ý nghĩa:** tình trạng ít con, tỷ lệ sinh giảm
+- **Tổng quan:** Ít (小) đứa trẻ (子) dần biến (亻) thành xu hướng — 少子化: tình trạng ít con, tỷ lệ sinh giảm.
+- **Phân tích chữ Hán:**
+  - **少** (shǎo) — 小 (Tiểu – nhỏ) + 丿 (nét phẩy):
+    - Phía trên là chữ Tiểu (小 – nhỏ), bên dưới thêm một nét phẩy (丿); hai chữ vốn rất gần nhau, nét phẩy chủ yếu giúp phân biệt và gợi âm. Nghĩa là ít, không nhiều; 至少 là “đến mức ít nhất”, tức ít nhất. Để dễ nhớ, hãy hình dung thứ đã nhỏ (小) lại bị gạt bớt đi một nét (丿).
+    - *Mẹo nhớ:* Nhỏ (小) lại bị gạt bớt một nét (丿) = Thiểu (少) — ít.
+  - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+  - **化** (huà) — 亻 (người đứng) + 𠤎 (Hóa – người lộn ngược):
+    - Bên trái là một người đứng (亻). Bên phải trông như chữ Chủy (匕 – cái thìa) nhưng thật ra là hình người lộn ngược (𠤎), cũng đọc *huà*. Người đứng rồi lộn ngược → đổi hẳn trạng thái, biến đổi (變化). 化妝 là biến đổi dung mạo bằng son phấn (妝) → trang điểm.
+    - *Mẹo nhớ:* Người đứng (亻) hóa người lộn ngược (𠤎) = Hóa (化) — biến đổi.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 146. 連鎖 (liánsuǒ) [Liên Tỏa]
+
+- **Ý nghĩa:** chuỗi (cửa hàng), nhượng quyền
+- **Tổng quan:** Xe (車) nối đuôi nhau như mắt xích kim loại (金) — 連鎖: chuỗi (cửa hàng), nhượng quyền.
+- **Phân tích chữ Hán:**
+  - **連** (lián) — 辶 (bộ Sước – bước đi) + 車 (Xa – xe) · giản thể 连:
+    - Bộ Sước (辶 – bước đi) bao bên dưới, bên phải là chữ Xa (車 – cỗ xe). Xưa người ta kéo xe đi trên đường, xe này nối theo xe kia thành một hàng → nối liền, liền nhau. Từ đó ra nghĩa liên tiếp, hết cái này đến cái khác (接二連三).
+    - *Mẹo nhớ:* Xe (車) nối đuôi nhau trên đường (辶) = Liên (連) — nối liền, liên tiếp.
+  - **鎖** (suǒ) — 金 (bộ Kim – kim loại) + phần gợi âm · giản thể 锁:
+    - Bên trái là bộ Kim (金 – kim loại); bên phải là phần gợi âm *suǒ*, trông như ba nét nhỏ đặt trên chữ Bối (貝). Đồ kim loại dùng cài cửa → ổ khóa, xích, khóa lại. Các mắt xích nối tiếp nhau, nên 連鎖 là nối thành chuỗi: chuỗi cửa hàng, nhượng quyền.
+    - *Mẹo nhớ:* Kim loại (金) cài chặt cửa = Tỏa (鎖) — khóa, xích.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 147. 兒童 (értóng) [Nhi Đồng]
+
+- **Ý nghĩa:** trẻ em, thiếu nhi
+- **Tổng quan:** Đầu thóp chưa liền (儿) của đứa nhỏ đứng (立) trong làng — 兒童: trẻ em, thiếu nhi.
+- **Phân tích chữ Hán:**
+  - **兒** (ér) — Hình vẽ đầu trẻ có thóp trên thân người (儿) · giản thể 儿:
+    - Phía dưới là thân người (儿); phía trên trông như chữ Cữu (臼) nhưng thật ra là cái đầu to với thóp chưa liền. Đó là đứa trẻ còn bú → trẻ con, con (兒子 – con trai). Trong 模特兒, 兒 dùng để ghi âm cuối của chữ “model”.
+    - *Mẹo nhớ:* Đầu thóp chưa liền (臼) trên thân nhỏ (儿) = Nhi (兒) — trẻ con.
+  - **童** (tóng) — Phần trên trông như 立 + 里 (rút từ 重 – Trọng):
+    - Phần trên trông như chữ Lập (立) nhưng thật ra là con dao hình phạt viết gọn; phần dưới trông như chữ Lý (里) nhưng thật ra là chữ Trọng (重) rút nét, gợi âm. Nghĩa xưa là đứa hầu nhỏ phạm tội; về sau chỉ trẻ con nói chung (男童 – bé trai).
+    - *Mẹo nhớ:* Để dễ nhớ: đứa nhỏ đứng (立) trong làng (里) = Đồng (童) — trẻ con.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 148. 美語 (Měiyǔ) [Mỹ Ngữ]
+
+- **Ý nghĩa:** tiếng Anh (Mỹ)
+- **Tổng quan:** Chữ Mỹ (羊 trên 大) chỉ nước Mỹ, thêm lời (言) nói ra — 美語: tiếng Anh (Mỹ).
+- **Phân tích chữ Hán:**
+  - **美** (měi) — 羊 (Dương – con cừu) + 大 (Đại – to lớn):
+    - Trên là chữ Dương (羊 – con cừu), dưới là chữ Đại (大 – to lớn). Người xưa cho rằng con cừu béo tốt, to lớn thì thịt ngon, dùng làm lễ vật rất trang trọng → tốt đẹp, đẹp đẽ. Trong 十全十美, 美 là đẹp, hoàn mỹ, không chê vào đâu được.
+    - *Mẹo nhớ:* Con cừu (羊) béo to (大) = Mỹ (美) — đẹp đẽ.
+  - **語** (yǔ) — 言 (bộ Ngôn – lời nói) + 吾 (Ngô – ta) · giản thể 语:
+    - Bên trái là bộ Ngôn (言 – lời nói), bên phải là chữ Ngô (吾 – ta), đọc gần giống *yǔ* nên mượn âm. Nghĩa gốc là bàn luận, trò chuyện → lời nói, tiếng nói, ngôn ngữ (台語, 日語, 外語 – ngoại ngữ).
+    - *Mẹo nhớ:* Lời (言) ta (吾) nói ra = Ngữ (語) — tiếng nói, ngôn ngữ.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 149. 倒閉 (dǎobì) [Đảo Bế]
+
+- **Ý nghĩa:** phá sản, đóng cửa
+- **Tổng quan:** Người (亻) ngã nhào rồi cửa (門) cài then — 倒閉: phá sản, đóng cửa.
+- **Phân tích chữ Hán:**
+  - **倒** (dǎo) — 亻 (bộ Nhân – người) + 到 (Đáo – đến):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đáo (到 – đến), đọc gần giống *dǎo* nên mượn âm. Nghĩa gốc là người ngã xuống; từ đó cây, nhà đổ sập (倒塌, 倒下來). Đọc *dào* thì nghĩa là lộn ngược, chảy ngược (倒流). Để dễ nhớ: người (亻) vừa đến (到) nơi thì ngã nhào.
+    - *Mẹo nhớ:* Người (亻) vừa đến (到) nơi thì ngã nhào = Đảo (倒) — đổ, ngã.
+  - **閉** (bì) — 門 (bộ Môn – cửa) + 才 (then cài) · giản thể 闭:
+    - Bên ngoài là bộ Môn (門 – cánh cửa), bên trong là nét 才, trông như chữ Tài nhưng thật ra là thanh then chặn cửa. Cửa cài then lại → đóng, đóng kín. 關閉 là đóng cửa, ngừng hoạt động.
+    - *Mẹo nhớ:* Cửa (門) cài then (才) = Bế (閉) — đóng.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 150. 何況 (hékuàng) [Hà Huống]
+
+- **Ý nghĩa:** huống hồ, huống chi
+- **Tổng quan:** Người (亻) hỏi sao được, tình hình (氵) lại càng — 何況: huống hồ, huống chi.
+- **Phân tích chữ Hán:**
+  - **何** (hé) — 亻 (bộ Nhân – người) + 可 (Khả – có thể):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Khả (可), đọc gần giống *hé* nên mượn âm. Nghĩa xưa là người gánh vác (nay viết 荷). Về sau 何 được mượn làm từ hỏi “gì, sao, nào” (如何 – làm sao), và cũng là họ Hà (何清源).
+    - *Mẹo nhớ:* Người (亻) hỏi có thể (可) làm sao = Hà (何) — gì, sao.
+  - **況** (kuàng) — 氵 (Thủy – nước) + 兄 (Huynh – anh) · giản thể 况:
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Huynh (兄 – anh), mượn âm của nó (*xiōng*, nay đọc *kuàng*). Nghĩa gốc là nước lạnh; nghĩa “tình hình” (情況) và “huống chi” (何況) là nghĩa mượn về sau, không sinh ra từ hình chữ. Để dễ nhớ, hãy hình dung người anh (兄) đứng nhìn dòng nước (氵) để đoán tình hình → tình hình đường sá (路況).
+    - *Mẹo nhớ:* Anh (兄) đứng nhìn dòng nước (氵) đoán tình hình = Huống (況) — tình hình.
+- **Ví dụ:**
+  - **Hán tự:** 因為「少子化」的關係，這幾年很多連鎖的兒童美語補習班都倒閉了，更何況他這個小補習班呢？
+  - **Phiên âm:** Yīnwèi “shǎozǐhuà” de guānxi, zhè jǐ nián hěn duō liánsuǒ de értóng Měiyǔ bǔxíbān dōu dǎobì le, gèng hékuàng tā zhège xiǎo bǔxíbān ne?
+  - **Dịch nghĩa:** Vì tình trạng “ít con”, mấy năm nay nhiều chuỗi trung tâm tiếng Anh thiếu nhi đã đóng cửa, huống hồ là trung tâm nhỏ của ông ấy?
+
+---
+
+## 151. 無法 (wúfǎ) [Vô Pháp]
+
+- **Ý nghĩa:** không thể, không có cách
+- **Tổng quan:** Không (無) còn phép (氵) nào — 無法: không thể, không có cách.
+- **Phân tích chữ Hán:**
+  - **無** (wú) — Hình vẽ người cầm tua múa · giản thể 无:
+    - Chữ cổ vẽ một người dang tay cầm tua để múa — đây là chữ gốc của 舞 (múa). Bốn chấm dưới trông như bộ Hỏa (灬) nhưng thật ra là nét còn lại của hình người múa. Hình này bị mượn âm để ghi nghĩa “không có”, nên người ta thêm chân thành 舞 để giữ nghĩa múa. Để dễ nhớ: múa xong là tan biến, chẳng còn gì → không, vô (無形中).
+    - *Mẹo nhớ:* Người múa tua (無) múa xong là tan biến = Vô (無) — không có.
+  - **法** (fǎ) — 氵 (bộ Thủy – nước) + 去 (Khứ – bỏ đi):
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Khứ (去 – bỏ đi). Chữ xưa còn có con thú thần biết húc kẻ gian; nay chỉ giữ nước và 去: xử cho bằng như mặt nước, gạt bỏ điều sai. Từ đó có nghĩa phép tắc, luật pháp (法案 – dự luật, 法規 – pháp quy).
+    - *Mẹo nhớ:* Bằng như nước (氵), gạt bỏ (去) điều sai = Pháp (法) — luật, phép.
+- **Ví dụ:**
+  - **Hán tự:** 除了補習班無法繼續經營下去以外，林老闆更擔心的是台灣的未來。
+  - **Phiên âm:** Chúle bǔxíbān wúfǎ jìxù jīngyíng xiàqù yǐwài, Lín lǎobǎn gèng dānxīn de shì Táiwān de wèilái.
+  - **Dịch nghĩa:** Ngoài việc trung tâm không thể tiếp tục kinh doanh, điều ông chủ Lâm lo lắng hơn là tương lai của Đài Loan.
+
+---
+
+## 152. 未來 (wèilái) [Vị Lai]
+
+- **Ý nghĩa:** tương lai
+- **Tổng quan:** Cây (木) chưa ra hết cành lá và lúa mì (來) rồi sẽ tới — 未來: tương lai.
+- **Phân tích chữ Hán:**
+  - **未** (wèi) — Hình vẽ cái cây (木) có thêm một lớp cành lá:
+    - Chữ vẽ một cái cây (木) có thêm một lớp cành phía trên, như cành lá đang mọc thêm. Nghĩa “chưa” là nghĩa mượn chữ để ghi; 未 cũng là chi Mùi. Trong văn viết, 未 dùng như 還沒 (未好 – chưa khỏi). Để dễ nhớ, hãy hình dung cây còn đang ra cành, chưa lớn hết.
+    - *Mẹo nhớ:* Cây (木) còn đang ra cành, chưa lớn hết = Vị (未) — chưa.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+- **Ví dụ:**
+  - **Hán tự:** 除了補習班無法繼續經營下去以外，林老闆更擔心的是台灣的未來。
+  - **Phiên âm:** Chúle bǔxíbān wúfǎ jìxù jīngyíng xiàqù yǐwài, Lín lǎobǎn gèng dānxīn de shì Táiwān de wèilái.
+  - **Dịch nghĩa:** Ngoài chuyện trung tâm học thêm không thể tiếp tục kinh doanh, điều ông chủ Lâm lo hơn cả là tương lai của Đài Loan.
+
+---
+
+## 153. 遠景 (yuǎnjǐng) [Viễn Cảnh]
+
+- **Ý nghĩa:** viễn cảnh, triển vọng tương lai
+- **Tổng quan:** Bước đi (辶) thật xa và cảnh dưới mặt trời (日) — 遠景: viễn cảnh, triển vọng tương lai.
+- **Phân tích chữ Hán:**
+  - **遠** (yuǎn) — 辶 (bộ Sước – bước đi) + 袁 (Viên) · giản thể 远:
+    - Bên trái là bộ Sước (辶 – bước đi), bên phải là chữ Viên (袁 – tà áo dài, đọc gần giống *yuǎn*). Bước đi mãi trên con đường dài mới tới được nơi xa, nên 遠 nghĩa là xa (遠距教學 – học từ xa). Để dễ nhớ, hãy hình dung con đường dài như tà áo dài kéo lê, đi hoài chưa tới.
+    - *Mẹo nhớ:* Bước đi (辶) dài như tà áo (袁) = Viễn (遠) — xa.
+  - **景** (jǐng) — 日 (bộ Nhật – mặt trời) + 京 (Kinh – kinh đô):
+    - Phía trên là bộ Nhật (日 – mặt trời), phía dưới là chữ Kinh (京), đọc gần giống *jǐng* nên gợi âm. Nghĩa gốc là ánh sáng mặt trời; có ánh sáng mới thấy cảnh vật → cảnh, quang cảnh, rồi tình hình chung. 景氣 là “quang cảnh” của nền kinh tế: tình hình kinh tế.
+    - *Mẹo nhớ:* Mặt trời (日) soi sáng kinh đô (京) = Cảnh (景) — cảnh, tình hình.
+- **Ví dụ:**
+  - **Hán tự:** 年輕人看不到遠景，只想過著獨善其身的生活。
+  - **Phiên âm:** Niánqīngrén kàn bú dào yuǎnjǐng, zhǐ xiǎng guòzhe dúshàn qíshēn de shēnghuó.
+  - **Dịch nghĩa:** Người trẻ không thấy được triển vọng tương lai, chỉ muốn sống một cuộc sống lo cho riêng mình.
+
+---
+
+## 154. 足夠 (zúgòu) [Túc Cú]
+
+- **Ý nghĩa:** đủ, đầy đủ
+- **Tổng quan:** Bàn chân (止) đứng vững và phần nhiều (多) — 足夠: đủ, đầy đủ.
+- **Phân tích chữ Hán:**
+  - **足** (zú) — 口 (đầu gối) + 止 (Chỉ – bàn chân):
+    - Phía trên trông như chữ Khẩu (口 – miệng) nhưng thật ra là đầu gối, phía dưới là chữ Chỉ (止 – bàn chân): cả chữ là hình cái chân. Nghĩa gốc là chân. Nghĩa “đủ” là nghĩa có về sau; để dễ nhớ, hãy hình dung đứng vững trên đủ đôi chân. Không đủ là 不足, đầy đủ của cải là 富足.
+    - *Mẹo nhớ:* Đầu gối trên bàn chân (止) = Túc (足) — chân; đủ.
+  - **夠** (gòu) — 句 (Cú) + 多 (Đa – nhiều) · giản thể 够:
+    - Bên trái là chữ Cú (句 – câu), có cách đọc xưa *gōu* nên dùng để gợi âm *gòu*; bên phải là chữ Đa (多 – nhiều). Có nhiều rồi thì đủ → đủ, đạt mức. Trong 玩個夠 là chơi đến khi đủ, thỏa thích; trong 足夠 là đầy đủ.
+    - *Mẹo nhớ:* Có nhiều (多), mượn âm Cú (句) = Cú (夠) — đủ.
+- **Ví dụ:**
+  - **Hán tự:** 社會上沒有足夠的年輕人加入，經濟的發展更是停滯不前。
+  - **Phiên âm:** Shèhuì shàng méiyǒu zúgòu de niánqīngrén jiārù, jīngjì de fāzhǎn gèng shì tíngzhì bùqián.
+  - **Dịch nghĩa:** Xã hội không có đủ người trẻ gia nhập, sự phát triển kinh tế lại càng đình trệ.
+
+---
+
+## 155. 加入 (jiārù) [Gia Nhập]
+
+- **Ý nghĩa:** gia nhập, tham gia
+- **Tổng quan:** Thêm sức (力) và mũi nhọn lách vào (入) — 加入: gia nhập, tham gia.
+- **Phân tích chữ Hán:**
+  - **加** (jiā) — 力 (bộ Lực – sức) + 口 (bộ Khẩu – miệng):
+    - Bên trái là bộ Lực (力 – sức), bên phải là bộ Khẩu (口 – miệng). Ra sức nói thêm vào — nghĩa gốc là thêm thắt lời nói, rồi thành thêm, cộng. Vì thế có 加班 (làm thêm giờ), 更加 (càng thêm), 加起來 (cộng lại), 加油打氣 (cổ vũ).
+    - *Mẹo nhớ:* Ra sức (力) nói thêm (口) = Gia (加) — thêm vào.
+  - **入** (rù) — Hình mũi nhọn, hai nét chụm ở đỉnh:
+    - Chữ vẽ một mũi nhọn như đầu mũi tên, hai nét chụm lại ở đỉnh. Vật có mũi nhọn thì dễ đâm, chui vào bên trong, nên 入 là vào: 進入 (đi vào), 收入 (thu nhập – tiền đi vào túi). Đừng nhầm với 人 (người): ở 入, nét trái ngắn, nét phải dài.
+    - *Mẹo nhớ:* Mũi nhọn (入) chui vào bên trong = Nhập (入) — vào.
+- **Ví dụ:**
+  - **Hán tự:** 社會上沒有足夠的年輕人加入，經濟的發展更是停滯不前。
+  - **Phiên âm:** Shèhuì shàng méiyǒu zúgòu de niánqīngrén jiārù, jīngjì de fāzhǎn gèng shì tíngzhì bùqián.
+  - **Dịch nghĩa:** Xã hội không có đủ người trẻ gia nhập, sự phát triển kinh tế lại càng đình trệ.
+
+---
+
+## 156. 老化 (lǎohuà) [Lão Hóa]
+
+- **Ý nghĩa:** già hóa, lão hóa
+- **Tổng quan:** Người râu tóc bạc (耂) và người đổi dạng (亻) — 老化: già hóa, lão hóa.
+- **Phân tích chữ Hán:**
+  - **老** (lǎo) — 耂 (người có râu tóc) + 匕 (Hóa):
+    - Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).
+    - *Mẹo nhớ:* Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già.
+  - **化** (huà) — 亻 (người đứng) + 𠤎 (Hóa – người lộn ngược):
+    - Bên trái là một người đứng (亻). Bên phải trông như chữ Chủy (匕 – cái thìa) nhưng thật ra là hình người lộn ngược (𠤎), cũng đọc *huà*. Người đứng rồi lộn ngược → đổi hẳn trạng thái, biến đổi (變化). 化妝 là biến đổi dung mạo bằng son phấn (妝) → trang điểm.
+    - *Mẹo nhớ:* Người đứng (亻) hóa người lộn ngược (𠤎) = Hóa (化) — biến đổi.
+- **Ví dụ:**
+  - **Hán tự:** 人口老化，也給社會帶來很大的負擔。
+  - **Phiên âm:** Rénkǒu lǎohuà, yě gěi shèhuì dàilái hěn dà de fùdān.
+  - **Dịch nghĩa:** Dân số già hóa cũng mang lại gánh nặng rất lớn cho xã hội.
+
+---
+
+## 157. 針對 (zhēnduì) [Châm Đối]
+
+- **Ý nghĩa:** nhắm vào, nhằm vào
+- **Tổng quan:** Cây kim kim loại (金) chĩa thẳng và bàn tay (寸) đối diện — 針對: nhắm vào, nhằm vào.
+- **Phân tích chữ Hán:**
+  - **針** (zhēn) — 金 (bộ Kim – kim loại) + 十 (Thập – mười) · giản thể 针:
+    - Bên trái là bộ Kim (金 – kim loại), bên phải là chữ Thập (十). Chữ xưa viết 鍼, về sau mới có dạng gọn 針. Nghĩa gốc là cây kim khâu, rồi kim tiêm, kim đồng hồ. Kim luôn chĩa thẳng vào một điểm, nên 針對 là nhắm thẳng vào, nhằm vào. Để dễ nhớ, hãy hình dung nét 十 là cây kim bằng kim loại xâu sợi chỉ ngang.
+    - *Mẹo nhớ:* Kim loại (金) làm cây kim xâu chỉ (十) = Châm (針) — cây kim, nhắm vào.
+  - **對** (duì) — 丵 (giá đèn) + 土 (đất) + 寸 (bộ Thốn – bàn tay):
+    - Bên trái là hình cây giá đèn nhiều răng (丵) đặt trên đất (土), bên phải là bộ Thốn (寸 - bàn tay). Tay đặt cây giá đèn xuống cho thẳng, quay đúng mặt về phía người đối diện → đối diện, hướng thẳng vào (正對門 - đối diện ngay cửa). Từ đó còn có nghĩa đối với (對待 - đối đãi), đúng (對了) và một đôi (一對).
+    - *Mẹo nhớ:* Tay (寸) đặt cây đèn (丵) đúng hướng đối diện = Đối (對) — đối, đúng.
+- **Ví dụ:**
+  - **Hán tự:** 目前政府針對「少子化」提出的辦法，包括多項鼓勵生育的措施。
+  - **Phiên âm:** Mùqián zhèngfǔ zhēnduì “shǎozǐhuà” tíchū de bànfǎ, bāokuò duō xiàng gǔlì shēngyù de cuòshī.
+  - **Dịch nghĩa:** Các giải pháp mà chính phủ hiện đưa ra nhằm vào tình trạng “ít con” bao gồm nhiều biện pháp khuyến khích sinh đẻ.
+
+---
+
+## 158. 項 (xiàng) [Hạng]
+
+- **Ý nghĩa:** hạng mục, mục (lượng từ cho từng điều, từng khoản)
+- **Tổng quan:** Phần gáy của cái đầu (頁), đọc theo Công (工) — 項: hạng mục, mục (lượng từ).
+- **Phân tích chữ Hán:**
+  - **項** (xiàng) — 工 (Công) + 頁 (Hiệt – cái đầu) · giản thể 项:
+    - Bên phải là bộ Hiệt (頁 – cái đầu), bên trái là chữ Công (工), chỉ để ghi âm (*gōng* → *xiàng*). Nghĩa xưa là phía sau đầu, tức cái gáy, cái cổ. 項鍊 là dây (鍊) đeo quanh cổ (項) → dây chuyền. Nghĩa “khoản, hạng mục” (項目) là nghĩa dùng về sau.
+    - *Mẹo nhớ:* Phần sau cái đầu (頁), âm Công (工) = Hạng (項) — gáy, cổ.
+- **Ví dụ:**
+  - **Hán tự:** 目前政府針對「少子化」提出的辦法，包括多項鼓勵生育的措施。
+  - **Phiên âm:** Mùqián zhèngfǔ zhēnduì “shǎozǐhuà” tíchū de bànfǎ, bāokuò duō xiàng gǔlì shēngyù de cuòshī.
+  - **Dịch nghĩa:** Các giải pháp mà chính phủ hiện đưa ra nhằm vào tình trạng “ít con” bao gồm nhiều biện pháp khuyến khích sinh đẻ.
+
+---
+
+## 159. 措施 (cuòshī) [Thố Thi]
+
+- **Ý nghĩa:** biện pháp
+- **Tổng quan:** Bàn tay (扌) sắp đặt và lá cờ (㫃) phất ra thi hành — 措施: biện pháp.
+- **Phân tích chữ Hán:**
+  - **措** (cuò) — 扌 (bộ Thủ – tay) + 昔 (Tích – ngày xưa):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Tích (昔 – ngày xưa), ở đây chỉ để gợi âm (đọc gần giống *cuò*). Nghĩa gốc là dùng tay đặt để, sắp đặt. Từ sắp đặt mà có nghĩa sắp xếp cách làm: 措施 là biện pháp được đặt ra để giải quyết việc. Để dễ nhớ, hãy hình dung bàn tay xếp lại những việc cũ cho ngay ngắn.
+    - *Mẹo nhớ:* Tay (扌) sắp đặt lại việc xưa (昔) = Thố (措) — sắp đặt, biện pháp.
+  - **施** (shī) — 㫃 (hình lá cờ bay) + 也 (Dã):
+    - Bên trái và phía trên là hình lá cờ tung bay (㫃; nửa trái trông như chữ Phương 方 nhưng thật ra là cán cờ), bên phải phía dưới là chữ Dã (也), dùng để gợi âm. Nghĩa xưa là lá cờ phấp phới trải ra; từ “trải ra, đem ra” mà có nghĩa đem ra dùng, thi hành (施行). Để dễ nhớ, hãy hình dung phất cờ lên là lệnh bắt đầu được thi hành.
+    - *Mẹo nhớ:* Phất cờ (㫃) ra lệnh đem ra làm = Thi (施) — thi hành, đem ra dùng.
+- **Ví dụ:**
+  - **Hán tự:** 目前政府針對「少子化」提出的辦法，包括多項鼓勵生育的措施。
+  - **Phiên âm:** Mùqián zhèngfǔ zhēnduì “shǎozǐhuà” tíchū de bànfǎ, bāokuò duō xiàng gǔlì shēngyù de cuòshī.
+  - **Dịch nghĩa:** Các giải pháp mà chính phủ hiện đưa ra nhằm vào tình trạng “ít con” bao gồm nhiều biện pháp khuyến khích sinh đẻ.
+
+---
+
+## 160. 減稅 (jiǎnshuì) [Giảm Thuế]
+
+- **Ý nghĩa:** giảm thuế, ưu đãi thuế
+- **Tổng quan:** Nước (氵) vơi đi và phần lúa (禾) phải nộp — 減稅: giảm thuế, ưu đãi thuế.
+- **Phân tích chữ Hán:**
+  - **減** (jiǎn) — 氵 (bộ Thủy – nước) + 咸 (Hàm) · giản thể 减:
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Hàm (咸 – đều, tất cả), dùng để gợi âm (*xián* → *jiǎn*). Nước vơi đi là hao bớt → giảm, bớt: 減班 (giảm bớt lớp), 減稅 (giảm thuế). Lưu ý giản thể 减 đổi bộ Thủy (氵) thành hai chấm băng (冫).
+    - *Mẹo nhớ:* Nước (氵) vơi bớt = Giảm (減) — bớt đi.
+  - **稅** (shuì) — 禾 (bộ Hòa – lúa) + 兌 (Đoài) · giản thể 税:
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Đoài (兌), ở đây để gợi âm. Thời xưa người làm ruộng phải nộp một phần lúa thóc cho nhà nước → thuế. 賦稅 là thuế má nói chung.
+    - *Mẹo nhớ:* Lúa (禾) đem nộp = Thuế (稅) — thuế.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 161. 延長 (yáncháng) [Diên Trường]
+
+- **Ý nghĩa:** kéo dài
+- **Tổng quan:** Bước dài (廴) đi mãi và tóc dài (長) của cụ già — 延長: kéo dài.
+- **Phân tích chữ Hán:**
+  - **延** (yán) — 廴 (bộ Dẫn – bước dài) + 止 (Chỉ – bàn chân) + nét phẩy:
+    - Bộ Dẫn (廴 – bước dài) ôm bên dưới, bên trong là chữ Chỉ (止 – bàn chân) với một nét phẩy trên đầu; nét phẩy này ngày xưa dùng để ghi âm. Bàn chân cứ bước dài mãi → đi xa, kéo dài. Kéo dài thời gian ra thì việc bị dời lại sau → hoãn lại (延後).
+    - *Mẹo nhớ:* Bàn chân (止) bước dài (廴) mãi = Diên (延) — kéo dài.
+  - **長** (cháng) — Hình vẽ cụ già tóc dài chống gậy · giản thể 长:
+    - Chữ cổ vẽ một người tóc dài buông xuống, tay chống gậy. Tóc dài → dài (đọc *cháng*, Hán-Việt Trường: 很長, 專長); người cao tuổi → bề trên, lớn lên, người đứng đầu (đọc *zhǎng*, 長大, 校長). 家長 = người đứng đầu trong nhà → phụ huynh.
+    - *Mẹo nhớ:* Cụ già tóc dài chống gậy = Trường, Trưởng (長) — dài; lớn, đứng đầu.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 162. 產假 (chǎnjià) [Sản Giả]
+
+- **Ý nghĩa:** nghỉ thai sản
+- **Tổng quan:** Sinh ra (生) đứa trẻ và người (亻) được mượn (叚) ngày nghỉ — 產假: nghỉ thai sản.
+- **Phân tích chữ Hán:**
+  - **產** (chǎn) — 彥 (Ngạn, viết gọn) + 生 (Sinh – sinh ra) · giản thể 产:
+    - Phía dưới là chữ Sinh (生 – mầm cây mọc lên), phía trên là chữ Ngạn (彥) viết gọn, chỉ để gợi âm. Nghĩa gốc là sinh ra: sinh con, cây cho trái, người làm ra của cải. Vì thế 產 vừa là làm ra (產生, 生產力), vừa là thứ làm ra và giữ được — tài sản (資產, 財產).
+    - *Mẹo nhớ:* Mầm (生) mọc lên, sinh ra của cải = Sản (產) — sinh ra, của cải.
+  - **假** (jià) — 亻 (bộ Nhân – người) + 叚 (Giả – mượn):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Giả (叚 – mượn), vừa gợi âm vừa cho nghĩa “mượn”. Đọc *jiǎ* là không thật, giả (như đồ mượn của người khác); đọc *jià* là ngày nghỉ (寒暑假). Để dễ nhớ, hãy hình dung người (亻) mượn (叚) tạm vài ngày để nghỉ.
+    - *Mẹo nhớ:* Người (亻) mượn (叚) tạm vài ngày để nghỉ = Giả (假) — kỳ nghỉ; giả.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 163. 托育 (tuōyù) [Thác Dục]
+
+- **Ý nghĩa:** giữ trẻ, trông nom nuôi dạy trẻ
+- **Tổng quan:** Bàn tay (扌) nâng đỡ và đứa trẻ mới sinh (𠫓) được nuôi lớn — 托育: giữ trẻ, trông nom nuôi dạy trẻ.
+- **Phân tích chữ Hán:**
+  - **托** (tuō) — 扌 (bộ Thủ – tay) + 乇 (Thác):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Thác (乇), dùng để gợi âm (đọc gần giống *tuō*). Nghĩa là dùng bàn tay đỡ từ bên dưới, nâng lên; từ nâng đỡ mà có nghĩa nhờ cậy, gửi gắm. 托育 là gửi trẻ cho người khác trông nom, nuôi dạy, tức dịch vụ giữ trẻ. Để dễ nhớ, hãy hình dung bàn tay đỡ lấy em bé.
+    - *Mẹo nhớ:* Tay (扌) đỡ em bé lên (乇) = Thác (托) — nâng đỡ, gửi gắm.
+  - **育** (yù) — 𠫓 (đứa trẻ lộn ngược) + 月 (bộ Nhục – thịt):
+    - Phía trên là hình đứa trẻ chúc đầu xuống (chữ Tử 子 lộn ngược), như lúc em bé chào đời; phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, thân thể), cũng gợi âm theo cách đọc xưa. Sinh con ra rồi nuôi cho thân thể lớn lên → nuôi dưỡng; nuôi rồi dạy cho nên người → giáo dục (教育).
+    - *Mẹo nhớ:* Sinh con (𠫓) rồi nuôi thân thể (月) lớn lên = Dục (育) — nuôi, dạy dỗ.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 164. 胎 (tāi) [Thai]
+
+- **Ý nghĩa:** thai; lần sinh, đứa con (lượng từ)
+- **Tổng quan:** Phần thịt (月) mới thành hình trong bụng mẹ — 胎: thai; lần sinh, đứa con.
+- **Phân tích chữ Hán:**
+  - **胎** (tāi) — 月 (bộ Nhục – thịt) + 台 (Thai):
+    - Bên trái trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, cơ thể); bên phải là chữ Thai (台), đọc gần giống *tāi* nên mượn âm. Xưa 胎 là bào thai ba tháng trong bụng mẹ; từ đó chỉ thai, lần sinh, đứa con. 一胎化 là mỗi nhà chỉ sinh một con.
+    - *Mẹo nhớ:* Thịt (月) lớn dần trong bụng mẹ = Thai (胎) — bào thai, con.
+- **Ví dụ:**
+  - **Hán tự:** 中國以前施行「一胎化政策」，大部分的家庭也只有一個孩子。
+  - **Phiên âm:** Zhōngguó yǐqián shīxíng “yìtāihuà zhèngcè”, dàbùfèn de jiātíng yě zhǐyǒu yí ge háizi.
+  - **Dịch nghĩa:** Trước đây Trung Quốc thực hiện “chính sách một con”, phần lớn gia đình cũng chỉ có một đứa con.
+
+---
+
+## 165. 領 (lǐng) [Lĩnh]
+
+- **Ý nghĩa:** lĩnh, nhận (tiền)
+- **Tổng quan:** Người đứng đầu (頁) ra lệnh (令) phát cho — 領: lĩnh, nhận (tiền).
+- **Phân tích chữ Hán:**
+  - **領** (lǐng) — 令 (Lệnh – ra lệnh) + 頁 (Hiệt – đầu) · giản thể 领:
+    - Bên trái là chữ Lệnh (令), đọc gần giống *lǐng* nên mượn âm; bên phải là chữ Hiệt (頁 – cái đầu). Nghĩa gốc là cái cổ, nơi nối đầu với thân, rồi thành cổ áo; nắm cổ áo là nắm cả chiếc áo, nên ra nghĩa dẫn dắt, đứng đầu (領袖 – lãnh tụ).
+    - *Mẹo nhớ:* Cổ nối đầu (頁), người ra lệnh (令) = Lãnh (領) — cổ áo, dẫn dắt.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 166. 元 (yuán) [Nguyên]
+
+- **Ý nghĩa:** đồng (đơn vị tiền tệ)
+- **Tổng quan:** Người (儿) có dấu ở đầu (二), đứng đầu tiên — 元: đồng (đơn vị tiền tệ).
+- **Phân tích chữ Hán:**
+  - **元** (yuán) — 二 (dấu ở đầu) + 儿 (người):
+    - Dưới là người (儿), trên là hai nét (二) đánh dấu cái đầu. Nghĩa gốc là cái đầu, từ đó ra đứng đầu, khởi đầu, gốc. 西元 là cách tính năm từ một mốc khởi đầu theo phương Tây → Công nguyên; 元 còn là đơn vị tiền (一元 - một đồng).
+    - *Mẹo nhớ:* Người (儿) được đánh dấu cái đầu (二) = Nguyên (元) — đầu, gốc.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 167. 成年 (chéngnián) [Thành Niên]
+
+- **Ý nghĩa:** trưởng thành, đến tuổi thành niên
+- **Tổng quan:** Việc đã thành (戊) và người gánh lúa (禾) qua từng năm — 成年: trưởng thành, đến tuổi thành niên.
+- **Phân tích chữ Hán:**
+  - **成** (chéng) — 戊 (Mậu – cây rìu) + 丁 (Đinh – cái đinh):
+    - Phần bao ngoài là chữ Mậu (戊 – hình cây rìu chiến), bên trong là chữ Đinh (丁 – cái đinh), dùng để gợi âm. Nghĩa gốc là làm xong, nên việc; từ đó có nghĩa thành, trở thành (形成 – hình thành, 完成 – hoàn thành) và gây nên một kết quả (造成 – gây ra). Để dễ nhớ, hãy hình dung cầm rìu nện đinh cho đến khi việc xong xuôi.
+    - *Mẹo nhớ:* Cầm rìu (戊) nện đinh (丁) cho xong việc = Thành (成) — xong, trở thành.
+  - **年** (nián) — 禾 (Hòa – cây lúa) + 人 (Nhân – người):
+    - Chữ cổ vẽ một người (人) cõng bó lúa (禾) trên lưng; nay nét đã biến đổi nên khó nhận ra. Gặt lúa xong là hết một vụ mùa, mà xưa lúa mỗi năm thu một lần, nên vụ mùa thành đơn vị tính năm. 多年 là nhiều năm.
+    - *Mẹo nhớ:* Người (人) cõng lúa (禾) sau một vụ = Niên (年) — năm.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 168. 除非 (chúfēi) [Trừ Phi]
+
+- **Ý nghĩa:** trừ phi, trừ khi
+- **Tổng quan:** Bậc thềm (阝) dọn sạch và hai cánh chim quay lưng (非) — 除非: trừ phi, trừ khi.
+- **Phân tích chữ Hán:**
+  - **除** (chú) — 阝 (bộ Phụ – gò đất, bậc) + 余 (Dư):
+    - Bên trái là bộ Phụ (阝 – gò đất, bậc đá), bên phải là chữ Dư (余), dùng để gợi âm. Nghĩa xưa là bậc thềm trước cung điện; nghĩa bỏ đi, trừ đi là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung quét sạch bậc thềm (阝), dọn hết đồ thừa (余) (消除).
+    - *Mẹo nhớ:* Quét bậc thềm (阝), dọn đồ thừa (余) = Trừ (除) — bỏ đi.
+  - **非** (fēi) — Hình vẽ đôi cánh chim xòe ngược chiều nhau:
+    - Chữ vẽ hai cánh chim dang ra, quay lưng vào nhau, mỗi bên hướng về một phía. Hai bên trái ngược nhau nên có nghĩa trái, sai, rồi thành lời phủ định “không phải” (非常 nghĩa đen là “không bình thường”). 除非 là “trừ phi, trừ khi”: gạt bỏ mọi khả năng khác, chỉ còn lại một điều kiện.
+    - *Mẹo nhớ:* Hai cánh chim quay lưng nhau = Phi (非) — không phải.
+- **Ví dụ:**
+  - **Hán tự:** 要鼓勵生育，給錢並不是一個好辦法，除非政府能針對整體環境來改善，否則婦女還是不會有生育的意願。
+  - **Phiên âm:** Yào gǔlì shēngyù, gěi qián bìng bú shì yí ge hǎo bànfǎ, chúfēi zhèngfǔ néng zhēnduì zhěngtǐ huánjìng lái gǎishàn, fǒuzé fùnǚ háishì bú huì yǒu shēngyù de yìyuàn.
+  - **Dịch nghĩa:** Muốn khuyến khích sinh đẻ thì cho tiền hoàn toàn không phải là cách hay; trừ phi chính phủ cải thiện được môi trường một cách tổng thể, nếu không phụ nữ vẫn sẽ không muốn sinh con.
+
+---
+
+## 169. 整體 (zhěngtǐ) [Chỉnh Thể]
+
+- **Ý nghĩa:** tổng thể, toàn bộ
+- **Tổng quan:** Bó lại (束) cho ngay ngắn (正) và bộ xương (骨) cả thân — 整體: tổng thể, toàn bộ.
+- **Phân tích chữ Hán:**
+  - **整** (zhěng) — 束 (Thúc – bó) + 攵 (tay cầm gậy) + 正 (Chính – ngay):
+    - Phía trên bên trái là chữ Thúc (束 – bó lại), bên phải là 攵 (bàn tay cầm gậy gõ, sửa sang), phía dưới là chữ Chính (正 – ngay thẳng), cũng gợi âm *zhěng*. Tay sửa bó đồ cho ngay ngắn → sắp xếp, chỉnh lại; từ đó có nghĩa gọn gàng, nguyên vẹn, cả (整齊 – ngay ngắn).
+    - *Mẹo nhớ:* Tay (攵) sửa bó (束) cho ngay (正) = Chỉnh (整) — sắp cho ngay ngắn.
+  - **體** (tǐ) — 骨 (Cốt – xương) + 豊 (Lễ) · giản thể 体:
+    - Bên trái là chữ Cốt (骨 – xương), bên phải là chữ Lễ (豊 – đồ tế lễ), đọc gần giống *tǐ* nên mượn âm. Xương là khung của cả người, nên chữ nghĩa là thân thể, toàn bộ cơ thể (屍體 – thi thể). Chú ý 豊 khác 豐 (Phong – dồi dào).
+    - *Mẹo nhớ:* Khung xương (骨) dựng nên cả người = Thể (體) — thân thể.
+- **Ví dụ:**
+  - **Hán tự:** 要鼓勵生育，給錢並不是一個好辦法，除非政府能針對整體環境來改善，否則婦女還是不會有生育的意願。
+  - **Phiên âm:** Yào gǔlì shēngyù, gěi qián bìng bú shì yí ge hǎo bànfǎ, chúfēi zhèngfǔ néng zhēnduì zhěngtǐ huánjìng lái gǎishàn, fǒuzé fùnǚ háishì bú huì yǒu shēngyù de yìyuàn.
+  - **Dịch nghĩa:** Muốn khuyến khích sinh đẻ thì cho tiền hoàn toàn không phải là cách hay; trừ phi chính phủ cải thiện được môi trường một cách tổng thể, nếu không phụ nữ vẫn sẽ không muốn sinh con.
+
+---
+
+## 170. 否則 (fǒuzé) [Phủ Tắc]
+
+- **Ý nghĩa:** nếu không thì
+- **Tổng quan:** Miệng (口) nói “không” (不) và dao (刂) chia theo phép — 否則: nếu không thì.
+- **Phân tích chữ Hán:**
+  - **否** (fǒu) — 不 (Bất – không) + 口 (bộ Khẩu – miệng):
+    - Phía trên là chữ Bất (不 – không), phía dưới là bộ Khẩu (口 – miệng). Miệng nói “không” → phủ nhận, không. 不 vừa cho nghĩa vừa gợi âm. 是否 là “phải (是) hay không (否)”, dùng để hỏi “có… hay không”.
+    - *Mẹo nhớ:* Miệng (口) nói không (不) = Phủ (否) — không, phủ nhận.
+  - **則** (zé) — 貝 (Bối – đồ quý) + 刂 (bộ Đao – con dao) · giản thể 则:
+    - Bên trái là chữ Bối (貝 – vỏ sò, đồ quý thời xưa), bên phải là bộ Đao (刂 – dạng đứng của 刀, con dao). Người xưa giải là dùng dao chia đồ quý thành những phần đều nhau, nên có nghĩa mức chuẩn, phép tắc (規則 – quy tắc). Về sau 則 còn làm từ nối “thì, thế thì”: 否則 là “nếu không thì”.
+    - *Mẹo nhớ:* Dao (刂) chia đồ quý (貝) theo phép = Tắc (則) — phép tắc; thì.
+- **Ví dụ:**
+  - **Hán tự:** 要鼓勵生育，給錢並不是一個好辦法，除非政府能針對整體環境來改善，否則婦女還是不會有生育的意願。
+  - **Phiên âm:** Yào gǔlì shēngyù, gěi qián bìng bú shì yí ge hǎo bànfǎ, chúfēi zhèngfǔ néng zhēnduì zhěngtǐ huánjìng lái gǎishàn, fǒuzé fùnǚ háishì bú huì yǒu shēngyù de yìyuàn.
+  - **Dịch nghĩa:** Muốn khuyến khích sinh đẻ thì cho tiền hoàn toàn không phải là cách hay; trừ phi chính phủ cải thiện được môi trường một cách tổng thể, nếu không phụ nữ vẫn sẽ không muốn sinh con.
+
+---
+
+## 171. 婦女 (fùnǚ) [Phụ Nữ]
+
+- **Ý nghĩa:** phụ nữ
+- **Tổng quan:** Người phụ nữ (女) cầm chổi (帚) lo việc nhà — 婦女: phụ nữ.
+- **Phân tích chữ Hán:**
+  - **婦** (fù) — 女 (bộ Nữ – phụ nữ) + 帚 (Trửu – cái chổi) · giản thể 妇:
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Trửu (帚 – cái chổi): người phụ nữ cầm chổi quét dọn nhà, hình ảnh người vợ trong gia đình xưa. Từ đó 婦 là người vợ, người phụ nữ: 夫婦 (vợ chồng), 婦女 (phụ nữ), 婦產科 (khoa sản phụ).
+    - *Mẹo nhớ:* Người nữ (女) cầm chổi (帚) = Phụ (婦) — vợ, phụ nữ.
+  - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
+    - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
+    - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
+- **Ví dụ:**
+  - **Hán tự:** 要鼓勵生育，給錢並不是一個好辦法，除非政府能針對整體環境來改善，否則婦女還是不會有生育的意願。
+  - **Phiên âm:** Yào gǔlì shēngyù, gěi qián bìng bú shì yí ge hǎo bànfǎ, chúfēi zhèngfǔ néng zhēnduì zhěngtǐ huánjìng lái gǎishàn, fǒuzé fùnǚ háishì bú huì yǒu shēngyù de yìyuàn.
+  - **Dịch nghĩa:** Muốn khuyến khích sinh đẻ thì cho tiền hoàn toàn không phải là cách hay; trừ phi chính phủ cải thiện được môi trường một cách tổng thể, nếu không phụ nữ vẫn sẽ không muốn sinh con.
+
+---
+
+## 172. 意願 (yìyuàn) [Ý Nguyện]
+
+- **Ý nghĩa:** ý muốn, nguyện vọng
+- **Tổng quan:** Tiếng lòng (心) nói ra và nguồn (原) mong ước trong đầu (頁) — 意願: ý muốn, nguyện vọng.
+- **Phân tích chữ Hán:**
+  - **意** (yì) — 音 (Âm – tiếng nói) + 心 (bộ Tâm – lòng):
+    - Phía trên trông như 立 trên 日 nhưng thật ra là chữ Âm (音 – tiếng nói); phía dưới là bộ Tâm (心 – trái tim). Nghe lời nói mà biết được điều trong lòng → ý, ý nghĩ. 在意 là để ý, bận tâm; 如意 là như ý, vừa lòng.
+    - *Mẹo nhớ:* Tiếng nói (音) phát ra từ lòng (心) = Ý (意) — ý nghĩ.
+  - **願** (yuàn) — 原 (Nguyên – nguồn) + 頁 (Hiệt – cái đầu) · giản thể 愿:
+    - Bên trái là chữ Nguyên (原 – nguồn), dùng để gợi âm (*yuán* gần giống *yuàn*); bên phải là chữ Hiệt (頁 – cái đầu). Nghĩa xưa là cái đầu to; nghĩa “mong muốn, bằng lòng” là nghĩa mượn về sau (願意 – bằng lòng, 意願 – ý muốn). Để dễ nhớ, hãy hình dung trong đầu (頁) luôn có một nguồn (原) mong ước.
+    - *Mẹo nhớ:* Nguồn (原) mong ước trong đầu (頁) = Nguyện (願) — mong muốn.
+- **Ví dụ:**
+  - **Hán tự:** 要鼓勵生育，給錢並不是一個好辦法，除非政府能針對整體環境來改善，否則婦女還是不會有生育的意願。
+  - **Phiên âm:** Yào gǔlì shēngyù, gěi qián bìng bú shì yí ge hǎo bànfǎ, chúfēi zhèngfǔ néng zhēnduì zhěngtǐ huánjìng lái gǎishàn, fǒuzé fùnǚ háishì bú huì yǒu shēngyù de yìyuàn.
+  - **Dịch nghĩa:** Muốn khuyến khích sinh đẻ thì cho tiền hoàn toàn không phải là cách hay; trừ phi chính phủ cải thiện được môi trường một cách tổng thể, nếu không phụ nữ vẫn sẽ không có ý muốn sinh con.
+
+---
+
+## 173. 祖父母 (zǔfùmǔ) [Tổ Phụ Mẫu]
+
+- **Ý nghĩa:** ông bà nội
+- **Tổng quan:** Bài vị (且) trên bàn thờ (礻), người cha (父) và người mẹ (女) — 祖父母: ông bà nội.
+- **Phân tích chữ Hán:**
+  - **祖** (zǔ) — 礻 (bộ Thị – thờ cúng) + 且 (Thả):
+    - Bên trái là bộ Thị (礻 – bàn thờ, việc cúng tế), bên phải là chữ Thả (且), dùng để gợi âm; hình 且 thường được hiểu là tấm bài vị. Nghĩa gốc là miếu thờ tổ tiên, rồi chỉ chính tổ tiên và bậc ông bà. 祖父母 là ông bà nội (祖父 – ông nội, 祖母 – bà nội).
+    - *Mẹo nhớ:* Bài vị (且) đặt trên bàn thờ (礻) = Tổ (祖) — tổ tiên, ông bà.
+  - **父** (fù) — Hình vẽ bàn tay (又) cầm cây gậy:
+    - Chữ vẽ một bàn tay (又 – tay) giơ cây gậy lên. Người cầm gậy dẫn dắt, dạy bảo cả nhà là người cha, nên 父 nghĩa là cha (父母 – cha mẹ). Chữ này cũng dùng cho bậc trên bên nội, như 祖父母 (ông bà nội).
+    - *Mẹo nhớ:* Tay (又) cầm gậy dạy con = Phụ (父) — cha.
+  - **母** (mǔ) — Hình người phụ nữ (女) có hai chấm là bầu sữa:
+    - Chữ vẽ một người phụ nữ (女) đang quỳ, thêm hai chấm ở ngực là bầu sữa nuôi con. Người cho con bú chính là mẹ. Từ “mẹ” rộng ra là cái gốc sinh ra thứ khác: tiếng nói học được từ mẹ là tiếng mẹ đẻ (母語).
+    - *Mẹo nhớ:* Người phụ nữ (女) có bầu sữa nuôi con = Mẫu (母) — mẹ.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+
+## 174. 孫女 (sūnnǚ) [Tôn Nữ]
+
+- **Ý nghĩa:** cháu gái (con của con mình)
+- **Tổng quan:** Đứa con (子) nối tiếp (系) thêm một đời và người con gái (女) — 孫女: cháu gái.
+- **Phân tích chữ Hán:**
+  - **孫** (sūn) — 子 (Tử – đứa con) + 系 (Hệ – nối tiếp) · giản thể 孙:
+    - Bên trái là chữ Tử (子 – đứa con), bên phải là chữ Hệ (系 – sợi dây nối tiếp). Con của con nối tiếp dòng họ như sợi dây kéo dài thêm một đoạn, nên 孫 là cháu (gọi mình bằng ông bà). 孫女 là cháu gái, 孫子 là cháu trai.
+    - *Mẹo nhớ:* Con (子) nối tiếp (系) thêm một đời = Tôn (孫) — cháu.
+  - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
+    - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
+    - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+
+## 175. 重 (zhòng) [Trọng]
+
+- **Ý nghĩa:** nặng, nặng nề
+- **Tổng quan:** Người (人) vác bao hàng (東) trên mặt đất (土) — 重: nặng, nặng nề.
+- **Phân tích chữ Hán:**
+  - **重** (zhòng) — 人 (người) + 東 (Đông – bao hàng) + 土 (đất):
+    - Xưa chữ này vẽ một người đứng trên đất, lưng đeo một bao hàng buộc hai đầu; bao ấy viết giống chữ Đông (東), đọc gần giống *zhòng* nên gợi âm. Người đeo bao nặng → nặng. Từ đó ra nghĩa nặng nề, nghiêm trọng (慘重 – thiệt hại nặng nề). Đọc *chóng* thì nghĩa là lặp lại.
+    - *Mẹo nhớ:* Người đeo bao hàng (東) trên lưng = Trọng (重) — nặng.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+
+## 176. 預算 (yùsuàn) [Dự Toán]
+
+- **Ý nghĩa:** ngân sách, dự toán
+- **Tổng quan:** Cái đầu (頁) tính trước và que tre (⺮) để đếm — 預算: ngân sách, dự toán.
+- **Phân tích chữ Hán:**
+  - **預** (yù) — 予 (Dư – đưa cho) + 頁 (bộ Hiệt – cái đầu) · giản thể 预:
+    - Bên trái là chữ Dư (予 – đưa cho), đọc gần giống *yù* nên mượn âm; bên phải là bộ Hiệt (頁 – cái đầu). Vì sao chữ mang bộ Hiệt thì sách xưa cũng ghi là chưa rõ. Để dễ nhớ, hãy hình dung cái đầu (頁) tính sẵn mọi việc rồi đưa ra (予) trước → trước, sẵn từ trước (預先, 預測).
+    - *Mẹo nhớ:* Đầu (頁) tính sẵn rồi đưa ra (予) trước = Dự (預) — trước, sẵn.
+  - **算** (suàn) — ⺮ (bộ Trúc – tre) + 具 (Cụ – bày đủ):
+    - Phía trên là bộ Trúc (⺮ – tre), ở đây là những thẻ tre dùng để đếm; phía dưới là chữ Cụ (具 – bày đủ). Bày đủ thẻ tre ra mà đếm → tính, tính toán. Từ “tính” mà ra “tính là, coi như”: tính tới tính lui rốt cuộc cũng xong → 總算 (cuối cùng thì cũng).
+    - *Mẹo nhớ:* Bày đủ (具) thẻ tre (⺮) ra đếm = Toán (算) — tính.
+- **Ví dụ:**
+  - **Hán tự:** 政府雖然提出了不少政策，但是實現這些政策的預算常需要幾十億元，對國家財政是另一項沉重的負擔。
+  - **Phiên âm:** Zhèngfǔ suīrán tíchūle bù shǎo zhèngcè, dànshì shíxiàn zhèxiē zhèngcè de yùsuàn cháng xūyào jǐ shí yì yuán, duì guójiā cáizhèng shì lìng yí xiàng chénzhòng de fùdān.
+  - **Dịch nghĩa:** Tuy chính phủ đã đưa ra không ít chính sách, nhưng ngân sách để thực hiện những chính sách này thường cần đến hàng tỷ Đài tệ, là thêm một gánh nặng nặng nề cho tài chính quốc gia.
+
+---
+
+## 177. 財政 (cáizhèng) [Tài Chính]
+
+- **Ý nghĩa:** tài chính (nhà nước)
+- **Tổng quan:** Tiền xưa là vỏ sò (貝) và roi (攵) giữ cho ngay thẳng (正) — 財政: tài chính nhà nước.
+- **Phân tích chữ Hán:**
+  - **財** (cái) — 貝 (Bối – tiền xưa) + 才 (Tài) · giản thể 财:
+    - Bên trái là bộ Bối (貝 – vỏ sò, thời cổ dùng làm tiền) cho nghĩa, bên phải là chữ Tài (才 – mầm cây mới nhú, *cái*) gợi âm, đọc y như cả chữ. Vỏ sò là tiền thời xưa, nên 財 là tiền của, tài sản — thứ người ta quý giữ (發財 – phát tài, 招財 – chiêu tài). 才 ở đây chủ yếu để ghi âm; để dễ nhớ, hãy hình dung của cải (貝) như mầm cây (才) mới nhú rồi lớn dần.
+    - *Mẹo nhớ:* Vỏ sò (貝) sinh sôi như mầm cây (才) = Tài (財) — tiền của.
+  - **政** (zhèng) — 正 (Chính – ngay thẳng) + 攵 (bộ Phộc – tay cầm roi):
+    - Bên trái là chữ Chính (正 – ngay thẳng), vừa gợi âm *zhèng* vừa cho nghĩa; bên phải là bộ Phộc (攵 – tay cầm roi). Cầm roi uốn cho mọi việc ngay thẳng → cai trị, việc nước (政治 – chính trị; 政爭, 政客).
+    - *Mẹo nhớ:* Cầm roi (攵) uốn cho ngay (正) = Chính (政) — việc nước, cai trị.
+- **Ví dụ:**
+  - **Hán tự:** 政府雖然提出了不少政策，但是實現這些政策的預算常需要幾十億元，對國家財政是另一項沉重的負擔。
+  - **Phiên âm:** Zhèngfǔ suīrán tíchūle bù shǎo zhèngcè, dànshì shíxiàn zhèxiē zhèngcè de yùsuàn cháng xūyào jǐ shí yì yuán, duì guójiā cáizhèng shì lìng yí xiàng chénzhòng de fùdān.
+  - **Dịch nghĩa:** Tuy chính phủ đã đưa ra không ít chính sách, nhưng ngân sách để thực hiện những chính sách này thường cần đến hàng tỷ Đài tệ, là thêm một gánh nặng nặng nề cho tài chính quốc gia.
+
+---
+
+## 178. 沉重 (chénzhòng) [Trầm Trọng]
+
+- **Ý nghĩa:** nặng nề
+- **Tổng quan:** Chìm xuống nước (氵) và người vác bao hàng (東) — 沉重: nặng nề.
+- **Phân tích chữ Hán:**
+  - **沉** (chén) — 氵 (Thủy – nước) + 冘 (Dâm):
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Dâm (冘 – dáng đi lững thững), nay viết giống chữ Nhũng (冗); phần này gợi âm *yín* → *chén*. Nghĩa “chìm xuống” đã dùng từ thời cổ. Để dễ nhớ: người lững thững bước vào nước rồi chìm dần → chìm, đắm chìm, say mê quá mức (沉迷).
+    - *Mẹo nhớ:* Người (冘) bước vào nước (氵) chìm xuống = Trầm (沉) — chìm, đắm.
+  - **重** (zhòng) — 人 (người) + 東 (Đông – bao hàng) + 土 (đất):
+    - Xưa chữ này vẽ một người đứng trên đất, lưng đeo một bao hàng buộc hai đầu; bao ấy viết giống chữ Đông (東), đọc gần giống *zhòng* nên gợi âm. Người đeo bao nặng → nặng. Từ đó ra nghĩa nặng nề, nghiêm trọng (慘重 – thiệt hại nặng nề). Đọc *chóng* thì nghĩa là lặp lại.
+    - *Mẹo nhớ:* Người đeo bao hàng (東) trên lưng = Trọng (重) — nặng.
+- **Ví dụ:**
+  - **Hán tự:** 政府雖然提出了不少政策，但是實現這些政策的預算常需要幾十億元，對國家財政是另一項沉重的負擔。
+  - **Phiên âm:** Zhèngfǔ suīrán tíchūle bù shǎo zhèngcè, dànshì shíxiàn zhèxiē zhèngcè de yùsuàn cháng xūyào jǐ shí yì yuán, duì guójiā cáizhèng shì lìng yí xiàng chénzhòng de fùdān.
+  - **Dịch nghĩa:** Tuy chính phủ đã đưa ra không ít chính sách, nhưng ngân sách để thực hiện những chính sách này thường cần đến hàng tỷ Đài tệ, là thêm một gánh nặng nặng nề cho tài chính quốc gia.
+
+---
+
+## 179. 有效 (yǒuxiào) [Hữu Hiệu]
+
+- **Ý nghĩa:** có hiệu quả, hữu hiệu
+- **Tổng quan:** Bàn tay (又) nắm được kết quả của việc được giao (交) làm theo — 有效: có hiệu quả, hữu hiệu.
+- **Phân tích chữ Hán:**
+  - **有** (yǒu) — 又 (Hựu – bàn tay) + 月 (bộ Nhục – thịt):
+    - Phía trên là bàn tay (又, nay viết nghiêng thành ナ), phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (miếng thịt); 又 *yòu* cũng gợi âm. Tay cầm miếng thịt → có, sở hữu (擁有), rồi có được, có ích (有助於 – có lợi cho; 有備無患 – có chuẩn bị thì khỏi lo).
+    - *Mẹo nhớ:* Tay (又) cầm miếng thịt (月) = Hữu (有) — có.
+  - **效** (xiào) — 交 (Giao – qua lại) + 攵 (bộ Phộc – tay cầm roi):
+    - Bên trái là chữ Giao (交 – qua lại), dùng để gợi âm (*jiāo* gần giống *xiào*); bên phải là bộ Phộc (攵 – tay cầm roi, chỉ hành động). Nghĩa gốc là làm theo, bắt chước (仿效 – phỏng theo). Làm theo đúng cách thì ra kết quả, nên 效 còn có nghĩa công hiệu, hiệu quả: 有效 – có hiệu quả.
+    - *Mẹo nhớ:* Giao (交) việc rồi ra tay làm (攵) có kết quả = Hiệu (效) — hiệu quả.
+- **Ví dụ:**
+  - **Hán tự:** 政府如何有效改善台灣婦女生育的環境，正考驗著政府的智慧。
+  - **Phiên âm:** Zhèngfǔ rúhé yǒuxiào gǎishàn Táiwān fùnǚ shēngyù de huánjìng, zhèng kǎoyànzhe zhèngfǔ de zhìhuì.
+  - **Dịch nghĩa:** Chính phủ làm thế nào để cải thiện hiệu quả môi trường sinh con cho phụ nữ Đài Loan đang là phép thử đối với trí tuệ của chính phủ.
+
+---
+
+## 180. 正 (zhèng) [Chính]
+
+- **Ý nghĩa:** đang (đúng lúc sự việc diễn ra)
+- **Tổng quan:** Bàn chân (止) bước đúng tới vạch (一) — 正: đang (đúng lúc sự việc diễn ra).
+- **Phân tích chữ Hán:**
+  - **正** (zhèng) — 一 (vạch đích) + 止 (Chỉ – bàn chân):
+    - Trên là một vạch (一) — chữ cổ vẽ ô vuông chỉ thành ấp, nơi cần đi tới; dưới là chữ Chỉ (止 – bàn chân). Bàn chân tiến thẳng về đích → đi thẳng tới, rồi ngay thẳng, đúng. Từ “thẳng” mà ra phía chính, phía trước: mặt chính, tích cực (正面), đối diện ngay cửa (正對門).
+    - *Mẹo nhớ:* Chân (止) bước thẳng tới vạch (一) = Chính (正) — ngay, đúng.
+- **Ví dụ:**
+  - **Hán tự:** 政府如何有效改善台灣婦女生育的環境，正考驗著政府的智慧。
+  - **Phiên âm:** Zhèngfǔ rúhé yǒuxiào gǎishàn Táiwān fùnǚ shēngyù de huánjìng, zhèng kǎoyànzhe zhèngfǔ de zhìhuì.
+  - **Dịch nghĩa:** Chính phủ làm thế nào để cải thiện hiệu quả môi trường sinh con cho phụ nữ Đài Loan đang là phép thử đối với trí tuệ của chính phủ.
+
+---
+
+## 181. 考驗 (kǎoyàn) [Khảo Nghiệm]
+
+- **Ý nghĩa:** thử thách, thử nghiệm
+- **Tổng quan:** Người già (耂) từng trải xem xét và thử ngựa (馬) — 考驗: thử thách, thử nghiệm.
+- **Phân tích chữ Hán:**
+  - **考** (kǎo) — 耂 (Lão – người già) + 丂 (Khảo):
+    - Trên là chữ Lão viết gọn (耂 - người già), dưới là 丂 (đọc *kǎo*), gợi âm; trong hình vẽ cổ, chỗ này vốn là cây gậy người già chống. Nghĩa gốc là người già. Nghĩa “xét hỏi, thi” vốn của một chữ khác (攷), sau mượn 考 để viết → thi, kiểm tra (考試), xem xét (參考 - tham khảo).
+    - *Mẹo nhớ:* Người già (耂) chống gậy (丂) đi xét hỏi = Khảo (考) — thi, xét.
+  - **驗** (yàn) — 馬 (bộ Mã – ngựa) + 僉 (Thiêm – đều, cùng) · giản thể 验:
+    - Bên trái là bộ Mã (馬 – con ngựa), bên phải là chữ Thiêm (僉 – đều, cùng), chỉ để gợi âm. Nghĩa gốc là tên một giống ngựa; nghĩa kiểm tra, chứng thực là nghĩa dùng về sau. Để dễ nhớ, hãy hình dung người mua ngựa phải xem xét kỹ mọi chỗ của con ngựa. Đã tự mình kiểm chứng nhiều lần thì thành kinh nghiệm (經驗).
+    - *Mẹo nhớ:* Xem xét kỹ con ngựa (馬) trước khi mua = Nghiệm (驗) — kiểm chứng.
+- **Ví dụ:**
+  - **Hán tự:** 政府如何有效改善台灣婦女生育的環境，正考驗著政府的智慧。
+  - **Phiên âm:** Zhèngfǔ rúhé yǒuxiào gǎishàn Táiwān fùnǚ shēngyù de huánjìng, zhèng kǎoyànzhe zhèngfǔ de zhìhuì.
+  - **Dịch nghĩa:** Chính phủ làm thế nào để cải thiện hiệu quả môi trường sinh con cho phụ nữ Đài Loan đang là phép thử đối với trí tuệ của chính phủ.
+
+---
+
+## 182. 智慧 (zhìhuì) [Trí Tuệ]
+
+- **Ý nghĩa:** trí tuệ, sự khôn ngoan
+- **Tổng quan:** Biết (知) rõ như ban ngày và chổi (彗) quét sạch trong lòng (心) — 智慧: trí tuệ, sự khôn ngoan.
+- **Phân tích chữ Hán:**
+  - **智** (zhì) — 知 (Tri – biết) + 日 (lời nói, viết gọn):
+    - Phía trên là chữ Tri (知 – biết, *zhī*) vừa cho nghĩa vừa gợi âm, đọc gần giống *zhì*. Phía dưới trông như chữ Nhật (日 – mặt trời) nhưng thật ra là nét viết gọn của phần “lời nói ra” trong dạng chữ xưa. Biết rồi nói ra thành lời → người có trí, khôn ngoan (智慧 – trí tuệ). Để dễ nhớ: hiểu biết (知) sáng như mặt trời (日). Trong 松智路, 智 dùng để đặt tên đường.
+    - *Mẹo nhớ:* Hiểu biết (知) sáng như mặt trời (日) = Trí (智) — trí tuệ, khôn ngoan.
+  - **慧** (huì) — 彗 (Tuệ – cái chổi) + 心 (bộ Tâm – lòng):
+    - Phía trên là chữ Tuệ (彗 – cái chổi), dùng để gợi âm (*huì*, đọc giống hệt); phía dưới là bộ Tâm (心 – lòng, trí). Nghĩa là lanh lợi, sáng dạ, hiểu nhanh. Để dễ nhớ, hãy hình dung cây chổi quét sạch bụi mờ trong lòng, đầu óc sáng ra: 智慧 – trí tuệ.
+    - *Mẹo nhớ:* Chổi (彗) quét sạch trong lòng (心) = Tuệ (慧) — sáng suốt.
+- **Ví dụ:**
+  - **Hán tự:** 政府如何有效改善台灣婦女生育的環境，正考驗著政府的智慧。
+  - **Phiên âm:** Zhèngfǔ rúhé yǒuxiào gǎishàn Táiwān fùnǚ shēngyù de huánjìng, zhèng kǎoyànzhe zhèngfǔ de zhìhuì.
+  - **Dịch nghĩa:** Chính phủ làm thế nào để cải thiện hiệu quả môi trường sinh con cho phụ nữ Đài Loan đang là phép thử đối với trí tuệ của chính phủ.
+
+---
+
+## 183. 之一 (zhīyī) [Chi Nhất]
+
+- **Ý nghĩa:** một trong những
+- **Tổng quan:** Bàn chân (止) rời vạch xuất phát và một nét ngang (一) — 之一: một trong những.
+- **Phân tích chữ Hán:**
+  - **之** (zhī) — 止 (bàn chân) + 一 (vạch xuất phát):
+    - Chữ khắc cổ vẽ bàn chân (止) đặt trên một vạch (一) là chỗ xuất phát: chân bước ra → đi tới; sách xưa lại giải là cỏ mọc vươn khỏi đất, nên nguồn gốc còn tranh cãi. Về sau 之 được mượn làm trợ từ “của” (giống 的) hoặc thay cho “điều đó”. Trong 總而言之: tóm (總) lại mà nói (言) điều đó (之).
+    - *Mẹo nhớ:* Bàn chân (止) bước ra khỏi vạch (一) = Chi (之) — đi tới; của.
+  - **一** (yī) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+- **Ví dụ:**
+  - **Hán tự:** 不知道從什麼時候起，台灣已成為全球生育率最低的國家之一。
+  - **Phiên âm:** Bù zhīdào cóng shénme shíhou qǐ, Táiwān yǐ chéngwéi quánqiú shēngyùlǜ zuì dī de guójiā zhī yī.
+  - **Dịch nghĩa:** Không biết từ lúc nào, Đài Loan đã trở thành một trong những nước có tỷ lệ sinh thấp nhất thế giới.
+
+---
+
+## 184. 寧缺勿濫 (níngquē wùlàn) [Ninh Khuyết Vật Lạm]
+
+- **Ý nghĩa:** thà thiếu còn hơn chọn bừa
+- **Tổng quan:** Nhà yên (寍) mà thà thiếu, vò sứt (缶), cờ (勿) ra hiệu dừng và nước (氵) tràn lan — 寧缺勿濫: thà thiếu còn hơn chọn bừa.
+- **Phân tích chữ Hán:**
+  - **寧** (níng) — 寍 (Ninh – nhà yên, có bát cơm) + 丂 (nét hơi thở) · giản thể 宁:
+    - Phía trên là chữ Ninh cổ (寍 – mái nhà có bát cơm, lòng yên ổn), cũng gợi âm *níng*. Phía dưới là nét 丂, trông như chữ Đinh (丁) nhưng thật ra là hơi thở bật ra khi nói. Chữ vốn là lời nói lên điều mình ưng chọn, nên có nghĩa “thà” (寧可 – thà rằng); 寧 cũng mang nghĩa yên ổn (安寧). 寧缺勿濫: thà thiếu chứ đừng bừa.
+    - *Mẹo nhớ:* Nhà yên có cơm (寍), buông tiếng (丂) “thà vậy” = Ninh (寧) — thà; yên ổn.
+  - **缺** (quē) — 缶 (Phẫu – vò sành) + 夬 (Quyết – sứt ra):
+    - Bên trái là chữ Phẫu (缶 – vò sành), bên phải là chữ Quyết (夬 – sứt, mẻ), gợi âm gần giống *quē*. Nghĩa gốc là đồ sành bị sứt mẻ. Chỗ mẻ là chỗ thiếu mất một miếng → thiếu, khuyết (缺乏 – thiếu hụt). 職缺 là chức vụ còn thiếu người – vị trí còn trống.
+    - *Mẹo nhớ:* Vò sành (缶) bị sứt (夬) = Khuyết (缺) — thiếu, chỗ trống.
+  - **勿** (wù) — Hình vẽ cán cờ với mấy dải tua bay:
+    - Sách xưa giải 勿 là hình cán cờ có mấy dải tua, lá cờ dựng lên để giục dân tụ họp; cũng có cách hiểu khác, nên gốc chữ chưa hoàn toàn rõ. Chữ này sớm được mượn làm lời ngăn cấm “chớ, đừng” (請勿吸菸 – xin đừng hút thuốc). Trong 寧缺勿濫, 勿 nghĩa là “chớ”. Để dễ nhớ, hãy hình dung lá cờ phất lên ra hiệu dừng lại.
+    - *Mẹo nhớ:* Cờ (勿) phất lên ra hiệu dừng = Vật (勿) — chớ, đừng.
+  - **濫** (làn) — 氵 (bộ Thủy – nước) + 監 (Giám – soi, trông coi) · giản thể 滥:
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Giám (監 – soi, trông coi), dùng để gợi âm (*jiān*, xưa gần với *làn*). Nghĩa gốc là nước tràn lan, vượt bờ (氾濫 – tràn lan). Từ tràn lan mà có nghĩa bừa bãi, quá mức, không chọn lọc: 寧缺勿濫 – thà thiếu chứ đừng lấy bừa.
+    - *Mẹo nhớ:* Nước (氵) tràn qua chỗ canh giữ (監) = Lạm (濫) — tràn lan, bừa bãi.
+- **Ví dụ:**
+  - **Hán tự:** 越來越多的人不結婚，他們覺得寧缺勿濫，只要合不來就分手。
+  - **Phiên âm:** Yuè lái yuè duō de rén bù jiéhūn, tāmen juéde níngquē wùlàn, zhǐyào hébùlái jiù fēnshǒu.
+  - **Dịch nghĩa:** Ngày càng nhiều người không kết hôn; họ cho rằng thà thiếu còn hơn chọn bừa, hễ không hợp là chia tay.
+
+---
+
+## 185. 合不來 (hébùlái) [Hợp Bất Lai]
+
+- **Ý nghĩa:** không hợp nhau
+- **Tổng quan:** Nắp (亼) đậy khít miệng (口) mà không (不) tới được (來) — 合不來: không hợp nhau.
+- **Phân tích chữ Hán:**
+  - **合** (hé) — 亼 (Tập – cái nắp) + 口 (Khẩu – miệng):
+    - Trên là chữ Tập (亼), trông như cái nắp; dưới là bộ Khẩu (口 – miệng, miệng đồ đựng). Cái nắp úp khít lên miệng đồ đựng → khép lại, hợp lại, vừa khớp (合適). 合身 là vừa khớp với thân (身) → quần áo vừa vặn.
+    - *Mẹo nhớ:* Nắp (亼) úp khít miệng (口) = Hợp (合) — khớp, vừa.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+- **Ví dụ:**
+  - **Hán tự:** 越來越多的人不結婚，他們覺得寧缺勿濫，只要合不來就分手。
+  - **Phiên âm:** Yuè lái yuè duō de rén bù jiéhūn, tāmen juéde níngquē wùlàn, zhǐyào hébùlái jiù fēnshǒu.
+  - **Dịch nghĩa:** Ngày càng nhiều người không kết hôn; họ cho rằng thà thiếu còn hơn chọn bừa, hễ không hợp là chia tay.
+
+---
+
+## 186. 生兒育女 (shēng'ér yùnǚ) [Sinh Nhi Dục Nữ]
+
+- **Ý nghĩa:** sinh con nuôi con
+- **Tổng quan:** Mầm cây (屮) nhú lên, đứa trẻ có thóp (兒), trẻ mới sinh (𠫓) được nuôi và người con gái (女) — 生兒育女: sinh con nuôi con.
+- **Phân tích chữ Hán:**
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+  - **兒** (ér) — Hình vẽ đầu trẻ có thóp trên thân người (儿) · giản thể 儿:
+    - Phía dưới là thân người (儿); phía trên trông như chữ Cữu (臼) nhưng thật ra là cái đầu to với thóp chưa liền. Đó là đứa trẻ còn bú → trẻ con, con (兒子 – con trai). Trong 模特兒, 兒 dùng để ghi âm cuối của chữ “model”.
+    - *Mẹo nhớ:* Đầu thóp chưa liền (臼) trên thân nhỏ (儿) = Nhi (兒) — trẻ con.
+  - **育** (yù) — 𠫓 (đứa trẻ lộn ngược) + 月 (bộ Nhục – thịt):
+    - Phía trên là hình đứa trẻ chúc đầu xuống (chữ Tử 子 lộn ngược), như lúc em bé chào đời; phía dưới trông như chữ Nguyệt (月) nhưng thật ra là bộ Nhục (月 – thịt, thân thể), cũng gợi âm theo cách đọc xưa. Sinh con ra rồi nuôi cho thân thể lớn lên → nuôi dưỡng; nuôi rồi dạy cho nên người → giáo dục (教育).
+    - *Mẹo nhớ:* Sinh con (𠫓) rồi nuôi thân thể (月) lớn lên = Dục (育) — nuôi, dạy dỗ.
+  - **女** (nǚ) — Hình vẽ người phụ nữ ngồi quỳ, hai tay chắp trước ngực:
+    - Chữ vẽ một người phụ nữ ngồi quỳ, hai tay đặt chéo trước ngực, dáng ngồi quen thuộc thời xưa. Nghĩa là phụ nữ, con gái. Trong 子女, 子 là con trai, 女 là con gái, gộp lại là con cái nói chung.
+    - *Mẹo nhớ:* Người phụ nữ ngồi quỳ chắp tay = Nữ (女) — phụ nữ, con gái.
+- **Ví dụ:**
+  - **Hán tự:** 結了婚的人動不動就離婚，哪裡會考慮生兒育女這件事呢？
+  - **Phiên âm:** Jiéle hūn de rén dòngbúdòng jiù líhūn, nǎlǐ huì kǎolǜ shēng'ér yùnǚ zhè jiàn shì ne?
+  - **Dịch nghĩa:** Người đã kết hôn thì hơi một tí là ly hôn, làm sao còn nghĩ đến chuyện sinh con nuôi con chứ?
+
+---
+
+## 187. 獨善其身 (dúshàn qíshēn) [Độc Thiện Kỳ Thân]
+
+- **Ý nghĩa:** chỉ lo cho bản thân mình
+- **Tổng quan:** Con chó (犭) đi một mình, lời tốt lành như dê (羊), cái nia (其) của mình và thân người (身) — 獨善其身: chỉ lo cho bản thân mình.
+- **Phân tích chữ Hán:**
+  - **獨** (dú) — 犭 (bộ Khuyển – con chó) + 蜀 (Thục) · giản thể 独:
+    - Bên trái là bộ Khuyển (犭 – con chó), bên phải là chữ Thục (蜀), dùng để gợi âm. Người xưa nói: dê đi thành bầy (群), còn chó hay gây gổ nên sống lẻ một mình → một mình, đơn độc, chỉ một. 獨木舟 là thuyền làm từ một thân cây duy nhất.
+    - *Mẹo nhớ:* Con chó (犭) sống lẻ một mình = Độc (獨) — một mình, chỉ một.
+  - **善** (shàn) — 羊 (Dương – con dê) + hai 言 (Ngôn – lời nói) viết gọn:
+    - Phía trên là chữ Dương (羊 – con dê), phía dưới vốn là hai chữ Ngôn (言 – lời nói), nay viết gọn lại thành phần trông như chữ Khẩu (口). Dê xưa tượng trưng cho điều tốt lành, nên lời nói tốt lành là 善: tốt, lương thiện; rồi nghĩa làm cho tốt, giỏi việc gì. 獨善其身 là chỉ lo giữ cho riêng bản thân mình được tốt.
+    - *Mẹo nhớ:* Lời (言) tốt lành như dê (羊) = Thiện (善) — tốt, lành.
+  - **其** (qí) — Hình vẽ cái nia đặt trên giá kê (丌):
+    - 其 vốn là hình vẽ cái nia đan tre (phần trên) đặt trên giá kê (丌 – Cơ). Chữ này sớm bị mượn âm làm từ “nó, của nó, cái đó”, nên người ta thêm bộ Trúc (竹) thành 箕 để viết lại “cái nia”. Trong 與其, 其 là “cái đó, việc đó”.
+    - *Mẹo nhớ:* Cái nia đặt trên giá kê (丌) = Kỳ (其) — nó, cái đó.
+  - **身** (shēn) — Hình vẽ người đứng nghiêng, bụng nhô to ra phía trước:
+    - Chữ xưa vẽ một người đứng nghiêng, bụng nhô to ra phía trước như người mang thai, bên dưới có chân. Cái bụng ấy là hình ảnh rõ nhất của “thân mình” → thân thể (身體). 合身 là vừa với thân → vừa vặn; 本身 là chính bản thân, tự nó.
+    - *Mẹo nhớ:* Người bụng to đứng nghiêng = Thân (身) — thân mình.
+- **Ví dụ:**
+  - **Hán tự:** 年輕人看不到遠景，只想過著獨善其身的生活。
+  - **Phiên âm:** Niánqīngrén kàn bú dào yuǎnjǐng, zhǐ xiǎng guòzhe dúshàn qíshēn de shēnghuó.
+  - **Dịch nghĩa:** Người trẻ không thấy được triển vọng tương lai, chỉ muốn sống một cuộc sống lo cho riêng mình.
+
+---
+
+## 188. 停滯不前 (tíngzhì bùqián) [Đình Trệ Bất Tiền]
+
+- **Ý nghĩa:** đình trệ, dậm chân tại chỗ
+- **Tổng quan:** Người (亻) dừng ở nhà nghỉ chân (亭), nước (氵) ứ đọng, không (不) tiến như thuyền (舟) — 停滯不前: đình trệ, dậm chân tại chỗ.
+- **Phân tích chữ Hán:**
+  - **停** (tíng) — 亻 (bộ Nhân – người) + 亭 (Đình – nhà nghỉ chân):
+    - Bên trái là bộ Nhân (亻 – người), bên phải là chữ Đình (亭 – cái đình, nhà nghỉ chân bên đường), đọc giống *tíng* nên mượn âm. Người đi đường ghé vào đình thì dừng lại nghỉ → dừng, ngừng. Dòng điện ngừng chạy là 停電 (mất điện).
+    - *Mẹo nhớ:* Người (亻) ghé đình (亭) dừng chân = Đình (停) — dừng, ngừng.
+  - **滯** (zhì) — 氵 (bộ Thủy – nước) + 帶 (Đới – dây đai) · giản thể 滞:
+    - Bên trái là bộ Thủy (氵 – nước), bên phải là chữ Đới (帶 – dây đai), ở đây chủ yếu để gợi âm (xưa đọc gần nhau, nay *dài* và *zhì* đã khác xa). Nghĩa gốc là nước ứ đọng, không chảy được. Từ dòng nước đứng im mà ra nghĩa ngưng lại, không tiến lên được (停滯 – đình trệ). Để dễ nhớ, hãy hình dung dòng nước bị một sợi đai buộc chặt nên đứng lại.
+    - *Mẹo nhớ:* Nước (氵) bị đai (帶) buộc lại đứng im = Trệ (滯) — ứ đọng, ngưng trệ.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **前** (qián) — 止 (Chỉ – bàn chân) + 舟 (Chu – thuyền), thêm 刂 về sau:
+    - Dạng cổ là bàn chân (止 – Chỉ) đứng trên con thuyền (舟 – Chu). Trong chữ ngày nay, phần trên là bàn chân viết biến dạng, 月 là thuyền biến dạng, còn bộ Đao (刂) được thêm vào về sau. Chân đứng yên trên thuyền mà thuyền vẫn trôi tới: tiến lên, phía trước, trước. 目前 = trước mắt → hiện tại.
+    - *Mẹo nhớ:* Chân (止) đứng trên thuyền (舟) trôi tới = Tiền (前) — phía trước.
+- **Ví dụ:**
+  - **Hán tự:** 社會上沒有足夠的年輕人加入，經濟的發展更是停滯不前。
+  - **Phiên âm:** Shèhuì shàng méiyǒu zúgòu de niánqīngrén jiārù, jīngjì de fāzhǎn gèng shì tíngzhì bùqián.
+  - **Dịch nghĩa:** Xã hội không có đủ người trẻ gia nhập, sự phát triển kinh tế lại càng đình trệ.
+
+---
+
+## 189. 好久不見 (hǎojiǔ bújiàn) [Hảo Cửu Bất Kiến]
+
+- **Ý nghĩa:** lâu quá không gặp
+- **Tổng quan:** Mẹ bế con (好), người bị níu lại (久) mãi, không (不) thấy mắt (目) gặp — 好久不見: lâu quá không gặp.
+- **Phân tích chữ Hán:**
+  - **好** (hǎo) — 女 (bộ Nữ – phụ nữ) + 子 (Tử – đứa con):
+    - Bên trái là bộ Nữ (女 – người mẹ), bên phải là chữ Tử (子 – đứa con). Mẹ bế con là hình ảnh tốt đẹp, nên đọc *hǎo* là tốt, đẹp (良好, 美好). Thấy tốt thì ưa, nên đọc *hào* (Hán-Việt: Hiếu) là thích, ham thích (嗜好 – sở thích).
+    - *Mẹo nhớ:* Mẹ (女) bế con (子) = Hảo, Hiếu (好) — tốt; ham thích.
+  - **久** (jiǔ) — Hình người với một nét kéo phía sau:
+    - Chữ vẽ một người, phía sau có một nét như vật gì níu lại; sách xưa giải là hơ ngải cứu sau chân (nay viết 灸), nhưng gốc chữ chưa thật rõ. Nghĩa thường dùng là lâu, kéo dài thời gian (好久 – lâu lắm). Để dễ nhớ, hãy hình dung người bị níu lại từ phía sau nên mãi không đi được.
+    - *Mẹo nhớ:* Người bị níu lại (久) mãi không đi = Cửu (久) — lâu.
+  - **不** (bú) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **見** (jiàn) — 目 (bộ Mục – mắt) + 儿 (người) · giản thể 见:
+    - Phía trên là bộ Mục (目 – con mắt), phía dưới là hình người (儿). Hình người mang con mắt to → nhìn thấy, gặp. 一見鍾情 là vừa nhìn thấy một lần đã đem lòng yêu.
+    - *Mẹo nhớ:* Người (儿) mở to mắt (目) = Kiến (見) — thấy, gặp.
+- **Ví dụ:**
+  - **Hán tự:** 麗華，好久不見，我在圖書館坐太久了，出來走一走。
+  - **Phiên âm:** Lìhuá, hǎojiǔ bújiàn, wǒ zài túshūguǎn zuò tài jiǔ le, chūlái zǒu yì zǒu.
+  - **Dịch nghĩa:** Lệ Hoa, lâu quá không gặp! Mình ngồi ở thư viện lâu quá rồi, ra ngoài đi dạo một chút.
+
+---
+
+## 190. 差不多 (chàbùduō) [Sai Bất Đa]
+
+- **Ý nghĩa:** gần như, xấp xỉ; cũng tương tự
+- **Tổng quan:** Tay trái (左) lệch đi không (不) nhiều (夕) — 差不多: gần như, xấp xỉ.
+- **Phân tích chữ Hán:**
+  - **差** (chà) — Cành lá rủ xuống + 左 (Tả – tay trái):
+    - Phần trên trông như chữ Dương (羊) nhưng thật ra là hình cành lá rủ xuống; phần dưới trông như chữ Công (工) nhưng thật ra là bàn tay trái (左). Cành rủ xuống chỗ cao chỗ thấp, không đều nhau, nên 差 là so le, chênh lệch (*chā*), rồi thành kém, sai.
+    - *Mẹo nhớ:* Cành rủ (𠂹) chỗ cao chỗ thấp dưới tay (左) = Sai (差) — chênh lệch.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **多** (duō) — 夕 + 夕 (hai miếng thịt chồng lên nhau):
+    - Chữ trông như hai chữ Tịch (夕, buổi tối) chồng lên nhau, nhưng trong dạng chữ cổ nhất thật ra là hai miếng thịt xếp chồng trên mâm cúng. Thịt chất lên nhau → nhiều (很多, 許多). Trong 多才多藝, 多 nghĩa là có nhiều: nhiều tài, nhiều nghề.
+    - *Mẹo nhớ:* Thịt (夕) chồng lên thịt (夕) = Đa (多) — nhiều.
+- **Ví dụ:**
+  - **Hán tự:** 論文寫得差不多了，妳呢，在忙什麼？
+  - **Phiên âm:** Lùnwén xiě de chàbùduō le, nǐ ne, zài máng shénme?
+  - **Dịch nghĩa:** Luận văn viết gần xong rồi, còn bạn, đang bận gì vậy?
+
+---
+
+## 191. 姐姐 (jiějie) [Thư Thư]
+
+- **Ý nghĩa:** chị gái
+- **Tổng quan:** Người phụ nữ (女) đọc theo Thả (且), lặp đôi cho thân mật — 姐姐: chị gái.
+- **Phân tích chữ Hán:**
+  - **姐** (jiě) — 女 (bộ Nữ – phụ nữ) + 且 (Thả):
+    - Bên trái là bộ Nữ (女 – người phụ nữ) cho nghĩa, bên phải là chữ Thả (且, đọc *qiě*), đọc gần giống *jiě* nên mượn âm. Xưa có vùng dùng chữ này để gọi mẹ; về sau nó chỉ người con gái lớn tuổi hơn mình trong nhà → chị (姐姐, 兄弟姐妹).
+    - *Mẹo nhớ:* Người nữ (女) lớn hơn mình = Thư (姐) — chị.
+- **Ví dụ:**
+  - **Hán tự:** 我姐姐上個月生了個兒子，有時候我會去幫她照顧一下孩子。
+  - **Phiên âm:** Wǒ jiějie shàng ge yuè shēngle ge érzi, yǒu shíhou wǒ huì qù bāng tā zhàogù yíxià háizi.
+  - **Dịch nghĩa:** Chị mình tháng trước sinh một bé trai, thỉnh thoảng mình sang giúp chị trông cháu một chút.
+
+---
+
+## 192. 不好意思 (bù hǎoyìsi) [Bất Hảo Ý Tư]
+
+- **Ý nghĩa:** ngại, ngượng; xin lỗi (làm phiền)
+- **Tổng quan:** Không (不) thấy ổn (好) trong lòng (心) và trong đầu (囟) — 不好意思: ngại, ngượng; xin lỗi.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **好** (hǎo) — 女 (bộ Nữ – phụ nữ) + 子 (Tử – đứa con):
+    - Bên trái là bộ Nữ (女 – người mẹ), bên phải là chữ Tử (子 – đứa con). Mẹ bế con là hình ảnh tốt đẹp, nên đọc *hǎo* là tốt, đẹp (良好, 美好). Thấy tốt thì ưa, nên đọc *hào* (Hán-Việt: Hiếu) là thích, ham thích (嗜好 – sở thích).
+    - *Mẹo nhớ:* Mẹ (女) bế con (子) = Hảo, Hiếu (好) — tốt; ham thích.
+  - **意** (yì) — 音 (Âm – tiếng nói) + 心 (bộ Tâm – lòng):
+    - Phía trên trông như 立 trên 日 nhưng thật ra là chữ Âm (音 – tiếng nói); phía dưới là bộ Tâm (心 – trái tim). Nghe lời nói mà biết được điều trong lòng → ý, ý nghĩ. 在意 là để ý, bận tâm; 如意 là như ý, vừa lòng.
+    - *Mẹo nhớ:* Tiếng nói (音) phát ra từ lòng (心) = Ý (意) — ý nghĩ.
+  - **思** (si) — 囟 (Tín – thóp đầu) + 心 (bộ Tâm – tim):
+    - Phía trên trông như chữ Điền (田 – ruộng) nhưng thật ra là cái thóp đầu (囟), đồng thời gợi âm theo cách đọc xưa; phía dưới là bộ Tâm (心 – tim). Người xưa nghĩ bằng cả đầu lẫn tim → suy nghĩ (思考). Nghĩ mãi về ai đó → nhớ (思念, 朝思暮想).
+    - *Mẹo nhớ:* Đầu (囟) và tim (心) cùng làm việc = Tư (思) — nghĩ, nhớ.
+- **Ví dụ:**
+  - **Hán tự:** 對了，有一件事我一直覺得很不可思議，但是又不好意思問。
+  - **Phiên âm:** Duìle, yǒu yí jiàn shì wǒ yìzhí juéde hěn bùkěsīyì, dànshì yòu bù hǎoyìsi wèn.
+  - **Dịch nghĩa:** À phải rồi, có một chuyện mình vẫn luôn thấy thật khó tin, nhưng lại ngại hỏi.
+
+---
+
+## 193. 就算 (jiùsuàn) [Tựu Toán]
+
+- **Ý nghĩa:** cho dù, dù cho
+- **Tổng quan:** Tìm đến gò cao (京) và que tre (⺮) để tính — 就算: cho dù, dù cho.
+- **Phân tích chữ Hán:**
+  - **就** (jiù) — 京 (Kinh – gò cao) + 尤 (Vưu – nổi trội):
+    - Bên trái là chữ Kinh (京 – gò đất cao), bên phải là chữ Vưu (尤 – khác thường, nổi trội). Lên chỗ cao, vượt hơn người — tức đi tới, đến gần, nhận lấy một vị trí. Vì thế 就讀 là đến theo học, còn 高就 là “đến chỗ cao”, cách hỏi kính trọng người khác làm việc ở đâu.
+    - *Mẹo nhớ:* Lên gò cao (京) vượt trội (尤) = Tựu (就) — đến, nhận lấy.
+  - **算** (suàn) — ⺮ (bộ Trúc – tre) + 具 (Cụ – bày đủ):
+    - Phía trên là bộ Trúc (⺮ – tre), ở đây là những thẻ tre dùng để đếm; phía dưới là chữ Cụ (具 – bày đủ). Bày đủ thẻ tre ra mà đếm → tính, tính toán. Từ “tính” mà ra “tính là, coi như”: tính tới tính lui rốt cuộc cũng xong → 總算 (cuối cùng thì cũng).
+    - *Mẹo nhớ:* Bày đủ (具) thẻ tre (⺮) ra đếm = Toán (算) — tính.
+- **Ví dụ:**
+  - **Hán tự:** 有話直說吧，反正我們那麼熟了，就算你說錯了，我也不會生氣的。
+  - **Phiên âm:** Yǒu huà zhí shuō ba, fǎnzhèng wǒmen nàme shú le, jiùsuàn nǐ shuōcuò le, wǒ yě bú huì shēngqì de.
+  - **Dịch nghĩa:** Có gì cứ nói thẳng đi, dù sao chúng ta cũng thân rồi, cho dù bạn nói sai thì mình cũng không giận đâu.
+
+---
+
+## 194. 說錯 (shuōcuò) [Thuyết Thác]
+
+- **Ý nghĩa:** nói sai, nói nhầm
+- **Tổng quan:** Lời nói (言) và đường khảm vàng (金) bị lẫn — 說錯: nói sai, nói nhầm.
+- **Phân tích chữ Hán:**
+  - **說** (shuō) — 言 (bộ Ngôn – lời nói) + 兌 (Đoài) · giản thể 说:
+    - Bên trái là bộ Ngôn (言 - lời nói); bên phải là chữ Đoài (兌 - nói ra, đọc *duì*), vừa gợi âm *shuō* vừa góp nghĩa. Nghĩa xưa là giảng giải cho rõ, cũng là trò chuyện → nói, giải thích (說話 - nói chuyện; 譬如說 - ví dụ như là).
+    - *Mẹo nhớ:* Lời (言) của người mở miệng (兌) = Thuyết (說) — nói.
+  - **錯** (cuò) — 金 (bộ Kim – kim loại) + 昔 (Tích – ngày xưa) · giản thể 错:
+    - Bên trái là bộ Kim (金 – kim loại), bên phải là chữ Tích (昔 – ngày xưa), dùng để gợi âm (đọc gần giống *cuò*). Nghĩa gốc là khảm, mạ vàng lên đồ vật, tạo những đường vân đan xen. Từ đan xen, lẫn lộn mà có nghĩa nhầm, sai (說錯 – nói sai). Để dễ nhớ, hãy hình dung thợ khảm vàng theo mẫu xưa mà làm lẫn đường vân.
+    - *Mẹo nhớ:* Khảm vàng (金) theo mẫu xưa (昔) bị lẫn = Thác (錯) — sai, nhầm.
+- **Ví dụ:**
+  - **Hán tự:** 有話直說吧，反正我們那麼熟了，就算你說錯了，我也不會生氣的。
+  - **Phiên âm:** Yǒu huà zhí shuō ba, fǎnzhèng wǒmen nàme shú le, jiùsuàn nǐ shuōcuò le, wǒ yě bú huì shēngqì de.
+  - **Dịch nghĩa:** Có gì cứ nói thẳng đi, dù sao chúng ta cũng thân rồi, cho dù bạn nói sai thì mình cũng không giận đâu.
+
+---
+
+## 195. 不婚 (bùhūn) [Bất Hôn]
+
+- **Ý nghĩa:** không kết hôn
+- **Tổng quan:** Không (不) đón cô dâu (女) lúc chạng vạng (昏) — 不婚: không kết hôn.
+- **Phân tích chữ Hán:**
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **婚** (hūn) — 女 (bộ Nữ – phụ nữ) + 昏 (Hôn – chạng vạng):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hôn (昏 – lúc chạng vạng), vừa cho nghĩa vừa gợi âm *hūn*. Xưa lễ rước dâu làm vào lúc chiều tối, nên rước người con gái lúc chạng vạng là cưới vợ, kết hôn (婚姻).
+    - *Mẹo nhớ:* Rước cô dâu (女) lúc chạng vạng (昏) = Hôn (婚) — cưới, kết hôn.
+- **Ví dụ:**
+  - **Hán tự:** 那是因為現在不少台灣人覺得養孩子又花錢又辛苦，結了婚不生小孩的人，就會考慮養寵物代替小孩；至於不婚的人因為獨自一人生活，難免會覺得孤單寂寞，因此就想養寵物陪伴。
+  - **Phiên âm:** Nà shì yīnwèi xiànzài bù shǎo Táiwān rén juéde yǎng háizi yòu huā qián yòu xīnkǔ, jiéle hūn bù shēng xiǎohái de rén, jiù huì kǎolǜ yǎng chǒngwù dàitì xiǎohái; zhìyú bùhūn de rén yīnwèi dúzì yì rén shēnghuó, nánmiǎn huì juéde gūdān jìmò, yīncǐ jiù xiǎng yǎng chǒngwù péibàn.
+  - **Dịch nghĩa:** Đó là vì hiện nay không ít người Đài Loan thấy nuôi con vừa tốn tiền vừa vất vả; người kết hôn mà không sinh con sẽ nghĩ đến việc nuôi thú cưng thay cho con; còn người không kết hôn vì sống một mình nên khó tránh cảm thấy cô đơn, lẻ loi, vì thế muốn nuôi thú cưng làm bạn.
+
+---
+
+## 196. 提出 (tíchū) [Đề Xuất]
+
+- **Ý nghĩa:** đưa ra, đề xuất
+- **Tổng quan:** Bàn tay (扌) nhấc lên và bàn chân (止) bước ra khỏi hố — 提出: đưa ra, đề xuất.
+- **Phân tích chữ Hán:**
+  - **提** (tí) — 扌 (bộ Thủ – tay) + 是 (Thị – đúng):
+    - Bên trái là bộ Thủ (扌, bàn tay) cho nghĩa; bên phải là chữ Thị (是, *shì*) gợi âm, đọc gần giống *tí*. Tay nhấc vật lên → xách, nâng lên (提高 - nâng cao), rồi nêu ra (提出). Trong bài, 提 nằm trong tên đàn violin (小提琴).
+    - *Mẹo nhớ:* Tay (扌) nhấc lên cho ngay (是) = Đề (提) — xách, nâng lên.
+  - **出** (chū) — Hình vẽ bàn chân (止) bước ra khỏi hố (凵):
+    - Phía dưới là hình cái hố, miệng hang (凵); phía trên là hình bàn chân (止) hướng ra ngoài. Bàn chân bước lên khỏi hố là đi ra, rồi thành xuất hiện, sinh ra. 早出 = ra đi từ sớm; 演出 = biểu diễn, buổi diễn.
+    - *Mẹo nhớ:* Bàn chân bước lên khỏi hố (凵) = Xuất (出) — ra.
+- **Ví dụ:**
+  - **Hán tự:** 雖然政府提出了一些補助生育的政策，但是一般人還是覺得補助得不夠，所以寧可選擇不生孩子。
+  - **Phiên âm:** Suīrán zhèngfǔ tíchūle yìxiē bǔzhù shēngyù de zhèngcè, dànshì yìbān rén háishì juéde bǔzhù de búgòu, suǒyǐ nìngkě xuǎnzé bù shēng háizi.
+  - **Dịch nghĩa:** Tuy chính phủ đã đưa ra một số chính sách trợ cấp sinh con, nhưng người bình thường vẫn thấy trợ cấp chưa đủ, nên thà chọn không sinh con.
+
+---
+
+## 197. 以後 (yǐhòu) [Dĩ Hậu]
+
+- **Ý nghĩa:** sau này, về sau
+- **Tổng quan:** Người (人) lấy làm mốc và bước chân lê chậm (夊) phía sau — 以後: sau này, về sau.
+- **Phân tích chữ Hán:**
+  - **以** (yǐ) — Hình cổ đã biến dạng, nay trông như nét móc + 人:
+    - Hình gốc của chữ này đã biến dạng nhiều, người xưa giải thích không thống nhất; bên phải trông như chữ Nhân (人). Nghĩa thường gặp là dùng, lấy, rồi làm từ nối "để, mà". Trong 難以 nghĩa là khó mà, khó lòng (難以數計 – khó mà đếm hết). Để dễ nhớ, hãy hình dung một người (人) mang theo dụng cụ để dùng.
+    - *Mẹo nhớ:* Người (人) mang dụng cụ theo để dùng = Dĩ (以) — dùng, để mà.
+  - **後** (hòu) — 彳 (bước đi) + 幺 (dây nhỏ) + 夊 (lê chậm) · giản thể 后:
+    - Bên trái là bộ Xích (彳 – bước đi); bên phải, trên là bộ Yêu (幺 – sợi dây nhỏ), dưới là bộ Tuy (夊 – bước chân lê chậm). Đi mà chân như bị sợi dây buộc lại, cứ lê từng bước chậm thì tụt lại phía sau. Vì thế 後 nghĩa là sau, phía sau, sau khi (下課後).
+    - *Mẹo nhớ:* Đi (彳) mà chân bị dây (幺) buộc, lê chậm (夊) = Hậu (後) — sau.
+- **Ví dụ:**
+  - **Hán tự:** 那麼，台灣以後會不會到處都只看得到老人呢？
+  - **Phiên âm:** Nàme, Táiwān yǐhòu huì bú huì dàochù dōu zhǐ kàn de dào lǎorén ne?
+  - **Dịch nghĩa:** Vậy thì sau này Đài Loan liệu có phải đi đâu cũng chỉ thấy người già không?
+
+---
+
+## 198. 寵壞 (chǒnghuài) [Sủng Hoại]
+
+- **Ý nghĩa:** chiều hư
+- **Tổng quan:** Rồng (龍) nuôi trong nhà (宀) và đất (土) lở hỏng — 寵壞: chiều hư.
+- **Phân tích chữ Hán:**
+  - **寵** (chǒng) — 宀 (bộ Miên – mái nhà) + 龍 (Long – rồng) · giản thể 宠:
+    - Phía trên là bộ Miên (宀 – mái nhà), phía dưới là chữ Long (龍 – con rồng), dùng để gợi âm (*lóng* → *chǒng*). Nghĩa xưa là được ở chỗ tôn quý trong nhà; từ đó là được yêu chiều, cưng quá mức: 寵 (chiều chuộng), 寵壞 (chiều hư), 寵物 (thú cưng).
+    - *Mẹo nhớ:* Nuôi rồng (龍) trong nhà (宀) mà cưng = Sủng (寵) — cưng chiều.
+  - **壞** (huài) — 土 (bộ Thổ – đất) + 褱 (Hoài) · giản thể 坏:
+    - Bên trái là bộ Thổ (土 – đất), bên phải là chữ Hoài (褱), đọc gần giống *huài* nên mượn âm. Nghĩa gốc là đổ nát, hư hỏng; bộ Thổ gợi hình tường đất sụp đổ. Từ đó thành hỏng, rồi xấu, tồi (好壞 – tốt hay xấu).
+    - *Mẹo nhớ:* Tường đất (土) sụp đổ = Hoại (壞) — hỏng, xấu.
+- **Ví dụ:**
+  - **Hán tự:** 是啊，結果很多父母都把孩子寵壞了。
+  - **Phiên âm:** Shì a, jiéguǒ hěn duō fùmǔ dōu bǎ háizi chǒnghuài le.
+  - **Dịch nghĩa:** Đúng vậy, kết quả là nhiều bố mẹ đã chiều hư con.
+
+---
+
+## 199. 醫生 (yīshēng) [Y Sinh]
+
+- **Ý nghĩa:** bác sĩ
+- **Tổng quan:** Chữa bệnh bằng rượu (酉) và mầm sống (屮) nhú lên — 醫生: bác sĩ.
+- **Phân tích chữ Hán:**
+  - **醫** (yī) — 殹 (Ế) + 酉 (Dậu – vò rượu) · giản thể 医:
+    - Phía trên là chữ Ế (殹), gồm cái hộp đựng mũi tên (医) và tay cầm gậy (殳), dùng để gợi âm (*yì* gần giống *yī*); phía dưới là chữ Dậu (酉 – vò rượu). Người xưa dùng rượu để chữa bệnh, nên 醫 là chữa bệnh, thầy thuốc (醫生 – bác sĩ). Giản thể 医 chỉ giữ lại phần hộp đựng mũi tên.
+    - *Mẹo nhớ:* Rút tên (殹) rồi rửa bằng rượu (酉) = Y (醫) — chữa bệnh, thầy thuốc.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+- **Ví dụ:**
+  - **Hán tự:** 孩子少對很多職業的影響也很大，像老師、婦產科醫生等。
+  - **Phiên âm:** Háizi shǎo duì hěn duō zhíyè de yǐngxiǎng yě hěn dà, xiàng lǎoshī, fùchǎnkē yīshēng děng.
+  - **Dịch nghĩa:** Trẻ em ít cũng ảnh hưởng rất lớn đến nhiều nghề, như giáo viên, bác sĩ sản phụ khoa, v.v.
+
+---
+
+## 200. 結束 (jiéshù) [Kết Thúc]
+
+- **Ý nghĩa:** kết thúc, chấm dứt
+- **Tổng quan:** Sợi tơ (糸) thắt nút và bó củi (木) buộc lại — 結束: kết thúc, chấm dứt.
+- **Phân tích chữ Hán:**
+  - **結** (jié) — 糸 (bộ Mịch – sợi tơ) + 吉 (Cát) · giản thể 结:
+    - Bên trái là bộ Mịch (糸 – sợi tơ), bên phải là chữ Cát (吉 – tốt lành), đọc gần giống *jié* nên mượn âm. Buộc các sợi tơ lại thành nút, nên nghĩa là thắt, kết lại; người gắn bó với nhau như nút buộc là đoàn kết (團結).
+    - *Mẹo nhớ:* Sợi tơ (糸) thắt nút lành (吉) = Kết (結) — buộc, kết lại.
+  - **束** (shù) — 木 (Mộc – cây, củi) + 口 (vòng dây buộc):
+    - Giữa là chữ Mộc (木 – cây, củi), quanh thân có một vòng trông như chữ Khẩu (口) nhưng thật ra là sợi dây buộc. Bó củi bị dây buộc chặt → bó, buộc, trói (束縛, 無拘無束 – không gì ràng buộc). Buộc nút lại là xong việc, nên 結束 nghĩa là kết thúc.
+    - *Mẹo nhớ:* Dây (口) buộc chặt bó củi (木) = Thúc (束) — bó, buộc.
+- **Ví dụ:**
+  - **Hán tự:** 她本來在補習班教英文，可是老闆告訴她，最近學生越來越少，所以不得不結束營業。
+  - **Phiên âm:** Tā běnlái zài bǔxíbān jiāo Yīngwén, kěshì lǎobǎn gàosù tā, zuìjìn xuéshēng yuè lái yuè shǎo, suǒyǐ bùdébù jiéshù yíngyè.
+  - **Dịch nghĩa:** Chị ấy vốn dạy tiếng Anh ở trung tâm học thêm, nhưng ông chủ nói với chị rằng dạo này học sinh ngày càng ít nên buộc phải ngừng kinh doanh.
+
+---
+
+## 201. 只好 (zhǐhǎo) [Chỉ Hảo]
+
+- **Ý nghĩa:** đành phải
+- **Tổng quan:** Miệng (口) thở ra (八) và mẹ (女) bế con cho yên — 只好: đành phải.
+- **Phân tích chữ Hán:**
+  - **只** (zhǐ) — 口 (bộ Khẩu – miệng) + 八 (hơi thở đi xuống):
+    - Phía trên là bộ Khẩu (口 – cái miệng), phía dưới là hai nét như chữ Bát (八), vẽ hơi thở thoát ra khi nói. Gốc là một trợ từ cuối câu; nghĩa “chỉ, chỉ có” là nghĩa mượn về sau. Để dễ nhớ, hãy hình dung miệng chỉ thở ra một hơi ngắn → chỉ có thế (不只 – không chỉ).
+    - *Mẹo nhớ:* Miệng (口) chỉ thở ra một hơi (八) = Chỉ (只) — chỉ có.
+  - **好** (hǎo) — 女 (bộ Nữ – phụ nữ) + 子 (Tử – đứa con):
+    - Bên trái là bộ Nữ (女 – người mẹ), bên phải là chữ Tử (子 – đứa con). Mẹ bế con là hình ảnh tốt đẹp, nên đọc *hǎo* là tốt, đẹp (良好, 美好). Thấy tốt thì ưa, nên đọc *hào* (Hán-Việt: Hiếu) là thích, ham thích (嗜好 – sở thích).
+    - *Mẹo nhớ:* Mẹ (女) bế con (子) = Hảo, Hiếu (好) — tốt; ham thích.
+- **Ví dụ:**
+  - **Hán tự:** 不婚、不生也使不少行業受到重大影響，不少幼稚園及學校都因為招生困難，只好不斷地減班。
+  - **Phiên âm:** Bù hūn, bù shēng yě shǐ bù shǎo hángyè shòudào zhòngdà yǐngxiǎng, bù shǎo yòuzhìyuán jí xuéxiào dōu yīnwèi zhāoshēng kùnnán, zhǐhǎo búduàn de jiǎn bān.
+  - **Dịch nghĩa:** Không kết hôn, không sinh con cũng khiến không ít ngành nghề chịu ảnh hưởng lớn; nhiều trường mẫu giáo và trường học vì khó tuyển sinh nên đành liên tục giảm lớp.
+
+---
+
+## 202. 晚婚 (wǎnhūn) [Vãn Hôn]
+
+- **Ý nghĩa:** kết hôn muộn
+- **Tổng quan:** Mặt trời (日) đã lặn và cô dâu (女) về lúc chạng vạng (昏) — 晚婚: kết hôn muộn.
+- **Phân tích chữ Hán:**
+  - **晚** (wǎn) — 日 (Nhật – mặt trời) + 免 (Miễn – thoát khỏi):
+    - Bên trái là bộ Nhật (日 – mặt trời), bên phải là chữ Miễn (免 – thoát khỏi), mượn âm *miǎn* (nay đọc *wǎn*). Mặt trời đã thoát khỏi bầu trời, lặn mất: buổi tối, muộn (晚上). 晚歸 = về muộn.
+    - *Mẹo nhớ:* Mặt trời (日) thoát khỏi (免) bầu trời = Vãn (晚) — tối, muộn.
+  - **婚** (hūn) — 女 (bộ Nữ – phụ nữ) + 昏 (Hôn – chạng vạng):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hôn (昏 – lúc chạng vạng), vừa cho nghĩa vừa gợi âm *hūn*. Xưa lễ rước dâu làm vào lúc chiều tối, nên rước người con gái lúc chạng vạng là cưới vợ, kết hôn (婚姻).
+    - *Mẹo nhớ:* Rước cô dâu (女) lúc chạng vạng (昏) = Hôn (婚) — cưới, kết hôn.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+
+## 203. 未婚生子 (wèihūn shēngzǐ) [Vị Hôn Sinh Tử]
+
+- **Ý nghĩa:** chưa kết hôn mà sinh con
+- **Tổng quan:** Cây (木) chưa ra hết lá, chưa đón cô dâu (女), mầm (屮) nhú lên thành đứa trẻ quấn tã (子) — 未婚生子: chưa kết hôn mà sinh con.
+- **Phân tích chữ Hán:**
+  - **未** (wèi) — Hình vẽ cái cây (木) có thêm một lớp cành lá:
+    - Chữ vẽ một cái cây (木) có thêm một lớp cành phía trên, như cành lá đang mọc thêm. Nghĩa “chưa” là nghĩa mượn chữ để ghi; 未 cũng là chi Mùi. Trong văn viết, 未 dùng như 還沒 (未好 – chưa khỏi). Để dễ nhớ, hãy hình dung cây còn đang ra cành, chưa lớn hết.
+    - *Mẹo nhớ:* Cây (木) còn đang ra cành, chưa lớn hết = Vị (未) — chưa.
+  - **婚** (hūn) — 女 (bộ Nữ – phụ nữ) + 昏 (Hôn – chạng vạng):
+    - Bên trái là bộ Nữ (女 – người phụ nữ), bên phải là chữ Hôn (昏 – lúc chạng vạng), vừa cho nghĩa vừa gợi âm *hūn*. Xưa lễ rước dâu làm vào lúc chiều tối, nên rước người con gái lúc chạng vạng là cưới vợ, kết hôn (婚姻).
+    - *Mẹo nhớ:* Rước cô dâu (女) lúc chạng vạng (昏) = Hôn (婚) — cưới, kết hôn.
+  - **生** (shēng) — Hình vẽ mầm cây (屮) nhú lên mặt đất (一):
+    - Nét ngang dưới cùng là mặt đất, phía trên là mầm cây (屮) đội đất mọc lên → sinh ra, mọc ra. Từ đó có nghĩa sống (生活), sinh con (生孩子), tươi sống (生肉). 生計 = kế (計) để sống → kế sinh nhai; 生理 = lẽ (理) của sự sống trong cơ thể → sinh lý.
+    - *Mẹo nhớ:* Mầm (屮) đội đất (一) nhú lên = Sinh (生) — sinh ra, sống.
+  - **子** (zǐ) — Hình vẽ đứa trẻ dang tay, chân quấn tã:
+    - Chữ vẽ một đứa trẻ sơ sinh dang hai tay, chân quấn trong tã. Nghĩa gốc là con, con cái (子女 – con cái), rồi chỉ vật rất nhỏ như hạt (電子 – điện tử). Đứng cuối từ và đọc nhẹ *zi*, 子 chỉ để tạo danh từ, không mang nghĩa riêng: 膽子, 笛子, 例子, 鏡子.
+    - *Mẹo nhớ:* Đứa trẻ quấn tã = Tử (子) — con; đuôi tạo danh từ.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 204. 直到 (zhídào) [Trực Đáo]
+
+- **Ý nghĩa:** cho đến khi
+- **Tổng quan:** Mắt (目) nhìn thẳng và đi đến (至) nơi — 直到: cho đến khi.
+- **Phân tích chữ Hán:**
+  - **直** (zhí) — 十 (Thập – nét thẳng) + 目 (Mục – mắt) + 乚 (chỗ khuất):
+    - Giữa là con mắt (目 – Mục), phía trên là chữ Thập (十), ở đây là một nét thẳng đứng trước mắt; phía dưới bên trái là nét gập (乚 – chỗ khuất). Mắt ngắm theo đường thẳng, soi tới cả chỗ khuất mà không lệch: đó là thẳng, ngay thẳng, trực tiếp. 簡直 = nói gọn và thẳng → quả thật, đúng là.
+    - *Mẹo nhớ:* Mắt (目) ngắm theo nét thẳng (十), không sót chỗ khuất (乚) = Trực (直) — thẳng.
+  - **到** (dào) — 至 (Chí – đến) + 刂 (bộ Đao – con dao):
+    - Bên trái là chữ Chí (至 – đến nơi), cho nghĩa; bên phải là bộ Đao (刂 – con dao), đọc gần giống *dào* nên mượn âm. Đến nơi → đến, tới; 到時候 là “tới lúc đó”.
+    - *Mẹo nhớ:* Đến nơi (至), mượn âm dao (刂) = Đáo (到) — đến, tới.
+- **Ví dụ:**
+  - **Hán tự:** 從未婚生子減稅、延長產假、改善托育環境到第三胎每個月可領三千元直到孩子成年等。
+  - **Phiên âm:** Cóng wèihūn shēngzǐ jiǎnshuì, yáncháng chǎnjià, gǎishàn tuōyù huánjìng dào dì-sān tāi měi ge yuè kě lǐng sānqiān yuán zhídào háizi chéngnián děng.
+  - **Dịch nghĩa:** Từ giảm thuế cho người chưa kết hôn mà sinh con, kéo dài thời gian nghỉ thai sản, cải thiện môi trường giữ trẻ, cho đến việc con thứ ba mỗi tháng được nhận ba nghìn Đài tệ cho tới khi đứa trẻ trưởng thành, v.v.
+
+---
+
+## 205. 老一代 (lǎo yídài) [Lão Nhất Đại]
+
+- **Ý nghĩa:** thế hệ già, thế hệ trước
+- **Tổng quan:** Người râu tóc bạc (耂), một (一) lớp người (亻) thay nhau — 老一代: thế hệ già, thế hệ trước.
+- **Phân tích chữ Hán:**
+  - **老** (lǎo) — 耂 (người có râu tóc) + 匕 (Hóa):
+    - Phía trên vốn là người (人) có râu tóc (毛), nay viết dính thành 耂; phía dưới là 匕. Cách giải xưa nói 匕 là “biến đổi”: râu tóc đã đổi thành bạc trắng → già. Nhiều nhà nghiên cứu lại thấy hình vẽ cổ là người già tóc dài, lưng còng, chống gậy, và 匕 vốn là cây gậy. Từ “già” ra “lâu năm, thân quen”, nên 老 đứng trước danh xưng cho thân mật (老婆 - vợ, 老師 - thầy cô).
+    - *Mẹo nhớ:* Người (人) có râu tóc (毛) biến (匕) bạc = Lão (老) — già.
+  - **一** (yí) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **代** (dài) — 亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây):
+    - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).
+    - *Mẹo nhớ:* Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+
+## 206. 新一代 (xīn yídài) [Tân Nhất Đại]
+
+- **Ý nghĩa:** thế hệ mới
+- **Tổng quan:** Rìu (斤) chặt cây (木) mới, một (一) lớp người (亻) thay nhau — 新一代: thế hệ mới.
+- **Phân tích chữ Hán:**
+  - **新** (xīn) — 辛 (Tân) + 木 (Mộc – cây) + 斤 (bộ Cân – cái rìu):
+    - Bên trái là chữ Tân (辛) đặt trên chữ Mộc (木 – cây), bên phải là bộ Cân (斤 – cái rìu). Nghĩa gốc là cầm rìu chặt cây lấy củi; 辛 đọc *xīn* nên gợi âm. Về sau chữ được mượn để chỉ “mới”. Để dễ nhớ, hãy hình dung mặt gỗ vừa bổ ra còn mới tinh → mới, vừa có (新生兒 – trẻ mới sinh).
+    - *Mẹo nhớ:* Rìu (斤) bổ cây (木) lộ thớ gỗ mới tinh = Tân (新) — mới.
+  - **一** (yí) — Một nét ngang:
+    - Chỉ một nét ngang là số một: khởi đầu, duy nhất, trọn một. Trong 一口氣 (một hơi), 一 nhấn ý làm liền một mạch, dứt khoát. Trong câu 一命二運三風水, 一 là “thứ nhất”, đứng đầu danh sách.
+    - *Mẹo nhớ:* Một nét ngang dứt khoát = Nhất (一) — một.
+  - **代** (dài) — 亻 (Nhân – người) + 弋 (Dặc – cọc buộc dây):
+    - Bên trái là bộ Nhân đứng (亻 – người), bên phải là chữ Dặc (弋 – cái cọc), mượn âm *yì* (nay đọc *dài*). Nghĩa gốc là thay nhau: người này thay người kia như cọc nhổ chỗ này cắm sang chỗ khác. Vì thế 代 là thay thế (取代), rồi đời nối đời, thời kỳ, triều đại (晉代 – thời Tấn).
+    - *Mẹo nhớ:* Người (亻) thay nhau cắm cọc (弋) = Đại (代) — thay, đời.
+- **Ví dụ:**
+  - **Hán tự:** 以前祖父母能幫忙照顧孫子、孫女，但是現代人晚婚、晚生育，同時要照顧老一代和新一代，要負擔的責任更重，因此就更不願意生育了。
+  - **Phiên âm:** Yǐqián zǔfùmǔ néng bāngmáng zhàogù sūnzi, sūnnǚ, dànshì xiàndài rén wǎnhūn, wǎn shēngyù, tóngshí yào zhàogù lǎo yídài hé xīn yídài, yào fùdān de zérèn gèng zhòng, yīncǐ jiù gèng bú yuànyì shēngyù le.
+  - **Dịch nghĩa:** Trước đây ông bà có thể giúp chăm cháu trai, cháu gái, nhưng người thời nay kết hôn muộn, sinh con muộn, cùng lúc phải lo cho cả thế hệ già lẫn thế hệ mới, trách nhiệm phải gánh càng nặng, vì thế lại càng không muốn sinh con.
+
+---
+

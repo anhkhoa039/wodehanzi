@@ -1605,3 +1605,264 @@
 
 ---
 
+## 89. 高來恩 (Gāo Lái'ēn) [Cao Lai Ân]
+
+- **Ý nghĩa:** Cao Lai Ân (nhân vật trong bài, người Thụy Sĩ)
+- **Tổng quan:** Lầu cao (高), lúa mì đến (來) và tấm lòng (心) — 高來恩: Cao Lai Ân, nhân vật người Thụy Sĩ.
+- **Phân tích chữ Hán:**
+  - **高** (gāo) — Hình vẽ toà lầu cao: mái, tầng lầu, nền và cửa:
+    - 高 là hình vẽ một toà lầu cao: trên cùng là mái nhọn (亠), rồi tầng lầu (口), nền đài (冂) và cửa (口). Toà lầu vươn lên nhiều tầng nên nghĩa là cao. Từ đó có đường cao tốc (高速公路), trường trung học (明星高中), và 高就 — cách hỏi kính trọng người khác đang làm việc ở đâu.
+    - *Mẹo nhớ:* Mái (亠) trên tầng (口) trên nền (冂) = Cao (高) — cao.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+  - **恩** (ēn) — 因 (Nhân) + 心 (bộ Tâm – lòng):
+    - Phía trên là chữ Nhân (因), đọc gần giống *ēn* nên mượn âm; phía dưới là bộ Tâm (心 – tấm lòng), cho nghĩa. Tấm lòng tốt dành cho người khác → ơn, ân huệ. Trong tên 高來恩, chữ này được chọn vì âm *ēn* và nghĩa đẹp.
+    - *Mẹo nhớ:* Tấm lòng (心) tốt với người = Ân (恩) — ơn.
+- **Ví dụ:**
+  - **Hán tự:** （李文麗和高來恩去聽演講）
+  - **Phiên âm:** (Lǐ Wénlì hé Gāo Lái'ēn qù tīng yǎnjiǎng)
+  - **Dịch nghĩa:** (Lý Văn Lệ và Cao Lai Ân đi nghe diễn thuyết)
+
+---
+
+## 90. 左右 (zuǒyòu) [Tả Hữu]
+
+- **Ý nghĩa:** khoảng, chừng
+- **Tổng quan:** Lệch sang trái (左) hay phải (右) một chút — 左右: khoảng, chừng.
+- **Phân tích chữ Hán:**
+  - **左** (zuǒ) — 𠂇 (hình bàn tay trái) + 工 (Công – thước thợ):
+    - Phía trên là nét vẽ một bàn tay trái, phía dưới là chữ Công (工 – cây thước của thợ). Tay trái cầm thước đỡ cho tay phải làm việc, nên nghĩa xưa là phụ giúp; về sau chữ dùng hẳn cho nghĩa bên trái. Trong 左右為難, trái cũng khó mà phải cũng khó.
+    - *Mẹo nhớ:* Tay trái (𠂇) đỡ thước (工) phụ giúp = Tả (左) — bên trái.
+  - **右** (yòu) — Bàn tay phải + 口 (Khẩu – miệng):
+    - Phía trên trông như chữ Nhất kèm nét phẩy, nhưng thật ra là bàn tay phải; phía dưới là chữ Khẩu (口 – miệng). Tay giúp sức, miệng góp lời, nên nghĩa xưa là giúp đỡ; về sau chữ dùng cho nghĩa bên phải, cặp với 左 thành 左右 (trái phải, hai bên).
+    - *Mẹo nhớ:* Tay phải góp sức, miệng (口) góp lời = Hữu (右) — bên phải.
+- **Ví dụ:**
+  - **Hán tự:** 昨天晚上七點左右有地震，妳知道嗎？
+  - **Phiên âm:** Zuótiān wǎnshàng qī diǎn zuǒyòu yǒu dìzhèn, nǐ zhīdào ma?
+  - **Dịch nghĩa:** Tối qua khoảng bảy giờ có động đất, bạn biết không?
+
+---
+
+## 91. 不算 (búsuàn) [Bất Toán]
+
+- **Ý nghĩa:** không tính là, không được coi là
+- **Tổng quan:** Đếm bằng thẻ tre (⺮) mà không (不) tính vào — 不算: không tính là.
+- **Phân tích chữ Hán:**
+  - **不** (bú) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **算** (suàn) — ⺮ (bộ Trúc – tre) + 具 (Cụ – bày đủ):
+    - Phía trên là bộ Trúc (⺮ – tre), ở đây là những thẻ tre dùng để đếm; phía dưới là chữ Cụ (具 – bày đủ). Bày đủ thẻ tre ra mà đếm → tính, tính toán. Từ “tính” mà ra “tính là, coi như”: tính tới tính lui rốt cuộc cũng xong → 總算 (cuối cùng thì cũng).
+    - *Mẹo nhớ:* Bày đủ (具) thẻ tre (⺮) ra đếm = Toán (算) — tính.
+- **Ví dụ:**
+  - **Hán tự:** 不要怕，這裡經常有地震，我們都已經習慣了，昨天的地震不算大。
+  - **Phiên âm:** Búyào pà, zhèlǐ jīngcháng yǒu dìzhèn, wǒmen dōu yǐjīng xíguàn le, zuótiān de dìzhèn bú suàn dà.
+  - **Dịch nghĩa:** Đừng sợ, ở đây thường có động đất, chúng tôi đều quen rồi, trận động đất hôm qua không tính là lớn.
+
+---
+
+## 92. 恐怖 (kǒngbù) [Khủng Bố]
+
+- **Ý nghĩa:** đáng sợ, kinh hoàng
+- **Tổng quan:** Tim (心) co lại và lòng (忄) run rẩy — 恐怖: đáng sợ, kinh hoàng.
+- **Phân tích chữ Hán:**
+  - **恐** (kǒng) — 巩 (Củng – ôm giữ) + 心 (bộ Tâm – tim):
+    - Dưới là bộ Tâm (心 – trái tim), trên là chữ Củng (巩 – ôm giữ, đọc gần giống *kǒng*). Tim co thắt, hai tay ôm chặt lấy mình — đó là sợ hãi. 恐 đi cùng 怖 thành “kinh hãi”, nên 恐怖片 là phim kinh dị.
+    - *Mẹo nhớ:* Tim (心) co lại, tay ôm chặt (巩) = Khủng (恐) — sợ.
+  - **怖** (bù) — 忄 (bộ Tâm – lòng) + 布 (Bố – vải):
+    - Bên trái là bộ Tâm (忄 – lòng), bên phải là chữ Bố (布 – tấm vải), đọc giống hệt *bù*. 布 ở đây chỉ để ghi âm; nghĩa gốc là hoảng sợ. Để dễ nhớ, hãy hình dung lòng run sợ, phải kéo tấm vải trùm kín mặt; 恐怖片 là phim làm người xem sợ — phim kinh dị.
+    - *Mẹo nhớ:* Lòng (忄) run, trùm vải (布) che mặt = Bố (怖) — sợ hãi.
+- **Ví dụ:**
+  - **Hán tự:** 多恐怖啊！
+  - **Phiên âm:** Duō kǒngbù a!
+  - **Dịch nghĩa:** Đáng sợ biết bao!
+
+---
+
+## 93. 中部 (zhōngbù) [Trung Bộ]
+
+- **Ý nghĩa:** miền Trung, vùng giữa
+- **Tổng quan:** Nét xuyên chính giữa (中) một vùng đất (阝) — 中部: miền Trung, vùng giữa.
+- **Phân tích chữ Hán:**
+  - **中** (zhōng) — Hình nét dọc xuyên giữa ô vuông (口):
+    - Một nét sổ dọc cắm thẳng qua chính giữa ô vuông (口). Chữ cổ vẽ một lá cờ cắm đúng giữa đám đông để tập hợp mọi người. Vì thế 中 nghĩa là ở giữa, bên trong: 心中 là trong lòng, 無形中 là trong lúc không hay biết, còn 高中 là trường trung học.
+    - *Mẹo nhớ:* Nét dọc xuyên chính giữa ô vuông = Trung (中) — ở giữa, bên trong.
+  - **部** (bù) — 咅 (Phẫu) + 阝 (bộ Ấp – vùng đất):
+    - Bên phải là bộ Ấp (阝 – vùng đất, thành ấp), bên trái là chữ Phẫu (咅), phần gợi âm. Gốc xưa là tên một vùng đất; nghĩa “phần được chia ra” thường được giải là mượn từ 剖 (bổ ra), chữ có cùng phần âm. Để dễ nhớ: vùng đất bị bổ ra từng phần — bộ phận, phòng ban (部門), rồi một bộ phim trọn vẹn (一部電影).
+    - *Mẹo nhớ:* Vùng đất (阝) được chia ra = Bộ (部) — bộ phận, bộ (phim).
+- **Ví dụ:**
+  - **Hán tự:** 台灣中部災情慘重，台北也有一棟大樓倒了。
+  - **Phiên âm:** Táiwān zhōngbù zāiqíng cǎnzhòng, Táiběi yě yǒu yí dòng dàlóu dǎo le.
+  - **Dịch nghĩa:** Miền Trung Đài Loan thiệt hại nặng nề, ở Đài Bắc cũng có một tòa nhà lớn bị sập.
+
+---
+
+## 94. 從來 (cónglái) [Tòng Lai]
+
+- **Ý nghĩa:** từ trước đến nay (從來沒… = chưa bao giờ)
+- **Tổng quan:** Nối bước theo nhau (从) từ xưa đến (來) nay — 從來: từ trước đến nay.
+- **Phân tích chữ Hán:**
+  - **從** (cóng) — 彳 (bộ Xích – bước đi) + 从 (hai người) + 止 (bàn chân) · giản thể 从:
+    - Bên trái là bộ Xích (彳 – bước đi), bên phải phía trên là hai người nối nhau (从, cũng gợi âm *cóng*), phía dưới là bàn chân (止). Người này bước theo sau người kia → đi theo, theo. Từ “theo một điểm mà đi” sinh nghĩa “từ, kể từ” (自從 – từ khi).
+    - *Mẹo nhớ:* Hai người (从) nối bước (彳, 止) theo nhau = Tòng (從) — theo; từ.
+  - **來** (lái) — Hình vẽ cây lúa mì · giản thể 来:
+    - Chữ vẽ cây lúa mì với thân, bông lúa cúi đầu và rễ bám sâu. Lúa mì là loài cây từ nơi xa du nhập vào Trung Quốc, nên chữ này được mượn để nói “đến, lại gần”. Khi đứng sau động từ, 來 cho biết kết quả của hành động, như trong 加起來 (cộng lại, gộp lại).
+    - *Mẹo nhớ:* Cây lúa mì từ xa đưa đến = Lai (來) — đến.
+- **Ví dụ:**
+  - **Hán tự:** 在我的國家從來沒有發生過地震，對我來說，這是一個很特別的經驗。
+  - **Phiên âm:** Zài wǒ de guójiā cónglái méiyǒu fāshēngguo dìzhèn, duì wǒ láishuō, zhè shì yí ge hěn tèbié de jīngyàn.
+  - **Dịch nghĩa:** Ở nước tôi từ trước đến nay chưa từng xảy ra động đất, đối với tôi đây là một trải nghiệm rất đặc biệt.
+
+---
+
+## 95. 大部分 (dàbùfèn) [Đại Bộ Phận]
+
+- **Ý nghĩa:** phần lớn, đa số
+- **Tổng quan:** Phần to (大) của vùng đất (阝) được dao (刀) chia ra — 大部分: phần lớn, đa số.
+- **Phân tích chữ Hán:**
+  - **大** (dà) — Hình vẽ người dang rộng tay chân:
+    - Chữ vẽ một người đứng dang rộng hai tay, hai chân hết cỡ, như đang khoe “to cỡ này!”. Nghĩa là to, lớn, người lớn: 大膽 là to gan, 大道 là đường lớn (đại lộ), 大吵大鬧 là cãi to, làm ầm ĩ.
+    - *Mẹo nhớ:* Người dang hai tay hai chân = Đại (大) — to lớn.
+  - **部** (bù) — 咅 (Phẫu) + 阝 (bộ Ấp – vùng đất):
+    - Bên phải là bộ Ấp (阝 – vùng đất, thành ấp), bên trái là chữ Phẫu (咅), phần gợi âm. Gốc xưa là tên một vùng đất; nghĩa “phần được chia ra” thường được giải là mượn từ 剖 (bổ ra), chữ có cùng phần âm. Để dễ nhớ: vùng đất bị bổ ra từng phần — bộ phận, phòng ban (部門), rồi một bộ phim trọn vẹn (一部電影).
+    - *Mẹo nhớ:* Vùng đất (阝) được chia ra = Bộ (部) — bộ phận, bộ (phim).
+  - **分** (fèn) — 八 (Bát – tách ra) + 刀 (Đao – con dao):
+    - Phía trên là chữ Bát (八 – hai nét tách ra hai bên), phía dưới là chữ Đao (刀 – con dao). Dao cắt một vật, hai nửa tách ra → chia, phân (分擔 – chia nhau gánh). Phần được chia ra gọi là “phần” (二分之一 – một trong hai phần); đọc *fèn* trong 身分 là phần, vị trí của mỗi người.
+    - *Mẹo nhớ:* Dao (刀) cắt, hai nửa tách ra (八) = Phân (分) — chia, phần.
+- **Ví dụ:**
+  - **Hán tự:** 根據地球科學研究，世界上發生地震的位置大部分都在地震帶上。
+  - **Phiên âm:** Gēnjù dìqiú kēxué yánjiù, shìjiè shàng fāshēng dìzhèn de wèizhì dàbùfèn dōu zài dìzhèndài shàng.
+  - **Dịch nghĩa:** Theo nghiên cứu khoa học Trái Đất, phần lớn những nơi xảy ra động đất trên thế giới đều nằm trên vành đai động đất.
+
+---
+
+## 96. 日本 (Rìběn) [Nhật Bản]
+
+- **Ý nghĩa:** Nhật Bản
+- **Tổng quan:** Gốc (木) nơi mặt trời (日) mọc — 日本: Nhật Bản.
+- **Phân tích chữ Hán:**
+  - **日** (rì) — Hình vẽ mặt trời: vòng tròn có nét giữa:
+    - Chữ 日 là hình vẽ mặt trời: một vòng tròn (nay viết vuông) với một nét ở giữa. Nghĩa là mặt trời, rồi ngày (日常 – thường ngày). 日 còn là tên gọi tắt của Nhật Bản (日本).
+    - *Mẹo nhớ:* Vòng tròn (囗) có nét giữa (一) = Nhật (日) — mặt trời, ngày.
+  - **本** (běn) — 木 (Mộc – cây) + một vạch (一) ở gốc:
+    - Chữ Mộc (木 – cây) thêm một vạch ngang ở phía dưới, đánh dấu chỗ gốc cây. Gốc cây → gốc, căn bản, cái vốn có từ đầu: vốn dĩ (原本), bản thân, tự nó (本身).
+    - *Mẹo nhớ:* Vạch (一) đánh dấu gốc cây (木) = Bản (本) — gốc, vốn.
+- **Ví dụ:**
+  - **Hán tự:** 沒錯，像台灣、日本、菲律賓這些國家都在地震帶上，所以發生強烈地震的頻率相當高。
+  - **Phiên âm:** Méicuò, xiàng Táiwān, Rìběn, Fēilǜbīn zhèxiē guójiā dōu zài dìzhèndài shàng, suǒyǐ fāshēng qiángliè dìzhèn de pínlǜ xiāngdāng gāo.
+  - **Dịch nghĩa:** Đúng vậy, những nước như Đài Loan, Nhật Bản, Philippines đều nằm trên vành đai động đất, nên tần suất xảy ra động đất mạnh khá cao.
+
+---
+
+## 97. 颱風 (táifēng) [Đài Phong]
+
+- **Ý nghĩa:** bão (cơn bão lớn từ biển)
+- **Tổng quan:** Gió (風) mang âm Đài (台) căng cánh buồm (凡) — 颱風: bão.
+- **Phân tích chữ Hán:**
+  - **颱** (tái) — 風 (Phong – gió) + 台 (Đài) · giản thể 台:
+    - Bên trái là chữ Phong (風 – gió), cho nghĩa; bên phải là chữ Đài (台), đọc là *tái* nên mượn âm. Đây là chữ ra đời muộn, gần như chỉ dùng trong 颱風 – cơn bão lớn thổi từ biển vào. Giản thể viết luôn là 台风.
+    - *Mẹo nhớ:* Gió (風) lớn mang âm Đài (台) = Đài (颱) — bão.
+  - **風** (fēng) — 凡 (Phàm – cánh buồm) + 虫 (bộ Trùng – sâu bọ):
+    - Bên ngoài là chữ Phàm (凡, thường được giải là cánh buồm), gợi âm (*fán* gần giống *fēng*); bên trong là bộ Trùng (虫 – sâu bọ). Chữ khắc cổ mượn chữ chim phượng (鳳) để viết “gió”, về sau mới đổi thành buồm và sâu: gió căng buồm, gió thổi thì sâu bọ sinh ra. 風水 là gió và nước, tức thế đất nơi ở.
+    - *Mẹo nhớ:* Gió căng cánh buồm (凡) đánh thức sâu bọ (虫) = Phong (風) — gió.
+- **Ví dụ:**
+  - **Hán tự:** 現在颱風都可以預測了，地震應該也可以預測吧？
+  - **Phiên âm:** Xiànzài táifēng dōu kěyǐ yùcè le, dìzhèn yīnggāi yě kěyǐ yùcè ba?
+  - **Dịch nghĩa:** Bây giờ bão đều dự báo được rồi, động đất chắc cũng dự báo được chứ?
+
+---
+
+## 98. 等等 (děngděng) [Đẳng Đẳng]
+
+- **Ý nghĩa:** vân vân, v.v.
+- **Tổng quan:** Thẻ tre (⺮) xếp ngang hàng, kể tiếp cùng loại — 等等: vân vân.
+- **Phân tích chữ Hán:**
+  - **等** (děng) — ⺮ (bộ Trúc – tre) + 寺 (Tự – công đường):
+    - Phía trên là bộ Trúc (⺮ – tre), ở đây là thẻ tre để viết; phía dưới là chữ Tự (寺), xưa là nơi quan làm việc. Quan xếp các thẻ tre cho ngay hàng, bằng nhau → ngang bằng, thứ bậc (等級). Nghĩa “chờ, đợi” (等待) là nghĩa có về sau; để dễ nhớ, hãy hình dung xếp hàng ở công đường chờ đến lượt mình.
+    - *Mẹo nhớ:* Thẻ tre (⺮) xếp hàng ở công đường (寺) = Đẳng (等) — ngang bằng, chờ.
+- **Ví dụ:**
+  - **Hán tự:** 其他像老鼠、貓、狗、馬……等等，也會預先知道，可是因為都沒有經過證實，所以到現在地震還是沒辦法預測。
+  - **Phiên âm:** Qítā xiàng lǎoshǔ, māo, gǒu, mǎ…… děngděng, yě huì yùxiān zhīdào, kěshì yīnwèi dōu méiyǒu jīngguò zhèngshí, suǒyǐ dào xiànzài dìzhèn háishì méi bànfǎ yùcè.
+  - **Dịch nghĩa:** Những con vật khác như chuột, mèo, chó, ngựa… v.v. cũng biết trước, nhưng vì đều chưa được chứng thực nên đến nay động đất vẫn chưa dự báo được.
+
+---
+
+## 99. 家人 (jiārén) [Gia Nhân]
+
+- **Ý nghĩa:** người nhà, người thân trong gia đình
+- **Tổng quan:** Người (人) sống dưới mái nhà (宀) — 家人: người nhà.
+- **Phân tích chữ Hán:**
+  - **家** (jiā) — 宀 (bộ Miên – mái nhà) + 豕 (Thỉ – con lợn):
+    - Trên là bộ Miên (宀, mái nhà), dưới là chữ Thỉ (豕, con lợn): dạng chữ cổ nhất vẽ con lợn dưới mái nhà. Nguồn gốc còn tranh cãi; có thuyết cho là chuồng lợn, có thuyết coi 豕 chỉ để gợi âm. Để dễ nhớ: dưới mái có nuôi lợn là nhà có của ăn, đủ thành gia đình. Nghĩa: nhà, gia đình (家長 - phụ huynh, 家教 - gia sư).
+    - *Mẹo nhớ:* Mái nhà (宀) có con lợn (豕) = Gia (家) — nhà.
+  - **人** (rén) — Hình vẽ người đứng nghiêng, cất bước:
+    - 人 là hình vẽ một người đứng nghiêng, hai chân như đang cất bước. Vì thế nó nghĩa là người, loài người (人類 – nhân loại). 人們 = mọi người, người ta.
+    - *Mẹo nhớ:* Hình người cất bước đi = Nhân (人) — người.
+- **Ví dụ:**
+  - **Hán tự:** 平時要和家人練習怎麼逃生，知道各種狀況發生時應該怎麼辦，這樣萬一發生地震才不會慌張。
+  - **Phiên âm:** Píngshí yào hé jiārén liànxí zěnme táoshēng, zhīdào gè zhǒng zhuàngkuàng fāshēng shí yīnggāi zěnme bàn, zhèyàng wànyī fāshēng dìzhèn cái bú huì huāngzhāng.
+  - **Dịch nghĩa:** Bình thường nên cùng người nhà luyện tập cách thoát hiểm, biết khi từng tình huống xảy ra thì nên làm gì, như vậy lỡ có động đất mới không hoảng loạn.
+
+---
+
+## 100. 站不穩 (zhànbùwěn) [Trạm Bất Ổn]
+
+- **Ý nghĩa:** đứng không vững
+- **Tổng quan:** Đứng (立) một chỗ mà không (不) vững (穩) — 站不穩: đứng không vững.
+- **Phân tích chữ Hán:**
+  - **站** (zhàn) — 立 (bộ Lập – đứng) + 占 (Chiêm):
+    - Bên trái là bộ Lập (立 – hình người đứng trên mặt đất), bên phải là chữ Chiêm (占), đọc gần giống *zhàn* nên mượn âm. Nghĩa đầu tiên là đứng. Thời Nguyên, chữ này được mượn ghi âm tiếng Mông Cổ *jam* (trạm ngựa), từ đó có nghĩa trạm, bến, ga (捷運站 – ga tàu điện ngầm). Để dễ nhớ: nơi người ta đứng chờ xe.
+    - *Mẹo nhớ:* Đứng (立) giữ một chỗ (占) = Trạm (站) — đứng, trạm.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **穩** (wěn) — 禾 (bộ Hòa – lúa) + 㥯 (Ẩn – giấu, bớt nét) · giản thể 稳:
+    - Bên trái là bộ Hòa (禾 – cây lúa), bên phải là chữ Ẩn (隱 – cất giấu) viết bớt nét, dùng để gợi âm. Nghĩa xưa là lúa giẫm xong được gom thành đống, cũng có nghĩa là yên. Lúa đã gom gọn, cất kỹ thì yên lòng → yên, vững, không lung lay.
+    - *Mẹo nhớ:* Lúa (禾) gom về cất kỹ (隱) = Ổn (穩) — vững, yên.
+- **Ví dụ:**
+  - **Hán tự:** 如果地震非常厲害，大到連站都站不穩，這時候不要急著往外面跑，因為這時可能會有櫃子倒下來，甚至牆壁也會倒塌。
+  - **Phiên âm:** Rúguǒ dìzhèn fēicháng lìhài, dà dào lián zhàn dōu zhànbùwěn, zhè shíhou búyào jízhe wǎng wàimiàn pǎo, yīnwèi zhè shí kěnéng huì yǒu guìzi dǎo xiàlái, shènzhì qiángbì yě huì dǎotā.
+  - **Dịch nghĩa:** Nếu động đất rất mạnh, mạnh đến mức đứng cũng không vững, lúc này đừng vội chạy ra ngoài, vì lúc đó tủ có thể đổ xuống, thậm chí tường cũng có thể sập.
+
+---
+
+## 101. 打不開 (dǎbùkāi) [Đả Bất Khai]
+
+- **Ý nghĩa:** không mở ra được
+- **Tổng quan:** Tay (扌) nhấc then mà không (不) mở nổi cánh cửa (門) — 打不開: không mở ra được.
+- **Phân tích chữ Hán:**
+  - **打** (dǎ) — 扌 (tay) + 丁 (Đinh – cái đinh):
+    - Bên trái là bộ Thủ (扌 – bàn tay), bên phải là chữ Đinh (丁 – cái đinh), đọc *dīng* gần giống *dǎ* và cũng gợi vật bị đập. Tay nện vào đầu đinh → đánh, đập. Về sau 打 thành động từ cho nhiều việc làm bằng tay: mở (打開), trang điểm (打扮), cổ vũ (加油打氣).
+    - *Mẹo nhớ:* Tay (扌) đập đinh (丁) = Đả (打) — đánh.
+  - **不** (bù) — Hình vẽ rễ cây (hoặc đài hoa) rủ xuống:
+    - Nét ngang ở trên, các nét rủ xuống bên dưới. Có người cho rằng đây là hình đài hoa, có người lại thấy bộ rễ cắm xuống đất mà chưa nhú lên được. Từ rất sớm, chữ này được mượn âm để nói “không”: 焦慮不安 (lo âu bất an), 喘不過氣 (không thở nổi), 不至於 (chưa đến mức).
+    - *Mẹo nhớ:* Rễ cây (不) cắm xuống mà không nhú lên = Bất (不) — không.
+  - **開** (kāi) — 門 (Môn – cửa) + 幵 (then cài và hai tay) · giản thể 开:
+    - Ngoài là bộ Môn (門 – hai cánh cửa), trong là thanh then cài ngang (一) và hai bàn tay (廾) đỡ lấy nó. Hai tay nhấc then ra để đẩy cửa: mở (開門). Từ đó có mở ra, bật (打開) và tránh xa ra (避開 – né tránh).
+    - *Mẹo nhớ:* Hai tay (廾) nhấc then (一) mở cửa (門) = Khai (開) — mở.
+- **Ví dụ:**
+  - **Hán tự:** 當地震發生時，逃生前應該先關瓦斯開關，才不會發生火災；還要把門打開，免得因為門框歪了，打不開門。
+  - **Phiên âm:** Dāng dìzhèn fāshēng shí, táoshēng qián yīnggāi xiān guān wǎsī kāiguān, cái bú huì fāshēng huǒzāi; hái yào bǎ mén dǎkāi, miǎnde yīnwèi ménkuàng wāi le, dǎbùkāi mén.
+  - **Dịch nghĩa:** Khi động đất xảy ra, trước khi thoát ra nên khóa van ga trước thì mới không gây hỏa hoạn; còn phải mở cửa ra, kẻo khung cửa bị méo thì không mở cửa được.
+
+---
+
+## 102. 下樓 (xiàlóu) [Hạ Lâu]
+
+- **Ý nghĩa:** xuống lầu, xuống tầng dưới
+- **Tổng quan:** Đi xuống dưới (下) ngôi nhà gỗ (木) nhiều tầng — 下樓: xuống lầu.
+- **Phân tích chữ Hán:**
+  - **下** (xià) — 一 (vạch ngang) + nét chỉ xuống dưới:
+    - Nét ngang dài là một mặt phẳng; nét dọc và chấm nhỏ thò xuống phía dưới nó để chỉ chỗ “bên dưới”. Từ đó 下 là dưới, đi xuống (掉下來 – rơi xuống, 倒下來 – đổ xuống), cái tiếp theo, sau (下一期 – kỳ tới), và còn dùng để đếm một lần động tác (一下子 – một chốc).
+    - *Mẹo nhớ:* Nét chỉ xuống dưới vạch ngang = Hạ (下) — dưới, tiếp theo.
+  - **樓** (lóu) — 木 (bộ Mộc – gỗ) + 婁 (Lâu) · giản thể 楼:
+    - Bên trái là bộ Mộc (木 – gỗ), bên phải là chữ Lâu (婁), đọc gần giống *lóu* nên mượn âm. Nghĩa gốc là nhà gỗ có nhiều tầng chồng lên nhau, tức nhà lầu. Từ đó 樓 vừa là tòa nhà (大樓), vừa là tầng lầu (八層樓 – tám tầng lầu).
+    - *Mẹo nhớ:* Nhà gỗ (木) nhiều tầng = Lâu (樓) — lầu, tầng.
+- **Ví dụ:**
+  - **Hán tự:** 急著往外面跑，或是搭電梯下樓，不但不安全，反而更危險。
+  - **Phiên âm:** Jízhe wǎng wàimiàn pǎo, huòshì dā diàntī xiàlóu, búdàn bù ānquán, fǎn'ér gèng wéixiǎn.
+  - **Dịch nghĩa:** Vội chạy ra ngoài hoặc đi thang máy xuống lầu không những không an toàn mà còn nguy hiểm hơn.
+
+---
+
